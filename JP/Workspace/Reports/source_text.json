@@ -1,8 +1,8 @@
 {
   "language": "jp",
   "mode": "fill",
-  "candidates": 9,
-  "matched": 6,
+  "candidates": 6,
+  "matched": 3,
   "unmatched_ids": [
     100265003,
     100277001,
@@ -36,18 +36,6 @@
     "100275004": {
       "set_code": "MVB1-JP004",
       "source": "https://ocg-card.com/list/mvb1/"
-    },
-    "101307039": {
-      "set_code": "IMPH-JP039",
-      "source": "https://ocg-card.com/list/imph/"
-    },
-    "101307064": {
-      "set_code": "IMPH-JP064",
-      "source": "https://ocg-card.com/list/imph/"
-    },
-    "101307071": {
-      "set_code": "IMPH-JP071",
-      "source": "https://ocg-card.com/list/imph/"
     },
     "101308051": {
       "set_code": "PASO-JP051",
