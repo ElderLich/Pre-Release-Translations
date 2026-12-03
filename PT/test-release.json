@@ -1,5 +1,17 @@
 [
   {
+    "name": "灯火之见习魔导士",
+    "desc": "这个卡名在规则上也当作「大贤者」卡使用。这个卡名的①的方法的特殊召唤1回合只能有1次，②的效果1回合只能使用1次。\r\n①：自己除外状态的魔法师族怪兽或融合怪兽存在的场合，这张卡可以从手卡特殊召唤。\r\n②：自己场上的其他魔法师族怪兽或融合怪兽被战斗·效果破坏的场合，可以作为代替把自己手卡·场上（表侧表示）的1张魔法卡送去墓地。",
+    "overallString": "[Monstro|Efeito] Mago/Fogo  [★4] 200/200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274201.jpg?version=19.7"
+  },
+  {
+    "name": "贤者的书简",
+    "desc": "这个卡名的卡在1回合只能发动1张，这张卡发动的回合，自己不是魔法师族怪兽不能从手卡·卡组·墓地特殊召唤。\r\n①：可以从以下效果选择1个发动。\r\n●从卡组把「贤者的书简」以外的1张「大贤者」、「恩底弥翁」、「魔女术」魔法··陷阱卡加入手卡。\r\n●场上表侧表示的魔法卡有4张以上的场合才能发动。从卡组把1只魔法师族怪兽特殊召唤。",
+    "overallString": "[Magia]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274027.jpg?version=19.7"
+  },
+  {
     "name": "Nahar-Dex, Condutor das Sete Espadas",
     "desc": "Se você controla um monstro e os Níveis totais dos Monstros de Efeito que você controla é 7 ou menor: você pode Invocar por Invocação-Especial este card da sua mão ou Cemitério, mas bana-o quando deixar o campo.\r\nSe este card é Invocado por Invocação-Normal ou Especial da sua mão: você pode destruir quantos outros monstros no campo com o mesmo Nível for possível, e se fizer, este card ganha 700 de ATK para cada card destruído, até o final deste turno.\r\nVocê só pode usar cada um dos efeitos de \"Nahar-Dex, Condutor das Sete Espadas\" uma vez por turno.",
     "overallString": "[Monstro|Efeito] Dragão/Trevas  [★7] 2000/3000",
