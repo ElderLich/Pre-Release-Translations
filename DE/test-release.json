@@ -1,13 +1,13 @@
 [
   {
-    "name": "灯火之见习魔导士",
-    "desc": "这个卡名在规则上也当作「大贤者」卡使用。这个卡名的①的方法的特殊召唤1回合只能有1次，②的效果1回合只能使用1次。\r\n①：自己除外状态的魔法师族怪兽或融合怪兽存在的场合，这张卡可以从手卡特殊召唤。\r\n②：自己场上的其他魔法师族怪兽或融合怪兽被战斗·效果破坏的场合，可以作为代替把自己手卡·场上（表侧表示）的1张魔法卡送去墓地。",
+    "name": "Magierlehrling der Lampe",
+    "desc": "(Diese Karte wird immer als „Magistus“-Karte behandelt.)\nFalls du ein verbanntes Hexer-Monster oder Fusionsmonster hast, kannst du diese Karte als Spezialbeschwörung (von deiner Hand) beschwören. Du kannst „Magierlehrling der Lampe“ auf diese Art nur einmal pro Spielzug als Spezialbeschwörung beschwören. Falls ein oder mehr andere Hexer-Monster oder Fusionsmonster, die du kontrollierst, durch Kampf oder einen Karteneffekt zerstört würden, kannst du stattdessen 1 Zauberkarte von deiner Hand oder 1 offene Zauberkarte von deiner Spielfeldseite auf den Friedhof legen. Du kannst diesen Effekt von „Magierlehrling der Lampe“ nur einmal pro Spielzug verwenden.",
     "overallString": "[Monster|Effekt] Hexer/Feuer  [★4] 200/200",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274201.jpg?version=19.7"
   },
   {
-    "name": "贤者的书简",
-    "desc": "这个卡名的卡在1回合只能发动1张，这张卡发动的回合，自己不是魔法师族怪兽不能从手卡·卡组·墓地特殊召唤。\r\n①：可以从以下效果选择1个发动。\r\n●从卡组把「贤者的书简」以外的1张「大贤者」、「恩底弥翁」、「魔女术」魔法··陷阱卡加入手卡。\r\n●场上表侧表示的魔法卡有4张以上的场合才能发动。从卡组把1只魔法师族怪兽特殊召唤。",
+    "name": "Magistus-Epistel",
+    "desc": "Aktiviere 1 dieser Effekte;\n● Füge deiner Hand 1 „Magistus“-, „Endymion“- oder „Hexwerker“-Zauber/Falle von deinem Deck hinzu, außer „Magistus-Epistel“.\n● Falls sich 4 oder mehr offene Zauberkarten auf dem Spielfeld befinden: Beschwöre 1 Hexer-Monster als Spezialbeschwörung von deinem Deck.\nDu kannst nur 1 „Magistus-Epistel“ pro Spielzug aktivieren. Du kannst in dem Spielzug, in dem du diese Karte aktivierst, keine Spezialbeschwörungen von der Hand, dem Deck oder dem Friedhof durchführen, außer von Hexer-Monstern.",
     "overallString": "[Zauber]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274027.jpg?version=19.7"
   },
