@@ -1,7 +1,7 @@
 [
   {
-    "name": "灯火之见习魔导士",
-    "desc": "这个卡名在规则上也当作「大贤者」卡使用。这个卡名的①的方法的特殊召唤1回合只能有1次，②的效果1回合只能使用1次。\r\n①：自己除外状态的魔法师族怪兽或融合怪兽存在的场合，这张卡可以从手卡特殊召唤。\r\n②：自己场上的其他魔法师族怪兽或融合怪兽被战斗·效果破坏的场合，可以作为代替把自己手卡·场上（表侧表示）的1张魔法卡送去墓地。",
+    "name": "Apprentice Magician of the Lamp",
+    "desc": "(This card is always treated as a \"Magistus\" card.)\nIf you have a banished Spellcaster monster or Fusion Monster, you can Special Summon this card (from your hand). You can only Special Summon \"Apprentice Magician of the Lamp\" once per turn this way. If another Spellcaster monster(s) or Fusion Monster(s) you control would be destroyed by battle or card effect, you can send 1 Spell from your hand or face-up field to the GY instead. You can only use this effect of \"Apprentice Magician of the Lamp\" once per turn.",
     "overallString": "[Monster|Effect] Spellcaster/Fire  [★4] 200/200",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274201.jpg?version=19.7"
   },
