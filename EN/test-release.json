@@ -1,5 +1,17 @@
 [
   {
+    "name": "灯火之见习魔导士",
+    "desc": "这个卡名在规则上也当作「大贤者」卡使用。这个卡名的①的方法的特殊召唤1回合只能有1次，②的效果1回合只能使用1次。\r\n①：自己除外状态的魔法师族怪兽或融合怪兽存在的场合，这张卡可以从手卡特殊召唤。\r\n②：自己场上的其他魔法师族怪兽或融合怪兽被战斗·效果破坏的场合，可以作为代替把自己手卡·场上（表侧表示）的1张魔法卡送去墓地。",
+    "overallString": "[Monster|Effect] Spellcaster/Fire  [★4] 200/200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274201.jpg?version=19.7"
+  },
+  {
+    "name": "Epistle Magistus",
+    "desc": "Activate 1 of these effects;\n● Add 1 \"Magistus\", \"Endymion\", or \"Witchcrafter\" Spell/Trap from your Deck to your hand, except \"Epistle Magistus\".\n● If there are 4 or more face-up Spells on the field: Special Summon 1 Spellcaster monster from your Deck.\nYou can only activate 1 \"Epistle Magistus\" per turn. You cannot Special Summon from the hand, Deck, or GY the turn you activate this card, except Spellcaster monsters.",
+    "overallString": "[Spell]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274027.jpg?version=19.7"
+  },
+  {
     "name": "Nahar-Dex, Driver of the Seven Swords",
     "desc": "If you control a monster and the total Levels of Effect Monsters you control are 7 or lower: You can Special Summon this card from your hand or GY, but banish it when it leaves the field. If this card is Normal or Special Summoned from the hand: You can destroy as many other monsters on the field with a Level as possible, and if you do, this card gains 700 ATK for each card destroyed, until the end of this turn. You can only use each effect of \"Nahar-Dex, Driver of the Seven Swords\" once per turn.",
     "overallString": "[Monster|Effect] Dragon/Dark  [★7] 2000/3000",
@@ -330,8 +342,8 @@
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274004.jpg?version=19.7"
   },
   {
-    "name": "Buster Blader, the One Who Surpasses the Limits",
-    "desc": "If this card is in your hand or GY: You can discard 1 Spell; Special Summon this card, and if you do, its name becomes \"Buster Blader\", also banish it when it leaves the field. You can only use this effect of \"Buster Blader, the One Who Surpasses the Limits\" once per turn. Gains 500 ATK for each Attack Position monster your opponent controls. When this card destroys a monster by battle: You can discard 1 card; Special Summon that monster to your field.",
+    "name": "Buster Blader, the Breaker of Limits",
+    "desc": "If this card is in your hand or GY: You can discard 1 Spell; Special Summon this card, and if you do, its name becomes \"Buster Blader\", also banish it when it leaves the field. You can only use this effect of \"Buster Blader, the Breaker of Limits\" once per turn. Gains 500 ATK for each Attack Position monster your opponent controls. When this card destroys a monster by battle: You can discard 1 card; Special Summon that monster to your field.",
     "overallString": "[Monster|Effect] Warrior/Earth  [★8] 2600/2300",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100273001.jpg?version=19.7"
   },
