@@ -84,6 +84,7 @@ EXTRA_SET_CODES_BY_ID = {
     100274003: "CH03-JPP03",
     100274004: "CH03-JPP04",
     100274005: "CH03-JPP05",
+    100274201: "CH03-JP001",
     # Synthetic ID suffix 281 is printed as 081.
     # https://yugipedia.com/wiki/BETB-EN081
     101306281: "BETB-EN081",
