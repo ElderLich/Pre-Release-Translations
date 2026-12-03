@@ -1,5 +1,17 @@
 [
   {
+    "name": "Apprentie Magicienne de la Lampe",
+    "desc": "(Cette carte est toujours traitée comme carte \"Magistus\".)\nSi vous avez un monstre Magicien ou Monstre Fusion banni, vous pouvez Invoquer Spécialement cette carte (depuis votre main). Vous ne pouvez Invoquer Spécialement \"Apprentie Magicienne de la Lampe\" qu'une fois par tour de cette façon. Si un ou plusieurs autres monstres Magicien et/ou Monstres Fusion que vous contrôlez vont être détruits au combat ou par un effet de carte, vous pouvez envoyer 1 Magie depuis votre main ou Terrain face recto au Cimetière à la place. Vous ne pouvez utiliser cet effet de \"Apprentie Magicienne de la Lampe\" qu'une fois par tour.",
+    "overallString": "[Monstre|Effet] Magicien/Feu  [★4] 200/200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274201.jpg?version=19.7"
+  },
+  {
+    "name": "Épître Magistus",
+    "desc": "Activez 1 de ces effets ;\n● Ajoutez 1 Magie/Piège \"Magistus\", \"Endymion\" ou \"Artisanesorcière\" (\"Épître Magistus\" exclue) depuis votre Deck à votre main.\n● S'il y a min. 4 Magies face recto sur le Terrain : Invoquez Spécialement 1 monstre Magicien depuis votre Deck.\nVous ne pouvez activer qu'1 \"Épître Magistus\" par tour. Vous ne pouvez pas Invoquer Spécialement (monstres Magicien exclus) depuis la main, Deck ou Cimetière le tour où vous activez cette carte.",
+    "overallString": "[Magie]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274027.jpg?version=19.7"
+  },
+  {
     "name": "Nahar-Dex, Conducteur des Sept Épées",
     "desc": "Si vous contrôlez un monstre et que la somme des Niveaux des Monstres à Effet que vous contrôlez est max. 7 : vous pouvez Invoquer Spécialement cette carte depuis votre main ou Cimetière, mais bannissez-la lorsqu'elle quitte le Terrain. Si cette carte est Invoquée Normalement ou Spécialement depuis la main : vous pouvez détruire autant d'autres monstres avec un Niveau sur le Terrain que possible, et si vous le faites, cette carte gagne 700 ATK pour chaque carte détruite, jusqu'à la fin de ce tour. Vous ne pouvez utiliser chaque effet de \"Nahar-Dex, Conducteur des Sept Épées\" qu'une fois par tour.",
     "overallString": "[Monstre|Effet] Dragon/Ténébres  [★7] 2000/3000",
