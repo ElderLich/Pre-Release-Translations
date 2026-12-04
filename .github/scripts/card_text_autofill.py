@@ -153,15 +153,6 @@ def load_pack_entries_from_ypk(ypk_path: Path) -> dict[int, PackEntry]:
     return entries
 
 
-def load_pack_entries_from_dir(pack_dir: Path) -> dict[int, PackEntry]:
-    entries: dict[int, PackEntry] = {}
-    if not pack_dir.is_dir():
-        return entries
-    for path in sorted(pack_dir.glob("*.ydk")):
-        add_pack_entries(entries, pack_code_from_filename(path.name), path.name, path.read_text(encoding="utf-8-sig", errors="replace"))
-    return entries
-
-
 def add_pack_entries(entries: dict[int, PackEntry], pack_code: str, source_name: str, text: str) -> None:
     for raw_line in text.splitlines():
         line = raw_line.strip()

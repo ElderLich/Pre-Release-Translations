@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
-import os, re, shutil, subprocess, requests, time, json, zipfile, sqlite3
+import os, re, subprocess, requests, time, json, zipfile, sqlite3
 import logging, csv, hashlib, base64, sys, tempfile, io
 from contextlib import closing
 from datetime import datetime
@@ -40,15 +40,6 @@ def get_requests_session():
     session.mount("https://", adapter)
     session.mount("http://", adapter)
     return session
-
-
-def check_disk_space(path, required_mb=500):
-    total, used, free = shutil.disk_usage(path)
-    free_mb = free / (1024 * 1024)
-    if free_mb < required_mb:
-        log(f"Espacio insuficiente: {free_mb:.0f} MB libre, se requieren {required_mb} MB.")
-        return False
-    return True
 
 
 def check_github_token():

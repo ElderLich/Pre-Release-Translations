@@ -148,11 +148,6 @@ def snapshot_details(snapshot: dict, tr=lambda value, **kw: value.format(**kw)) 
     return "\n".join(lines)
 
 
-def read_reports(repo: Path) -> list[tuple]:
-    snapshots = (locale_snapshot(repo, lang) for lang in RUSH_LANGS)
-    return [(item["lang"], item["cards"], len(item["pending"]), len(item["missing"]), item["version"]) for item in snapshots]
-
-
 def stream_job(command: list[str], cwd: Path, events: queue.Queue) -> None:
     """Worker never touches Tk; all UI changes happen in the main-thread poll."""
     env = os.environ.copy()
