@@ -275,23 +275,23 @@
     "effectText": "Pode Invocar este card por Invocação-Tributo em Posição de Ataque ao oferecer 1 ou 3 monstros como Tributo. Se ofereceu 1 monstro desta forma, o ATK original deste card torna-se 1800.\n[REQUISITO] Nenhum.\n[EFEITO CONTÍNUO] Se este card foi Invocado por Invocação-Normal oferecendo 3 monstros como Tributo, ganha ATK igual à [soma dos Níveis originais dos monstros oferecidos como Tributo para a sua Invocação-Normal] x 100."
   },
   {
-    "id": 120313001,
-    "name": "Prisma, o HERÓI do Elemento",
-    "effectText": "[REQUISITO] Revele 1 Monstro de Fusão no seu Deck Adicional e declare o nome de 1 card mencionado nele como matéria.\n[EFEITO] O nome deste card se torna o nome declarado para o requisito deste efeito até o final deste turno."
-  },
-  {
-    "id": 120313019,
+    "id": 25019,
     "name": "Senhor dos Vampiros",
     "effectText": "[REQUISITO] Nenhum\n[EFEITO] Envie o card do topo do Deck de qualquer jogador para o Cemitério. Depois, você pode devolver esse card ao topo do Deck do dono. Neste turno, você não pode ativar o efeito de \"Senhor dos Vampiros\". No final da sua próxima Fase de Compra, você pode Invocar por Invocação-Especial 1 \"Senhor dos Vampiros\" do seu Cemitério com a face para cima no seu campo."
   },
   {
-    "id": 120313021,
+    "id": 25021,
     "name": "Vampiro Gênesis",
     "effectText": "Você pode Invocar este card por Invocação-Especial (da sua mão) com a face para cima ao enviar 1 \"Senhor dos Vampiros\" com a face para cima do seu campo para o Cemitério.\n[REQUISITO] Você tem um card na sua mão.\n[EFEITO] Invoque por Invocação-Especial 1 monstro Zumbi do seu Cemitério com a face para cima no seu campo. Depois, envie 1 card da sua mão para o Cemitério. Neste turno, você não pode ativar o efeito de \"Vampiro Gênesis\"."
   },
   {
-    "id": 120313067,
+    "id": 25067,
     "name": "Lady Vampira",
     "effectText": "[REQUISITO] Nenhum\n[EFEITO] Envie o card do topo do Deck de qualquer jogador para o Cemitério. Depois, você pode devolver esse card ao topo do Deck do dono."
+  },
+  {
+    "id": 120313001,
+    "name": "Prisma, o HERÓI do Elemento",
+    "effectText": "[REQUISITO] Revele 1 Monstro de Fusão no seu Deck Adicional e declare o nome de 1 card mencionado nele como matéria.\n[EFEITO] O nome deste card se torna o nome declarado para o requisito deste efeito até o final deste turno."
   }
 ]

@@ -275,23 +275,23 @@
     "effectText": "Vous pouvez Invoquer par Sacrifice cette carte en Position d'Attaque en Sacrifiant 1 ou 3 monstres. Si vous en avez Sacrifié 1 de cette façon, son ATK d'origine devient 1800.\n[CONDITION] Aucune\n[EFFET CONTINU] Cette carte qui a été Invoquée Normalement en Sacrifiant 3 monstres gagne une ATK égale à [la somme des Niveaux d'origine des monstres Sacrifiés pour son Invocation Normale] x 100."
   },
   {
-    "id": 120313001,
-    "name": "Prisme, HÉROS Élémentaire",
-    "effectText": "[CONDITION] Révélez 1 Monstre Fusion dans votre Extra Deck et déclarez le nom d'1 carte mentionnée comme Matériel sur celui-ci.\n[EFFET] Jusqu'à la fin de ce tour, le nom de cette carte devient le nom déclaré pour la condition de cet effet."
-  },
-  {
-    "id": 120313019,
+    "id": 25019,
     "name": "Seigneur Vampire",
     "effectText": "[CONDITION] Aucune\n[EFFET] Envoyez la carte du dessus du Deck de l'un des joueurs au Cimetière. Puis, vous pouvez remettre cette carte sur le dessus du Deck de son propriétaire. Ce tour, vous ne pouvez pas activer l'effet de « Seigneur Vampire ». À la fin de votre prochaine Draw Phase, vous pouvez Invoquer Spécialement 1 « Seigneur Vampire » depuis votre Cimetière sur votre Terrain face recto."
   },
   {
-    "id": 120313021,
+    "id": 25021,
     "name": "Vampire Genesis",
     "effectText": "Vous pouvez Invoquer Spécialement cette carte (depuis votre main) face recto en envoyant 1 « Seigneur Vampire » face recto depuis votre Terrain au Cimetière.\n[CONDITION] Vous avez une carte en main.\n[EFFET] Invoquez Spécialement 1 monstre Zombie depuis votre Cimetière sur votre Terrain face recto. Puis, envoyez 1 carte depuis votre main au Cimetière. Ce tour, vous ne pouvez pas activer l'effet de « Vampire Genesis »."
   },
   {
-    "id": 120313067,
+    "id": 25067,
     "name": "Dame Vampire",
     "effectText": "[CONDITION] Aucune\n[EFFET] Envoyez la carte du dessus du Deck de l'un des joueurs au Cimetière. Puis, vous pouvez remettre cette carte sur le dessus du Deck de son propriétaire."
+  },
+  {
+    "id": 120313001,
+    "name": "Prisme, HÉROS Élémentaire",
+    "effectText": "[CONDITION] Révélez 1 Monstre Fusion dans votre Extra Deck et déclarez le nom d'1 carte mentionnée comme Matériel sur celui-ci.\n[EFFET] Jusqu'à la fin de ce tour, le nom de cette carte devient le nom déclaré pour la condition de cet effet."
   }
 ]

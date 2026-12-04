@@ -275,23 +275,23 @@
     "effectText": "Puoi Evocare tramite Tributo questa carta in Posizione di Attacco offrendo come Tributo 1 o 3 mostri. Se ne hai offerto 1 come Tributo in questo modo, il suo ATK originale diventa 1800.\n[REQUISITO] Nessuno\n[EFFETTO CONTINUO] Questa carta che è stata Evocata Normalmente offrendo come Tributo 3 mostri guadagna ATK pari a [il totale dei Livelli originali dei mostri offerti come Tributo quando si Evoca Normalmente questa carta] x 100."
   },
   {
-    "id": 120313001,
-    "name": "Prisma EROE Elementale",
-    "effectText": "[REQUISITO] Rivela 1 Mostro Fusione dal tuo Extra Deck, e dichiara 1 nome di carta indicato come materiale su quel mostro.\n[EFFETTO] In questo turno, il nome di questa carta diventa il nome dichiarato per soddisfare i requisiti."
-  },
-  {
-    "id": 120313019,
+    "id": 25019,
     "name": "Signore dei Vampiri",
     "effectText": "[REQUISITO] Nessuno\n[EFFETTO] Manda al Cimitero la prima carta del Deck di uno dei due giocatori. Poi, puoi mettere quella carta in cima al Deck del suo proprietario. In questo turno, non puoi attivare l'effetto di \"Signore dei Vampiri\".\nAlla fine della Draw Phase del tuo prossimo turno, puoi Evocare Specialmente 1 \"Signore dei Vampiri\" dal tuo Cimitero scoperto sul tuo Terreno."
   },
   {
-    "id": 120313021,
+    "id": 25021,
     "name": "Genesi Vampira",
     "effectText": "Puoi Evocare Specialmente questa carta dalla tua mano scoperta sul tuo Terreno mandando al Cimitero 1 \"Signore dei Vampiri\" scoperto dal tuo Terreno.\n[REQUISITO] Hai una carta nella tua mano.\n[EFFETTO] Evoca Specialmente 1 mostro di Tipo Zombie dal tuo Cimitero scoperto sul tuo Terreno. Poi, manda 1 carta dalla tua mano al Cimitero.\nIn questo turno, non puoi attivare l'effetto di \"Genesi Vampira\"."
   },
   {
-    "id": 120313067,
+    "id": 25067,
     "name": "Lady Vampira",
     "effectText": "[REQUISITO] Nessuno\n[EFFETTO] Manda al Cimitero la prima carta del Deck di uno dei due giocatori. Poi, puoi mettere quella carta in cima al Deck del suo proprietario."
+  },
+  {
+    "id": 120313001,
+    "name": "Prisma EROE Elementale",
+    "effectText": "[REQUISITO] Rivela 1 Mostro Fusione dal tuo Extra Deck, e dichiara 1 nome di carta indicato come materiale su quel mostro.\n[EFFETTO] In questo turno, il nome di questa carta diventa il nome dichiarato per soddisfare i requisiti."
   }
 ]

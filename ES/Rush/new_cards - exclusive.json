@@ -275,23 +275,23 @@
     "effectText": "Puedes hacer un Tribute Summon de esta carta en Posición de Ataque Sacrificando 1 o 3 monstruos. Si Sacrificaste 1 de esta manera, su ATK original se convierte en 1800.\n[REQUISITO] Ninguno\n[EFECTO CONTINUO] Esta carta que fue Invocada de Modo Normal Sacrificando 3 monstruos gana ATK igual a [los Niveles originales totales de los monstruos Sacrificados para su Invocación Normal] x 100."
   },
   {
-    "id": 120313001,
-    "name": "HÉROE Elemental Prisma",
-    "effectText": "[REQUISITO] Muestra 1 Monstruo de Fusión en tu Deck Extra y declara el nombre de 1 carta que esté listada como material en ese monstruo.\n[EFECTO] El nombre de esta carta se convierte en el nombre declarado por el requisito de este efecto hasta el final de este turno."
-  },
-  {
-    "id": 120313019,
+    "id": 25019,
     "name": "Señor Vampiro",
     "effectText": "[REQUISITO] Ninguno.\n[EFECTO] Manda al Cementerio la carta de la parte superior del Deck de cualquier jugador. Después de eso, puedes devolver esa carta a la parte superior del Deck de su dueño. Este turno, no puedes activar los efectos de \"Señor Vampiro\". Al final de la Draw Phase de tu próximo turno, puedes seleccionar 1 \"Señor Vampiro\" en tu Cementerio e Invocarlo de Modo Especial boca arriba en tu Campo."
   },
   {
-    "id": 120313021,
+    "id": 25021,
     "name": "Génesis Vampiro",
     "effectText": "Puedes Invocar esta carta de Modo Especial (desde tu mano) a tu Campo boca arriba mandando al Cementerio 1 \"Señor Vampiro\" boca arriba que controles.\n[REQUISITO] Si tienes cartas en tu mano.\n[EFECTO] Selecciona 1 monstruo Zombi en tu Cementerio e Invócalo de Modo Especial boca arriba en tu Campo. Después de eso, selecciona 1 carta en tu mano y mándala al Cementerio. Este turno, no puedes activar los efectos de \"Génesis Vampiro\"."
   },
   {
-    "id": 120313067,
+    "id": 25067,
     "name": "Dama Vampiro",
     "effectText": "[REQUISITO] Ninguno.\n[EFECTO] Manda al Cementerio la carta de la parte superior del Deck de cualquier jugador. Después de eso, puedes devolver esa carta a la parte superior del Deck de su dueño."
+  },
+  {
+    "id": 120313001,
+    "name": "HÉROE Elemental Prisma",
+    "effectText": "[REQUISITO] Muestra 1 Monstruo de Fusión en tu Deck Extra y declara el nombre de 1 carta que esté listada como material en ese monstruo.\n[EFECTO] El nombre de esta carta se convierte en el nombre declarado por el requisito de este efecto hasta el final de este turno."
   }
 ]
