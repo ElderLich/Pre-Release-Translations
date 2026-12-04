@@ -133,8 +133,8 @@ alone does not hold a card's name and effect. Thai follows English.
 
 Edit `Shared/Rush/Pre-Release Mappings.csv` to assign a printing's identifiers.
 `Password` is the active card ID in the source CDB. Fill `Pre-CID` to reserve a
-temporary ID, then fill `CID` when the official printing ID is verified. Keep
-the original Pre-CID so the Duel Links merge can promote existing rows. You may
+temporary ID, then fill `CID` yourself when you know the official printing ID.
+Keep the original Pre-CID to identify the printing in earlier pre-release exports. You may
 reserve a Pre-CID with a name before the password is known, then fill in its
 password when assigned. Different printings may share a name and must have
 distinct IDs. The builder checks duplicate reservations. New passwords without
@@ -145,7 +145,14 @@ regular Rush workflow, or run the local sync command above.
 The companion `Card Replace Database Rush` workspace maintains base printing
 CIDs in `Data_Rush.json`, alternate artworks in `Data_Rush_Alternate_Artwork.json`
 and Over Rush printings in `OverRush_Art.json`. Consult these maps when identifying
-an existing printing. The Duel Links `Catalog/sheet_inventory.json` is generated.
+an existing printing.
+
+The Duel Links `MergePreRelease.py` importer writes to the maintained databases,
+CID maps and locale JSON only after the printing leaves the upstream patch and
+all current packages, and the mapping row has a password and an official CID.
+The importer recovers the last verified ten-locale publication from local Git
+history, including each locale’s prompts, and keys the canonical text by the
+official CID. A password or Pre-CID in these active exports is a temporary key.
 
 Translate names, effect descriptions, and `str1` through `str16` in the
 workspace CDB. Gameplay columns are always refreshed from the patch, so edit
