@@ -106,6 +106,30 @@ class ReproducibleReleaseTests(unittest.TestCase):
                     self.assertEqual((root / "version.txt").read_text(), "300")
                     self.assertEqual(package.read_bytes(), before)
 
+    def test_retry_finishes_interrupted_version_publication(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            candidate, manifest = root / "candidate.ypk", root / "candidate.json"
+            make_archive(candidate, {"card": b"first"})
+            manifest.write_bytes(b"[]")
+            self.assertTrue(publish_release(candidate, manifest, root, now=100))
+            make_archive(candidate, {"card": b"corrected"})
+            manifest.write_bytes(b"[1]")
+            replace = Path.replace
+
+            def interrupt_version(path, destination):
+                if destination == root / "version.txt":
+                    raise OSError("interrupted version update")
+                return replace(path, destination)
+
+            with patch.object(Path, "replace", interrupt_version), self.assertRaises(OSError):
+                publish_release(candidate, manifest, root, now=200)
+            self.assertEqual((root / "version.txt").read_text(), "100")
+            self.assertEqual((root / "test-release.json").read_bytes(), b"[1]")
+            self.assertTrue(publish_release(candidate, manifest, root, now=201))
+            self.assertEqual((root / "version.txt").read_text(), "201")
+            self.assertFalse(publish_release(candidate, manifest, root, now=202))
+
     def test_sqlite_bookkeeping_is_ignored_but_card_and_user_version_changes_are_not(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

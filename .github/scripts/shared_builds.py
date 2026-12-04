@@ -5,6 +5,7 @@ from __future__ import annotations
 import re
 import shutil
 import time
+import tempfile
 import zipfile
 from pathlib import Path
 
@@ -115,13 +116,27 @@ def publish_release(candidate_ypk: Path, candidate_json: Path, output_dir: Path,
         previous_version = int(version_path.read_text(encoding="utf-8").strip())
     except (OSError, ValueError):
         previous_version = 0
-    if not package_changed and not json_changed and previous_version > 0:
+    # This file becomes version.txt only after both payloads have been replaced.
+    # An interrupted build can then finish even when its payloads already match.
+    pending = output_dir / ".pending-version"
+    if not package_changed and not json_changed and previous_version > 0 and not pending.exists():
         return False
+
     output_dir.mkdir(parents=True, exist_ok=True)
-    if package_changed:
-        shutil.copyfile(candidate_ypk, output_ypk)
-    if json_changed:
-        shutil.copyfile(candidate_json, output_json)
-    version = max(int(time.time()) if now is None else now, previous_version + 1)
-    version_path.write_text(str(version), encoding="utf-8", newline="\n")
+    with tempfile.TemporaryDirectory(prefix=".publish-", dir=output_dir) as directory:
+        stage = Path(directory)
+        replacements = []
+        for changed, candidate, destination in ((package_changed, candidate_ypk, output_ypk),
+                                                (json_changed, candidate_json, output_json)):
+            if changed:
+                staged = stage / destination.name
+                shutil.copyfile(candidate, staged)
+                replacements.append((staged, destination))
+        version = max(int(time.time()) if now is None else now, previous_version + 1)
+        staged_version = stage / version_path.name
+        staged_version.write_text(str(version), encoding="utf-8")
+        staged_version.replace(pending)
+        for staged, destination in replacements:
+            staged.replace(destination)
+        pending.replace(version_path)
     return True
