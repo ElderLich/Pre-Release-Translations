@@ -56,7 +56,7 @@ def extract_archive(data: bytes, revision: str, target: Path) -> None:
                 path.parent.mkdir(parents=True, exist_ok=True)
                 with archive.extractfile(member) as source, path.open("xb") as output:
                     shutil.copyfileobj(source, output)
-    for relative in ("RD Patch.cdb", "sets.md", "script/RDBase.lua"):
+    for relative in ("RD Patch.cdb", "RD Standard.cdb", "RD Alternate.cdb", "script/RDBase.lua"):
         if not (target / relative).is_file():
             raise ValueError(f"Rush source archive is missing {relative}")
     (target / REVISION_FILE).write_text(revision + "\n", encoding="ascii")

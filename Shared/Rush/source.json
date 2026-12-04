@@ -1,4 +1,142 @@
 {
+  "alias_prints": {
+    "120311001": {
+      "base_password": 120293046,
+      "set_code": "RD/ORP3-JP046"
+    },
+    "120311003": {
+      "base_password": 120293053,
+      "set_code": "RD/ORP3-JP053"
+    },
+    "120311004": {
+      "base_password": 120293052,
+      "set_code": "RD/ORP3-JP052"
+    },
+    "120311005": {
+      "base_password": 120293051,
+      "set_code": "RD/ORP3-JP051"
+    },
+    "120311006": {
+      "base_password": 120293050,
+      "set_code": "RD/ORP3-JP050"
+    },
+    "120311007": {
+      "base_password": 120293049,
+      "set_code": "RD/ORP3-JP049"
+    },
+    "120311008": {
+      "base_password": 120293048,
+      "set_code": "RD/ORP3-JP048"
+    },
+    "120311009": {
+      "base_password": 120293047,
+      "set_code": "RD/ORP3-JP047"
+    },
+    "120311012": {
+      "base_password": 120293044,
+      "set_code": "RD/ORP3-JP044"
+    },
+    "120311014": {
+      "base_password": 120293045,
+      "set_code": "RD/ORP3-JP045"
+    },
+    "120311020": {
+      "base_password": 120293057,
+      "set_code": "RD/ORP3-JP057"
+    },
+    "120311027": {
+      "base_password": 120263006,
+      "set_code": "RD/SD0B-JP006"
+    },
+    "120311029": {
+      "base_password": 120263009,
+      "set_code": "RD/SD0B-JP009"
+    },
+    "120311031": {
+      "base_password": 120277065,
+      "set_code": "RD/KP20-JP065"
+    },
+    "120311032": {
+      "base_password": 120263002,
+      "set_code": "RD/SD0B-JP002"
+    },
+    "120311033": {
+      "base_password": 120263001,
+      "set_code": "RD/SD0B-JP001"
+    },
+    "120311034": {
+      "base_password": 120263003,
+      "set_code": "RD/SD0B-JP003"
+    },
+    "120311048": {
+      "base_password": 120228024,
+      "set_code": "RD/KP11-JP024"
+    },
+    "120311049": {
+      "base_password": 120235010,
+      "set_code": "RD/KP12-JP010"
+    },
+    "120311050": {
+      "base_password": 120228025,
+      "set_code": "RD/KP11-JP025"
+    },
+    "120311051": {
+      "base_password": 120109025,
+      "set_code": "RD/SJMP-JP025"
+    },
+    "120311052": {
+      "base_password": 120228026,
+      "set_code": "RD/KP11-JP026"
+    },
+    "120311053": {
+      "base_password": 120160006,
+      "set_code": "RD/B001-JP006"
+    },
+    "120311054": {
+      "base_password": 120120042,
+      "set_code": "RD/KP01-JP042"
+    },
+    "120311055": {
+      "base_password": 120274068,
+      "set_code": "RD/TB02-JP068"
+    },
+    "120311056": {
+      "base_password": 120306069,
+      "set_code": "RD/KP26-JP044"
+    },
+    "120311057": {
+      "base_password": 120263008,
+      "set_code": "RD/SD0B-JP008"
+    },
+    "120311058": {
+      "base_password": 120263007,
+      "set_code": "RD/SD0B-JP007"
+    },
+    "120311059": {
+      "base_password": 120263005,
+      "set_code": "RD/SD0B-JP005"
+    },
+    "120311060": {
+      "base_password": 120109044,
+      "set_code": "RD/SJMP-JP044"
+    },
+    "120311061": {
+      "base_password": 120209001,
+      "set_code": "RD/SST1-JP001"
+    },
+    "120311062": {
+      "base_password": 120257008,
+      "set_code": "RD/KP16-JP008"
+    },
+    "120311063": {
+      "base_password": 120264030,
+      "set_code": "RD/KP18-JP030"
+    },
+    "120311064": {
+      "base_password": 120264031,
+      "set_code": "RD/KP18-JP031"
+    }
+  },
   "built_locales": [
     "DE",
     "EN",
@@ -77,7 +215,7 @@
   "next_reprint_release": "2027-02-13T00:00:00+09:00",
   "patch_sha256": "c1ccff305b5cf25d7c12cb3cfe84423422b4e2c8f25469a87aa1750a11e83b68",
   "pending_locales": {},
-  "source_fingerprint": "b796bc78eabe361e4269a5f823861530f0e384e16166e0e9db2f48b899a41828",
+  "source_fingerprint": "ebc35db8ef63a6a0ef8c6ee814163321dd0cd729bef146df5b20b9073d4f742d",
   "source_revision": "0cdb203c5a7af0cf964d57ad15ed9ce6e15a2d9e",
   "text_sha256": {
     "120109070": "28ac4ea8040b378cd6a48e362752032b1646d5381ccc5e90e9be14487b3a6d43",

@@ -112,7 +112,7 @@ def main() -> None:
     deadline = time.monotonic() + FETCH_TIMEOUT
     try:
         clone_repository(RUSH_SOURCE, "master", args.source_root,
-                         required=("RD Patch.cdb", "sets.md", "script/RDBase.lua"), deadline=deadline,
+                         required=("RD Patch.cdb", "RD Standard.cdb", "RD Alternate.cdb", "script/RDBase.lua"), deadline=deadline,
                          archive_fallback=True)
         clone_repository(RUSH_TRANSLATIONS, "main", args.translations_root,
                          sparse=RUSH_DATABASES, required=("Data/locales/en-US/rush_cards.cdb",), deadline=deadline)

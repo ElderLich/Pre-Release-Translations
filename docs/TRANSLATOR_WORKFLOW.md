@@ -409,8 +409,8 @@ translator's card names/effects. Rush may reuse reviewed Korean locale seed
 translations, but does not substitute English or fetch Korean website text.
 Korean source reports explicitly display `mode: manual`.
 
-The cloud Rush build publishes upstream `sets.md` as `Shared/Rush/sets.md`.
-The per-language Rush tab uses that mapping plus the published original CDB to
+The per-language Rush tab uses printed codes from the published original CDB
+and verified native aliases from `Shared/Rush/source.json` to
 fetch missing EN/FR/JP fields, without a separate Rush source checkout. Existing
 translations are preserved. `AutoPR.py rush-refresh --offline` skips web text
 queries (repository pulling is separately controlled by `--no-pull-first`). See

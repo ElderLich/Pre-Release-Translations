@@ -483,10 +483,8 @@ class RushPrereleaseTests(unittest.TestCase):
         self.sync()
         published = self.package().read_bytes()
         self.set_cards([100, 101, 102])
-        row = list(self.texts[102]); row[3] = '是否发动效果？'; self.texts[102] = tuple(row)
+        row = list(self.texts[102]); row[2] = 'RD/KP27-JP060\n' + row[2]; row[3] = '是否发动效果？'; self.texts[102] = tuple(row)
         self.write_source()
-        rush.write_changed(self.root / 'Shared/Rush/source_mappings.json', rush.json_bytes({
-            'cards': {'102': {'set_code': 'RD/KP27-JP060', 'evidence': 'Fixture printed source'}}}))
         with patch('rush_source_text.fetch_yugipedia_cards', return_value={}):
             result = rush.synchronize(self.root, self.source, self.translations, ['en', 'zh-cn'], fetch_source_text=True)
         self.assertEqual(result['pending_locales'], {'EN': 1, 'TH': 1})

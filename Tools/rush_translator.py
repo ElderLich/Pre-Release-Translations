@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from rush_prerelease import TEXT_FIELDS, cdb_bytes, read_cdb, write_changed, json_bytes, read_json
+from rush_prerelease import TEXT_FIELDS, digest, cdb_bytes, read_cdb, write_changed, json_bytes, read_json
 
 CDB_NAME = "rush-pre-release.cdb"
 
@@ -107,7 +107,7 @@ def copy_locale(repo_root: Path, local_root: Path, folder: str, *, dry_run=False
 
 def fill_source_text(repo_root: Path, local: Path, reports: Path, folder: str, log=print):
     """Fetch untranslated fields with the source snapshot shipped in this repo."""
-    from rush_source_text import fetch_rows, SUPPORTED
+    from rush_source_text import fetch_rows, identity_map, SUPPORTED
     lang = folder.lower()
     if lang not in SUPPORTED and lang != "kr":
         return
@@ -116,11 +116,16 @@ def fill_source_text(repo_root: Path, local: Path, reports: Path, folder: str, l
         log("[SourceText] No upstream text snapshot published yet; local translations kept.")
         return
     datas, rows = read_cdb(local)
-    _, original = read_cdb(source)
+    source_datas, original = read_cdb(source)
     # Only rows with a matching source snapshot can be safely judged untranslated.
     candidates = {key: row for key, row in rows.items() if key in original}
     system_ids = set(read_json(repo_root / "Shared/Rush/config.json", {}).get("system_ids", []))
-    fetched, report = fetch_rows(repo_root, repo_root / "Shared/Rush", original, candidates, lang, system_ids, log)
+    receipt = read_json(repo_root / "Shared/Rush/source.json", {})
+    alias_prints = {key: record for key, record in receipt.get("alias_prints", {}).items()
+                    if int(key) in original and receipt.get("text_sha256", {}).get(key)
+                    == digest(json_bytes(list(original[int(key)])))}
+    lookup = identity_map(source_datas, original, alias_prints)
+    fetched, report = fetch_rows(repo_root, lookup, original, candidates, lang, system_ids, log)
     from card_text_autofill import encode_rush_description
     # A translator may save an already-open editor while the web requests run.
     # Re-read their latest file and only replace fields unchanged since lookup.

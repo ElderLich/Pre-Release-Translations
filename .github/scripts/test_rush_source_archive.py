@@ -19,7 +19,7 @@ ROOT = f"ygopro-rush-duel-{SHA}-{SHA}"
 def archive_bytes(extra=None, omit=None):
     data = io.BytesIO()
     with tarfile.open(fileobj=data, mode="w:gz") as archive:
-        for name in ("RD Patch.cdb", "sets.md", "script/RDBase.lua"):
+        for name in ("RD Patch.cdb", "RD Standard.cdb", "RD Alternate.cdb", "script/RDBase.lua"):
             if name == omit:
                 continue
             member = tarfile.TarInfo(f"{ROOT}/{name}")
@@ -74,8 +74,8 @@ class ArchiveTests(unittest.TestCase):
             self.assertFalse(self.target.exists())
 
     def test_missing_required_file_has_no_accepted_revision_receipt(self):
-        with self.assertRaisesRegex(ValueError, "missing sets.md"):
-            source.extract_archive(archive_bytes(omit="sets.md"), SHA, self.target)
+        with self.assertRaisesRegex(ValueError, "missing RD Standard.cdb"):
+            source.extract_archive(archive_bytes(omit="RD Standard.cdb"), SHA, self.target)
         self.assertFalse((self.target / source.REVISION_FILE).exists())
 
     def test_existing_source_is_preserved(self):

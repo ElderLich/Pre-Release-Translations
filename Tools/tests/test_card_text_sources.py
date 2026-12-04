@@ -48,31 +48,25 @@ class SourceTextTests(unittest.TestCase):
                 self.assertEqual(source.build_id_to_set_code(conflicting, {card_id}, "en"), {card_id: code})
                 self.assertEqual(source.build_id_to_set_code(conflicting, set(), "en"), {})
 
-    def test_upstream_ranges_and_short_promo_suffix_are_exact(self):
-        text = "- Set (RD/CA01-JP): `120309XXX`\n- Promo (RD/S241-JP): `1203021XX`"
-        result, issues = rush_source.identity_map(text, {120309029, 120302105, 120302205}, {})
-        self.assertEqual(result, {120309029: "RD/CA01-JP029", 120302105: "RD/S241-JP005"})
-        self.assertIn(120302205, issues)
+    def test_native_headers_and_verified_alias_rules(self):
+        rows = {10: (10, "A", "RD/AA01-JP002 【银河族】\r\n规则"),
+                11: (11, "B", "RD/NEW1-JP003\nBody"),
+                12: (12, "B", "RD/NEW1-JP004\nDifferent rules"),
+                13: (13, "B", "No printed code")}
+        data = {key: (key, 0, 100 if key in (11, 12) else 0) for key in rows}
+        base = {100: (100, "B", "RD/5THS-JPA01\r\nBody")}
+        alias_prints = rush_source.verified_alias_prints(data, rows, base)
+        codes, issues = rush_source.identity_map(data, rows, alias_prints)
+        self.assertEqual(codes, {10: "RD/AA01-JP002", 11: "RD/5THS-JPA01"})
+        self.assertEqual(set(issues), {12, 13})
 
-    def test_conflicting_ranges_require_reviewed_override(self):
-        text = "(RD/AA01-JP): `120309XXX`\n(RD/BB01-JP): `120309XXX`"
-        result, issues = rush_source.identity_map(text, {120309029}, {})
-        self.assertFalse(result)
-        self.assertIn("Ambiguous", issues[120309029])
-        result, issues = rush_source.identity_map(text, {120309029}, {
-            "120309029": {"set_code": "RD/AA01-JP029", "evidence": "Reviewed printed card"}})
-        self.assertEqual(result[120309029], "RD/AA01-JP029")
-        self.assertFalse(issues)
-
-    def test_override_without_evidence_is_not_trusted(self):
-        result, issues = rush_source.identity_map("", {120309029}, {
-            "120309029": {"set_code": "RD/AA01-JP029"}})
-        self.assertFalse(result)
-        self.assertIn("evidence", issues[120309029])
-        result, issues = rush_source.identity_map("", {120309029}, {
-            "120309029": {"set_code": 123, "evidence": "wrong type"}})
-        self.assertFalse(result)
-        self.assertIn(120309029, issues)
+    def test_conflicting_native_headers_block_both_rows(self):
+        rows = {10: (10, "A", "RD/AA01-JP002\nEffect"),
+                11: (11, "B", "RD/AA01-JP002\nEffect")}
+        data = {key: (key, 0, 0) for key in rows}
+        codes, issues = rush_source.identity_map(data, rows, {})
+        self.assertFalse(codes)
+        self.assertEqual(set(issues), set(rows))
 
     def test_rush_fusion_and_continuous_condition_are_preserved(self):
         params = {"materials": '\"Dragon\" + 1 monster', "condition": "Always treated as Dragon.",
@@ -139,11 +133,6 @@ class SourceTextTests(unittest.TestCase):
         self.assertEqual(value, source.encode_rush_description(value))
         self.assertEqual(source.encode_rush_description("  "), "")
         self.assertEqual(source.encode_rush_description("[条件]なし", "jp"), "【条件】\t\nなし")
-
-    def test_lettered_print_suffix_has_two_numeric_digits(self):
-        result, issues = rush_source.identity_map("(RD/5THS-JPA): `120286XXX`", {120286001}, {})
-        self.assertEqual(result[120286001], "RD/5THS-JPA01")
-        self.assertFalse(issues)
 
     def test_unknown_templates_reject_incomplete_import(self):
         self.assertIsNone(source.format_yugipedia_card("Card", {"text": "{{unknown|some effect}}"}, "en"))
@@ -354,12 +343,12 @@ class SourceTextTests(unittest.TestCase):
     def test_rush_source_fill_keeps_inventory_and_fields_owned_by_translator(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
-            (root / "sets.md").write_text("(RD/AA01-JP): `120309XXX`", encoding="utf-8")
-            raw = {120309001: (120309001, "原名", "原文", *([""] * 16))}
-            rows = {120309001: (120309001, "Human name", "原文", *([""] * 16))}
+            raw = {120309001: (120309001, "原名", "RD/AA01-JP001\n原文", *([""] * 16))}
+            rows = {120309001: (120309001, "Human name", raw[120309001][2], *([""] * 16))}
+            lookup = rush_source.identity_map({120309001: (120309001, 4, 0)}, raw, {})
             fetched = {"RD/AA01-JP001": source.CardText("Web name", "Web effect", "URL")}
             with patch.object(rush_source, "fetch_yugipedia_cards", return_value=fetched):
-                result, report = rush_source.fetch_rows(root, root, raw, rows, "fr", set(), lambda _: None)
+                result, report = rush_source.fetch_rows(root, lookup, raw, rows, "fr", set(), lambda _: None)
             self.assertEqual(set(result), set(raw))
             self.assertEqual(result[120309001][1:3], ("Human name", "Web effect"))
             self.assertEqual(report["matches"]["120309001"]["fields"], ["desc"])
@@ -369,7 +358,8 @@ class SourceTextTests(unittest.TestCase):
             root = Path(temporary)
             row = (120309001, "原名", "原文", *([""] * 16))
             with patch.object(rush_source, "fetch_yugipedia_cards", return_value={}):
-                result, report = rush_source.fetch_rows(root, root, {row[0]: row}, {row[0]: row}, "fr", set(), lambda _: None)
+                lookup = rush_source.identity_map({row[0]: (row[0], 4, 0)}, {row[0]: row}, {})
+                result, report = rush_source.fetch_rows(root, lookup, {row[0]: row}, {row[0]: row}, "fr", set(), lambda _: None)
             self.assertEqual(result[row[0]], row)
             self.assertIn("No upstream", report["unresolved"][0]["reason"])
 
@@ -384,7 +374,7 @@ class SourceTextTests(unittest.TestCase):
                 self.assertEqual(source.fetch_yugipedia_cards(["RD/AA01-JP001"], lambda _: None, lang="kr", rush=True), {})
                 self.assertEqual(source.fetch_yugipedia_cards(["AA01-JP001"], lambda _: None, lang="kr"), {})
                 with patch.object(rush_source, "fetch_yugipedia_cards") as wiki, patch.object(rush_source, "fetch_ocg_cards") as ocg:
-                    result, report = rush_source.fetch_rows(root, root, rows, rows, "kr", set(), lambda _: None)
+                    result, report = rush_source.fetch_rows(root, ({}, {}), rows, rows, "kr", set(), lambda _: None)
                 wiki.assert_not_called()
                 ocg.assert_not_called()
                 self.assertIs(result, rows)

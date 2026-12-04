@@ -109,7 +109,6 @@ Shared/
   Rush/config.json
   Mappings.csv                            shared card-name bindings
   Rush/source.json                         generated source receipt
-  Rush/sets.md                             generated upstream identity ranges
 
 <LANG>/
   Rush/
@@ -283,16 +282,15 @@ adds card IDs beyond `RD Patch.cdb` or rewrites gameplay columns.
   and [Cross Art Collection](https://ocg-card.com/list_r/ca01/). This is a
   community card-list site, not a Konami service. The fetcher preserves
   fusion materials, Maximum ATK, conditions and continuous/choice effects.
-- Simulator IDs are matched using the explicit ID ranges in upstream `sets.md`.
-  For example `120309XXX` maps to `RD/CA01-JPxxx`. Yugipedia redirects must land
-  on a page that lists that exact printed set code; Japanese rows must carry
-  the same code. Ambiguous and missing identities stay pending.
-- For exceptions, add an entry to `Shared/Rush/source_mappings.json`:
-  `"120309029": {"set_code": "RD/CA01-JP029", "evidence": "verified source URL"}`
-  inside `cards`. A direct API lookup uses `action=query`, `titles=RD/CA01-JP029`,
-  `redirects=1`, `prop=revisions`, `rvprop=content`, `format=json` and
-  `formatversion=2` at the linked Yugipedia endpoint. `ocg_slugs` maps unusual set prefixes to site page paths.
-  No identity is inferred from a similar card name or artwork.
+- The first line of the native patch description supplies the printed code.
+  For an alternate printing, the build follows its native CDB alias and checks
+  the Chinese name and complete rules against the original printing. It publishes
+  the verified original code in the source receipt for translator refreshes.
+  Conflicting printed codes and unverified aliases stay unresolved. Review the
+  source report or supply a translation in the locale workspace.
+- Yugipedia redirects and Japanese rows must list the verified code.
+  The two `ocg_slugs` in `Shared/Rush/source_mappings.json` identify sets
+  whose Japanese list pages use shortened names.
 
 `<LANG>/Rush/source_text.json` records fetched field sources and unresolved
 matches, including missing localized fields, unverified identities and request
@@ -309,7 +307,7 @@ if their sites have not published complete text; manual translations and locale
 seed CDBs remain valid inputs.
 
 The per-language Rush refresh performs the same missing-field lookup using
-`Shared/Rush/sets.md` and `<LANG>/Rush/Base Files/rush-pre-release.cdb`. It needs
+`Shared/Rush/source.json` and `<LANG>/Rush/Base Files/rush-pre-release.cdb`. It needs
 no source checkout or artwork folder. Its local `Rush/Reports/source_text.json`
 records the latest source lookup; the package build report remains the last
 published build state. Use `rush-refresh --offline` to skip web lookups.
@@ -459,9 +457,7 @@ these active IDs; their gameplay data and all other text rows are preserved.
 ## 9 November 2026 update repair
 
 The live Rush remote advertised `f2e89063a9eff61d979b5acd9436596704f3c395`.
-This exact source contains 54 cards. The local `f59c2069` checkout has identical
-patch and script bytes but an older `sets.md`; this repair was built from an
-isolated snapshot of the advertised revision, without changing that checkout.
+The isolated snapshot of that revision contains 54 cards.
 
 The updater was running, but nine locales were waiting at the translation gate.
 Cosmostar the White Hole Polairy (`120311014`) lacked the `str2` binding to

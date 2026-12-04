@@ -14,11 +14,10 @@ class LocaleSourceTests(unittest.TestCase):
         self.root=Path(temp.name); self.repo=self.root/'repo'; self.local_root=self.root/'local'
         self.published,self.local,self.baseline,self.reports=translator.paths(self.repo,self.local_root,'FR')
         self.data={120309057:(120309057,4,0,0,33,1000,1000,4,1,1,0)}
-        self.raw={120309057:(120309057,'原名','原文',*(['']*16))}
+        self.raw={120309057:(120309057,'原名','RD/CA01-JP057\n原文',*(['']*16))}
         self.base=self.repo/'FR/Rush/Base Files/rush-pre-release.cdb'
         rush.write_changed(self.base,rush.cdb_bytes(self.data,self.raw))
         rush.write_changed(self.published,self.base.read_bytes())
-        rush.write_changed(self.repo/'Shared/Rush/sets.md',b'(RD/CA01-JP): `120309XXX`')
 
     def test_refresh_fetches_french_text_without_upstream_checkout_and_keeps_baseline(self):
         fetched={'RD/CA01-JP057':CardText('Nom français','[CONDITION] Aucune\n[EFFET] Piochez.','https://example.test')}
@@ -31,6 +30,27 @@ class LocaleSourceTests(unittest.TestCase):
         self.assertIn('[EFFET]\t\nPiochez.',texts[120309057][2])
         self.assertEqual(self.baseline.read_bytes(),self.published.read_bytes())
         self.assertIn('120309057',rush.read_json(self.reports/'source_text.json')['matches'])
+
+    def test_alias_lookup_uses_the_receipt_only_for_its_verified_snapshot(self):
+        key = 120309057
+        base = 100
+        alias_data = {key: (key, 4, base, *self.data[key][3:])}
+        rush.write_changed(self.base, rush.cdb_bytes(alias_data, self.raw))
+        rush.write_changed(self.published, self.base.read_bytes())
+        raw_hash = rush.digest(rush.json_bytes(list(self.raw[key])))
+        receipt = {"text_sha256": {str(key): raw_hash},
+                   "alias_prints": {str(key): {"base_password": base, "set_code": "RD/BASE-JP001"}}}
+        receipt_path = self.repo / "Shared/Rush/source.json"
+        rush.write_changed(receipt_path, rush.json_bytes(receipt))
+        with patch.object(sources, "fetch_yugipedia_cards", return_value={}) as fetch:
+            translator.refresh_locale(self.repo, self.local_root, "FR", log=lambda _: None)
+            self.assertEqual(fetch.call_args.args[0], ["RD/BASE-JP001"])
+            receipt["text_sha256"][str(key)] = "stale"
+            rush.write_changed(receipt_path, rush.json_bytes(receipt))
+            translator.refresh_locale(self.repo, self.local_root, "FR", log=lambda _: None)
+            self.assertEqual(fetch.call_args.args[0], [])
+            unresolved = rush.read_json(self.reports / "source_text.json")["unresolved"]
+            self.assertEqual(unresolved[0]["id"], key)
 
     def test_manual_edit_survives_second_fetch_and_upstream_retirement(self):
         translator.refresh_locale(self.repo,self.local_root,'FR',fetch_text=False,log=lambda _:None)

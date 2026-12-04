@@ -422,9 +422,6 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
                 artwork_workbench: Path | None = None) -> dict:
     config = read_json(root / "Shared/Rush/config.json", {})
     excluded = {int(card_id): int(target) for card_id, target in config.get("retired_redirects", {}).items()}
-    # Publish just the identity ranges so translators need no upstream checkout.
-    if (source / "sets.md").is_file():
-        write_changed(root / "Shared/Rush/sets.md", (source / "sets.md").read_bytes())
     source_datas, source_texts = read_cdb(source / "RD Patch.cdb")
     original_datas = {key: row for key, row in source_datas.items() if key not in excluded}
     original_texts = {key: source_texts[key] for key in original_datas}
@@ -435,6 +432,7 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
     system_ids = set(config.get("system_ids", []))
     patcher, load_mappings, _, _ = prompt_tools()
     from card_text_autofill import encode_rush_description
+    from rush_source_text import fetch_rows, identity_map, verified_alias_prints
     from rush_exclusive import EXCLUSIVE_FILE, MAPPINGS_FILE, exclusive_bytes, mapping_update
     mapping_path = root / MAPPINGS_FILE
     if not mapping_path.is_file() and any(root.glob(f"*/Rush/{EXCLUSIVE_FILE}")):
@@ -451,9 +449,19 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
     source_revision = revision(source)
     translations_revision = revision(translations_root.parents[1]) if translations_root else None
     patch_sha256 = digest((source / "RD Patch.cdb").read_bytes())
-    source_fingerprint = file_fingerprint(source, [source / "RD Patch.cdb"]
-        + ([source / "sets.md"] if (source / "sets.md").exists() else [])
-        + list((source / "script").glob("*.lua")))
+    base_paths = [source / name for name in ("RD Standard.cdb", "RD Alternate.cdb") if (source / name).is_file()]
+    aliases = {row[2] for row in original_datas.values() if row[2]}
+    base_texts = {}
+    for path in base_paths:
+        _, rows = read_cdb(path)
+        for key in aliases & rows.keys():
+            if key not in base_texts or base_texts[key] == rows[key]:
+                base_texts[key] = rows[key]
+            else:
+                base_texts[key] = None  # The upstream databases disagree on this original.
+    alias_prints = verified_alias_prints(original_datas, original_texts, base_texts)
+    lookup = identity_map(original_datas, original_texts, alias_prints)
+    source_fingerprint = file_fingerprint(source, [source / "RD Patch.cdb", *base_paths, *(source / "script").glob("*.lua")])
     previous_source = read_json(root / "Shared/Rush/source.json", {})
     previous_ids = (set(previous_source.get("card_ids", []))
                     | set(previous_source.get("excluded_ids", [])) | set(excluded))
@@ -513,8 +521,7 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
                       for key in sorted(ids)}
         # Refresh the explicit manual-only report even for offline Korean builds.
         if fetch_source_text or lang == "kr":
-            from rush_source_text import fetch_rows
-            candidates, fetch_report = fetch_rows(root, source, texts, candidates, lang, system_ids)
+            candidates, fetch_report = fetch_rows(root, lookup, texts, candidates, lang, system_ids)
             fetch_path = locale_root / "source_text.json"
             if fetch_report:
                 write_changed(fetch_path, json_bytes(fetch_report))
@@ -669,7 +676,8 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
                "source_fingerprint": source_fingerprint,
                "local_inputs_sha256": local_inputs_sha256(root),
                "card_ids": sorted(ids), "excluded_ids": sorted(set(source_datas) & excluded.keys()),
-               "text_sha256": source_hashes}
+               "text_sha256": source_hashes,
+               "alias_prints": {key: record for key, record in alias_prints.items() if key in source_hashes}}
     if held:
         receipt["next_reprint_release"] = datetime.combine(min(held.values()), day_time.min, JAPAN_TIME).isoformat()
     write_changed(root / "Shared/Rush/source.json", json_bytes(receipt))
