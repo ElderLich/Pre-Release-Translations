@@ -2,18 +2,9 @@
   "language": "en",
   "mode": "refresh",
   "candidates": 61,
-  "matched": 60,
-  "unmatched_ids": [
-    100274201
-  ],
-  "unresolved": [
-    {
-      "id": 100274201,
-      "name": "灯火之见习魔导士",
-      "set_code": "CH03-JP201",
-      "reason": "No source card page found"
-    }
-  ],
+  "matched": 61,
+  "unmatched_ids": [],
+  "unresolved": [],
   "matches": {
     "100265003": {
       "set_code": "YOS3-JP003",
@@ -66,6 +57,10 @@
     "100274028": {
       "set_code": "CH03-JP028",
       "source": "https://yugipedia.com/wiki/Dunamis_Magistus"
+    },
+    "100274201": {
+      "set_code": "CH03-JP001",
+      "source": "https://yugipedia.com/wiki/Apprentice_Magician_of_the_Lamp"
     },
     "100275001": {
       "set_code": "MVB1-JP001",
