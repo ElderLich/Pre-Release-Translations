@@ -277,7 +277,7 @@
   {
     "id": 25000,
     "name": "HÉROE Elemental Prisma",
-    "effectText": "[REQUISITO] Muestra 1 Monstruo de Fusión en tu Deck Extra y declara el nombre de 1 carta que esté listada como material en ese monstruo.\n[EFECTO] El nombre de esta carta se convierte en el nombre declarado por el requisito de este efecto hasta el final de este turno."
+    "effectText": "[REQUISITO] Revela 1 Monstruo de Fusión en su Deck Extra, y declarar 1 carta nombre listado como material en ese monstruo.\n[EFECTO] este turno, este nombre de carta se convierte en el nombre declarado para cumplir con el requisito."
   },
   {
     "id": 25019,

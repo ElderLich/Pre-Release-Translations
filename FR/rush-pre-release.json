@@ -1710,7 +1710,7 @@
     "attribute": 16,
     "category": 268435456,
     "def": 1100,
-    "desc": "[CONDITION]\t\nRévélez 1 Monstre Fusion dans votre Extra Deck et déclarez le nom d'1 carte mentionnée comme Matériel sur celui-ci.\t\n[EFFET]\t\nJusqu'à la fin de ce tour, le nom de cette carte devient le nom déclaré pour la condition de cet effet.",
+    "desc": "[CONDITION]\t\nRévélez 1 Monstre Fusion dans votre Extra Deck, et déclarez 1 nom de carte listé comme Matériel sur le monstre.\t\n[EFFET]\t\nLe nom de cette carte devient le nom déclaré pour remplir la condition ce tour.",
     "id": 120313001,
     "level": 4,
     "name": "Prisme, HÉROS Élémentaire",

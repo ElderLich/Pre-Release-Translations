@@ -277,7 +277,7 @@
   {
     "id": 25000,
     "name": "Elemental HERO Prisma",
-    "effectText": "[REQUIREMENT] Reveal 1 Fusion Monster in your Extra Deck and declare the name of 1 card listed as material on it.\n[EFFECT] This card's name becomes the name declared for this effect's requirement until the end of this turn."
+    "effectText": "[REQUIREMENT] Reveal 1 Fusion Monster in your Extra Deck, and declare 1 card name listed as material on that monster.\n[EFFECT] This turn, this card's name becomes the name declared to meet the requirement."
   },
   {
     "id": 25019,

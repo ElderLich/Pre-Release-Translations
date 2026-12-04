@@ -203,6 +203,30 @@ class RushPrereleaseTests(unittest.TestCase):
         current = list(source); current[3] = "当前选择"
         self.assertEqual(rush.backfill_seed(translated, tuple(current), seed)[3], "Obsolete choice")
 
+    def test_reviewed_alternate_uses_base_text_without_changing_print_or_original(self):
+        data = list(self.datas[101])
+        data[2] = 100
+        self.datas[101] = tuple(data)
+        self.write_source()
+        review = {"101": {"base_password": 100, "source_sha256": rush.digest(rush.json_bytes(list(self.texts[101])))}}
+        rush.write_changed(self.root / "Shared/Rush/config.json", rush.json_bytes({"reviewed_text_reprints": review}))
+        self.seed("zh-CN", [100, 101])
+        self.sync(["en", "zh-cn"])
+        for locale in ("EN", "TH", "ZH-CN"):
+            datas, texts = rush.read_cdb(self.workspace(locale))
+            self.assertEqual(texts[101][:3], (101, "Translated 100", "Translated effect."))
+            self.assertEqual(datas[101][2], 100)
+            original = self.root / locale / "Rush/Base Files/rush-pre-release.cdb"
+            self.assertEqual(rush.read_cdb(original)[1][101], self.texts[101])
+        rush.synchronize(self.root, self.source, None, ["en", "zh-cn"])
+        self.assertEqual(rush.read_cdb(self.workspace("ZH-CN"))[1][101][1], "Translated 100")
+        changed = list(self.texts[101])
+        changed[2] = "Different official effect"
+        self.texts[101] = tuple(changed)
+        self.write_source()
+        self.sync(["zh-cn"])
+        self.assertEqual(rush.read_cdb(self.workspace("ZH-CN"))[1][101], self.texts[101])
+
     def test_existing_translation_survives_upstream_gameplay_change(self):
         self.sync()
         self.edit_text(self.workspace(), 100, "Translator correction.")

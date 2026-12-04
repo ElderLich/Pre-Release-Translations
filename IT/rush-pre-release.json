@@ -1710,7 +1710,7 @@
     "attribute": 16,
     "category": 268435456,
     "def": 1100,
-    "desc": "[REQUISITO]\t\nRivela 1 Mostro Fusione dal tuo Extra Deck, e dichiara 1 nome di carta indicato come materiale su quel mostro.\t\n[EFFETTO]\t\nIn questo turno, il nome di questa carta diventa il nome dichiarato per soddisfare i requisiti.",
+    "desc": "[REQUISITO]\t\nRivela 1 Mostro Fusione nel tuo Extra Deck, e dichiara il nome di 1 carta elencata come materiale su quel mostro.\t\n[EFFETTO]\t\nIn questo turno, il nome di questa carta diventa il nome dichiarato per soddisfare i requisiti.",
     "id": 120313001,
     "level": 4,
     "name": "Prisma EROE Elementale",

@@ -1710,7 +1710,7 @@
     "attribute": 16,
     "category": 268435456,
     "def": 1100,
-    "desc": "[REQUISITO]\t\nRevele 1 Monstro de Fusão no seu Deck Adicional e declare o nome de 1 card mencionado nele como matéria.\t\n[EFEITO]\t\nO nome deste card se torna o nome declarado para o requisito deste efeito até o final deste turno.",
+    "desc": "[REQUISITO]\t\nRevele 1 Monstro de Fusão em seu Deck Adicional, e declare 1 card nome listado como material nesse monstro.\t\n[EFEITO]\t\nneste turno, o nome deste card torna-se o nome declarado para atender ao requisito.",
     "id": 120313001,
     "level": 4,
     "name": "Prisma, o HERÓI do Elemento",

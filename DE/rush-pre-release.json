@@ -1710,7 +1710,7 @@
     "attribute": 16,
     "category": 268435456,
     "def": 1100,
-    "desc": "[BEDINGUNG]\t\nZeige 1 Fusionsmonster in deinem Extra Deck vor und deklariere den Namen von 1 Karte, die darauf als Material aufgeführt ist.\t\n[EFFEKT]\t\nDer Name dieser Karte wird bis zum Ende dieses Spielzugs zu dem Namen, der für die Bedingung dieses Effekts deklariert wurde.",
+    "desc": "[BEDINGUNG]\t\nZeigen Sie 1 Fusionsmonster in Ihrem Extra Deck an und deklarieren Sie 1 Karte-Namen als Material auf diesem Monster.\t\n[EFFEKT]\t\nin diesem Spielzug, dieser Karte Name wird der Name deklariert, um die Anforderung zu erfüllen.",
     "id": 120313001,
     "level": 4,
     "name": "Elementar-HELD Prisma",

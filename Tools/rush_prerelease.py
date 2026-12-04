@@ -428,6 +428,13 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
     previous_ids = (set(previous_source.get("card_ids", []))
                     | set(previous_source.get("excluded_ids", [])) | set(excluded))
     source_hashes = {str(key): digest(json_bytes(list(texts[key]))) for key in sorted(ids)}
+    # Reuse an existing printing's localized text only for a reviewed native
+    # alias and the exact source text/prompt revision that established parity.
+    reprints = {
+        int(key): record["base_password"] for key, record in config.get("reviewed_text_reprints", {}).items()
+        if int(key) in datas and datas[int(key)][2] == record["base_password"]
+        and source_hashes[key] == record["source_sha256"]
+    }
     source_fields = {str(key): text_field_hashes(texts[key]) for key in sorted(ids)}
     review_fields = {str(key): source_review_fields(texts[key]) for key in sorted(ids)}
     outputs = {}
@@ -475,10 +482,15 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
         for card_id in sorted(ids):
             raw = texts[card_id]
             name_repairs = {}
-            if lang == "zh-cn":
-                row = raw
-            elif lang == "th":
+            if lang == "th":
                 row = english_rows[card_id]
+            elif card_id in reprints:
+                # The translator seed is already an input of the regular build.
+                # A later seedless build retains its last localized working copy.
+                base = seeds.get(reprints[card_id], old_texts.get(card_id, raw))
+                row = (card_id, *base[1:])
+            elif lang == "zh-cn":
+                row = raw
             else:
                 row = candidates[card_id]
                 if pack:

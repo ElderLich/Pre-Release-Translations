@@ -155,7 +155,14 @@ to the original source are filled when newer seed translations become available.
 The first import
 reuses `rush_cards.cdb` from each published locale, including localized names in
 effect prompts. Thai deliberately uses the English workspace and has the exact
-same package bytes. Simplified Chinese uses the source text.
+same package bytes. Simplified Chinese uses the source text. For an alternate
+printing with the same verified name, effect and prompts as its base card,
+`Shared/Rush/config.json` can record its native alias and reviewed text hash
+under `reviewed_text_reprints`. The builder then copies the base card's
+existing locale text and prompts from the usual translated database. Seedless
+rebuilds use the printing's saved workspace text. The upstream CDB still owns
+the printing's ID and gameplay, and its original text stays in `Rush/Base Files`.
+A changed native alias or source text returns the printing to normal review.
 
 The shared patcher reads its Rush prompts from
 [`Tools/rush_prompt_catalog.json`](../Tools/rush_prompt_catalog.json).
