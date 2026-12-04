@@ -25106,5 +25106,70 @@
   },
   "黑魔术师": {
     "skip": "skip_card_name"
+  },
+  "自己卡组最上面的卡送去墓地": {
+    "translations": {
+      "en": "Send the top card of your Deck to the GY",
+      "fr": "Envoyer la carte du dessus de votre Deck au Cimetière",
+      "de": "Die oberste Karte deines Decks auf den Friedhof legen",
+      "es": "Mandar la carta superior de tu Deck al Cementerio",
+      "pt": "Enviar o card do topo do seu Deck para o Cemitério",
+      "it": "Manda la prima carta del tuo Deck al Cimitero",
+      "ja": "自分のデッキの一番上のカードを墓地へ送る",
+      "kr": "자신의 덱 맨 위의 카드를 묘지로 보낸다"
+    },
+    "provenance": "reviewed_rush_kp28"
+  },
+  "对方卡组最上面的卡送去墓地": {
+    "translations": {
+      "en": "Send the top card of your opponent's Deck to the GY",
+      "fr": "Envoyer la carte du dessus du Deck de votre adversaire au Cimetière",
+      "de": "Die oberste Karte des gegnerischen Decks auf den Friedhof legen",
+      "es": "Mandar la carta superior del Deck del adversario al Cementerio",
+      "pt": "Enviar o card do topo do Deck do oponente para o Cemitério",
+      "it": "Manda la prima carta del Deck del tuo avversario al Cimitero",
+      "ja": "相手のデッキの一番上のカードを墓地へ送る",
+      "kr": "상대의 덱 맨 위의 카드를 묘지로 보낸다"
+    },
+    "provenance": "reviewed_rush_kp28"
+  },
+  "是否让那张卡回到卡组上面?": {
+    "translations": {
+      "en": "Return that card to the top of the Deck?",
+      "fr": "Remettre cette carte sur le dessus du Deck ?",
+      "de": "Jene Karte auf das Deck zurücklegen?",
+      "es": "¿Devolver esa carta a la parte superior del Deck?",
+      "pt": "Devolver esse card ao topo do Deck?",
+      "it": "Rimettere quella carta in cima al Deck?",
+      "ja": "そのカードをデッキの一番上に戻しますか？",
+      "kr": "그 카드를 덱 맨 위로 되돌리겠습니까?"
+    },
+    "provenance": "reviewed_rush_kp28"
+  },
+  "下次抽卡阶段结束时，可以把{CARD}特殊召唤": {
+    "translations": {
+      "en": "You can Special Summon {CARD} at the end of your next Draw Phase",
+      "fr": "Vous pouvez Invoquer Spécialement {CARD} à la fin de votre prochaine Draw Phase",
+      "de": "Du kannst {CARD} am Ende deiner nächsten Draw Phase als Spezialbeschwörung beschwören",
+      "es": "Puedes Invocar de Modo Especial a {CARD} al final de tu próxima Draw Phase",
+      "pt": "Você pode Invocar {CARD} por Invocação-Especial no final da sua próxima Fase de Compra",
+      "it": "Puoi Evocare Specialmente {CARD} alla fine della tua prossima Draw Phase",
+      "ja": "次の自分のドローフェイズ終了時に{CARD}を特殊召喚できる",
+      "kr": "다음 자신의 드로우 페이즈 종료시에 {CARD}를 특수 소환할 수 있다"
+    },
+    "provenance": "reviewed_rush_kp28"
+  },
+  "从手卡往自己场上表侧表示特殊召唤": {
+    "translations": {
+      "en": "Special Summon from your hand to your field in face-up position",
+      "fr": "Invoquer Spécialement depuis votre main sur votre Terrain face recto",
+      "de": "Als offene Spezialbeschwörung von deiner Hand auf deine Spielfeldseite beschwören",
+      "es": "Invocar de Modo Especial desde tu mano a tu Campo boca arriba",
+      "pt": "Invocar por Invocação-Especial da sua mão com a face para cima no seu campo",
+      "it": "Evoca Specialmente dalla tua mano scoperto sul tuo Terreno",
+      "ja": "手札から自分フィールドに表側表示で特殊召喚する",
+      "kr": "패에서 자신 필드에 앞면 표시로 특수 소환한다"
+    },
+    "provenance": "reviewed_rush_kp28"
   }
 }
