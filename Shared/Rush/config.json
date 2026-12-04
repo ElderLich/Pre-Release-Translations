@@ -12,14 +12,6 @@
     120000011,
     120000012
   ],
-  "notes": "retired_redirects records two reviewed duplicate printings. The maintained CID maps are Data_Rush.json, Data_Rush_Alternate_Artwork.json and OverRush_Art.json in Card Replace Database Rush. Catalog/sheet_inventory.json in Official Duel Links Translations is a generated inventory. Apply only the explicit redirects above. System ID 120000012 is the name-only helper The Legacy of Zeil used by c120310021.lua, c120310022.lua and c120310025.lua.",
-  "source_metadata_reviews": [
-    {
-      "id": 120310063,
-      "before": "RD/KP27-JP062\r\n【条件】\r\n对方回合对方把怪兽特殊召唤时或者对方怪兽的攻击宣言时才能发动。\r\n\r\n【效果】\r\n选对方场上1只攻击表示怪兽变成表侧守备表示。在主要阶段把这张卡发动的场合，可以再选自己场上1只攻击表示怪兽变成表侧守备表示。",
-      "after": "RD/KP27-JP063\r\n【条件】\r\n对方回合对方把怪兽特殊召唤时或者对方怪兽的攻击宣言时才能发动。\r\n\r\n【效果】\r\n选对方场上1只攻击表示怪兽变成表侧守备表示。在主要阶段把这张卡发动的场合，可以再选自己场上1只攻击表示怪兽变成表侧守备表示。"
-    }
-  ],
   "reviewed_text_reprints": {
     "120313001": {
       "base_password": 120272065,

@@ -219,12 +219,10 @@ Changed source descriptions/prompts require review when the corresponding
 translated fields have not changed since the last successful publication.
 A leading Rush print-code line (for example `RD/KP27-JP063`) identifies the
 printing rather than its effect. New review baselines exclude only that anchored
-line; rule text, names and prompts still require review normally. Older raw-hash
-baselines stay conservative. `Shared/Rush/config.json` may record an explicitly
-reviewed `source_metadata_reviews` pair containing the card ID and exact old/new
-descriptions. The builder accepts it only when both have a recognized print-code
-header and identical remaining text, and both hashes match that publication.
-Never approve a changed effect by editing a report or using a wildcard exception.
+line. Rule text, names and prompts still require review. Older reports with
+only full-field hashes can use their saved native CDB snapshot when its hashes
+match that publication. Otherwise a changed source field remains pending until
+a translator reviews it.
 
 For an otherwise translated prompt with an exact `self` mapping, Rush can replace
 one quoted Chinese source-card name with the existing localized name. Other

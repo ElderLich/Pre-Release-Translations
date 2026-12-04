@@ -705,10 +705,6 @@ class RushPrereleaseTests(unittest.TestCase):
             report.pop("published_source_review_fields")
             rush.write_changed(path, rush.json_bytes(report))
 
-    def approve_metadata_pair(self, before, after, card_id=100):
-        rush.write_changed(self.root / "Shared/Rush/config.json", rush.json_bytes({
-            "source_metadata_reviews": [{"id": card_id, "before": before, "after": after}]}))
-
     def test_print_code_change_keeps_reviewed_effect_and_creates_semantic_baseline(self):
         before = "RD/KP27-JP062\r\n这是原始效果文字"
         self.set_source_description(before); self.sync()
@@ -734,36 +730,24 @@ class RushPrereleaseTests(unittest.TestCase):
         self.edit_text(self.workspace(), 100, "Reviewed changed rule.")
         self.assertEqual(self.sync()["pending_locales"], {})
 
-    def test_legacy_metadata_migration_uses_exact_review_not_overwritten_base_file(self):
+    def test_matching_legacy_snapshot_recovers_print_code_review(self):
         before = "RD/KP27-JP062\r\n这是原始效果文字"
-        after = before.replace("JP062", "JP063")
-        self.set_source_description(before); self.sync(); self.use_legacy_review_baselines()
-        baseline = rush.read_json(self.root / "EN/Rush/report.json")["published_source_fields"]
-        self.set_source_description(after)
+        self.set_source_description(before)
+        self.sync()
+        self.use_legacy_review_baselines()
+        self.set_source_description(before.replace("JP062", "JP063"))
+        self.assertEqual(self.sync()["pending_locales"], {})
+        self.assertIn("100", rush.read_json(self.root / "EN/Rush/report.json")["published_source_review_fields"])
+
+    def test_mismatched_legacy_snapshot_cannot_approve_changed_effect(self):
+        self.sync()
+        self.use_legacy_review_baselines()
+        self.set_source_description("Different source effect")
+        self.edit_text(self.root / "EN/Rush/Base Files/rush-pre-release.cdb", 100, "Different source effect")
         for _ in range(2):
             self.assertEqual(self.sync()["pending_locales"], {"EN": 1, "TH": 1})
-            self.assertEqual(rush.read_cdb(self.root / "EN/Rush/Base Files/rush-pre-release.cdb")[1][100][2], after)
-            self.assertEqual(rush.read_json(self.root / "EN/Rush/report.json")["published_source_fields"], baseline)
-        self.approve_metadata_pair(before, after)
+        self.edit_text(self.workspace(), 100, "Reviewed translated effect")
         self.assertEqual(self.sync()["pending_locales"], {})
-        report = rush.read_json(self.root / "EN/Rush/report.json")
-        self.assertEqual(report["published_source_fields"]["100"]["desc"], rush.digest(after.encode("utf-8")))
-        self.assertIn("100", report["published_source_review_fields"])
-
-    def test_legacy_review_must_match_card_old_hash_and_current_hash(self):
-        before = "RD/KP27-JP062\r\n这是原始效果文字"
-        after = before.replace("JP062", "JP063")
-        self.set_source_description(before); self.sync(); self.use_legacy_review_baselines()
-        self.set_source_description(after)
-        for old, new, identity in ((before, after, 101),
-                                   (before.replace("JP062", "JP061"), after, 100),
-                                   (before, after.replace("JP063", "JP064"), 100)):
-            with self.subTest(identity=identity, old=old, new=new):
-                self.approve_metadata_pair(old, new, identity)
-                self.assertEqual(self.sync()["pending_locales"], {"EN": 1, "TH": 1})
-        self.approve_metadata_pair(before, after)
-        self.set_source_description(after + "（修改）")
-        self.assertEqual(self.sync()["pending_locales"], {"EN": 1, "TH": 1})
 
     def test_reviewed_metadata_does_not_approve_other_name_or_prompt_changes(self):
         before = "RD/KP27-JP062\r\n这是原始效果文字"
@@ -774,7 +758,7 @@ class RushPrereleaseTests(unittest.TestCase):
         datas, texts = rush.read_cdb(seed_path)
         row = list(texts[100]); row[3] = "Translated option"; texts[100] = tuple(row)
         rush.write_changed(seed_path, rush.cdb_bytes(datas, texts))
-        self.sync(); self.use_legacy_review_baselines(); self.approve_metadata_pair(before, after)
+        self.sync(); self.use_legacy_review_baselines()
         for field in (1, 3):
             row = list(self.texts[100]); row[2] = after; row[field] += "修改"; self.texts[100] = tuple(row)
             self.write_source()
@@ -783,14 +767,7 @@ class RushPrereleaseTests(unittest.TestCase):
         self.write_source()
         self.assertEqual(self.sync()["pending_locales"], {})
 
-    def test_metadata_review_rejects_effect_changes_and_non_header_edits(self):
-        before = "RD/KP27-JP062\r\n这是原始效果文字"
-        for invalid in (before + "修改", before.replace("JP062", "JP063") + "修改",
-                        "Note RD/KP27-JP063\r\n这是原始效果文字",
-                        "RD/KP27-JP063 inline 这是原始效果文字", before):
-            with self.subTest(after=invalid), self.assertRaises(ValueError):
-                rush.source_metadata_reviews({"source_metadata_reviews": [
-                    {"id": 100, "before": before, "after": invalid}]})
+    def test_only_a_leading_print_code_line_is_metadata(self):
         for description in ("Note RD/KP27-JP062\nRule.", "RD/KP27-JP062 inline rule.",
                             "Rule.\nRD/KP27-JP062\nRule.", "RD/KP27-JP062\nRule.\nRD/KP27-JP063\n"):
             row = (100, "Name", description, *([""] * 16))

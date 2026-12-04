@@ -252,25 +252,6 @@ def source_review_fields(row: tuple) -> dict[str, str]:
     return text_field_hashes(tuple(values))
 
 
-def source_metadata_reviews(config: dict) -> set[tuple[str, str, str]]:
-    """Migrate only explicitly reviewed legacy raw hashes, never a pending Base CDB."""
-    reviews = config.get("source_metadata_reviews", [])
-    if not isinstance(reviews, list):
-        raise ValueError("Rush source_metadata_reviews must be a list.")
-    accepted = set()
-    for review in reviews:
-        if (not isinstance(review, dict) or set(review) != {"id", "before", "after"}
-                or type(review["id"]) is not int or review["id"] <= 0):
-            raise ValueError("Invalid Rush source metadata review identity.")
-        before, after = review["before"], review["after"]
-        if (not isinstance(before, str) or not isinstance(after, str) or before == after
-                or not RUSH_PRINT_HEADER.match(before) or not RUSH_PRINT_HEADER.match(after)
-                or RUSH_PRINT_HEADER.sub("", before, count=1) != RUSH_PRINT_HEADER.sub("", after, count=1)):
-            raise ValueError("Rush metadata reviews may change only a leading print-code line.")
-        accepted.add((str(review["id"]), digest(before.encode("utf-8")), digest(after.encode("utf-8"))))
-    return accepted
-
-
 def repair_self_prompt(value: str, row: tuple, source_row: tuple, field: str,
                        lang: str, mappings: dict, parse_ids) -> str:
     """Resolve one exact quoted source name in an otherwise translated self prompt."""
@@ -440,7 +421,6 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
                 languages: list[str], fetch_source_text: bool = False, *,
                 artwork_workbench: Path | None = None) -> dict:
     config = read_json(root / "Shared/Rush/config.json", {})
-    metadata_reviews = source_metadata_reviews(config)
     excluded = {int(card_id): int(target) for card_id, target in config.get("retired_redirects", {}).items()}
     # Publish just the identity ranges so translators need no upstream checkout.
     if (source / "sets.md").is_file():
@@ -517,6 +497,15 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
         old_source_hashes = previous_report.get("published_source_sha256", previous_source.get("text_sha256", {}))
         old_source_fields = previous_report.get("published_source_fields", {})
         old_review_fields = previous_report.get("published_source_review_fields", {})
+        # Older reports contain only full source hashes. Recover their semantic
+        # baseline only when the saved native row still matches that publication.
+        legacy = old_source_fields.keys() - old_review_fields.keys()
+        if legacy:
+            _, snapshot = read_cdb(locale_root / "Base Files/rush-pre-release.cdb", optional=True)
+            for key in legacy:
+                previous = snapshot.get(int(key))
+                if previous and text_field_hashes(previous) == old_source_fields[key]:
+                    old_review_fields[key] = source_review_fields(previous)
         old_text_fields = previous_report.get("published_text_fields", {})
         pack = patcher.build_translation_pack(lang) if lang not in ("zh-cn", "zh-tw", "th") else None
         mappings = load_mappings(root / "Shared/Mappings.csv", lang)
@@ -566,9 +555,6 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
                     after_fields = (review_fields if semantic_baseline else source_fields)[str(card_id)]
                     changed_fields = {field for field in TEXT_FIELDS[1:]
                                       if before_fields.get(field) != after_fields.get(field)}
-                    if not semantic_baseline and (str(card_id), before_fields.get("desc"),
-                                                  after_fields.get("desc")) in metadata_reviews:
-                        changed_fields.discard("desc")
                     needs_review = any(old_text_fields[str(card_id)].get(field) == current_fields.get(field)
                                        for field in changed_fields)
                 else:
