@@ -105,6 +105,7 @@ Paths are arguments and do not need to match the maintainer's machine.
 ```text
 Shared/
   Rush Artworks/<card ID>.jpg or .png
+  Rush/Pre-Release Mappings.csv            Rush printing passwords and CIDs
   Rush/config.json
   Mappings.csv                            shared card-name bindings
   Rush/source.json                         generated source receipt
@@ -114,11 +115,33 @@ Shared/
   Rush/
     Workspace/rush-pre-release.cdb         translator input
     Base Files/rush-pre-release.cdb        generated original source
+    new_cards - exclusive.json             current cards sorted by CID for Duel Links
     report.json                           translation and artwork gaps
   rush-pre-release.ypk                     generated game package
   rush-pre-release.json                    generated card data
   rush-version.txt                         changes only with package content
 ```
+
+### Duel Links exclusive card text
+
+Every Rush sync rebuilds each selected locale's `Rush/new_cards - exclusive.json`
+from the active patch and its localized workspace. Each record contains `id`,
+`name` and `effectText`. IDs sort numerically. A retired printing disappears on
+the next sync, including when its locale's game package is waiting for review.
+Cards awaiting a name, effect, or changed-source review are listed in
+`Rush/report.json` and enter the export when resolved. A pending game prompt
+alone does not hold a card's name and effect. Thai follows English.
+
+Edit `Shared/Rush/Pre-Release Mappings.csv` to assign a printing's identifiers.
+`Password` is the active card ID in the source CDB. Fill `Pre-CID` to reserve a
+temporary ID, then fill `CID` when the official printing ID is verified. Keep
+the original Pre-CID so the Duel Links merge can promote existing rows. You may
+reserve a Pre-CID with a name before the password is known, then fill in its
+password when assigned. Different printings may share a name and must have
+distinct IDs. The builder checks duplicate reservations. New passwords without
+an assignment receive their own password as a temporary Pre-CID. The sheet
+retains retired rows for later promotion. Commit sheet edits to trigger the
+regular Rush workflow, or run the local sync command above.
 
 Translate names, effect descriptions, and `str1` through `str16` in the
 workspace CDB. Gameplay columns are always refreshed from the patch, so edit

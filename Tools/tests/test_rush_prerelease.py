@@ -82,6 +82,45 @@ class RushPrereleaseTests(unittest.TestCase):
         self.assertEqual(receipt["local_inputs_sha256"], rush.local_inputs_sha256(self.root))
         self.assertEqual(self.sync(["en", "de"])["removed_artwork"], [])
 
+    def test_exclusives_follow_source_mapping_and_localized_fields_while_package_is_pending(self):
+        path = self.root / "Shared/Rush/Pre-Release Mappings.csv"
+        header = "Name,Password,Pre-CID,CID\r\n"
+        initial = header + 'Reserved,,77,\r\n"Card, 100",100,900,23\r\n'
+        rush.write_changed(path, initial.encode("utf-8-sig"))
+        self.sync()
+        export = self.root / "EN/Rush/new_cards - exclusive.json"
+        expected = [{"id": 23, "name": "Translated 100", "effectText": "Translated effect."},
+                    {"id": 101, "name": "Translated 101", "effectText": "Translated effect."}]
+        self.assertEqual(rush.read_json(export), expected)
+        self.assertEqual(export.read_bytes(), (self.root / "TH/Rush" / export.name).read_bytes())
+        self.assertTrue(path.read_bytes().startswith(initial.encode("utf-8-sig")))
+        self.assertIn(b"Translated 101,101,101,\r\n", path.read_bytes())
+        # A mapping edit promotes the same card without reintroducing a retired ID.
+        path.write_bytes(path.read_bytes().replace(b"101,101,\r", b"101,101,12\r"))
+        self.set_cards([101, 102])
+        self.sync()
+        self.assertEqual(rush.read_json(export), [{**expected[1], "id": 12}])
+        self.assertIn(b"100,900,23", path.read_bytes())
+        self.assertIn(b"102,102,", path.read_bytes())
+        self.edit_text(self.workspace(), 101, "[REQUIREMENT]\nNone\n[EFFECT]\nDraw 1 card.")
+        self.sync()
+        self.assertEqual(rush.read_json(export)[0]["effectText"], "[REQUIREMENT] None\n[EFFECT] Draw 1 card.")
+
+    def test_duplicate_mapping_reservation_stops_before_writing_exclusives(self):
+        self.sync()
+        path = self.root / "Shared/Rush/Pre-Release Mappings.csv"
+        previous = (self.root / "EN/Rush/new_cards - exclusive.json").read_bytes()
+        path.write_bytes(path.read_bytes() + b"Future,,101,\n")
+        with self.assertRaisesRegex(ValueError, "belongs to both rows"):
+            self.sync()
+        self.assertEqual((self.root / "EN/Rush/new_cards - exclusive.json").read_bytes(), previous)
+
+    def test_traditional_chinese_source_fallback_requires_translation(self):
+        raw = (100, "吸血鬼领主", "这张卡的效果发动", *([""] * 16))
+        translated = (100, "吸血鬼領主", "發動這張卡的效果", *([""] * 16))
+        self.assertEqual(rush.translated_row(raw, raw, "zh-tw", False), ["desc", "name"])
+        self.assertEqual(rush.translated_row(translated, raw, "zh-tw", False), [])
+
     def test_artwork_retirement_uses_receipt_even_when_selected_workspace_is_new(self):
         self.sync()
         self.set_cards([100])

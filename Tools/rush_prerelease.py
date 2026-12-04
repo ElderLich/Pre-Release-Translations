@@ -30,6 +30,9 @@ LANGS = {"en": ("EN", "en-US"), "de": ("DE", "de-DE"),
          "zh-tw": ("ZH-TW", "zh-TW")}
 DATA_FIELDS = "id ot alias setcode type atk def level race attribute category".split()
 TEXT_FIELDS = ["id", "name", "desc"] + [f"str{i}" for i in range(1, 17)]
+# Unambiguous Simplified forms frequently found in untranslated Rush effects.
+# Shared Han characters are valid in both Chinese locales.
+RUSH_SIMPLIFIED = re.compile("[这张对场发动兽从组阶选领级镜创还无]")
 CJK = re.compile(r"[\u3400-\u9fff]")
 SCRIPT_LOAD = re.compile(r'(?:LoadScript|dofile)\s*\(\s*["\']([^"\']+\.lua)["\']')
 CARD_REFERENCE = re.compile(r"\bc(\d+)\s*[.\[]")
@@ -109,7 +112,7 @@ def file_fingerprint(root: Path, paths: list[Path]) -> str:
     for path in sorted(paths, key=lambda p: p.relative_to(root).as_posix()):
         value.update(path.relative_to(root).as_posix().encode("utf-8") + b"\0")
         data = path.read_bytes()
-        if path.suffix == ".json":
+        if path.suffix in (".json", ".csv"):
             data = data.replace(b"\r\n", b"\n")
         value.update(hashlib.sha256(data).digest())
     return value.hexdigest()
@@ -118,7 +121,7 @@ def file_fingerprint(root: Path, paths: list[Path]) -> str:
 def local_inputs_sha256(repo_root: Path | str) -> str:
     """Fingerprint the local release inputs that can start a daily Rush build."""
     root = Path(repo_root)
-    paths = [root / "Shared/Rush/config.json"]
+    paths = [root / "Shared/Rush/config.json", root / "Shared/Rush/Pre-Release Mappings.csv"]
     paths.extend(root.glob("*/Rush/Workspace/rush-pre-release.cdb"))
     paths.extend(path for path in (root / "Shared/Rush Artworks").glob("*")
                  if path.suffix.lower() in (".png", ".jpg", ".jpeg"))
@@ -221,6 +224,8 @@ def translated_row(row: tuple, original: tuple, lang: str, system: bool) -> list
         if not value.strip() and (field == "name" or (raw.strip() and not system)):
             errors.append(field)
         elif lang not in ("zh-cn", "zh-tw", "jp") and CJK.search(value):
+            errors.append(field)
+        elif lang == "zh-tw" and RUSH_SIMPLIFIED.search(value):
             errors.append(field)
         elif lang == "jp" and value and value == raw and CJK.search(raw) and len(raw) > 8:
             errors.append(field)
@@ -404,6 +409,11 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
     system_ids = set(config.get("system_ids", []))
     patcher, load_mappings, _, _ = prompt_tools()
     from card_text_autofill import encode_rush_description
+    from rush_exclusive import EXCLUSIVE_FILE, MAPPINGS_FILE, exclusive_bytes, mapping_update
+    mapping_path = root / MAPPINGS_FILE
+    if not mapping_path.is_file() and any(root.glob(f"*/Rush/{EXCLUSIVE_FILE}")):
+        raise ValueError(f"Missing existing Rush CID mappings: {mapping_path}")
+    original_csv = mapping_path.read_bytes() if mapping_path.is_file() else None
     scripts = script_closure(source, datas)
     artwork, missing_art = art_files(root, ids - system_ids)
     # Validate archive revision markers and read receipt inputs before any release
@@ -431,6 +441,7 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
     selected.sort(key=lambda key: (key != "en", key))
     english_rows = None
     english_pending = None
+    exclusive_texts = {}
     for lang in selected:
         folder, locale = LANGS[lang]
         locale_root = root / folder / "Rush"
@@ -537,6 +548,7 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
         report.pop("removed_ids")
         write_changed(locale_root / "report.json", json_bytes(report))
         reports[folder] = report
+        exclusive_texts[folder] = merged
         # Pending locales keep their own last-published review baselines.
         publication_fields[folder] = {str(key): text_field_hashes(merged[key]) for key in sorted(ids)}
         if unresolved:
@@ -547,6 +559,19 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
         package = {"rush-pre-release.cdb": cdb_bytes(datas, merged), **scripts, **artwork}
         outputs[root / folder / "rush-pre-release.ypk"] = zip_bytes(package)
         outputs[root / folder / "rush-pre-release.json"] = json_bytes(card_json)
+    # Reserve new IDs once for every locale. An English workspace supplies the
+    # display name when synced; the password always identifies the printing.
+    known_english = english_rows
+    if known_english is None:
+        _, known_english = read_cdb(root / "EN/Rush/Workspace/rush-pre-release.cdb", optional=True)
+    names = {key: (known_english.get(key, texts[key])[1] or texts[key][1] or str(key))
+             for key in ids - system_ids}
+    cid_by_password, updated_csv = mapping_update(mapping_path, original_csv, names)
+    if updated_csv is not None:
+        outputs[mapping_path] = updated_csv
+    for folder, rows in exclusive_texts.items():
+        outputs[root / folder / "Rush" / EXCLUSIVE_FILE] = exclusive_bytes(
+            rows, cid_by_password, system_ids, reports[folder]["pending_translations"], folder.lower())
     pending_locales = {LANGS[lang][0]: len(reports[LANGS[lang][0]]["pending_translations"])
                        for lang in pending_languages}
     ready_locales = sorted(reports.keys() - pending_locales.keys())
@@ -556,6 +581,8 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
     outputs.update(retired_outputs)
     updated_locales = prepare_versions(outputs)
     retired_artwork = retired_artwork_paths(root, previous_ids, ids)
+    if (mapping_path.read_bytes() if mapping_path.is_file() else None) != original_csv:
+        raise ValueError(f"Rush CID mappings changed during the build. Rerun with {mapping_path}.")
     for path, data in pending_workspaces.items():
         write_changed(path, data if path.parents[2].name in pending_locales else formatted_workspaces[path])
     for path, data in outputs.items():

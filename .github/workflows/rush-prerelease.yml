@@ -7,6 +7,7 @@ on:
     paths:
       - "*/Rush/Workspace/rush-pre-release.cdb"
       - "Shared/Rush/config.json"
+      - "Shared/Rush/Pre-Release Mappings.csv"
       - "Shared/Rush Artworks/*.[jJ][pP][gG]"
       - "Shared/Rush Artworks/*.[jJ][pP][eE][gG]"
       - "Shared/Rush Artworks/*.[pP][nN][gG]"
@@ -59,7 +60,7 @@ jobs:
               --translations-root "$RUNNER_TEMP/rush-translations/Data/locales" \
               --summary-file "$RUNNER_TEMP/rush-summary.md"
             # Preserve pending translator work even when incomplete locales block publication.
-            for path in Shared/Rush/source.json Shared/Rush/sets.md */Rush */rush-pre-release.ypk */rush-pre-release.json */rush-version.txt; do
+            for path in Shared/Rush/source.json Shared/Rush/sets.md "Shared/Rush/Pre-Release Mappings.csv" */Rush */rush-pre-release.ypk */rush-pre-release.json */rush-version.txt; do
               if [ -e "$path" ]; then git add -A -- "$path"; fi
             done
             # Stage tracked artwork removals even if cleanup removed the last image.

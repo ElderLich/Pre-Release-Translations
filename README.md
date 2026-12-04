@@ -53,6 +53,8 @@ Choose **Standard** or **Rush**, select your language, and fetch updates. Then u
 | Standard | `<LANG>/raw2/test-release.cdb` |
 | Rush | `<LANG>/Rush/raw2/rush-pre-release.cdb` |
 
+Rush sync also writes each locale’s CID-sorted Duel Links export to `Rush/new_cards - exclusive.json`. Reserve temporary IDs and record official CIDs in the [pre-release mapping sheet](Shared/Rush/Pre-Release%20Mappings.csv). See the [exclusive export instructions](docs/RUSH_PRE_RELEASE.md#duel-links-exclusive-card-text).
+
 For Standard archetype and prompt strings, also edit `raw2/test-strings.conf` when needed. Keep card IDs and gameplay values unchanged.
 
 ### 03 · Review and publish
