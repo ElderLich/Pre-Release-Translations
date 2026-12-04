@@ -12,7 +12,7 @@
     120000011,
     120000012
   ],
-  "notes": "The two retired IDs are duplicate printings explicitly removed by the approved worksheet inventory (Master/Metadata/sheet_inventory.json). They must not be restored by RD Patch.cdb. Do not infer further exclusions from card names, aliases or artwork. 120000012 is the name-only The Legacy of Zeil helper referenced by c120310021/c120310022/c120310025.lua; it has no physical artwork.",
+  "notes": "retired_redirects records two reviewed duplicate printings. The maintained CID maps are Data_Rush.json, Data_Rush_Alternate_Artwork.json and OverRush_Art.json in Card Replace Database Rush. Catalog/sheet_inventory.json in Official Duel Links Translations is a generated inventory. Apply only the explicit redirects above. System ID 120000012 is the name-only helper The Legacy of Zeil used by c120310021.lua, c120310022.lua and c120310025.lua.",
   "source_metadata_reviews": [
     {
       "id": 120310063,

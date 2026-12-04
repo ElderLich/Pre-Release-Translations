@@ -143,6 +143,11 @@ an assignment receive their own password as a temporary Pre-CID. The sheet
 retains retired rows for later promotion. Commit sheet edits to trigger the
 regular Rush workflow, or run the local sync command above.
 
+The companion `Card Replace Database Rush` workspace maintains base printing
+CIDs in `Data_Rush.json`, alternate artworks in `Data_Rush_Alternate_Artwork.json`
+and Over Rush printings in `OverRush_Art.json`. Consult these maps when identifying
+an existing printing. The Duel Links `Catalog/sheet_inventory.json` is generated.
+
 Translate names, effect descriptions, and `str1` through `str16` in the
 workspace CDB. Gameplay columns are always refreshed from the patch, so edit
 those upstream. Existing workspace translations are preserved. Fields still blank or identical
