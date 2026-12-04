@@ -66,6 +66,11 @@ def copy_if_changed(source: Path, destination: Path) -> bool:
     return True
 
 
+def package_payload(name: str, data: bytes) -> bytes:
+    """Git can check out the maintained strings file with platform line endings."""
+    return data.replace(b"\r\n", b"\n") if name == "test-strings.conf" else data
+
+
 def write_deterministic_package(base_ypk: Path, output_ypk: Path, payloads: dict[str, Path]) -> None:
     """Replace payloads and normalize metadata/order for *every* ZIP member."""
     output_ypk.parent.mkdir(parents=True, exist_ok=True)
@@ -77,6 +82,7 @@ def write_deterministic_package(base_ypk: Path, output_ypk: Path, payloads: dict
                 raise ValueError(f"{base_ypk}: duplicate archive member names")
             for name in sorted(set(names) | set(payloads)):
                 data = payloads[name].read_bytes() if name in payloads else source.read(name)
+                data = package_payload(name, data)
                 info = zipfile.ZipInfo(name, ZIP_TIMESTAMP)
                 info.create_system = 3
                 info.compress_type = zipfile.ZIP_DEFLATED
@@ -97,7 +103,8 @@ def packages_equal(left: Path, right: Path) -> bool:
             old_names, new_names = previous.namelist(), candidate.namelist()
             if len(old_names) != len(set(old_names)) or len(new_names) != len(set(new_names)) or set(old_names) != set(new_names):
                 return False
-            return all(content_equal(previous.read(name), candidate.read(name)) for name in old_names)
+            return all(content_equal(package_payload(name, previous.read(name)),
+                                     package_payload(name, candidate.read(name))) for name in old_names)
     except (OSError, zipfile.BadZipFile):
         return False
 
@@ -110,7 +117,8 @@ def publish_release(candidate_ypk: Path, candidate_json: Path, output_dir: Path,
     """
     output_ypk, output_json = output_dir / "ygopro-super-pre.ypk", output_dir / "test-release.json"
     package_changed = not packages_equal(output_ypk, candidate_ypk)
-    json_changed = not output_json.is_file() or output_json.read_bytes() != candidate_json.read_bytes()
+    json_changed = not output_json.is_file() or (output_json.read_bytes().replace(b"\r\n", b"\n")
+                                              != candidate_json.read_bytes().replace(b"\r\n", b"\n"))
     version_path = output_dir / "version.txt"
     try:
         previous_version = int(version_path.read_text(encoding="utf-8").strip())

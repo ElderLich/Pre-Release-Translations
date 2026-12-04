@@ -83,6 +83,24 @@ class ReproducibleReleaseTests(unittest.TestCase):
             with zipfile.ZipFile(package) as archive:
                 self.assertEqual(archive.read("script/c1.lua"), b"changed card bytes")
 
+    def test_windows_checkout_line_endings_do_not_publish_a_standard_release(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            package = root / "ygopro-super-pre.ypk"
+            make_archive(package, {"test-strings.conf": b"!setname 0x1 Name\r\n"})
+            before = package.read_bytes()
+            (root / "test-release.json").write_bytes(b"[]\r\n")
+            (root / "version.txt").write_bytes(b"100")
+            candidate = root / "candidate.ypk"
+            manifest = root / "candidate.json"
+            write_deterministic_package(package, candidate, {})
+            with zipfile.ZipFile(candidate) as archive:
+                self.assertEqual(archive.read("test-strings.conf"), b"!setname 0x1 Name\n")
+            manifest.write_bytes(b"[]\n")
+            self.assertFalse(publish_release(candidate, manifest, root, now=200))
+            self.assertEqual(package.read_bytes(), before)
+            self.assertEqual((root / "version.txt").read_bytes(), b"100")
+
     def test_json_only_change_and_missing_version_publish(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
