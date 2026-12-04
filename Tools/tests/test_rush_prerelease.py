@@ -227,6 +227,69 @@ class RushPrereleaseTests(unittest.TestCase):
         self.sync(["zh-cn"])
         self.assertEqual(rush.read_cdb(self.workspace("ZH-CN"))[1][101], self.texts[101])
 
+    def test_alternate_waits_for_japanese_release_date_and_recovers_approved_square(self):
+        # The printing was previously built. Preserve its mapping and original
+        # while withdrawing every playable artifact, including the previous image.
+        self.sync()
+        data = list(self.datas[101])
+        data[2] = 100
+        self.datas[101] = tuple(data)
+        self.write_source()
+        workbench = self.source.parent / "Workbench"
+        workbench.mkdir()
+        image = b"\x89PNG\r\n\x1a\napproved original"
+        (workbench / "square.png").write_bytes(image)
+        review = {"101": {"base_password": 100, "source_sha256": rush.digest(rush.json_bytes(list(self.texts[101]))),
+                          "release_date": "2027-02-13",
+                          "approved_artwork": {"path": "square.png", "sha256": rush.digest(image)}}}
+        rush.write_changed(self.root / "Shared/Rush/config.json", rush.json_bytes({"reviewed_text_reprints": review}))
+
+        def sync_on(year, month, day):
+            instant = rush.datetime(year, month, day, 0, 0, tzinfo=rush.JAPAN_TIME)
+            with patch.object(rush, "datetime", wraps=rush.datetime) as clock:
+                clock.now.return_value = instant
+                return rush.synchronize(self.root, self.source, self.translations, ["en"], artwork_workbench=workbench)
+
+        sync_on(2027, 2, 12)
+        receipt_path = self.root / "Shared/Rush/source.json"
+        self.assertEqual(rush.read_json(receipt_path)["next_reprint_release"], "2027-02-13T00:00:00+09:00")
+        self.assertEqual(set(rush.read_cdb(self.workspace())[0]), {100})
+        self.assertEqual(set(rush.read_cdb(self.root / "EN/Rush/Base Files/rush-pre-release.cdb")[0]), {100, 101})
+        self.assertFalse((self.root / "Shared/Rush Artworks/101.jpg").exists())
+        self.assertTrue((workbench / "square.png").exists())
+        self.assertIn(b",101,101,", (self.root / "Shared/Rush/Pre-Release Mappings.csv").read_bytes())
+        self.assertEqual([r["id"] for r in rush.read_json(self.root / "EN/Rush/new_cards - exclusive.json")], [100])
+        with zipfile.ZipFile(self.package()) as z:
+            self.assertNotIn("script/c101.lua", z.namelist())
+            self.assertNotIn("Picture/Rush_Arts/101.jpg", z.namelist())
+        # Freshly introducing the held shared art does not re-enable the card.
+        (self.root / "Shared/Rush Artworks/101.png").write_bytes(image)
+        sync_on(2027, 2, 12)
+        self.assertFalse((self.root / "Shared/Rush Artworks/101.png").exists())
+        (workbench / "square.png").write_bytes(b"unexpected change")
+        with self.assertRaisesRegex(ValueError, "Approved normal artwork differs"):
+            sync_on(2027, 2, 13)
+        self.assertEqual(set(rush.read_cdb(self.workspace())[0]), {100})
+        (workbench / "square.png").write_bytes(image)
+        sync_on(2027, 2, 13)
+        self.assertNotIn("next_reprint_release", rush.read_json(receipt_path))
+        self.assertEqual(set(rush.read_cdb(self.workspace())[0]), {100, 101})
+        self.assertEqual((self.root / "Shared/Rush Artworks/101.png").read_bytes(), image)
+        with zipfile.ZipFile(self.package()) as z:
+            self.assertEqual(z.read("Picture/Rush_Arts/101.png"), image)
+        self.set_cards([100])
+        sync_on(2027, 2, 14)
+        self.assertEqual(set(rush.read_cdb(self.workspace())[0]), {100})
+        self.assertFalse((self.root / "Shared/Rush Artworks/101.png").exists())
+
+    def test_inactive_alternate_script_dependency_includes_its_base_without_extra_rows(self):
+        for name, script in {"c100.lua": 'Duel.LoadScript("c101.lua")',
+                             "c101.lua": "RD.AlternateCard(999)", "c999.lua": "return"}.items():
+            (self.source / "script" / name).write_text(script, encoding="utf-8")
+        scripts = rush.script_closure(self.source, {100: self.datas[100]})
+        self.assertIn("script/c101.lua", scripts)
+        self.assertIn("script/c999.lua", scripts)
+
     def test_existing_translation_survives_upstream_gameplay_change(self):
         self.sync()
         self.edit_text(self.workspace(), 100, "Translator correction.")

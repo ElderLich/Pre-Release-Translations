@@ -164,6 +164,26 @@ rebuilds use the printing's saved workspace text. The upstream CDB still owns
 the printing's ID and gameplay, and its original text stays in `Rush/Base Files`.
 A changed native alias or source text returns the printing to normal review.
 
+For an artwork-only reprint that already has a translated base card, add its
+confirmed Japanese street date as `release_date` in the reviewed printing record.
+Reserve its Pre-CID in the mapping sheet and keep the approved normal square,
+card and layer in the artwork Workbench. Before that date the original CDB
+snapshot still includes the upstream printing. The workspace, exclusive JSON,
+game package and shared artwork folder contain only eligible printings. A Lua
+dependency can still be required by another active card.
+
+The build admits the printing on its release date in Japan if its password is
+still in the upstream patch. The daily workflow checks the next release date
+even when the upstream commits have not changed. If upstream has already
+promoted the printing out of the patch, it follows the regular released-card
+workflow. Run the normal sync with `--artwork-workbench "<Artworks/Workbench>"` to import an eligible reviewed
+square from its recorded Workbench path. The file must match its approved hash.
+A runner without the Workbench lists missing artwork in the usual locale report.
+
+Prisma (KP28 printing `120313001`, reserved Pre-CID `25000`, base `120272065`) becomes eligible
+on **13 February 2027**. The three new Vampire cards in the same set remain
+active. [Official set announcement](https://yu-gi-oh.jp/news/kotvn7crvm/).
+
 The shared patcher reads its Rush prompts from
 [`Tools/rush_prompt_catalog.json`](../Tools/rush_prompt_catalog.json).
 Look up the normalized Chinese prompt to find its eight translations, review

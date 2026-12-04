@@ -84,6 +84,25 @@ class ScheduleGuardTests(unittest.TestCase):
             self.assertIn("retrying daily sources", reason)
             remote.assert_not_called()
 
+    def test_reviewed_rush_alternate_becomes_due_at_japanese_midnight(self):
+        with tempfile.TemporaryDirectory() as directory, in_directory(directory):
+            receipt = Path("Shared/Rush/source.json")
+            receipt.parent.mkdir(parents=True)
+            japan_midnight = "2027-02-13T00:00:00+09:00"
+            receipt.write_text(json.dumps({"built_locales": sorted(guard.RUSH_LOCALES),
+                                           "next_reprint_release": japan_midnight}), encoding="utf-8")
+            utc_transition = datetime.fromisoformat("2027-02-12T15:00:00+00:00").timestamp()
+            with patch.object(guard.time, "time", return_value=utc_transition - 1), \
+                 patch.object(guard.subprocess, "check_output", return_value="new master") as remote:
+                self.assertIn("revision changed", guard.rush_needs_update()[1])
+                remote.assert_called_once()
+            with patch.object(guard.time, "time", return_value=utc_transition), \
+                 patch.object(guard.subprocess, "check_output") as remote:
+                needed, reason = guard.rush_needs_update()
+            self.assertTrue(needed)
+            self.assertIn("release date", reason)
+            remote.assert_not_called()
+
     def test_ten_hour_old_successful_import_skips_schedule(self):
         self.assertFalse(guard.cooldown_decision("schedule", 100_000, 136_000)[0])
 

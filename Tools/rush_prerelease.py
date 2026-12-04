@@ -19,6 +19,7 @@ import tempfile
 import time
 import zipfile
 from contextlib import closing
+from datetime import date, datetime, time as day_time, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -28,6 +29,7 @@ LANGS = {"en": ("EN", "en-US"), "de": ("DE", "de-DE"),
          "kr": ("KR", "ko-KR"), "pt": ("PT", "pt-PT"),
          "th": ("TH", "en-US"), "zh-cn": ("ZH-CN", "zh-CN"),
          "zh-tw": ("ZH-TW", "zh-TW")}
+JAPAN_TIME = timezone(timedelta(hours=9))
 DATA_FIELDS = "id ot alias setcode type atk def level race attribute category".split()
 TEXT_FIELDS = ["id", "name", "desc"] + [f"str{i}" for i in range(1, 17)]
 # Unambiguous Simplified forms frequently found in untranslated Rush effects.
@@ -163,6 +165,10 @@ def script_closure(source: Path, datas: dict) -> dict[str, bytes]:
         dependencies = set(SCRIPT_LOAD.findall(text))
         dependencies.update(f"c{card_id}.lua" for card_id in CARD_REFERENCE.findall(text)
                             if (directory / f"c{card_id}.lua").is_file())
+        # A printing pulled in as a Lua dependency can itself delegate to a
+        # base script, even when its own database row is date-gated.
+        dependencies.update(f"c{key}.lua" for key in re.findall(r"RD\.AlternateCard\s*\(\s*(\d+)\s*\)", text)
+                            if (directory / f"c{key}.lua").is_file())
         # RD.GetCardData(code) loads the named existing script dynamically.
         dependencies.update(f"c{card_id}.lua" for card_id in re.findall(
             r"RD\.GetCardData\s*\(\s*(\d+)\s*\)", text))
@@ -394,8 +400,45 @@ def prepare_versions(outputs: dict[Path, bytes]) -> list[str]:
     return sorted(changed_locales)
 
 
+def held_reprints(datas: dict, config: dict, today: date) -> dict[int, date]:
+    """Only a reviewed native alternate with a future street date is held."""
+    held = {}
+    for key, record in config.get("reviewed_text_reprints", {}).items():
+        password = int(key)
+        if password not in datas or "release_date" not in record:
+            continue
+        if datas[password][2] != record["base_password"]:
+            raise ValueError(f"Native alias changed for scheduled Rush printing {password}; review its release rule.")
+        release = date.fromisoformat(record["release_date"])
+        if today < release:
+            held[password] = release
+    return held
+
+
+def approved_reprint_artwork(root: Path, workbench: Path | None, missing: list[int],
+                             reprints: dict) -> dict[Path, bytes]:
+    """Import an approved normal square for an eligible print when available locally."""
+    files = {}
+    if workbench is None:
+        return files
+    workbench = workbench.resolve()
+    for password in missing:
+        artwork = reprints.get(str(password), {}).get("approved_artwork")
+        if not artwork:
+            continue
+        source = (workbench / artwork["path"]).resolve()
+        if not source.is_relative_to(workbench):
+            raise ValueError(f"Approved artwork path escapes the Workbench: {source}")
+        data = source.read_bytes()
+        if not data.startswith(b"\x89PNG\r\n\x1a\n") or digest(data) != artwork["sha256"]:
+            raise ValueError(f"Approved normal artwork differs for {password}: {source}")
+        files[root / "Shared/Rush Artworks" / f"{password}.png"] = data
+    return files
+
+
 def synchronize(root: Path, source: Path, translations_root: Path | None,
-                languages: list[str], fetch_source_text: bool = False) -> dict:
+                languages: list[str], fetch_source_text: bool = False, *,
+                artwork_workbench: Path | None = None) -> dict:
     config = read_json(root / "Shared/Rush/config.json", {})
     metadata_reviews = source_metadata_reviews(config)
     excluded = {int(card_id): int(target) for card_id, target in config.get("retired_redirects", {}).items()}
@@ -403,7 +446,10 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
     if (source / "sets.md").is_file():
         write_changed(root / "Shared/Rush/sets.md", (source / "sets.md").read_bytes())
     source_datas, source_texts = read_cdb(source / "RD Patch.cdb")
-    datas = {key: row for key, row in source_datas.items() if key not in excluded}
+    original_datas = {key: row for key, row in source_datas.items() if key not in excluded}
+    original_texts = {key: source_texts[key] for key in original_datas}
+    held = held_reprints(original_datas, config, datetime.now(JAPAN_TIME).date())
+    datas = {key: row for key, row in original_datas.items() if key not in held}
     texts = {key: source_texts[key] for key in datas}
     ids = set(datas)
     system_ids = set(config.get("system_ids", []))
@@ -416,6 +462,10 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
     original_csv = mapping_path.read_bytes() if mapping_path.is_file() else None
     scripts = script_closure(source, datas)
     artwork, missing_art = art_files(root, ids - system_ids)
+    restored = approved_reprint_artwork(root, artwork_workbench, missing_art, config.get("reviewed_text_reprints", {}))
+    if restored:
+        artwork.update({f"Picture/Rush_Arts/{path.name}": data for path, data in restored.items()})
+        missing_art = sorted(set(missing_art) - {int(path.stem) for path in restored})
     # Validate archive revision markers and read receipt inputs before any release
     # replacement or artwork deletion. A failed receipt must not leave a partial build.
     source_revision = revision(source)
@@ -437,7 +487,7 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
     }
     source_fields = {str(key): text_field_hashes(texts[key]) for key in sorted(ids)}
     review_fields = {str(key): source_review_fields(texts[key]) for key in sorted(ids)}
-    outputs = {}
+    outputs = dict(restored)
     formatted_workspaces = {}
     pending_workspaces = {}
     reports = {}
@@ -540,7 +590,9 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
             # Thai is the English fallback, including review requirements. Its own
             # previous text must never approve an unreviewed English source change.
             unresolved = english_pending
-        write_changed(locale_root / "Base Files/rush-pre-release.cdb", cdb_bytes(datas, texts))
+        # Preserve the original upstream printing in the read-only source
+        # snapshot while its playable row and every locale export are held.
+        write_changed(locale_root / "Base Files/rush-pre-release.cdb", cdb_bytes(original_datas, original_texts))
         # A pending locale must not rewrite old text merely for presentation:
         # otherwise the next run could mistake formatting for translator review.
         pending_workspaces[workspace] = cdb_bytes(datas, pending_rows)
@@ -558,6 +610,12 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
                   "text_sha256": {str(key): digest(json_bytes(list(merged[key]))) for key in sorted(ids)}}
         # Removal history belongs to git; keeping last-run counts would churn on a no-op run.
         report.pop("removed_ids")
+        if held:
+            # Even a pending last-good release is pruned of the held row. Its
+            # published review baseline must reflect the remaining inventory.
+            for field in ("published_text_sha256", "published_source_sha256", "published_source_fields",
+                          "published_source_review_fields", "published_text_fields"):
+                report[field] = {key: value for key, value in report[field].items() if int(key) not in held}
         write_changed(locale_root / "report.json", json_bytes(report))
         reports[folder] = report
         exclusive_texts[folder] = merged
@@ -590,9 +648,15 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
     # Preflight all locale databases, retirement archives and version files before
     # replacing any release, so a real build error cannot publish a partial run.
     retired_outputs, retired = prepare_retired_releases(root, pending_languages, ids)
+    withdrawn = {folder: sorted(set(values) & held.keys()) for folder, values in retired.items()}
+    deferred = {folder: values for folder, values in withdrawn.items() if values}
+    for folder in deferred:
+        retired[folder] = sorted(set(retired[folder]) - held.keys())
+        if not retired[folder]:
+            del retired[folder]
     outputs.update(retired_outputs)
     updated_locales = prepare_versions(outputs)
-    retired_artwork = retired_artwork_paths(root, previous_ids, ids)
+    retired_artwork = retired_artwork_paths(root, previous_ids | held.keys(), ids)
     if (mapping_path.read_bytes() if mapping_path.is_file() else None) != original_csv:
         raise ValueError(f"Rush CID mappings changed during the build. Rerun with {mapping_path}.")
     for path, data in pending_workspaces.items():
@@ -620,13 +684,15 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
                "local_inputs_sha256": local_inputs_sha256(root),
                "card_ids": sorted(ids), "excluded_ids": sorted(set(source_datas) & excluded.keys()),
                "text_sha256": source_hashes}
+    if held:
+        receipt["next_reprint_release"] = datetime.combine(min(held.values()), day_time.min, JAPAN_TIME).isoformat()
     write_changed(root / "Shared/Rush/source.json", json_bytes(receipt))
     return {"status": "partial" if pending_locales and ready_locales else "pending_translations" if pending_locales else "ready",
             "source_cards": len(source_datas), "packaged_cards": len(ids) if ready_locales else 0,
             "locales": sorted(reports), "artworks": len(artwork), "missing_artwork": missing_art,
             "scripts": len(scripts), "pending_translations": sum(pending_locales.values()),
             "ready_locales": ready_locales, "updated_locales": updated_locales,
-            "pending_locales": pending_locales, "retired_ids": retired,
+            "pending_locales": pending_locales, "retired_ids": retired, "deferred_ids": deferred,
             "removed_artwork": [path.relative_to(root).as_posix() for path in retired_artwork]}
 
 
@@ -641,6 +707,8 @@ def write_summary(path: Path, result: dict) -> None:
             state = "Pending; publication withheld"
             if locale in result["retired_ids"]:
                 state = "Pending; retired cards removed from last-good release"
+            if locale in result.get("deferred_ids", {}):
+                state += "; unreleased alternate printings withheld"
         else:
             state = "Published" if locale in result["updated_locales"] else "Ready; already current"
         lines.append(f"| {locale} | {count} | {state} |")
@@ -651,7 +719,7 @@ def write_summary(path: Path, result: dict) -> None:
             lines += ["", "Retired cards were removed from the last-good packages in: " +
                       ", ".join(sorted(result["retired_ids"])) + ". Retained cards keep their published text and scripts."]
     if result.get("removed_artwork"):
-        lines += ["", f"Removed {len(result['removed_artwork'])} shared artwork file(s) for retired card IDs."]
+        lines += ["", f"Removed {len(result['removed_artwork'])} shared artwork file(s) for inactive printings."]
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
@@ -661,6 +729,7 @@ def main() -> int:
     parser.add_argument("--repo-root", type=Path, default=ROOT)
     parser.add_argument("--source-root", type=Path, required=True)
     parser.add_argument("--translations-root", type=Path)
+    parser.add_argument("--artwork-workbench", type=Path, help="Import eligible approved Rush squares from this local Workbench")
     parser.add_argument("--lang", choices=("all", *LANGS), default="all")
     parser.add_argument("--offline", action="store_true", help="Use local translations only; skip automatic web source imports")
     parser.add_argument("--summary-file", type=Path, help="Write a Markdown build outcome for the Actions job summary")
@@ -668,7 +737,8 @@ def main() -> int:
     try:
         result = synchronize(args.repo_root.resolve(), args.source_root.resolve(),
                              args.translations_root.resolve() if args.translations_root else None,
-                             list(LANGS) if args.lang == "all" else [args.lang], fetch_source_text=not args.offline)
+                             list(LANGS) if args.lang == "all" else [args.lang], fetch_source_text=not args.offline,
+                             artwork_workbench=args.artwork_workbench)
     except (ValueError, sqlite3.Error, OSError, zipfile.BadZipFile) as error:
         parser.exit(1, f"Rush sync failed: {error}\n")
     if args.summary_file:

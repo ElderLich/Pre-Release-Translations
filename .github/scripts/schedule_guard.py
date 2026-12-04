@@ -104,6 +104,9 @@ def rush_needs_update() -> tuple[bool, str]:
         state = json.loads(receipt.read_text(encoding="utf-8"))
         if set(state.get("built_locales", [])) != RUSH_LOCALES:
             return True, "Rush receipt does not cover every locale."
+        release = state.get("next_reprint_release")
+        if release and datetime.fromisoformat(release).timestamp() <= time.time():
+            return True, "A reviewed alternate printing reached its Japanese release date."
         for locale in RUSH_LOCALES:
             report_path = Path(locale) / "Rush/report.json"
             if report_path.is_file() and json.loads(report_path.read_text(encoding="utf-8")).get("pending_translations"):
