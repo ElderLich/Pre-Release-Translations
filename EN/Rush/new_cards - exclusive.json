@@ -275,11 +275,6 @@
     "effectText": "You can Tribute Summon this card in Attack Position by Tributing 1 or 3 monsters. If you Tributed 1 this way, its original ATK becomes 1800.\n[REQUIREMENT] None\n[CONTINUOUS EFFECT] This card that was Normal Summoned by Tributing 3 monsters gains ATK equal to [the total original Levels of the monsters Tributed when Normal Summoning this card] x 100."
   },
   {
-    "id": 25000,
-    "name": "Elemental HERO Prisma",
-    "effectText": "[REQUIREMENT] Reveal 1 Fusion Monster in your Extra Deck, and declare 1 card name listed as material on that monster.\n[EFFECT] This turn, this card's name becomes the name declared to meet the requirement."
-  },
-  {
     "id": 25019,
     "name": "Vampire Lord",
     "effectText": "[REQUIREMENT] None\n[EFFECT] Send the top card of either player's Deck to the Graveyard. Then, you can return that card to the top of its owner's Deck. This turn, you cannot activate the effect of \"Vampire Lord\". At the end of your next Draw Phase, you can Special Summon 1 \"Vampire Lord\" from your Graveyard to your field in face-up position."

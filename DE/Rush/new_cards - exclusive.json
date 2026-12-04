@@ -275,11 +275,6 @@
     "effectText": "Du kannst diese Karte als Tributbeschwörung in Angriffsposition beschwören, indem du 1 oder 3 Monster als Tribut anbietest. Falls du auf diese Art 1 Monster als Tribut angeboten hast, werden ihre Grund-ATK zu 1800.\n[BEDINGUNG] Keine\n[DAUEREFFEKT] Falls diese Karte als Normalbeschwörung beschworen wurde, indem du 3 Monster als Tribut angeboten hast, erhält sie ATK in Höhe der gemeinsamen Grund-Stufen jener Monster × 100."
   },
   {
-    "id": 25000,
-    "name": "Elementar-HELD Prisma",
-    "effectText": "[BEDINGUNG] Zeigen Sie 1 Fusionsmonster in Ihrem Extra Deck an und deklarieren Sie 1 Karte-Namen als Material auf diesem Monster.\n[EFFEKT] in diesem Spielzug, dieser Karte Name wird der Name deklariert, um die Anforderung zu erfüllen."
-  },
-  {
     "id": 25019,
     "name": "Vampirlord",
     "effectText": "[BEDINGUNG] Keine\n[EFFEKT] Lege die oberste Karte vom Deck eines beliebigen Spielers auf den Friedhof. Dann kannst du jene Karte auf das Deck ihres Besitzers zurücklegen. In diesem Spielzug kannst du den Effekt von „Vampirlord“ nicht aktivieren. Am Ende deiner nächsten Draw Phase kannst du 1 „Vampirlord“ von deinem Friedhof als offene Spezialbeschwörung auf deine Spielfeldseite beschwören."

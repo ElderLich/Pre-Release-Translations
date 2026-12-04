@@ -275,11 +275,6 @@
     "effectText": "Pode Invocar este card por Invocação-Tributo em Posição de Ataque ao oferecer 1 ou 3 monstros como Tributo. Se ofereceu 1 monstro desta forma, o ATK original deste card torna-se 1800.\n[REQUISITO] Nenhum.\n[EFEITO CONTÍNUO] Se este card foi Invocado por Invocação-Normal oferecendo 3 monstros como Tributo, ganha ATK igual à [soma dos Níveis originais dos monstros oferecidos como Tributo para a sua Invocação-Normal] x 100."
   },
   {
-    "id": 25000,
-    "name": "Prisma, o HERÓI do Elemento",
-    "effectText": "[REQUISITO] Revele 1 Monstro de Fusão em seu Deck Adicional, e declare 1 card nome listado como material nesse monstro.\n[EFEITO] neste turno, o nome deste card torna-se o nome declarado para atender ao requisito."
-  },
-  {
     "id": 25019,
     "name": "Senhor dos Vampiros",
     "effectText": "[REQUISITO] Nenhum\n[EFEITO] Envie o card do topo do Deck de qualquer jogador para o Cemitério. Depois, você pode devolver esse card ao topo do Deck do dono. Neste turno, você não pode ativar o efeito de \"Senhor dos Vampiros\". No final da sua próxima Fase de Compra, você pode Invocar por Invocação-Especial 1 \"Senhor dos Vampiros\" do seu Cemitério com a face para cima no seu campo."

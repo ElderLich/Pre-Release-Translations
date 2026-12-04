@@ -275,11 +275,6 @@
     "effectText": "Vous pouvez Invoquer par Sacrifice cette carte en Position d'Attaque en Sacrifiant 1 ou 3 monstres. Si vous en avez Sacrifié 1 de cette façon, son ATK d'origine devient 1800.\n[CONDITION] Aucune\n[EFFET CONTINU] Cette carte qui a été Invoquée Normalement en Sacrifiant 3 monstres gagne une ATK égale à [la somme des Niveaux d'origine des monstres Sacrifiés pour son Invocation Normale] x 100."
   },
   {
-    "id": 25000,
-    "name": "Prisme, HÉROS Élémentaire",
-    "effectText": "[CONDITION] Révélez 1 Monstre Fusion dans votre Extra Deck, et déclarez 1 nom de carte listé comme Matériel sur le monstre.\n[EFFET] Le nom de cette carte devient le nom déclaré pour remplir la condition ce tour."
-  },
-  {
     "id": 25019,
     "name": "Seigneur Vampire",
     "effectText": "[CONDITION] Aucune\n[EFFET] Envoyez la carte du dessus du Deck de l'un des joueurs au Cimetière. Puis, vous pouvez remettre cette carte sur le dessus du Deck de son propriétaire. Ce tour, vous ne pouvez pas activer l'effet de « Seigneur Vampire ». À la fin de votre prochaine Draw Phase, vous pouvez Invoquer Spécialement 1 « Seigneur Vampire » depuis votre Cimetière sur votre Terrain face recto."

@@ -275,11 +275,6 @@
     "effectText": "Puedes hacer un Tribute Summon de esta carta en Posición de Ataque Sacrificando 1 o 3 monstruos. Si Sacrificaste 1 de esta manera, su ATK original se convierte en 1800.\n[REQUISITO] Ninguno\n[EFECTO CONTINUO] Esta carta que fue Invocada de Modo Normal Sacrificando 3 monstruos gana ATK igual a [los Niveles originales totales de los monstruos Sacrificados para su Invocación Normal] x 100."
   },
   {
-    "id": 25000,
-    "name": "HÉROE Elemental Prisma",
-    "effectText": "[REQUISITO] Revela 1 Monstruo de Fusión en su Deck Extra, y declarar 1 carta nombre listado como material en ese monstruo.\n[EFECTO] este turno, este nombre de carta se convierte en el nombre declarado para cumplir con el requisito."
-  },
-  {
     "id": 25019,
     "name": "Señor Vampiro",
     "effectText": "[REQUISITO] Ninguno.\n[EFECTO] Manda al Cementerio la carta de la parte superior del Deck de cualquier jugador. Después de eso, puedes devolver esa carta a la parte superior del Deck de su dueño. Este turno, no puedes activar los efectos de \"Señor Vampiro\". Al final de la Draw Phase de tu próximo turno, puedes seleccionar 1 \"Señor Vampiro\" en tu Cementerio e Invocarlo de Modo Especial boca arriba en tu Campo."
