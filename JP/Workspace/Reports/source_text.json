@@ -1,11 +1,10 @@
 {
   "language": "jp",
   "mode": "fill",
-  "candidates": 8,
-  "matched": 4,
+  "candidates": 6,
+  "matched": 3,
   "unmatched_ids": [
     100265003,
-    100274201,
     100277001,
     101307081
   ],
@@ -14,12 +13,6 @@
       "id": 100265003,
       "name": "魔导书的贤才 巴特尔",
       "set_code": "YOS3-JP003",
-      "reason": "No verified source match"
-    },
-    {
-      "id": 100274201,
-      "name": "灯火之见习魔导士",
-      "set_code": "CH03-JP201",
       "reason": "No verified source match"
     },
     {
@@ -39,10 +32,6 @@
     "100270002": {
       "set_code": "TFGX-JP002",
       "source": "https://ocg-card.com/list/tfgx/"
-    },
-    "100274027": {
-      "set_code": "CH03-JP027",
-      "source": "https://ocg-card.com/list/ch03/"
     },
     "100275004": {
       "set_code": "MVB1-JP004",
