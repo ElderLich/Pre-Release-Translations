@@ -331,8 +331,9 @@ part of an effect.
 ## Shared artwork
 
 Put prepared square Rush artwork crops in `Shared/Rush Artworks`, named after
-the **game card ID**, such as `120307001.jpg`. Use one PNG or JPEG per ID. These
-are artwork crops, not full card scans or Neuron CID filenames.
+the **game card ID**, such as `120313019.png`. Save the reviewed 920 x 920 RGB PNG
+from the artwork Workbench. The package builder preserves shared image bytes.
+The client artwork publisher creates 512 x 512 copies for the installed clients.
 
 Every locale package contains the same images at
 `Picture/Rush_Arts/<card ID>.jpg` (or `.png`). MDPro4's existing Rush artwork
