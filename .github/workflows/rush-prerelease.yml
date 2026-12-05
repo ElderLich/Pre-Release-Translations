@@ -35,6 +35,9 @@ jobs:
         with:
           python-version: "3.x"
 
+      - name: Install artwork image support
+        run: python -m pip install Pillow
+
       - name: Get current Rush sources and translated databases
         env:
           AUTOPR_DOWNLOAD_CACHE: ${{ runner.temp }}/prerelease-downloads-${{ github.run_id }}

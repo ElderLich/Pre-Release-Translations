@@ -176,7 +176,27 @@ def script_closure(source: Path, datas: dict) -> dict[str, bytes]:
     return {f"script/{name}": data for name, data in sorted(files.items())}
 
 
+def shared_square(master: bytes, suffix: str) -> bytes:
+    """Render a reviewed Workbench square at the package resolution."""
+    from PIL import Image
+
+    with Image.open(io.BytesIO(master)) as image:
+        if image.width != image.height or image.width < 512:
+            raise ValueError(f"Expected a square artwork master at least 512 pixels wide, got {image.size}.")
+        square = image.convert("RGB").resize((512, 512), Image.Resampling.LANCZOS)
+    output = io.BytesIO()
+    if suffix.lower() == ".png":
+        square.save(output, format="PNG", optimize=True)
+    elif suffix.lower() in (".jpg", ".jpeg"):
+        square.save(output, format="JPEG", quality=95, subsampling=0, optimize=True)
+    else:
+        raise ValueError(f"Unsupported shared artwork extension: {suffix}")
+    return output.getvalue()
+
+
 def art_files(root: Path, ids: set[int]) -> tuple[dict[str, bytes], list[int]]:
+    from PIL import Image
+
     available = {}
     for path in sorted((root / "Shared/Rush Artworks").glob("*")):
         if path.suffix.lower() not in (".png", ".jpg", ".jpeg") or not path.stem.isdigit():
@@ -187,9 +207,14 @@ def art_files(root: Path, ids: set[int]) -> tuple[dict[str, bytes], list[int]]:
         if card_id in available:
             raise ValueError(f"More than one shared artwork for {card_id}")
         data = path.read_bytes()
-        valid = data.startswith(b"\x89PNG\r\n\x1a\n") if path.suffix.lower() == ".png" else data.startswith(b"\xff\xd8\xff")
-        if not valid:
-            raise ValueError(f"Invalid image header: {path}")
+        expected = "PNG" if path.suffix.lower() == ".png" else "JPEG"
+        try:
+            with Image.open(io.BytesIO(data)) as image:
+                if image.format != expected or image.size != (512, 512):
+                    raise ValueError(f"Shared artwork must be a 512 × 512 {expected}: {path} (got {image.format} {image.size})")
+                image.load()
+        except OSError as error:
+            raise ValueError(f"Cannot read shared artwork: {path}") from error
         available[card_id] = (f"Picture/Rush_Arts/{card_id}{path.suffix.lower()}", data)
     return dict(available.values()), sorted(ids - available.keys())
 
@@ -413,7 +438,7 @@ def approved_reprint_artwork(root: Path, workbench: Path | None, missing: list[i
         data = source.read_bytes()
         if not data.startswith(b"\x89PNG\r\n\x1a\n") or digest(data) != artwork["sha256"]:
             raise ValueError(f"Approved normal artwork differs for {password}: {source}")
-        files[root / "Shared/Rush Artworks" / f"{password}.png"] = data
+        files[root / "Shared/Rush Artworks" / f"{password}.png"] = shared_square(data, ".png")
     return files
 
 

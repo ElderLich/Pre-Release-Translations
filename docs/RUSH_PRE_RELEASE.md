@@ -89,9 +89,10 @@ instead of building packages from an old cached patch.
 
 ## Run locally from a terminal
 
-From the Pre-Release Translations repository:
+Install Pillow in the Python environment used for Rush artwork validation and rendering. From the Pre-Release Translations repository:
 
 ```powershell
+python -m pip install Pillow
 python Tools/rush_prerelease.py sync --source-root "D:\Programs\GitHub\ygopro-rush-duel" --translations-root "D:\Programs\GitHub\MDPro4_Data\Data\locales"
 ```
 
@@ -331,9 +332,12 @@ part of an effect.
 ## Shared artwork
 
 Put prepared square Rush artwork crops in `Shared/Rush Artworks`, named after
-the **game card ID**, such as `120313019.png`. Save the reviewed 920 x 920 RGB PNG
-from the artwork Workbench. The package builder preserves shared image bytes.
-The client artwork publisher creates 512 x 512 copies for the installed clients.
+the **game card ID**, such as `120313019.png`. Shared squares and the pictures in
+the YPKs are 512 × 512. The 920 × 920 RGB PNG masters stay in the artwork
+Workbench. Rush Artworks exports 512 × 512 copies and preserves an existing
+JPEG or PNG filename. The package builder checks the dimensions and preserves
+the Shared file bytes. A scheduled printing with approved artwork also gets a
+512 × 512 copy when its release date arrives.
 
 Every locale package contains the same images at
 `Picture/Rush_Arts/<card ID>.jpg` (or `.png`). MDPro4's existing Rush artwork

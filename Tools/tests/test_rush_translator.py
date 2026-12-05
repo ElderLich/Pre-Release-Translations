@@ -5,6 +5,8 @@ import subprocess
 import sys
 import tempfile
 import unittest
+
+from PIL import Image
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -92,7 +94,9 @@ class RushTranslatorTests(unittest.TestCase):
         raw = {i: (i, f'原始卡名{i}', '原始效果', *([''] * 16)) for i in datas}
         for card_id in datas:
             rush.write_changed(source / f'script/c{card_id}.lua', b'local s,id=GetID()')
-            rush.write_changed(self.repo / f'Shared/Rush Artworks/{card_id}.jpg', b'\xff\xd8\xfffixture')
+            artwork = self.repo / f'Shared/Rush Artworks/{card_id}.jpg'
+            artwork.parent.mkdir(parents=True, exist_ok=True)
+            Image.new('RGB', (512, 512), 'red').save(artwork)
         for folder, locale in rush.LANGS.values():
             translated = {i: (i, f'Translated {i}', 'Translated effect', *([''] * 16)) for i in datas}
             rush.write_changed(seeds / locale / 'rush_cards.cdb', rush.cdb_bytes(datas, translated))

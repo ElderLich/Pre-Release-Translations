@@ -8,6 +8,8 @@ import unittest
 from unittest.mock import patch
 import zipfile
 
+from PIL import Image
+
 spec = importlib.util.spec_from_file_location("rush_prerelease", Path(__file__).resolve().parents[1] / "rush_prerelease.py")
 rush = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(rush)
@@ -24,7 +26,7 @@ class RushPrereleaseTests(unittest.TestCase):
         (self.root / "Shared/Rush Artworks").mkdir(parents=True)
         self.set_cards([100, 101])
         for card_id in (100, 101):
-            (self.root / f"Shared/Rush Artworks/{card_id}.jpg").write_bytes(b"\xff\xd8\xfffixture")
+            Image.new("RGB", (512, 512), "red").save(self.root / f"Shared/Rush Artworks/{card_id}.jpg")
         self.seed("en-US", [100, 101])
         self.seed("de-DE", [100, 101])
 
@@ -237,8 +239,8 @@ class RushPrereleaseTests(unittest.TestCase):
         self.write_source()
         workbench = self.source.parent / "Workbench"
         workbench.mkdir()
-        image = b"\x89PNG\r\n\x1a\napproved original"
-        (workbench / "square.png").write_bytes(image)
+        Image.new("RGB", (920, 920), "blue").save(workbench / "square.png")
+        image = (workbench / "square.png").read_bytes()
         review = {"101": {"base_password": 100, "source_sha256": rush.digest(rush.json_bytes(list(self.texts[101]))),
                           "release_date": "2027-02-13",
                           "approved_artwork": {"path": "square.png", "sha256": rush.digest(image)}}}
@@ -274,9 +276,13 @@ class RushPrereleaseTests(unittest.TestCase):
         sync_on(2027, 2, 13)
         self.assertNotIn("next_reprint_release", rush.read_json(receipt_path))
         self.assertEqual(set(rush.read_cdb(self.workspace())[0]), {100, 101})
-        self.assertEqual((self.root / "Shared/Rush Artworks/101.png").read_bytes(), image)
+        packaged = (self.root / "Shared/Rush Artworks/101.png").read_bytes()
+        with Image.open(io.BytesIO(packaged)) as square:
+            self.assertEqual(square.size, (512, 512))
+            self.assertEqual(square.getpixel((256, 256)), (0, 0, 255))
+        self.assertEqual((workbench / "square.png").read_bytes(), image)
         with zipfile.ZipFile(self.package()) as z:
-            self.assertEqual(z.read("Picture/Rush_Arts/101.png"), image)
+            self.assertEqual(z.read("Picture/Rush_Arts/101.png"), packaged)
         self.set_cards([100])
         sync_on(2027, 2, 14)
         self.assertEqual(set(rush.read_cdb(self.workspace())[0]), {100})
@@ -601,6 +607,16 @@ class RushPrereleaseTests(unittest.TestCase):
         with self.assertRaises(zipfile.BadZipFile):
             self.sync(["en", "de"])
         self.assertEqual(before, {p: p.read_bytes() for p in before})
+
+    def test_oversized_shared_art_cannot_enter_any_package(self):
+        for suffix in ("jpg", "png"):
+            with self.subTest(suffix=suffix):
+                path = self.root / f"Shared/Rush Artworks/100.{suffix}"
+                Image.new("RGB", (920, 920), "green").save(path)
+                with self.assertRaisesRegex(ValueError, "512 × 512"):
+                    self.sync()
+                self.assertFalse(self.package().exists())
+                path.unlink()
 
     def test_duplicate_artwork_is_rejected(self):
         (self.root / "Shared/Rush Artworks/100.png").write_bytes(b"\x89PNG\r\n\x1a\nfixture")
