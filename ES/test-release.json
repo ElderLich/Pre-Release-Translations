@@ -1,13 +1,13 @@
 [
   {
     "name": "Mago Aprendiz de la Lámpara",
-    "desc": "(Esta carta se trata siempre como una carta \"Magistus\").\n\t\r\nSi tienes un monstruo Lanzador de Conjuros o de Fusión desterrado, puedes Invocar esta carta de Modo Especial (desde tu mano). \r\nSólo puedes Invocar de Modo Especial con este efecto de \"Mago Aprendiz de la Lámpara\" una vez por turno.\n \r\nSi otro u otros monstruos Lanzador de Conjuros y/o de Fusión que controlas fueran a ser destruidos en batalla o por efecto de carta, puedes mandar al Cementerio 1 Mágica de tu mano o Campo boca arriba en su lugar. \r\nSólo puedes usar este efecto de \"Mago Aprendiz de la Lámpara\" una vez por turno.",
+    "desc": "(Esta carta se trata siempre como una carta \"Magistus\").\t\r\nSi tienes un monstruo Lanzador de Conjuros o de Fusión desterrado, puedes Invocar esta carta de Modo Especial (desde tu mano).\r\nSólo puedes Invocar de Modo Especial con este efecto de \"Mago Aprendiz de la Lámpara\" una vez por turno.\r\nSi otro u otros monstruos Lanzador de Conjuros y/o de Fusión que controlas fueran a ser destruidos en batalla o por efecto de carta, puedes mandar al Cementerio 1 Mágica de tu mano o Campo boca arriba en su lugar.\r\nSólo puedes usar este efecto de \"Mago Aprendiz de la Lámpara\" una vez por turno.",
     "overallString": "[Monstruo|Efecto] Lanzador de Conjuros/FUEGO  [★4] 200/200",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274201.jpg?version=19.7"
   },
   {
     "name": "Epístola Magistus",
-    "desc": "\nActiva 1 de los siguientes efectos;\r\n\n● Añade a tu mano 1 Mágica/Trampa \"Magistus\", \"Endimión\" o \"Artibruja\" desde tu Deck, excepto \"Epístola Magistus\".\n\r\n● Si hay 4 o más Mágicas boca arriba en el Campo: Invoca de Modo Especial 1 monstruo Lanzador de Conjuros desde tu Deck.\t\r\nNo puedes Invocar de Modo Especial desde la mano, Deck o Cementerio el turno en que activas esta carta, excepto monstruos Lanzador de Conjuros. \r\nSólo puedes activar 1 \"Epístola Magistus\" por turno.",
+    "desc": "Activa 1 de los siguientes efectos;\r\n● Añade a tu mano 1 Mágica/Trampa \"Magistus\", \"Endimión\" o \"Artibruja\" desde tu Deck, excepto \"Epístola Magistus\".\r\n● Si hay 4 o más Mágicas boca arriba en el Campo: Invoca de Modo Especial 1 monstruo Lanzador de Conjuros desde tu Deck.\r\nNo puedes Invocar de Modo Especial desde la mano, Deck o Cementerio el turno en que activas esta carta, excepto monstruos Lanzador de Conjuros.\r\nSólo puedes activar 1 \"Epístola Magistus\" por turno.",
     "overallString": "[Mágica]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274027.jpg?version=19.7"
   },
