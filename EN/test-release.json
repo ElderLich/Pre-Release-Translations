@@ -1,5 +1,23 @@
 [
   {
+    "name": "Lightning Blast",
+    "desc": "You can only control 1 \"Lightning Blast\". When this card is activated: You can add 1 \"Slifer the Sky Dragon\" from your GY to your hand. Your opponent cannot activate monster effects in response to the activation of your \"Slifer the Sky Dragon\" effects. If your \"Slifer the Sky Dragon\" activates its effect while this card is already face-up in the Spell & Trap Zone: You can target 1 face-up monster your opponent controls; negate its effects, and if you do, destroy it.",
+    "overallString": "[Trap|Continuous]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100264006.jpg?version=19.7"
+  },
+  {
+    "name": "The Three Skyblaster Musketeers of Summoning God",
+    "desc": "Can be treated as 1 or 3 Tributes for the Tribute Summon of \"Slifer the Sky Dragon\". You can only use each of the following effects of \"The Three Skyblaster Musketeers of Summoning God\" once per turn. You can discard this card; add 1 \"Slifer the Sky Dragon\" or 1 Spell/Trap that mentions it from your Deck to your hand. If this card is in your GY: You can reveal 1 \"Slifer the Sky Dragon\" in your hand; Special Summon this card, but banish it when it leaves the field.",
+    "overallString": "[Monster|Effect] Warrior/Light  [★5] 1900/1000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100200300.jpg?version=19.7"
+  },
+  {
+    "name": "Counterattack Hand",
+    "desc": "If you control \"Slifer the Sky Dragon\": Draw 2 cards. During your Main Phase: You can banish this card from your GY; add 1 Spell/Trap that mentions \"Slifer the Sky Dragon\" from your Deck to your hand. You can only use 1 \"Counterattack Hand\" effect per turn, and only once that turn.",
+    "overallString": "[Spell|Quick-Play]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100264005.jpg?version=19.7"
+  },
+  {
     "name": "Apprentice Magician of the Lamp",
     "desc": "(This card is always treated as a \"Magistus\" card.)\nIf you have a banished Spellcaster monster or Fusion Monster, you can Special Summon this card (from your hand). You can only Special Summon \"Apprentice Magician of the Lamp\" once per turn this way. If another Spellcaster monster(s) or Fusion Monster(s) you control would be destroyed by battle or card effect, you can send 1 Spell from your hand or face-up field to the GY instead. You can only use this effect of \"Apprentice Magician of the Lamp\" once per turn.",
     "overallString": "[Monster|Effect] Spellcaster/Fire  [★4] 200/200",
