@@ -687,7 +687,7 @@ def _prompt_level_phrases():
         ("是否特殊召唤衍生物?", "ASK_SPECIAL_SUMMON_TOKEN"),
         ("是否继续特殊召唤衍生物?", "ASK_CONTINUE_SPECIAL_SUMMON_TOKEN"),
         ("是否加入手卡?", "ASK_ADD_TO_HAND"),
-        ("是否把卡加入手卡?", "ASK_ADD_THIS_TO_HAND"),
+        ("是否把卡加入手卡?", "ASK_ADD_TO_HAND"),
         ("是否把怪兽加入手卡?", "ASK_ADD_THAT_MONSTER_TO_HAND"),
         ("是否把怪兽送去墓地?", "ASK_SEND_THAT_MONSTER_TO_GY"),
         ("是否除外?", "ASK_BANISH"),
@@ -854,6 +854,26 @@ def build_translation_pack(lang: str):
 
     # Extra phrases (keep phrase-level; avoid single-word glue)
     extras = {
+        "作为3只解放作召唤": {
+            "en": "Treat this card as 3 Tributes for a Tribute Summon",
+            "fr": "Traiter cette carte comme 3 Sacrifices pour une Invocation Sacrifice",
+            "de": "Diese Karte für eine Tributbeschwörung als 3 Tribute behandeln",
+            "es": "Trata esta carta como 3 Sacrificios para una Invocación por Sacrificio",
+            "pt": "Considere este card como 3 Tributos para uma Invocação-Tributo",
+            "it": "Tratta questa carta come 3 Tributi per un'Evocazione tramite Tributo",
+            "ja": "このカードを3体分のリリースとして扱ってアドバンス召喚する",
+            "kr": "이 카드를 3장만큼의 릴리스로 취급하여 어드밴스 소환한다",
+        },
+        "抽2张": {
+            "en": "Draw 2 cards",
+            "fr": "Piochez 2 cartes",
+            "de": "Ziehe 2 Karten",
+            "es": "Roba 2 cartas",
+            "pt": "Compre 2 cards",
+            "it": "Pesca 2 carte",
+            "ja": "2枚ドローする",
+            "kr": "2장 드로우한다",
+        },
         "是否把{CARD}表侧表示放置？": {
             "en": "Place {CARD} face-up?",
             "fr": "Placer {CARD} face recto ?",
