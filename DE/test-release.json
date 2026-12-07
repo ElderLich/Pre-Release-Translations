@@ -1,5 +1,23 @@
 [
   {
+    "name": "Donnergeschoss",
+    "desc": "Du kannst nur 1 „Donnergeschoss“ kontrollieren. Wenn diese Karte aufgelöst wird, kannst du deiner Hand 1 „Slifer der Himmelsdrache“ von deinem Friedhof hinzufügen. Dein Gegner kann als Reaktion auf die Aktivierung der Effekte deines „Slifer der Himmelsdrache“ keine Monstereffekte aktivieren. Falls du einen Effekt von „Slifer der Himmelsdrache“ aktivierst, solange diese Karte bereits offen in der Zauber- & Fallenzone liegt: Du kannst 1 offenes Monster wählen, das dein Gegner kontrolliert; annulliere seine Effekte und falls du dies tust, zerstöre es.",
+    "overallString": "[Falle|Permanente]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100264006.jpg?version=19.7"
+  },
+  {
+    "name": "Die drei Himmelssprenger-Musketiere des Götterrufs",
+    "desc": "Diese Karte kann für die Tributbeschwörung von „Slifer der Himmelsdrache“ als 3 Tribute behandelt werden.\nDu kannst jeden der folgenden Effekte von „Die drei Himmelssprenger-Musketiere des Götterrufs“ nur einmal pro Spielzug verwenden.\nDu kannst diese Karte abwerfen; füge deiner Hand 1 „Slifer der Himmelsdrache“ oder 1 Zauber-/Fallenkarte, die ihn erwähnt, von deinem Deck hinzu.\nFalls sich diese Karte in deinem Friedhof befindet: Du kannst 1 „Slifer der Himmelsdrache“ in deiner Hand vorzeigen; beschwöre diese Karte als Spezialbeschwörung, aber verbanne sie, wenn sie das Spielfeld verlässt.",
+    "overallString": "[Monster|Effekt] Krieger/Licht  [★5] 1900/1000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100200300.jpg?version=19.7"
+  },
+  {
+    "name": "Hand des Gegenangriffs",
+    "desc": "Falls du „Slifer der Himmelsdrache“ kontrollierst: Ziehe 2 Karten. Während deiner Main Phase: Du kannst diese Karte von deinem Friedhof verbannen; füge deiner Hand 1 Zauber-/Fallenkarte, die „Slifer der Himmelsdrache“ erwähnt, von deinem Deck hinzu. Du kannst nur 1 Effekt von „Hand des Gegenangriffs“ pro Spielzug verwenden und in jenem Spielzug nur einmal.",
+    "overallString": "[Zauber|Schnell]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100264005.jpg?version=19.7"
+  },
+  {
     "name": "Magierlehrling der Lampe",
     "desc": "(Diese Karte wird immer als „Magistus“-Karte behandelt.)\nFalls du ein verbanntes Hexer-Monster oder Fusionsmonster hast, kannst du diese Karte als Spezialbeschwörung (von deiner Hand) beschwören. Du kannst „Magierlehrling der Lampe“ auf diese Art nur einmal pro Spielzug als Spezialbeschwörung beschwören. Falls ein oder mehr andere Hexer-Monster oder Fusionsmonster, die du kontrollierst, durch Kampf oder einen Karteneffekt zerstört würden, kannst du stattdessen 1 Zauberkarte von deiner Hand oder 1 offene Zauberkarte von deiner Spielfeldseite auf den Friedhof legen. Du kannst diesen Effekt von „Magierlehrling der Lampe“ nur einmal pro Spielzug verwenden.",
     "overallString": "[Monster|Effekt] Hexer/Feuer  [★4] 200/200",
