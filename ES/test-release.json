@@ -1,5 +1,23 @@
 [
   {
+    "name": "Estallido de Rayo",
+    "desc": "Sólo puedes controlar 1 \"Estallido de Rayo\".\r\nCuando esta carta es activada: puedes añadir a tu mano 1 \"Slifer el Dragón del Cielo\" desde tu Cementerio.\r\nTu adversario no puede activar efectos de monstruos en respuesta a la activación de los efectos de tu \"Slifer el Dragón del Cielo\".\r\nSi tu \"Slifer el Dragón del Cielo\" activa su efecto mientras esta carta ya está boca arriba en la Zona de Mágicas y Trampas: puedes seleccionar 1 monstruo boca arriba que controle tu adversario; niega sus efectos y, si lo haces, destruye ese monstruo.",
+    "overallString": "[Trampa|Continua]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100264006.jpg?version=19.7"
+  },
+  {
+    "name": "Los Tres Mosqueteros de la Invocación de Dios",
+    "desc": "Puede ser tratada como 1 o 3 Sacrificios para la Invocación por Sacrificio de \"Slifer el Dragón del Cielo\".\r\nSólo puedes usar cada uno de los siguientes efectos de \"Los Tres Mosqueteros de la Invocación de Dios\" una vez por turno.\r\nPuedes descartar esta carta; añade a tu mano 1 \"Slifer el Dragón del Cielo\" o 1 Mágica/Trampa que lo mencione desde tu Deck.\r\nSi esta carta está en tu Cementerio: puedes revelar 1 \"Slifer el Dragón del Cielo\" en tu mano; Invoca esta carta de Modo Especial, pero destiérrala cuando deje el Campo.",
+    "overallString": "[Monstruo|Efecto] Guerrero/LUZ  [★5] 1900/1000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100200300.jpg?version=19.7"
+  },
+  {
+    "name": "Mano de Contraataque",
+    "desc": "Si controlas \"Slifer el Dragón del Cielo\": roba 2 cartas.\r\nDurante tu Main Phase: puedes desterrar esta carta en tu Cementerio; añade a tu mano 1 Mágica/Trampa que mencione \"Slifer el Dragón del Cielo\" desde tu Deck.\r\nSólo puedes usar 1 efecto de \"Mano de Contraataque\" por turno, y sólo una vez ese turno.",
+    "overallString": "[Mágica|Juego Rápido]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100264005.jpg?version=19.7"
+  },
+  {
     "name": "Mago Aprendiz de la Lámpara",
     "desc": "(Esta carta se trata siempre como una carta \"Magistus\").\t\r\nSi tienes un monstruo Lanzador de Conjuros o de Fusión desterrado, puedes Invocar esta carta de Modo Especial (desde tu mano).\r\nSólo puedes Invocar de Modo Especial con este efecto de \"Mago Aprendiz de la Lámpara\" una vez por turno.\r\nSi otro u otros monstruos Lanzador de Conjuros y/o de Fusión que controlas fueran a ser destruidos en batalla o por efecto de carta, puedes mandar al Cementerio 1 Mágica de tu mano o Campo boca arriba en su lugar.\r\nSólo puedes usar este efecto de \"Mago Aprendiz de la Lámpara\" una vez por turno.",
     "overallString": "[Monstruo|Efecto] Lanzador de Conjuros/FUEGO  [★4] 200/200",
