@@ -1,11 +1,23 @@
 {
   "language": "en",
   "mode": "refresh",
-  "candidates": 61,
-  "matched": 61,
+  "candidates": 64,
+  "matched": 64,
   "unmatched_ids": [],
   "unresolved": [],
   "matches": {
+    "100200300": {
+      "set_code": "VJMP-JP300",
+      "source": "https://yugipedia.com/wiki/The_Three_Skyblaster_Musketeers_of_Summoning_God"
+    },
+    "100264005": {
+      "set_code": "VP26-JP005",
+      "source": "https://yugipedia.com/wiki/Counterattack_Hand"
+    },
+    "100264006": {
+      "set_code": "VP26-JP006",
+      "source": "https://yugipedia.com/wiki/Lightning_Blast"
+    },
     "100265003": {
       "set_code": "YOS3-JP003",
       "source": "https://yugipedia.com/wiki/Spellbook_Genius_of_Prophecy"
