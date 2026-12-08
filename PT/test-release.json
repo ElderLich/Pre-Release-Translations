@@ -1,5 +1,23 @@
 [
   {
+    "name": "召雷弹",
+    "desc": "①：「召雷弹」在自己场上只能有1张以表侧表示存在。\r\n②：作为这张卡发动时的效果处理，可以从自己墓地把1只「奥西里斯之天空龙」加入手卡。\r\n③：对方不能对应自己的「奥西里斯之天空龙」的效果的发动把怪兽的效果发动。\r\n④：这张卡在魔法与陷阱区域存在的状态，自己把「奥西里斯之天空龙」的效果发动的场合，以对方场上1只表侧表示怪兽为对象才能发动。那只怪兽效果无效并破坏。 ",
+    "overallString": "[Armadilha|Magia Contínuo]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100264006.jpg?version=19.7"
+  },
+  {
+    "name": "呼唤神的三铳士",
+    "desc": "这个卡名的①③的效果1回合各能使用1次。\r\n①：把这张卡从手卡丢弃才能发动。从卡组把1只「奥西里斯之天空龙」或者有那个卡名记述的1张魔法·陷阱卡加入手卡。\r\n②：「奥西里斯之天空龙」上级召唤的场合，这张卡可以作为3只的数量解放。\r\n③：这张卡在墓地存在的场合，把手卡的1只「奥西里斯之天空龙」给对方出示才能发动。这张卡特殊召唤。这个效果特殊召唤的这张卡从场上离开的场合除外。",
+    "overallString": "[Monstro|Efeito] Guerreiro/Luz  [★5] 1900/1000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100200300.jpg?version=19.7"
+  },
+  {
+    "name": "反击的手札",
+    "desc": "这个卡名的①②的效果1回合只能有1次使用其中任意1个。\r\n①：自己场上有「奥西里斯之天空龙」存在的场合才能发动。自己抽2张。\r\n②：自己主要阶段把墓地的这张卡除外才能发动。从卡组把有「奥西里斯之天空龙」的卡名记述的1张魔法·陷阱卡加入手卡。 ",
+    "overallString": "[Magia|Magia Rápida]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100264005.jpg?version=19.7"
+  },
+  {
     "name": "Aprendiz Magico da Lâmpada",
     "desc": "(Este card é sempre considerado como um card \"Magistus\".)\r\nSe você tem um monstro Mago ou Monstro Fusão banido, você pode Invocar por Invocação-Especial este card (da sua mão). Você só pode Invocar por Invocação-Especial \"Aprendiz Magico da Lâmpada\" uma vez por turno dessa forma.\r\nSe outro(s) monstro(s) Mago ou Monstro(s) Fusão que você controla seria destruído por batalha ou efeito, em vez disso você pode enviar 1 Magia da sua mão ou com a face para cima no campo ao Cemitério. Você só pode usar este efeito de \"Aprendiz Magico da Lâmpada\" uma vez por turno.",
     "overallString": "[Monstro|Efeito] Mago/Fogo  [★4] 200/200",
