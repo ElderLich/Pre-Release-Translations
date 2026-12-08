@@ -1,19 +1,19 @@
 [
   {
-    "name": "召雷弹",
-    "desc": "①：「召雷弹」在自己场上只能有1张以表侧表示存在。\r\n②：作为这张卡发动时的效果处理，可以从自己墓地把1只「奥西里斯之天空龙」加入手卡。\r\n③：对方不能对应自己的「奥西里斯之天空龙」的效果的发动把怪兽的效果发动。\r\n④：这张卡在魔法与陷阱区域存在的状态，自己把「奥西里斯之天空龙」的效果发动的场合，以对方场上1只表侧表示怪兽为对象才能发动。那只怪兽效果无效并破坏。 ",
+    "name": "Scarica di Fulmini",
+    "desc": "Puoi controllare solo 1 \"Scarica di Fulmini\".\nQuando questa carta viene attivata: puoi aggiungere 1 \"Slifer il Drago del Cielo\" dal tuo Cimitero alla tua mano.\nIl tuo avversario non può attivare effetti di mostri in risposta all'attivazione degli effetti del tuo \"Slifer il Drago del Cielo\".\nSe il tuo \"Slifer il Drago del Cielo\" attiva il suo effetto mentre questa carta è già scoperta nella Zona Magie & Trappole: puoi scegliere come bersaglio 1 mostro scoperto controllato dal tuo avversario; annulla i suoi effetti e, se lo fai, distruggilo.",
     "overallString": "[Trappola|Continua]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100264006.jpg?version=19.7"
   },
   {
-    "name": "呼唤神的三铳士",
-    "desc": "这个卡名的①③的效果1回合各能使用1次。\r\n①：把这张卡从手卡丢弃才能发动。从卡组把1只「奥西里斯之天空龙」或者有那个卡名记述的1张魔法·陷阱卡加入手卡。\r\n②：「奥西里斯之天空龙」上级召唤的场合，这张卡可以作为3只的数量解放。\r\n③：这张卡在墓地存在的场合，把手卡的1只「奥西里斯之天空龙」给对方出示才能发动。这张卡特殊召唤。这个效果特殊召唤的这张卡从场上离开的场合除外。",
+    "name": "I Tre Moschettieri Spaccacielo che Invocano la Divinità",
+    "desc": "Questa carta può essere considerata come 1 o 3 Tributi per l'Evocazione tramite Tributo di \"Slifer il Drago del Cielo\".\nPuoi utilizzare ognuno dei seguenti effetti di \"I Tre Moschettieri Spaccacielo che Invocano la Divinità\" una sola volta per turno.\nPuoi scartare questa carta; aggiungi dal tuo Deck alla tua mano 1 \"Slifer il Drago del Cielo\" o 1 carta Magia/Trappola che lo menziona.\nSe questa carta è nel tuo Cimitero: puoi rivelare 1 \"Slifer il Drago del Cielo\" nella tua mano; Evoca Specialmente questa carta, ma bandiscila quando lascia il Terreno.",
     "overallString": "[Mostro|Effetto] Guerriero/Luce  [★5] 1900/1000",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100200300.jpg?version=19.7"
   },
   {
-    "name": "反击的手札",
-    "desc": "这个卡名的①②的效果1回合只能有1次使用其中任意1个。\r\n①：自己场上有「奥西里斯之天空龙」存在的场合才能发动。自己抽2张。\r\n②：自己主要阶段把墓地的这张卡除外才能发动。从卡组把有「奥西里斯之天空龙」的卡名记述的1张魔法·陷阱卡加入手卡。 ",
+    "name": "Mano del Contrattacco",
+    "desc": "Se controlli \"Slifer il Drago del Cielo\": pesca 2 carte.\nDurante la tua Main Phase: puoi bandire questa carta dal tuo Cimitero; aggiungi dal tuo Deck alla tua mano 1 carta Magia/Trappola che menziona \"Slifer il Drago del Cielo\".\nPuoi utilizzare solo 1 effetto di \"Mano del Contrattacco\" per turno, e solo una volta in quel turno.",
     "overallString": "[Magia|Rapida]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100264005.jpg?version=19.7"
   },
