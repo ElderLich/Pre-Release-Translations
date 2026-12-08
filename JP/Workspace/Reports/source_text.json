@@ -1,14 +1,28 @@
 {
   "language": "jp",
   "mode": "fill",
-  "candidates": 6,
+  "candidates": 8,
   "matched": 3,
   "unmatched_ids": [
+    100264005,
+    100264006,
     100265003,
     100277001,
     101307081
   ],
   "unresolved": [
+    {
+      "id": 100264005,
+      "name": "反击的手札",
+      "set_code": "VP26-JP005",
+      "reason": "No verified source match"
+    },
+    {
+      "id": 100264006,
+      "name": "召雷弹",
+      "set_code": "VP26-JP006",
+      "reason": "No verified source match"
+    },
     {
       "id": 100265003,
       "name": "魔导书的贤才 巴特尔",
