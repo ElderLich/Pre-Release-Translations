@@ -1,5 +1,65 @@
 [
   {
+    "name": "Nano Demoneterno ZERO",
+    "desc": "(Questa carta viene sempre considerata come una carta \"Gli Esecutori\".)\nPuoi scartare questa carta; manda 1 carta \"Gli Esecutori\" dal tuo Deck al Cimitero, eccetto \"Nano Demoneterno ZERO\".\nSe non hai carte nella tua mano: puoi bandire questa carta dal tuo Cimitero; Evoca Specialmente 1 mostro \"Gli Esecutori\" dal tuo Deck, eccetto un mostro di Livello 2, inoltre non puoi Evocare Specialmente dall'Extra Deck per il resto di questo turno, eccetto Mostri Synchro.\nPuoi utilizzare ogni effetto di \"Nano Demoneterno ZERO\" una sola volta per turno.",
+    "overallString": "[Mostro|Effetto] Guerriero/Oscurità  [★2] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308010.jpg?version=19.7"
+  },
+  {
+    "name": "Necromante Demoneterno ZERO",
+    "desc": "(Questa carta viene sempre considerata come una carta \"Gli Esecutori\".)\nPuoi scartare questa carta; immediatamente dopo che questo effetto si è risolto, Evoca Normalmente 1 mostro OSCURITÀ con ATK/DEF 0.\nPuoi scegliere come bersaglio 1 dei tuoi mostri OSCURITÀ con ATK/DEF 0 banditi o nel tuo Cimitero, oppure puoi sceglierne come bersaglio 2 se non hai carte nella tua mano; Evoca Specialmente quei mostri, inoltre non puoi Evocare Specialmente dall'Extra Deck per il resto di questo turno, eccetto Mostri Synchro.\nPuoi utilizzare ogni effetto di \"Necromante Demoneterno ZERO\" una sola volta per turno.",
+    "overallString": "[Mostro|Effetto] Demone/Oscurità  [★3] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308011.jpg?version=19.7"
+  },
+  {
+    "name": "Arcidemone Demoneterno ZERO",
+    "desc": "(Questa carta viene sempre considerata come una carta \"Gli Esecutori\".)\nSe controlli un mostro OSCURITÀ con ATK/DEF 0: puoi Evocare Specialmente questa carta dalla tua mano.\nSe questa carta viene Evocata Normalmente o Specialmente: puoi Posizionare 1 carta Magia/Trappola \"Gli Esecutori\" dal tuo Deck, poi, se non hai carte nella tua mano, puoi aggiungere 1 carta \"Gli Esecutori\" dal tuo Deck alla tua mano.\nPuoi utilizzare ogni effetto di \"Arcidemone Demoneterno ZERO\" una sola volta per turno.",
+    "overallString": "[Mostro|Effetto] Demone/Oscurità  [★4] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308012.jpg?version=19.7"
+  },
+  {
+    "name": "Distruttore Demoneterno ZERO",
+    "desc": "(Questa carta viene sempre considerata come una carta \"Gli Esecutori\".)\nDurante la Main Phase (Effetto Rapido): puoi scartare un qualsiasi numero di carte, compresa questa carta; infliggi 200 danni al tuo avversario per ogni carta scartata, poi, se hai 4 o più carte \"Gli Esecutori\" nel tuo Cimitero, puoi distruggere 1 mostro sul Terreno.\nSe non hai carte nella tua mano: puoi Evocare Specialmente questa carta dal tuo Cimitero come Tuner e, se lo fai, subisci 1600 danni.\nPuoi utilizzare ogni effetto di \"Distruttore Demoneterno ZERO\" una sola volta per turno.",
+    "overallString": "[Mostro|Effetto] Demone/Oscurità  [★6] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308013.jpg?version=19.7"
+  },
+  {
+    "name": "Drago dai Cento Occhi, gli Occhi del Mondo Sotterraneo",
+    "desc": "1 Tuner OSCURITÀ + 1+ mostri non-Tuner\nSe questa carta viene Synchro Evocata o distrutta: puoi aggiungere dal tuo Deck alla tua mano 1 carta \"Gli Esecutori\" o 1 carta Trappola \"Demoneterno\".\nUna sola volta mentre questa carta è scoperta sul Terreno, se non hai carte nella tua mano: puoi bandire 1 Mostro Synchro Demone OSCURITÀ dal tuo Extra Deck; il nome di questa carta diventa il nome originale di quel mostro, e guadagna gli effetti originali di quel mostro.\nPuoi utilizzare ogni effetto di \"Drago dai Cento Occhi, gli Occhi del Mondo Sotterraneo\" una sola volta per turno.",
+    "overallString": "[Mostro|Effetto|Synchro] Drago/Oscurità  [★8] 3000/2500",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308036.jpg?version=19.7"
+  },
+  {
+    "name": "Tuner Oscuro Incubo Demoneterno",
+    "desc": "1 Tuner OSCURITÀ + 1 mostro non-Tuner\nDeve prima essere Synchro Evocato oppure Evocato Specialmente (dal tuo Extra Deck) offrendo come Tributo 2 mostri \"Gli Esecutori\" scoperti.\nUna volta per turno, se non hai carte nella tua mano (Effetto Rapido): puoi offrire come Tributo sia questa carta scoperta che 1 mostro non-Tuner scoperto con un Livello inferiore a quello di questa carta e, se lo fai, Evoca Specialmente 1 Mostro Synchro OSCURITÀ dal tuo Extra Deck con un Livello pari alla differenza tra i Livelli di quei mostri (questa viene considerata una Synchro Evocazione).",
+    "overallString": "[Mostro|Effetto|Tuner|Synchro] Guerriero/Oscurità  [★10] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308037.jpg?version=19.7"
+  },
+  {
+    "name": "Titano Terrestre Ccapac Apu",
+    "desc": "1 Tuner OSCURITÀ + 1+ mostri non-Tuner\nMentre c'è una carta nella Zona Terreno, questa carta può attaccare direttamente, inoltre i mostri del tuo avversario non possono sceglierla come bersaglio per gli attacchi.\nImmune agli effetti attivati delle Magie/Trappole mentre non hai carte nella tua mano.\nUna volta per turno (Effetto Rapido): puoi scegliere come bersaglio 1 carta scoperta sul Terreno; distruggila e, se era un mostro, questa carta guadagna ATK pari all'ATK originale di quel mostro fino alla fine di questo turno.",
+    "overallString": "[Mostro|Effetto|Synchro] Demone/Oscurità  [★12] 3500/3000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308038.jpg?version=19.7"
+  },
+  {
+    "name": "Gli Esecutori a Zero",
+    "desc": "Durante la tua Main Phase: puoi Evocare Specialmente 1 mostro OSCURITÀ con ATK/DEF 0 dalla tua mano o Cimitero.\nPuoi mandare questa carta scoperta dalla tua Zona Magie & Trappole al Cimitero; scarta tutta la tua mano, poi aggiungi dal tuo Deck alla tua mano carte \"Gli Esecutori\" con nomi diversi tra loro, eccetto \"Gli Esecutori a Zero\", fino al numero di carte scartate.\nPuoi utilizzare ogni effetto di \"Gli Esecutori a Zero\" una sola volta per turno, inoltre non puoi Evocare Specialmente dall'Extra Deck nel turno in cui attivi uno qualsiasi degli effetti di questa carta, eccetto Mostri Synchro.",
+    "overallString": "[Magia|Continua]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308055.jpg?version=19.7"
+  },
+  {
+    "name": "Gli Esecutori al Massimo",
+    "desc": "Se hai meno carte nella tua mano del tuo avversario: Evoca Specialmente mostri \"Gli Esecutori\" e/o Mostri Synchro OSCURITÀ dalla tua mano e/o Cimitero, fino alla differenza tra il numero di carte nelle mani dei due giocatori, inoltre non puoi Evocare Specialmente dall'Extra Deck fino alla fine del tuo prossimo turno dopo che questa carta si è risolta, eccetto Mostri Synchro.\nSe questa carta è nel tuo Cimitero e non hai carte nella tua mano: puoi Posizionare questa carta.\nPuoi utilizzare solo 1 effetto di \"Gli Esecutori al Massimo\" per turno, e solo una volta in quel turno.",
+    "overallString": "[Trappola]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308074.jpg?version=19.7"
+  },
+  {
+    "name": "Orgoglio degli Esecutori",
+    "desc": "Per la Synchro Evocazione di un Mostro Synchro OSCURITÀ, puoi considerare 1 mostro \"Gli Esecutori\" che controlli come un Tuner.\nPuoi utilizzare ognuno dei seguenti effetti di \"Orgoglio degli Esecutori\" una sola volta per turno.\nSe non hai carte nella tua mano: puoi aggiungere 1 mostro \"Gli Esecutori\" dal tuo Deck alla tua mano.\nPuoi scartare 1 carta; Evoca Specialmente 2 \"Segna-Mostro degli Esecutori\" (Demone/OSCURITÀ/Livello 2/ATK 0/DEF 0), inoltre non puoi Evocare Specialmente dall'Extra Deck per il resto di questo turno, eccetto Mostri Synchro.",
+    "overallString": "[Magia|Terreno]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308054.jpg?version=19.7"
+  },
+  {
     "name": "Scarica di Fulmini",
     "desc": "Puoi controllare solo 1 \"Scarica di Fulmini\".\nQuando questa carta viene attivata: puoi aggiungere 1 \"Slifer il Drago del Cielo\" dal tuo Cimitero alla tua mano.\nIl tuo avversario non può attivare effetti di mostri in risposta all'attivazione degli effetti del tuo \"Slifer il Drago del Cielo\".\nSe il tuo \"Slifer il Drago del Cielo\" attiva il suo effetto mentre questa carta è già scoperta nella Zona Magie & Trappole: puoi scegliere come bersaglio 1 mostro scoperto controllato dal tuo avversario; annulla i suoi effetti e, se lo fai, distruggilo.",
     "overallString": "[Trappola|Continua]",
