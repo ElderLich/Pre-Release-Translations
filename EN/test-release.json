@@ -1,5 +1,65 @@
 [
   {
+    "name": "Infernity Dwarf ZERO",
+    "desc": "(This card is always treated as a \"Satisfaction\" card.)\nYou can discard this card; send 1 \"Satisfaction\" card from your Deck to the GY, except \"Infernity Dwarf ZERO\". If you have no cards in your hand: You can banish this card from your GY; Special Summon 1 \"Satisfaction\" monster from your Deck, except a Level 2 monster, also you cannot Special Summon from the Extra Deck for the rest of this turn, except Synchro Monsters. You can only use each effect of \"Infernity Dwarf ZERO\" once per turn.",
+    "overallString": "[Monster|Effect] Warrior/Dark  [★2] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308010.jpg?version=19.7"
+  },
+  {
+    "name": "Infernity Necromancer ZERO",
+    "desc": "(This card is always treated as a \"Satisfaction\" card.)\nYou can discard this card; immediately after this effect resolves, Normal Summon 1 DARK monster with 0 ATK/DEF. You can target 1 DARK monster with 0 ATK/DEF in your GY or banishment, or you can target 2 if you have no cards in your hand; Special Summon that monster(s), also you cannot Special Summon from the Extra Deck for the rest of this turn, except Synchro Monsters. You can only use each effect of \"Infernity Necromancer ZERO\" once per turn.",
+    "overallString": "[Monster|Effect] Fiend/Dark  [★3] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308011.jpg?version=19.7"
+  },
+  {
+    "name": "Infernity Archfiend ZERO",
+    "desc": "(This card is always treated as a \"Satisfaction\" card.)\nIf you control a DARK monster with 0 ATK/DEF: You can Special Summon this card from your hand. If this card is Normal or Special Summoned: You can Set 1 \"Satisfaction\" Spell/Trap from your Deck, then if you have no cards in your hand, you can add 1 \"Satisfaction\" card from your Deck to your hand. You can only use each effect of \"Infernity Archfiend ZERO\" once per turn.",
+    "overallString": "[Monster|Effect] Fiend/Dark  [★4] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308012.jpg?version=19.7"
+  },
+  {
+    "name": "Infernity Destroyer ZERO",
+    "desc": "(This card is always treated as a \"Satisfaction\" card.)\nDuring the Main Phase (Quick Effect): You can discard any number of cards, including this card; inflict 200 damage to your opponent for each card discarded, then if you have 4 or more \"Satisfaction\" cards in your GY, you can destroy 1 monster on the field. If you have no cards in your hand: You can Special Summon this card from your GY as a Tuner, and if you do, take 1600 damage. You can only use each effect of \"Infernity Destroyer ZERO\" once per turn.",
+    "overallString": "[Monster|Effect] Fiend/Dark  [★6] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308013.jpg?version=19.7"
+  },
+  {
+    "name": "Hundred Eyes Dragon the Eyes of the Underworld",
+    "desc": "1 DARK Tuner + 1+ non-Tuners\nIf this card is Synchro Summoned or destroyed: You can add 1 \"Satisfaction\" card or \"Infernity\" Trap from your Deck to your hand. Once while face-up on the field, if you have no cards in your hand: You can banish 1 DARK Fiend Synchro Monster from your Extra Deck; this card's name becomes that monster's original name, and it gains that monster's original effects. You can only use each effect of \"Hundred Eyes Dragon the Eyes of the Underworld\" once per turn.",
+    "overallString": "[Monster|Effect|Synchro] Dragon/Dark  [★8] 3000/2500",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308036.jpg?version=19.7"
+  },
+  {
+    "name": "Dark Tuner Infernity Nightmare",
+    "desc": "1 DARK Tuner + 1 non-Tuner\nMust first be either Synchro Summoned, or Special Summoned (from your Extra Deck) by Tributing 2 face-up \"Satisfaction\" monsters. Once per turn, if you have no cards in your hand (Quick Effect): You can Tribute both this face-up card and 1 face-up non-Tuner with a lower Level, and if you do, Special Summon 1 DARK Synchro Monster from your Extra Deck with a Level equal to the difference in Levels of those monsters (this is treated as a Synchro Summon).",
+    "overallString": "[Monster|Effect|Tuner|Synchro] Warrior/Dark  [★10] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308037.jpg?version=19.7"
+  },
+  {
+    "name": "Earthbound Titan Ccapac Apu",
+    "desc": "1 DARK Tuner + 1+ non-Tuners\nWhile a card is in the Field Zone, this card can attack directly, also your opponent's monsters cannot target it for attacks. Unaffected by activated Spell/Trap effects while you have no cards in your hand. Once per turn (Quick Effect): You can target 1 face-up card on the field; destroy it, and if it was a monster, this card gains ATK equal to that monster's original ATK until the end of this turn.",
+    "overallString": "[Monster|Effect|Synchro] Fiend/Dark  [★12] 3500/3000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308038.jpg?version=19.7"
+  },
+  {
+    "name": "Zero Satisfaction",
+    "desc": "During your Main Phase: You can Special Summon 1 DARK monster with 0 ATK/DEF from your hand or GY. You can send this face-up card from your Spell & Trap Zone to the GY; discard your entire hand, then add \"Satisfaction\" cards with different names from each other from your Deck to your hand, except \"Zero Satisfaction\", up to the number of cards discarded. You can only use each effect of \"Zero Satisfaction\" once per turn, also you cannot Special Summon from the Extra Deck the turn you activate either of this card's effects, except Synchro Monsters.",
+    "overallString": "[Spell|Continuous]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308055.jpg?version=19.7"
+  },
+  {
+    "name": "Max Satisfaction",
+    "desc": "If you have less cards in your hand than your opponent: Special Summon \"Satisfaction\" monsters and/or DARK Synchro Monsters from your hand and/or GY up to the difference between the number of cards in the hands, also you cannot Special Summon from the Extra Deck until the end of your next turn after this card resolves, except Synchro Monsters. If this card is in your GY and you have no cards in your hand: You can Set this card. You can only use 1 \"Max Satisfaction\" effect per turn, and only once that turn.",
+    "overallString": "[Trap]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308074.jpg?version=19.7"
+  },
+  {
+    "name": "Satisfaction Pride",
+    "desc": "For the Synchro Summon of a DARK Synchro Monster, you can treat 1 \"Satisfaction\" monster you control as a Tuner. You can only use each of the following effects of \"Satisfaction Pride\" once per turn. If you have no cards in your hand: You can add 1 \"Satisfaction\" monster from your Deck to your hand. You can discard 1 card; Special Summon 2 \"Satisfaction Tokens\" (Fiend/DARK/Level 2/ATK 0/DEF 0), also you cannot Special Summon from the Extra Deck for the rest of this turn, except Synchro Monsters.",
+    "overallString": "[Spell|Field]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308054.jpg?version=19.7"
+  },
+  {
     "name": "Lightning Blast",
     "desc": "You can only control 1 \"Lightning Blast\". When this card is activated: You can add 1 \"Slifer the Sky Dragon\" from your GY to your hand. Your opponent cannot activate monster effects in response to the activation of your \"Slifer the Sky Dragon\" effects. If your \"Slifer the Sky Dragon\" activates its effect while this card is already face-up in the Spell & Trap Zone: You can target 1 face-up monster your opponent controls; negate its effects, and if you do, destroy it.",
     "overallString": "[Trap|Continuous]",
