@@ -854,6 +854,36 @@ def build_translation_pack(lang: str):
 
     # Extra phrases (keep phrase-level; avoid single-word glue)
     extras = {
+        "得到卡名与效果": {
+            "en": "Gain the name and effects",
+            "fr": "Obtenir le nom et les effets",
+            "de": "Namen und Effekte erhalten",
+            "es": "Adquirir el nombre y los efectos",
+            "pt": "Obter o nome e os efeitos",
+            "it": "Ottieni il nome e gli effetti",
+            "ja": "カード名と効果を得る",
+            "kr": "카드명과 효과를 얻는다",
+        },
+        "解放作特殊召唤": {
+            "en": "Tribute to Special Summon",
+            "fr": "Sacrifier pour Invoquer Spécialement",
+            "de": "Tribut anbieten, um als Spezialbeschwörung zu beschwören",
+            "es": "Sacrificar para Invocar de Modo Especial",
+            "pt": "Oferecer como Tributo para Invocar por Invocação Especial",
+            "it": "Offrire Tributi per Evocare Specialmente",
+            "ja": "リリースして特殊召喚する",
+            "kr": "릴리스하여 특수 소환한다",
+        },
+        "丢弃并加入手卡": {
+            "en": "Discard and add to hand",
+            "fr": "Défausser et ajouter à la main",
+            "de": "Abwerfen und der Hand hinzufügen",
+            "es": "Descartar y añadir a la mano",
+            "pt": "Descartar e adicionar à mão",
+            "it": "Scartare e aggiungere alla mano",
+            "ja": "手札を捨てて手札に加える",
+            "kr": "버리고 패에 넣는다",
+        },
         "作为3只解放作召唤": {
             "en": "Treat this card as 3 Tributes for a Tribute Summon",
             "fr": "Traiter cette carte comme 3 Sacrifices pour une Invocation Sacrifice",
