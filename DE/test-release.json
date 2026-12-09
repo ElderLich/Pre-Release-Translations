@@ -1,5 +1,65 @@
 [
   {
+    "name": "Ewig infernaler Zwerg ZERO",
+    "desc": "(Diese Karte wird immer als „Satisfaction“-Karte behandelt.)\nDu kannst diese Karte abwerfen; lege 1 „Satisfaction“-Karte von deinem Deck auf den Friedhof, außer „Ewig infernaler Zwerg ZERO“. Falls du keine Karten in deiner Hand hast: Du kannst diese Karte von deinem Friedhof verbannen; beschwöre 1 „Satisfaction“-Monster als Spezialbeschwörung von deinem Deck, außer einem Monster der Stufe 2, zusätzlich kannst du für den Rest dieses Spielzugs keine Spezialbeschwörungen vom Extra Deck durchführen, außer von Synchromonstern. Du kannst jeden Effekt von „Ewig infernaler Zwerg ZERO“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Monster|Effekt] Krieger/Finsternis  [★2] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308010.jpg?version=19.7"
+  },
+  {
+    "name": "Ewig infernaler Totenbeschwörer ZERO",
+    "desc": "(Diese Karte wird immer als „Satisfaction“-Karte behandelt.)\nDu kannst diese Karte abwerfen; sofort nachdem dieser Effekt aufgelöst wurde, beschwöre 1 FINSTERNIS Monster mit 0 ATK/DEF als Normalbeschwörung. Du kannst 1 FINSTERNIS Monster mit 0 ATK/DEF in deinem Friedhof oder unter deinen verbannten Monstern wählen oder, falls du keine Karten in deiner Hand hast, kannst du 2 wählen; beschwöre jene Monster als Spezialbeschwörung, zusätzlich kannst du für den Rest dieses Spielzugs keine Spezialbeschwörungen vom Extra Deck durchführen, außer von Synchromonstern. Du kannst jeden Effekt von „Ewig infernaler Totenbeschwörer ZERO“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Monster|Effekt] Unterweltler/Finsternis  [★3] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308011.jpg?version=19.7"
+  },
+  {
+    "name": "Ewig infernaler Erzunterweltler ZERO",
+    "desc": "(Diese Karte wird immer als „Satisfaction“-Karte behandelt.)\nFalls du ein FINSTERNIS Monster mit 0 ATK/DEF kontrollierst: Du kannst diese Karte als Spezialbeschwörung von deiner Hand beschwören. Falls diese Karte als Normal- oder Spezialbeschwörung beschworen wird: Du kannst 1 „Satisfaction“-Zauber/Falle von deinem Deck setzen, dann, falls du keine Karten in deiner Hand hast, kannst du deiner Hand 1 „Satisfaction“-Karte von deinem Deck hinzufügen. Du kannst jeden Effekt von „Ewig infernaler Erzunterweltler ZERO“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Monster|Effekt] Unterweltler/Finsternis  [★4] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308012.jpg?version=19.7"
+  },
+  {
+    "name": "Ewig infernaler Zerstörer ZERO",
+    "desc": "(Diese Karte wird immer als „Satisfaction“-Karte behandelt.)\nWährend der Main Phase (Schnelleffekt): Du kannst eine beliebige Anzahl Karten abwerfen, darunter diese Karte; füge deinem Gegner für jede abgeworfene Karte 200 Schaden zu, dann, falls sich 4 oder mehr „Satisfaction“-Karten in deinem Friedhof befinden, kannst du 1 Monster auf dem Spielfeld zerstören. Falls du keine Karten in deiner Hand hast: Du kannst diese Karte als Empfänger als Spezialbeschwörung von deinem Friedhof beschwören und falls du dies tust, erhältst du 1600 Schaden. Du kannst jeden Effekt von „Ewig infernaler Zerstörer ZERO“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Monster|Effekt] Unterweltler/Finsternis  [★6] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308013.jpg?version=19.7"
+  },
+  {
+    "name": "Auge der Unterwelt – Hundertäugiger Drache",
+    "desc": "1 FINSTERNIS Empfänger + 1+ Nicht-Empfänger-Monster\nFalls diese Karte als Synchrobeschwörung beschworen oder zerstört wird: Du kannst deiner Hand 1 „Satisfaction“-Karte oder „Ewig infernal“-Falle von deinem Deck hinzufügen. Einmal, solange diese Karte offen auf dem Spielfeld liegt, falls du keine Karten in deiner Hand hast: Du kannst 1 FINSTERNIS Unterweltler-Synchromonster von deinem Extra Deck verbannen; der Name dieser Karte wird zum Grund-Namen jenes Monsters und sie erhält dessen Grund-Effekte. Du kannst jeden Effekt von „Auge der Unterwelt – Hundertäugiger Drache“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Monster|Effekt|Synchro] Drache/Finsternis  [★8] 3000/2500",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308036.jpg?version=19.7"
+  },
+  {
+    "name": "Finsterer Empfänger – Ewig infernaler Albtraum",
+    "desc": "1 FINSTERNIS Empfänger + 1 Nicht-Empfänger-Monster\nKann nur als Synchrobeschwörung oder indem du 2 offene „Satisfaction“-Monster, die du kontrollierst, als Tribut anbietest, als Spezialbeschwörung vom Extra Deck beschworen werden. Einmal pro Spielzug, falls du keine Karten in deiner Hand hast (Schnelleffekt): Du kannst diese offene Karte und 1 offenes Nicht-Empfänger-Monster mit einer niedrigeren Stufe, das du kontrollierst, als Tribut anbieten und falls du dies tust, beschwöre 1 FINSTERNIS Synchromonster mit einer Stufe in Höhe der Differenz zwischen den Stufen jener Monster als Spezialbeschwörung von deinem Extra Deck (dies wird als Synchrobeschwörung behandelt).",
+    "overallString": "[Monster|Effekt|Empfänger|Synchro] Krieger/Finsternis  [★10] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308037.jpg?version=19.7"
+  },
+  {
+    "name": "Erdgebundener Titan Ccapac Apu",
+    "desc": "1 FINSTERNIS Empfänger + 1+ Nicht-Empfänger-Monster\nSolange sich eine Karte in der Spielfeldzone befindet, kann diese Karte direkt angreifen, zusätzlich können Monster deines Gegners sie nicht als Angriffsziel wählen. Bleibt von aktivierten Zauber-/Falleneffekten unberührt, solange du keine Karten in deiner Hand hast. Einmal pro Spielzug (Schnelleffekt): Du kannst 1 offene Karte auf dem Spielfeld wählen; zerstöre sie und falls du dadurch ein Monster zerstörst, erhält diese Karte bis zum Ende dieses Spielzugs ATK in Höhe der Grund-ATK jenes Monsters.",
+    "overallString": "[Monster|Effekt|Synchro] Unterweltler/Finsternis  [★12] 3500/3000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308038.jpg?version=19.7"
+  },
+  {
+    "name": "Null-Satisfaction",
+    "desc": "Während deiner Main Phase: Du kannst 1 FINSTERNIS Monster mit 0 ATK/DEF als Spezialbeschwörung von deiner Hand oder deinem Friedhof beschwören. Du kannst diese offene Karte von deiner Zauber- & Fallenzone auf den Friedhof legen; wirf deine gesamte Hand ab, dann füge deiner Hand bis zur Anzahl der abgeworfenen Karten „Satisfaction“-Karten mit unterschiedlichen Namen von deinem Deck hinzu, außer „Null-Satisfaction“. Du kannst jeden Effekt von „Null-Satisfaction“ nur einmal pro Spielzug verwenden, zusätzlich kannst du in dem Spielzug, in dem du einen der Effekte dieser Karte aktivierst, keine Spezialbeschwörungen vom Extra Deck durchführen, außer von Synchromonstern.",
+    "overallString": "[Zauber|Permanente]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308055.jpg?version=19.7"
+  },
+  {
+    "name": "Maximale Satisfaction",
+    "desc": "Falls du weniger Karten in deiner Hand hast als dein Gegner: Beschwöre bis zur Differenz zwischen der Anzahl der Karten in euren Händen „Satisfaction“-Monster und/oder FINSTERNIS Synchromonster als Spezialbeschwörung von deiner Hand und/oder deinem Friedhof, zusätzlich kannst du, nachdem diese Karte aufgelöst wurde, bis zum Ende deines nächsten Spielzugs keine Spezialbeschwörungen vom Extra Deck durchführen, außer von Synchromonstern. Falls sich diese Karte in deinem Friedhof befindet und du keine Karten in deiner Hand hast: Du kannst diese Karte setzen. Du kannst nur 1 Effekt von „Maximale Satisfaction“ pro Spielzug verwenden und in jenem Spielzug nur einmal.",
+    "overallString": "[Falle]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308074.jpg?version=19.7"
+  },
+  {
+    "name": "Satisfaction-Stolz",
+    "desc": "Für die Synchrobeschwörung eines FINSTERNIS Synchromonsters kannst du 1 „Satisfaction“-Monster, das du kontrollierst, als Empfänger behandeln. Du kannst jeden der folgenden Effekte von „Satisfaction-Stolz“ nur einmal pro Spielzug verwenden. Falls du keine Karten in deiner Hand hast: Du kannst deiner Hand 1 „Satisfaction“-Monster von deinem Deck hinzufügen. Du kannst 1 Karte abwerfen; beschwöre 2 „Satisfaction-Spielmarken“ (Unterweltler/FINSTERNIS/Stufe 2/ATK 0/DEF 0) als Spezialbeschwörung, zusätzlich kannst du für den Rest dieses Spielzugs keine Spezialbeschwörungen vom Extra Deck durchführen, außer von Synchromonstern.",
+    "overallString": "[Zauber|Spielfeld]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308054.jpg?version=19.7"
+  },
+  {
     "name": "Donnergeschoss",
     "desc": "Du kannst nur 1 „Donnergeschoss“ kontrollieren. Wenn diese Karte aufgelöst wird, kannst du deiner Hand 1 „Slifer der Himmelsdrache“ von deinem Friedhof hinzufügen. Dein Gegner kann als Reaktion auf die Aktivierung der Effekte deines „Slifer der Himmelsdrache“ keine Monstereffekte aktivieren. Falls du einen Effekt von „Slifer der Himmelsdrache“ aktivierst, solange diese Karte bereits offen in der Zauber- & Fallenzone liegt: Du kannst 1 offenes Monster wählen, das dein Gegner kontrolliert; annulliere seine Effekte und falls du dies tust, zerstöre es.",
     "overallString": "[Falle|Permanente]",
