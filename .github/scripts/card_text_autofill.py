@@ -29,6 +29,9 @@ USER_AGENT = "PreReleaseTranslations-CardTextAutofill/1.0"
 EN_PEND_SEP = "----------------------------------------"
 JP_PEND_SCALE_RE = re.compile(r"^\s*(\d+)\s*$")
 CJK_RE = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uff00-\uffef]")
+# A missing opening '<' in an OCG list link (currently PASO-JP050) leaves
+# this HTML fragment in the parsed effect. Keep its following card-name text.
+MALFORMED_OCG_LINK_RE = re.compile(r'''(?<![A-Za-z0-9_])a\s+href\s*=\s*(["'])/list/[^"']*\1\s*>''')
 TITLE_DISAMBIGUATOR_RE = re.compile(r"\s+\((?:card|Rush Duel|anime|manga|video game|character|archetype|series)\)$", re.IGNORECASE)
 YUGIPEDIA_LANG_FIELDS = {
     "en": ("", "text", "pendulum_effect"),
@@ -92,6 +95,16 @@ OFFICIAL_SLUGS_BY_SET_PREFIX = {
     "VJMP": "vj7",
     "VP26": "vp26",
     "YO12": "yo",
+    "YO13": "yo",
+    "YOS3": "yos",
+}
+
+# VP26 has two separate packs on the source site. The first three printings
+# remain on /vp26/; The God of Osiris Pack uses /vp262/.
+OFFICIAL_SLUGS_BY_SET_CODE = {
+    "VP26-JP004": "vp262",
+    "VP26-JP005": "vp262",
+    "VP26-JP006": "vp262",
 }
 
 
@@ -171,10 +184,10 @@ def set_code_for_entry(entry: PackEntry, lang: str) -> str | None:
     number = entry.card_id % 1000
     if number <= 0:
         return None
-    if lang in {"en", "fr"}:
+    if lang in {"en", "fr", "jp"}:
+        # A TCG-only entry has no implied JP printing with the same number.
+        # Keep the verified pack region even when looking for Japanese text.
         prefix = entry.pack_code if sep else f"{base}-JP"
-    elif lang == "jp":
-        prefix = f"{base}-JP"
     else:
         return None
     return f"{prefix}{number:03d}"
@@ -187,7 +200,7 @@ def set_code_prefix(set_code: str) -> str:
 
 def official_slug_for_set_code(set_code: str) -> str:
     prefix = set_code_prefix(set_code)
-    return OFFICIAL_SLUGS_BY_SET_PREFIX.get(prefix, prefix.lower())
+    return OFFICIAL_SLUGS_BY_SET_CODE.get(set_code, OFFICIAL_SLUGS_BY_SET_PREFIX.get(prefix, prefix.lower()))
 
 
 def pack_slug_for_entry(entry: PackEntry) -> str | None:
@@ -503,6 +516,7 @@ class OcgCardListParser(HTMLParser):
         return any(token in class_name.split() for token in ("n-mon", "e-mon", "r-mon", "f-mon", "s-mon", "x-mon", "l-mon", "magic", "trap"))
 
     def finish_text_cell(self, text: str) -> None:
+        text = MALFORMED_OCG_LINK_RE.sub("", text)
         if not text:
             return
         if self.pending_scale and JP_PEND_SCALE_RE.match(self.pending_scale):
@@ -596,6 +610,8 @@ def needs_source_text(current: str, original: str, lang: str) -> bool:
         # protected translator edit. Line-ending differences are not edits either.
         canonical = lambda value: normalize_lines(unicodedata.normalize("NFKC", value))
         if canonical(current) == canonical(original):
+            return True
+        if MALFORMED_OCG_LINK_RE.search(canonical(current)):
             return True
         # An older upstream effect may also differ in wording. Recognize only
         # unmistakable Chinese phrases, never Han characters alone: Japanese

@@ -16,6 +16,41 @@ import PromptPatcher as prompts
 
 
 class JapaneseCardTextTests(unittest.TestCase):
+    def test_split_pack_and_manga_volumes_use_their_actual_source_pages(self):
+        codes = {100264002: "VP26-JP002", 100264005: "VP26-JP005",
+                 100264006: "VP26-JP006", 100265003: "YOS3-JP003",
+                 100277001: "YO13-JP001"}
+        slugs = {100264002: "vp26", 100264005: "vp262",
+                 100264006: "vp262", 100265003: "yos", 100277001: "yo"}
+        for card_id, code in codes.items():
+            with self.subTest(card_id=card_id):
+                entry = source.PackEntry(card_id, "ETC", "etc.ydk")
+                self.assertEqual(source.set_code_for_entry(entry, "jp"), code)
+                self.assertEqual(source.pack_slug_for_entry(entry), slugs[card_id])
+
+    def test_japanese_lookup_does_not_invent_an_ocg_printing_for_tcg_card(self):
+        entry = source.PackEntry(101307081, "IMPH-EN", "IMPH-EN.ydk")
+        self.assertEqual(source.set_code_for_entry(entry, "jp"), "IMPH-EN081")
+
+    def test_broken_source_link_is_removed_without_losing_linked_effect_text(self):
+        parser = source.OcgCardListParser()
+        parser.feed('<td class="card-number">PASO-JP050</td>'
+                    '<td class="magic">ネオ・カオス・フォーム</td>'
+                    '<td class="card-text" colspan="9">自分の手札・除外状態の'
+                    'a href="/list/result/?name-c=カオス&amp;cate=儀式モンスター">'
+                    '「カオス」儀式モンスター</a>１体を儀式召喚する。</td>')
+        desc = parser.cards["PASO-JP050"].desc
+        self.assertEqual(desc, '自分の手札・除外状態の「カオス」儀式モンスター１体を儀式召喚する。')
+        self.assertFalse(source.needs_source_text(desc, "中文原文", "jp"))
+
+    def test_previously_imported_fullwidth_html_is_repaired_but_japanese_is_preserved(self):
+        ocg.configure("jp")
+        contaminated = '手札のa href="/list/result/?name-c=カオス">「カオス」儀式モンスター'
+        widened = ocg.normalize_jp_cdb_value("desc", contaminated)
+        self.assertTrue(source.needs_source_text(contaminated, "中文原文", "jp"))
+        self.assertTrue(source.needs_source_text(widened, "中文原文", "jp"))
+        self.assertFalse(source.needs_source_text('手札の「カオス」儀式モンスター', "中文原文", "jp"))
+
     def test_report_recognizes_formatted_japanese_but_keeps_chinese_and_unbound_names(self):
         with closing(sqlite3.connect(":memory:")) as conn:
             columns = ", ".join(f"str{i} TEXT" for i in range(1, 17))
