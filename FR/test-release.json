@@ -1,5 +1,65 @@
 [
   {
+    "name": "Punicorne Piña",
+    "desc": "Durant la Main Phase, si cette carte est dans votre main ou Cimetière (Effet Rapide) : vous pouvez cibler 1 monstre \"Piña\" que vous contrôlez ; Invoquez Spécialement cette carte (mais bannissez-la lorsqu'elle quitte le Terrain), et si vous le faites, renvoyez le monstre à la main. Vous ne pouvez utiliser cet effet de \"Punicorne Piña\" qu'une fois par tour. Une fois par Chaîne, lorsqu'une carte ou un effet qui cible cette carte sur le Terrain est activé (Effet Rapide) : placez 1 Monstre Pendule \"Piña\" depuis votre Extra Deck dans votre Zone Pendule.",
+    "overallString": "[Monstre|Effet] Illusion/Terre  [★8] 0/3000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308014.jpg?version=19.7"
+  },
+  {
+    "name": "Peroro Piña",
+    "desc": "Une fois par Chaîne, lorsqu'une carte ou un effet qui cible cette carte sur le Terrain est activé (Effet Rapide) : Invoquez Spécialement 1 \"Jeton Youpiña\" (LUMIÈRE/Illusion/Niveau 1/ATK 0/DEF 0), et aussi, vous ne pouvez pas utiliser de Jetons comme Matériel Lien le reste de ce tour. Vous ne pouvez utiliser chacun des effets suivants de \"Peroro Piña\" qu'une fois par tour. Si votre adversaire contrôle une carte : vous pouvez Invoquer Spécialement cette carte depuis votre main. Durant votre Main Phase : vous pouvez ajouter 1 monstre \"Piña\" non-EAU depuis votre Deck à votre main.",
+    "overallString": "[Monstre|Effet] Illusion/Eau  [★4] 0/2000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308015.jpg?version=19.7"
+  },
+  {
+    "name": "Lapapan Piña",
+    "desc": "Une fois par Chaîne, lorsqu'une carte ou un effet qui cible cette carte sur le Terrain est activé (Effet Rapide) : Invoquez Spécialement 1 \"Jeton Youpiña\" (LUMIÈRE/Illusion/Niveau 1/ATK 0/DEF 0) sur le Terrain de votre adversaire en Position de Défense. Vous ne pouvez utiliser chacun des effets suivants de \"Lapapan Piña\" qu'une fois par tour. Vous pouvez cibler 1 monstre \"Piña\" non-FEU sur le Terrain ; Invoquez Spécialement cette carte depuis votre main, et si vous le faites, changez la position de combat du monstre. Durant votre Main Phase : vous pouvez ajouter 1 Magie/Piège \"Piña\" depuis votre Deck à votre main.",
+    "overallString": "[Monstre|Effet|Syntoniseur] Illusion/Feu  [★4] 0/1800",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308016.jpg?version=19.7"
+  },
+  {
+    "name": "Poppom Piña",
+    "desc": "Vous pouvez cibler 1 monstre \"Piña\" non-VENT sur le Terrain ; Invoquez Spécialement 1 monstre \"Piña\" d'Attribut différent depuis votre Deck, et aussi, vous ne pouvez pas Invoquer Spécialement (monstres Illusion exclus) le reste de ce tour. Vous ne pouvez utiliser cet effet de \"Poppom Piña\" qu'une fois par tour. Une fois par Chaîne, lorsqu'une carte ou un effet qui cible cette carte sur le Terrain est activé (Effet Rapide) : Invoquez Spécialement 1 \"Jeton Youpiña\" (LUMIÈRE/Illusion/Niveau 1/ATK 0/DEF 0) sur le Terrain de votre adversaire en Position de Défense.",
+    "overallString": "[Monstre|Effet|Syntoniseur] Illusion/Vent  [★4] 0/1700",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308017.jpg?version=19.7"
+  },
+  {
+    "name": "Youpiña ! Fêfêfête !!",
+    "desc": "Échelle Pendule = 0\n[ Effet Pendule ]\nGagne ces effets selon le nombre de \"Jeton Youpiña\" sur le Terrain.\n● 2+ : Vos Monstres à Effet \"Piña\" ne peuvent pas être détruits au combat.\n● 4+ : Une fois par tour : vous pouvez ajouter 1 carte \"Piña\" depuis votre Deck, Cimetière ou bannissement à votre main.\n----------------------------------------\n[ Effet de Monstre ]\n1 monstre \"Piña\" + 1+ Jeton\nSi cette carte est Invoquée par Fusion : vous pouvez cibler un nombre de cartes sur le Terrain inférieur ou égal au nombre de Jetons utilisés comme son Matériel ; renvoyez-les à la main. Lorsque votre adversaire active une carte ou un effet qui ne cible aucune carte dans le Terrain ou Cimetière (Effet Rapide) : vous pouvez Sacrifier 1 Jeton ; annulez l'effet, puis vous pouvez placer cette carte dans votre Zone Pendule. Vous ne pouvez utiliser chaque effet de \"Youpiña ! Fêfêfête !!\" qu'une fois par tour.",
+    "overallString": "[Monstre|Effet|Fusion|Pendule] Illusion/Ténébres  [★8] 2400/0  0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308031.jpg?version=19.7"
+  },
+  {
+    "name": "Youpiña ! Papaparade !!",
+    "desc": "Échelle Pendule = 9\n[ Effet Pendule ]\nGagne ces effets selon le nombre de \"Jetons Youpiña\" sur le Terrain.\n● 3+ : Les Monstres à Effet \"Piña\" que vous contrôlez ne sont pas affectés par les effets activés de votre adversaire, sauf s'ils les ciblent.\n● 5+ : Une fois par tour : vous pouvez cibler max. 2 cartes sur le Terrain ; détruisez-les.\n----------------------------------------\n[ Effet de Monstre ]\n1 Syntoniseur + 1+ non-Syntoniseur\nSi cette carte est Invoquée par Synchronisation : vous pouvez cibler 1 autre carte \"Piña\" que vous contrôlez ; ajoutez 1 carte \"Piña\" de nom différent depuis votre Deck à votre main. Lorsque votre adversaire va Invoquer Spécialement un ou plusieurs monstres depuis l'Extra Deck (Effet Rapide) : vous pouvez Sacrifier 1 Jeton ; annulez l'Invocation, et si vous le faites, détruisez les monstres, puis vous pouvez placer cette carte dans votre Zone Pendule. Vous ne pouvez utiliser chaque effet de \"Youpiña ! Papaparade !!\" qu'une fois par tour.",
+    "overallString": "[Monstre|Effet|Synchro|Pendule] Illusion/Ténébres  [★8] 2800/0  9/9",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308039.jpg?version=19.7"
+  },
+  {
+    "name": "Youpiña ! Pupupunicorne !!",
+    "desc": "2+ monstres de Niveau 8\nSi un Jeton est sur le Terrain, vous pouvez aussi Invoquer par Xyz cette carte en utilisant 1 monstre \"Piña\" de Niveau 8 que vous contrôlez. Une fois par tour : vous pouvez cibler max. 3 autres monstres \"Piña\" que vous contrôlez ; attachez-les à cette carte. Une fois par Chaîne, lorsque votre adversaire active un effet de monstre (Effet Rapide) : vous pouvez détacher 1 Matériel de cette carte ; l'effet activé devient \"Détruisez 1 \"Jeton Youpiña\" sur le Terrain\".",
+    "overallString": "[Monstre|Effet|Xyz] Illusion/Lumiére  [☆8] 3000/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308040.jpg?version=19.7"
+  },
+  {
+    "name": "Planète Piña",
+    "desc": "Lorsque cette carte est activée : vous pouvez ajouter 1 carte \"Piña\" (\"Planète Piña\" exclue) depuis votre Deck à votre main. Une fois par tour : vous pouvez cibler 1 monstre Illusion que vous contrôlez ; il gagne 400 ATK pour chaque monstre \"Piña\" actuellement sur le Terrain. Une fois par tour, durant la End Phase, si le joueur du tour contrôle un \"Jeton Youpiña\" : il peut piocher 1 carte. Vous ne pouvez activer qu'1 \"Planète Piña\" par tour.",
+    "overallString": "[Magie|Terrain]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308056.jpg?version=19.7"
+  },
+  {
+    "name": "Cercle Piña",
+    "desc": "Ciblez 1 monstre sur le Terrain ; Invoquez Spécialement 1 \"Jeton Youpiña\" (LUMIÈRE/Illusion/Niveau 1/ATK 0/DEF 0) sur le Terrain de son contrôleur en Position de Défense. Durant votre Main Phase : vous pouvez bannir cette carte depuis votre Cimetière ; Invoquez par Fusion 1 Monstre Fusion Illusion depuis votre Extra Deck, en utilisant des monstres que vous contrôlez (un Jeton inclus) comme Matériel Fusion. Vous pouvez aussi utiliser des Jetons contrôlés par votre adversaire comme Matériel Fusion. Vous ne pouvez utiliser chaque effet de \"Cercle Piña\" qu'une fois par tour.",
+    "overallString": "[Magie|Jeu-Rapide]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308057.jpg?version=19.7"
+  },
+  {
+    "name": "Plongeon Piña",
+    "desc": "Ciblez un nombre de cartes face recto sur le Terrain inférieur ou égal au nombre de \"Jeton Youpiña\" que vous contrôlez ; annulez leurs effets jusqu'à la fin de ce tour. Si un ou plusieurs Monstres Xyz \"Piña\" face recto que vous contrôlez quittent le Terrain par une carte de l'adversaire tant que cette carte est dans votre Cimetière (même durant la Damage Step) : vous pouvez bannir cette carte ; Invoquez Spécialement autant de monstres \"Piña\" depuis votre Cimetière que possible. Vous ne pouvez utiliser chaque effet de \"Plongeon Piña\" qu'une fois par tour.",
+    "overallString": "[Piège]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308075.jpg?version=19.7"
+  },
+  {
     "name": "Nain Enfernité ZÉRO",
     "desc": "(Cette carte est toujours traitée comme carte \"Satisfaction\".)\nVous pouvez défausser cette carte ; envoyez 1 carte \"Satisfaction\" (\"Nain Enfernité ZÉRO\" exclu) depuis votre Deck au Cimetière. Si vous n'avez aucune carte dans votre main : vous pouvez bannir cette carte depuis votre Cimetière ; Invoquez Spécialement 1 monstre \"Satisfaction\" (monstres de Niveau 2 exclus) depuis votre Deck, et aussi, vous ne pouvez pas Invoquer Spécialement (Monstres Synchro exclus) depuis l'Extra Deck le reste de ce tour. Vous ne pouvez utiliser chaque effet de \"Nain Enfernité ZÉRO\" qu'une fois par tour.",
     "overallString": "[Monstre|Effet] Guerrier/Ténébres  [★2] 0/0",
