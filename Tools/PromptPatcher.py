@@ -832,7 +832,39 @@ def _prompt_localizations(lang: str, L: dict) -> dict:
         "ASK_XYZ_OVERLAY_CARD": L["XYZ_OVERLAY_PROMPT_CARD"],
     }
 
-def build_translation_pack(lang: str):
+_SETNAME_TOKEN_RE = re.compile(r"\{SETNAME:(0x[0-9a-f]+|[0-9]+)\}", re.IGNORECASE)
+
+
+def load_set_names(strings_path: str | Path | None) -> dict[int, str]:
+    """Read translator-owned archetype names; missing/ambiguous entries stay pending."""
+    if strings_path is None or not Path(strings_path).is_file():
+        return {}
+    names = {}
+    seen = set()
+    for line in Path(strings_path).read_text(encoding="utf-8-sig").splitlines():
+        match = re.fullmatch(r"\s*!setname\s+(0x[0-9a-f]+|[0-9]+)(?:\s+(.*?))?\s*", line, re.IGNORECASE)
+        if not match:
+            continue
+        code = int(match[1], 16 if match[1].lower().startswith("0x") else 10)
+        name = (match[2] or "").strip()
+        if code in seen:
+            names.pop(code, None)
+        elif name and not name.startswith("#"):
+            names[code] = name
+        seen.add(code)
+    return names
+
+
+def _resolve_set_names(template: str, names: dict[int, str]) -> str | None:
+    def code(match):
+        return int(match[1], 16 if match[1].lower().startswith("0x") else 10)
+
+    if any(code(match) not in names for match in _SETNAME_TOKEN_RE.finditer(template)):
+        return None
+    return _SETNAME_TOKEN_RE.sub(lambda match: names[code(match)], template)
+
+
+def build_translation_pack(lang: str, *, strings_path: str | Path | None = None):
     lang = (lang or "fr").lower().replace("_", "-")
     lang = {"jp": "ja", "ko": "kr", "pt-br": "pt"}.get(lang, lang)
     all_lang = _lang_strings()
@@ -35220,16 +35252,16 @@ def build_translation_pack(lang: str):
         "ja": '「ゴーストリック」', "kr": '"고스트릭"',
     }[lang]
     named_exact_map = {
-        # Piña is an archetype, so no numeric card-name binding is appropriate.
+        # Archetype names come from this locale's !setname entry, not a card ID.
         "是否在8星「皮呐」怪兽上面重叠?": {
-            "en": 'Xyz Summon using a Level 8 "Piña" monster as material?',
-            "fr": 'Invoquer Xyz en utilisant un monstre "Piña" de Niveau 8 comme Matériel ?',
-            "de": 'Als Xyz-Beschwörung beschwören, indem du ein „Piña“-Monster der Stufe 8 als Material verwendest?',
-            "es": '¿Invocar Xyz usando un monstruo "Piña" de Nivel 8 como material?',
-            "pt": 'Invocar por Invocação-Xyz usando um monstro "Piña" de Nível 8 como matéria?',
-            "it": 'Evocare Xyz utilizzando un mostro "Piña" di Livello 8 come materiale?',
-            "ja": 'レベル８の「ピィニャ」モンスターに重ねてＸ召喚しますか？',
-            "kr": '레벨 8의 "피냐" 몬스터 위에 겹쳐 엑시즈 소환하겠습니까?',
+            "en": 'Xyz Summon using a Level 8 "{SETNAME:0x2f5}" monster as material?',
+            "fr": 'Invoquer Xyz en utilisant un monstre "{SETNAME:0x2f5}" de Niveau 8 comme Matériel ?',
+            "de": 'Als Xyz-Beschwörung beschwören, indem du ein „{SETNAME:0x2f5}“-Monster der Stufe 8 als Material verwendest?',
+            "es": '¿Invocar Xyz usando un monstruo "{SETNAME:0x2f5}" de Nivel 8 como material?',
+            "pt": 'Invocar por Invocação-Xyz usando um monstro "{SETNAME:0x2f5}" de Nível 8 como matéria?',
+            "it": 'Evocare Xyz utilizzando un mostro "{SETNAME:0x2f5}" di Livello 8 come materiale?',
+            "ja": 'レベル８の「{SETNAME:0x2f5}」モンスターに重ねてＸ召喚しますか？',
+            "kr": '레벨 8의 "{SETNAME:0x2f5}" 몬스터 위에 겹쳐 엑시즈 소환하겠습니까?',
         }[lang],
         # These parenthesized conditions must survive card-name normalization.
         "特殊召唤衍生物(自己场上有连接怪兽)": {
@@ -35255,11 +35287,14 @@ def build_translation_pack(lang: str):
         "是否在里侧表示「鬼计」怪兽上面重叠超量召唤?":
             exact_map["是否在里侧表示{CARD}怪兽上面重叠超量召唤?"].replace("{CARD}", ghostrick_name),
     }
+    set_names = load_set_names(strings_path)
+    named_exact_map = {source: _resolve_set_names(template, set_names)
+                       for source, template in named_exact_map.items()}
     return {
         "lang": lang,
         "rush_exact_map": rush_exact_map,
         "rush_provenance": rush_provenance,
-        "localized_values": set(exact_map.values()) | set(rush_exact_map.values()) | set(named_exact_map.values()),
+        "localized_values": set(exact_map.values()) | set(rush_exact_map.values()) | {value for value in named_exact_map.values() if value is not None},
         "named_exact_map": named_exact_map,
         "exact_map": exact_map,      # normalized CN key -> localized output
         "regex_rules": regex_rules,  # applied with fullmatch (anchored semantics)
@@ -35374,10 +35409,12 @@ def _patch_one_text(s: str, pack: dict) -> str:
     if not isinstance(s, str) or not s:
         return s
 
-    key = s.strip().replace("？", "?").replace("（", "(").replace("）", ")")
-    named = pack.get("named_exact_map", {}).get(key)
-    if named is not None:
-        return named
+    # JP layout normalization can widen digits before a missing set name is filled.
+    key = unicodedata.normalize("NFKC", s.strip())
+    named = pack.get("named_exact_map", {})
+    if key in named:
+        # Do not let a missing set name fall through to a generic {CARD} rule.
+        return named[key] if named[key] is not None else s
 
     # Report-backed Rush strings are exact full cells. Keep every placeholder;
     # do not collapse multiple named choices or run partial replacements.
@@ -35429,10 +35466,10 @@ def _report_text_key(value: str) -> str:
     return normalize_cn_prompt(unicodedata.normalize("NFKC", value))
 
 
-def _report_localized_keys(lang) -> set[str]:
+def _report_localized_keys(lang, strings_path=None) -> set[str]:
     if not lang:
         return set()
-    pack = build_translation_pack(lang)
+    pack = build_translation_pack(lang, strings_path=strings_path)
     # Base labels also supply outputs for dynamic regex rules, which are not
     # all present in the exact-map values. Compare complete known templates;
     # neither Japanese punctuation nor an embedded name proves translation.
@@ -35447,8 +35484,8 @@ def _is_localized_report_text(value: str, localized_keys: set[str]) -> bool:
     return "{CARD}" not in unicodedata.normalize("NFKC", value) and _report_text_key(value) in localized_keys
 
 
-def collect_cn_cells(conn: sqlite3.Connection, lang=None):
-    localized = _report_localized_keys(lang)
+def collect_cn_cells(conn: sqlite3.Connection, lang=None, *, strings_path=None):
+    localized = _report_localized_keys(lang, strings_path)
     cur = conn.cursor()
     cols = [f"str{i}" for i in range(1, 17)]
     cur.execute("SELECT id," + ",".join(cols) + " FROM texts")
@@ -35491,10 +35528,11 @@ def _max_text_id(conn: sqlite3.Connection) -> int:
     row = conn.execute("SELECT MAX(id) FROM texts").fetchone()
     return int(row[0] or 0) if row else 0
 
-def build_remaining_cn_report(conn: sqlite3.Connection, cdb_file: str, out_path: Path) -> dict:
+def build_remaining_cn_report(conn: sqlite3.Connection, cdb_file: str, out_path: Path, *, strings_path=None) -> dict:
     report_lang = _infer_report_lang(out_path, cdb_file)
+    strings_path = strings_path if strings_path is not None else Path(cdb_file).with_name("test-strings.conf")
     try:
-        localized_outputs = _report_localized_keys(report_lang)
+        localized_outputs = _report_localized_keys(report_lang, strings_path)
     except ValueError:
         localized_outputs = set()
     str_cols = [f"str{i}" for i in range(1, 17)]
@@ -35546,9 +35584,10 @@ def build_remaining_cn_report(conn: sqlite3.Connection, cdb_file: str, out_path:
         "cards": cards,
     }
 
-def patch_cdb(cdb_file: str, lang: str = "fr", log_fn=None, report_limit: int = 25):
+def patch_cdb(cdb_file: str, lang: str = "fr", log_fn=None, report_limit: int = 25, *, strings_path=None):
     log = log_fn or (lambda msg: print(msg))
-    pack = build_translation_pack(lang)
+    strings_path = strings_path if strings_path is not None else Path(cdb_file).with_name("test-strings.conf")
+    pack = build_translation_pack(lang, strings_path=strings_path)
 
     conn = sqlite3.connect(str(cdb_file))
     cur = conn.cursor()
@@ -35582,7 +35621,7 @@ def patch_cdb(cdb_file: str, lang: str = "fr", log_fn=None, report_limit: int = 
     log(f"[Patch] {Path(cdb_file).name} lang={lang} updated_rows={updated_rows} updated_cells={updated_cells}")
 
     # Remaining CN report (unique strings, top N)
-    cells = collect_cn_cells(conn, lang=lang)
+    cells = collect_cn_cells(conn, lang=lang, strings_path=strings_path)
     freq = Counter(v for _, _, v in cells)
     samples = defaultdict(list)
     for cid, col, v in cells:
@@ -35599,20 +35638,21 @@ def patch_cdb(cdb_file: str, lang: str = "fr", log_fn=None, report_limit: int = 
 
     conn.close()
 
-def export_remaining_cn(cdb_file: str, out_path: str, log_fn=None):
+def export_remaining_cn(cdb_file: str, out_path: str, log_fn=None, *, strings_path=None):
     log = log_fn or (lambda msg: print(msg))
     out_path = Path(out_path)
+    strings_path = strings_path if strings_path is not None else Path(cdb_file).with_name("test-strings.conf")
 
     conn = sqlite3.connect(str(cdb_file))
     out_path.parent.mkdir(parents=True, exist_ok=True)
     try:
         if out_path.suffix.lower() == ".json":
-            report = build_remaining_cn_report(conn, cdb_file, out_path)
+            report = build_remaining_cn_report(conn, cdb_file, out_path, strings_path=strings_path)
             out_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             log(f"[Export] {report['meta']['unique_cn_strings']} unique strings -> {out_path}")
             return
 
-        cells = collect_cn_cells(conn)
+        cells = collect_cn_cells(conn, lang=_infer_report_lang(out_path, cdb_file), strings_path=strings_path)
     finally:
         conn.close()
 
@@ -35647,14 +35687,14 @@ def normalize_rush_prompt(value):
     value = value.replace("？", "?").replace("（", "(").replace("）", ")").strip()
     return _QUOTED_NAME_RE.sub("{CARD}", value)
 
-def patch_prompt(value, lang_or_pack="en"):
+def patch_prompt(value, lang_or_pack="en", *, strings_path=None):
     """Patch one UI cell, using a prebuilt pack for efficient database builds.
 
     Translations derived from offline models are marked in rush_provenance.
     Card names and embedded full effect bodies are deliberately left for the
     card-text-aware caller. Runtime performs no network or model inference.
     """
-    pack = build_translation_pack(lang_or_pack) if isinstance(lang_or_pack, str) else lang_or_pack
+    pack = build_translation_pack(lang_or_pack, strings_path=strings_path) if isinstance(lang_or_pack, str) else lang_or_pack
     return _patch_one_text(value, pack)
 
 def prompt_translation_status(source, value, pack):
