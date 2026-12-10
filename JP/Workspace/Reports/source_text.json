@@ -1,47 +1,10 @@
 {
   "language": "jp",
   "mode": "fill",
-  "candidates": 8,
+  "candidates": 3,
   "matched": 3,
-  "unmatched_ids": [
-    100264005,
-    100264006,
-    100265003,
-    100277001,
-    101307081
-  ],
-  "unresolved": [
-    {
-      "id": 100264005,
-      "name": "反击的手札",
-      "set_code": "VP26-JP005",
-      "reason": "No verified source match"
-    },
-    {
-      "id": 100264006,
-      "name": "召雷弹",
-      "set_code": "VP26-JP006",
-      "reason": "No verified source match"
-    },
-    {
-      "id": 100265003,
-      "name": "魔导书的贤才 巴特尔",
-      "set_code": "YOS3-JP003",
-      "reason": "No verified source match"
-    },
-    {
-      "id": 100277001,
-      "name": "破械断狱",
-      "set_code": "YO13-JP001",
-      "reason": "No verified source match"
-    },
-    {
-      "id": 101307081,
-      "name": "七剑驭者 纳哈德克斯",
-      "set_code": "IMPH-JP081",
-      "reason": "No verified source match"
-    }
-  ],
+  "unmatched_ids": [],
+  "unresolved": [],
   "matches": {
     "100270002": {
       "set_code": "TFGX-JP002",
