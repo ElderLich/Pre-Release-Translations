@@ -1,10 +1,20 @@
 {
   "language": "en",
   "mode": "refresh",
-  "candidates": 64,
-  "matched": 64,
-  "unmatched_ids": [],
-  "unresolved": [],
+  "candidates": 75,
+  "matched": 74,
+  "unmatched_ids": [
+    101308154
+  ],
+  "unresolved": [
+    {
+      "id": 101308154,
+      "name": "Satisfaction Token",
+      "set_code": "PASO-JP154",
+      "reason": "Printed set code does not match source page",
+      "source": "https://yugipedia.com/wiki/Satisfaction_Token"
+    }
+  ],
   "matches": {
     "100200300": {
       "set_code": "VJMP-JP300",
@@ -234,6 +244,22 @@
       "set_code": "PASO-JP004",
       "source": "https://yugipedia.com/wiki/Saggi_the_Dark_Sacrifice_Clown"
     },
+    "101308010": {
+      "set_code": "PASO-JP010",
+      "source": "https://yugipedia.com/wiki/Infernity_Dwarf_ZERO"
+    },
+    "101308011": {
+      "set_code": "PASO-JP011",
+      "source": "https://yugipedia.com/wiki/Infernity_Necromancer_ZERO"
+    },
+    "101308012": {
+      "set_code": "PASO-JP012",
+      "source": "https://yugipedia.com/wiki/Infernity_Archfiend_ZERO"
+    },
+    "101308013": {
+      "set_code": "PASO-JP013",
+      "source": "https://yugipedia.com/wiki/Infernity_Destroyer_ZERO"
+    },
     "101308022": {
       "set_code": "PASO-JP022",
       "source": "https://yugipedia.com/wiki/White-Horned_Buster_Dragon"
@@ -245,6 +271,18 @@
     "101308029": {
       "set_code": "PASO-JP029",
       "source": "https://yugipedia.com/wiki/Neo_Blue-Eyes_Hyper_Ultimate_Dragon"
+    },
+    "101308036": {
+      "set_code": "PASO-JP036",
+      "source": "https://yugipedia.com/wiki/Hundred_Eyes_Dragon_the_Eyes_of_the_Underworld"
+    },
+    "101308037": {
+      "set_code": "PASO-JP037",
+      "source": "https://yugipedia.com/wiki/Dark_Tuner_Infernity_Nightmare"
+    },
+    "101308038": {
+      "set_code": "PASO-JP038",
+      "source": "https://yugipedia.com/wiki/Earthbound_Titan_Ccapac_Apu"
     },
     "101308049": {
       "set_code": "PASO-JP049",
@@ -258,9 +296,21 @@
       "set_code": "PASO-JP051",
       "source": "https://yugipedia.com/wiki/Dimensional_Ascension"
     },
+    "101308054": {
+      "set_code": "PASO-JP054",
+      "source": "https://yugipedia.com/wiki/Satisfaction_Pride"
+    },
+    "101308055": {
+      "set_code": "PASO-JP055",
+      "source": "https://yugipedia.com/wiki/Zero_Satisfaction"
+    },
     "101308071": {
       "set_code": "PASO-JP071",
       "source": "https://yugipedia.com/wiki/Pandemic_Infection"
+    },
+    "101308074": {
+      "set_code": "PASO-JP074",
+      "source": "https://yugipedia.com/wiki/Max_Satisfaction"
     }
   }
 }
