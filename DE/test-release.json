@@ -1,5 +1,65 @@
 [
   {
+    "name": "Piña-Punicore",
+    "desc": "Während der Main Phase, falls sich diese Karte in deiner Hand oder deinem Friedhof befindet (Schnelleffekt): Du kannst 1 „Piña“-Monster wählen, das du kontrollierst; beschwöre diese Karte als Spezialbeschwörung (aber verbanne sie, wenn sie das Spielfeld verlässt) und falls du dies tust, gib jenes Monster auf die Hand zurück. Du kannst diesen Effekt von „Piña-Punicore“ nur einmal pro Spielzug verwenden. Einmal pro Kette, wenn eine Karte oder ein Effekt aktiviert wird, der diese Karte auf dem Spielfeld als Ziel wählt (Schnelleffekt): Lege 1 „Piña“-Pendelmonster von deinem Extra Deck in deine Pendelzone.",
+    "overallString": "[Monster|Effekt] Illusion/Erde  [★8] 0/3000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308014.jpg?version=19.7"
+  },
+  {
+    "name": "Piña-Peroro",
+    "desc": "Einmal pro Kette, wenn eine Karte oder ein Effekt aktiviert wird, der diese Karte auf dem Spielfeld als Ziel wählt (Schnelleffekt): Beschwöre 1 „Happiña-Spielmarke“ (Illusion/LICHT/Stufe 1/ATK 0/DEF 0) als Spezialbeschwörung, zusätzlich kannst du für den Rest dieses Spielzugs keine Spielmarken als Linkmaterial verwenden. Du kannst jeden der folgenden Effekte von „Piña-Peroro“ nur einmal pro Spielzug verwenden.\nFalls dein Gegner eine Karte kontrolliert: Du kannst diese Karte als Spezialbeschwörung von deiner Hand beschwören.\nWährend deiner Main Phase: Du kannst deiner Hand 1 Nicht-WASSER „Piña“-Monster von deinem Deck hinzufügen.",
+    "overallString": "[Monster|Effekt] Illusion/Wasser  [★4] 0/2000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308015.jpg?version=19.7"
+  },
+  {
+    "name": "Piña-Rapapan",
+    "desc": "Einmal pro Kette, wenn eine Karte oder ein Effekt aktiviert wird, der diese Karte auf dem Spielfeld als Ziel wählt (Schnelleffekt): Beschwöre 1 „Happiña-Spielmarke“ (Illusion/LICHT/Stufe 1/ATK 0/DEF 0) als Spezialbeschwörung auf die Spielfeldseite deines Gegners in die Verteidigungsposition. Du kannst jeden der folgenden Effekte von „Piña-Rapapan“ nur einmal pro Spielzug verwenden.\nDu kannst 1 Nicht-FEUER „Piña“-Monster auf dem Spielfeld wählen; beschwöre diese Karte als Spezialbeschwörung von deiner Hand und falls du dies tust, ändere die Kampfposition jenes Monsters.\nWährend deiner Main Phase: Du kannst deiner Hand 1 „Piña“-Zauber/Falle von deinem Deck hinzufügen.",
+    "overallString": "[Monster|Effekt|Empfänger] Illusion/Feuer  [★4] 0/1800",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308016.jpg?version=19.7"
+  },
+  {
+    "name": "Piña-Poppom",
+    "desc": "Du kannst 1 Nicht-WIND „Piña“-Monster auf dem Spielfeld wählen; beschwöre 1 „Piña“-Monster mit einer anderen Eigenschaft als Spezialbeschwörung von deinem Deck, zusätzlich kannst du für den Rest dieses Spielzugs keine Spezialbeschwörungen durchführen, außer von Illusion-Monstern. Du kannst diesen Effekt von „Piña-Poppom“ nur einmal pro Spielzug verwenden. Einmal pro Kette, wenn eine Karte oder ein Effekt aktiviert wird, der diese Karte auf dem Spielfeld als Ziel wählt (Schnelleffekt): Beschwöre 1 „Happiña-Spielmarke“ (Illusion/LICHT/Stufe 1/ATK 0/DEF 0) als Spezialbeschwörung auf die Spielfeldseite deines Gegners in die Verteidigungsposition.",
+    "overallString": "[Monster|Effekt|Empfänger] Illusion/Wind  [★4] 0/1700",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308017.jpg?version=19.7"
+  },
+  {
+    "name": "Happiña! Papaparty!!",
+    "desc": "Pendelbereich = 0\n[ Pendeleffekt ]\nErhält abhängig von der Anzahl der „Happiña-Spielmarken“ auf dem Spielfeld diese Effekte.\n● 2+: Deine „Piña“-Effektmonster können nicht durch Kampf zerstört werden.\n● 4+: Einmal pro Spielzug, während deiner Main Phase: Du kannst deiner Hand 1 „Piña“-Karte von deinem Deck, deinem Friedhof oder deinen verbannten Karten hinzufügen.\n----------------------------------------\n[ Monstereffekt ]\n1 „Piña“-Monster + 1+ Spielmarken\nFalls diese Karte als Fusionsbeschwörung beschworen wird: Du kannst bis zur Anzahl der als Material für sie verwendeten Spielmarken Karten auf dem Spielfeld wählen; gib sie auf die Hand zurück. Wenn dein Gegner eine Karte oder einen Effekt aktiviert, der keine Karten auf dem Spielfeld oder im Friedhof als Ziel wählt (Schnelleffekt): Du kannst 1 Spielmarke als Tribut anbieten; annulliere jenen Effekt, dann kannst du diese Karte in deine Pendelzone legen. Du kannst jeden Monstereffekt von „Happiña! Papaparty!!“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Monster|Effekt|Fusion|Pendel] Illusion/Finsternis  [★8] 2400/0  0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308031.jpg?version=19.7"
+  },
+  {
+    "name": "Happiña! Papaparade!!",
+    "desc": "Pendelbereich = 9\n[ Pendeleffekt ]\nErhält abhängig von der Anzahl der „Happiña-Spielmarken“ auf dem Spielfeld diese Effekte.\n● 3+: „Piña“-Effektmonster, die du kontrollierst, bleiben von aktivierten Effekten deines Gegners unberührt, außer von Effekten, die sie als Ziel wählen.\n● 5+: Einmal pro Spielzug: Du kannst bis zu 2 Karten auf dem Spielfeld wählen; zerstöre sie.\n----------------------------------------\n[ Monstereffekt ]\n1 Empfänger + 1+ Nicht-Empfänger-Monster\nFalls diese Karte als Synchrobeschwörung beschworen wird: Du kannst 1 andere „Piña“-Karte wählen, die du kontrollierst; füge deiner Hand 1 „Piña“-Karte mit einem anderen Namen von deinem Deck hinzu. Wenn dein Gegner ein oder mehr Monster als Spezialbeschwörung vom Extra Deck beschwören würde (Schnelleffekt): Du kannst 1 Spielmarke als Tribut anbieten; annulliere die Beschwörung und falls du dies tust, zerstöre jene Monster, dann kannst du diese Karte in deine Pendelzone legen. Du kannst jeden Monstereffekt von „Happiña! Papaparade!!“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Monster|Effekt|Synchro|Pendel] Illusion/Finsternis  [★8] 2800/0  9/9",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308039.jpg?version=19.7"
+  },
+  {
+    "name": "Happiña! Pupupunicore!!",
+    "desc": "2+ Monster der Stufe 8\nFalls sich eine Spielmarke auf dem Spielfeld befindet, kannst du diese Karte auch als Xyz-Beschwörung beschwören, indem du 1 „Piña“-Monster der Stufe 8 verwendest, das du kontrollierst. Einmal pro Spielzug: Du kannst bis zu 3 andere „Piña“-Monster wählen, die du kontrollierst; hänge sie als Material an diese Karte an. Einmal pro Kette, wenn dein Gegner einen Monstereffekt aktiviert (Schnelleffekt): Du kannst 1 Material von dieser Karte abhängen; der aktivierte Effekt wird zu „Zerstöre 1 „Happiña-Spielmarke“ auf dem Spielfeld“.",
+    "overallString": "[Monster|Effekt|Xyz] Illusion/Licht  [☆8] 3000/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308040.jpg?version=19.7"
+  },
+  {
+    "name": "Piña-Planet",
+    "desc": "Wenn diese Karte aufgelöst wird, kannst du deiner Hand 1 „Piña“-Karte von deinem Deck hinzufügen, außer „Piña-Planet“. Einmal pro Spielzug: Du kannst 1 Illusion-Monster wählen, das du kontrollierst; es erhält für jedes „Piña“-Monster, das sich derzeit auf dem Spielfeld befindet, 400 ATK. Einmal pro Spielzug, während der End Phase, falls der Zugspieler eine „Happiña-Spielmarke“ kontrolliert: Er kann 1 Karte ziehen. Du kannst nur 1 „Piña-Planet“ pro Spielzug aktivieren.",
+    "overallString": "[Zauber|Spielfeld]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308056.jpg?version=19.7"
+  },
+  {
+    "name": "Piña-Kreis",
+    "desc": "Wähle 1 Monster auf dem Spielfeld; beschwöre 1 „Happiña-Spielmarke“ (Illusion/LICHT/Stufe 1/ATK 0/DEF 0) als Spezialbeschwörung auf die Spielfeldseite seines Beherrschers in die Verteidigungsposition. Während deiner Main Phase: Du kannst diese Karte von deinem Friedhof verbannen; beschwöre 1 Illusion-Fusionsmonster als Fusionsbeschwörung von deinem Extra Deck und verwende dafür Monster, die du kontrollierst, darunter eine Spielmarke, als Material. Du kannst dafür auch Spielmarken verwenden, die dein Gegner kontrolliert. Du kannst jeden Effekt von „Piña-Kreis“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Zauber|Schnell]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308057.jpg?version=19.7"
+  },
+  {
+    "name": "Piña-Sturzflug",
+    "desc": "Wähle bis zur Anzahl der „Happiña-Spielmarken“, die du kontrollierst, offene Karten auf dem Spielfeld; annulliere bis zum Ende dieses Spielzugs ihre Effekte. Falls ein oder mehr offene „Piña“-Xyz-Monster, die du kontrollierst, durch eine Karte deines Gegners das Spielfeld verlassen, solange sich diese Karte in deinem Friedhof befindet, auch während des Damage Steps: Du kannst diese Karte verbannen; beschwöre so viele „Piña“-Monster wie möglich als Spezialbeschwörung von deinem Friedhof. Du kannst jeden Effekt von „Piña-Sturzflug“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Falle]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308075.jpg?version=19.7"
+  },
+  {
     "name": "Ewig infernaler Zwerg ZERO",
     "desc": "(Diese Karte wird immer als „Satisfaction“-Karte behandelt.)\nDu kannst diese Karte abwerfen; lege 1 „Satisfaction“-Karte von deinem Deck auf den Friedhof, außer „Ewig infernaler Zwerg ZERO“. Falls du keine Karten in deiner Hand hast: Du kannst diese Karte von deinem Friedhof verbannen; beschwöre 1 „Satisfaction“-Monster als Spezialbeschwörung von deinem Deck, außer einem Monster der Stufe 2, zusätzlich kannst du für den Rest dieses Spielzugs keine Spezialbeschwörungen vom Extra Deck durchführen, außer von Synchromonstern. Du kannst jeden Effekt von „Ewig infernaler Zwerg ZERO“ nur einmal pro Spielzug verwenden.",
     "overallString": "[Monster|Effekt] Krieger/Finsternis  [★2] 0/0",
