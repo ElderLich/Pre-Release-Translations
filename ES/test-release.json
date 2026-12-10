@@ -1,5 +1,65 @@
 [
   {
+    "name": "Piña Punicore",
+    "desc": "(Efecto Rápido): Durante la Main Phase, si esta carta está en tu mano o Cementerio: puedes seleccionar 1 monstruo \"Piña\" que controles; Invoca esta carta de Modo Especial (pero destiérrala cuando deje el Campo) y, si lo haces, devuelve ese monstruo a la mano.\r\nSólo puedes usar este efecto de \"Piña Punicore\" una vez por turno.\r\nUna vez por Cadena, cuando es activada una carta o efecto que selecciona esta carta en el Campo (Efecto Rápido): Coloca 1 Monstruo de Péndulo \"Piña\" desde tu Deck Extra en tu Zona de Péndulo.",
+    "overallString": "[Monstruo|Efecto] Ilusión/TIERRA  [★8] 0/3000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308014.jpg?version=19.7"
+  },
+  {
+    "name": "Piña Peroro",
+    "desc": "Una vez por Cadena, cuando es activada una carta o efecto que selecciona esta carta en el Campo (Efecto Rápido): Invoca de Modo Especial 1 \"Ficha Happiña\" (Ilusión/LUZ/Nivel 1/ATK 0/DEF 0), y además no puedes usar Fichas como Material de Enlace por el resto de este turno.\r\nSólo puedes usar cada uno de los siguientes efectos de \"Piña Peroro\" una vez por turno.\r\nSi tu adversario controla una carta: puedes Invocar esta carta de Modo Especial desde tu mano.\r\nDurante tu Main Phase: puedes añadir a tu mano 1 monstruo \"Piña\" que no sea de AGUA desde tu Deck.",
+    "overallString": "[Monstruo|Efecto] Ilusión/AGUA  [★4] 0/2000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308015.jpg?version=19.7"
+  },
+  {
+    "name": "Piña Rapapan",
+    "desc": "Una vez por Cadena, cuando es activada una carta o efecto que selecciona esta carta en el Campo (Efecto Rápido): Invoca de Modo Especial 1 \"Ficha Happiña\" (Ilusión/LUZ/Nivel 1/ATK 0/DEF 0) al Campo de tu adversario en Posición de Defensa.\r\nSólo puedes usar cada uno de los siguientes efectos de \"Piña Rapapan\" una vez por turno.\r\nPuedes seleccionar 1 monstruo \"Piña\" que no sea de FUEGO en el Campo; Invoca esta carta de Modo Especial desde tu mano y, si lo haces, cambia la posición de batalla de ese monstruo.\r\nDurante tu Main Phase: puedes añadir a tu mano 1 Mágica/Trampa \"Piña\" desde tu Deck.",
+    "overallString": "[Monstruo|Efecto|Cantante] Ilusión/FUEGO  [★4] 0/1800",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308016.jpg?version=19.7"
+  },
+  {
+    "name": "Piña Poppom",
+    "desc": "Puedes seleccionar 1 monstruo \"Piña\" que no sea de VIENTO en el Campo; Invoca de Modo Especial 1 monstruo \"Piña\" con un Atributo diferente al suyo desde tu Deck, y además no puedes Invocar de Modo Especial por el resto de este turno, excepto monstruos de Ilusión.\r\nSólo puedes usar este efecto de \"Piña Poppom\" una vez por turno.\r\nUna vez por Cadena, cuando es activada una carta o efecto que selecciona esta carta en el Campo (Efecto Rápido): Invoca de Modo Especial 1 \"Ficha Happiña\" (Ilusión/LUZ/Nivel 1/ATK 0/DEF 0) al Campo de tu adversario en Posición de Defensa.",
+    "overallString": "[Monstruo|Efecto|Cantante] Ilusión/VIENTO  [★4] 0/1700",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308017.jpg?version=19.7"
+  },
+  {
+    "name": "¡Happiña! ¡Papafiesta!!",
+    "desc": "←◊0 Escala 0◊→\r\n【Efecto de Péndulo】\r\nGana estos efectos basados en el número de \"Fichas Happiña\" en el Campo.\r\n● 2+: Tus Monstruos de Efecto \"Piña\" no pueden ser destruidos en batalla.\r\n● 4+: Una vez por turno: puedes añadir a tu mano 1 carta \"Piña\" desde tu Deck, Cementerio o destierro.\r\n━━━━━━━━━━━━━━━━━━━━━━━\r\n【Efecto de Monstruo】\t\r\n1 monstruo \"Piña\" + 1+ Fichas\r\nSi esta carta es Invocada por Fusión: puedes seleccionar cartas en el Campo hasta el número de Fichas usadas como su material; devuélvelas a la mano.\r\nCuando tu adversario activa una carta o efecto que no selecciona ninguna carta en el Campo o Cementerio (Efecto Rápido): puedes Sacrificar 1 Ficha; niega ese efecto y después puedes Colocar esta carta en tu Zona de Péndulo.\r\nSólo puedes usar cada efecto de \"¡Happiña! ¡Papafiesta!!\" una vez por turno.",
+    "overallString": "[Monstruo|Efecto|Fusión|Péndulo] Ilusión/OSCURIDAD  [★8] 2400/0  0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308031.jpg?version=19.7"
+  },
+  {
+    "name": "¡Happiña! ¡Papaparada!!",
+    "desc": "←◊9 Escala 9◊→\r\n【Efecto de Péndulo】\r\nGana estos efectos basados en el número de \"Fichas Happiña\" en el Campo.\r\n● 3+: Los Monstruos de Efecto \"Piña\" que controlas no son afectados por los efectos de cartas activadas de tu adversario, a menos que los seleccionen.\r\n● 5+: Una vez por turno: puedes seleccionar hasta 2 cartas en el Campo; destrúyelas.\r\n━━━━━━━━━━━━━━━━━━━━━━━\r\n【Efecto de Monstruo】\t\r\n1 Cantante + 1+ monstruos que no sean Cantantes\r\nSi esta carta es Invocada por Sincronía: puedes seleccionar 1 otra carta \"Piña\" que controles; añade a tu mano 1 carta \"Piña\" con un nombre diferente desde tu Deck.\r\nCuando tu adversario fuera a Invocar de Modo Especial uno o más monstruos desde el Deck Extra (Efecto Rápido): puedes Sacrificar 1 Ficha; niega la Invocación y, si lo haces, destruye ese o esos monstruos y después puedes Colocar esta carta en tu Zona de Péndulo.\r\nSólo puedes usar cada efecto de \"¡Happiña! ¡Papaparada!!\" una vez por turno.",
+    "overallString": "[Monstruo|Efecto|Sincronía|Péndulo] Ilusión/OSCURIDAD  [★8] 2800/0  9/9",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308039.jpg?version=19.7"
+  },
+  {
+    "name": "¡Happiña! ¡Pupupunicore!!",
+    "desc": "2+ monstruos de Nivel 8\t\r\nSi hay una Ficha en el Campo, también puedes Invocar por Xyz esta carta usando 1 monstruo \"Piña\" de Nivel 8 que controles.\r\nUna vez por turno: puedes seleccionar hasta 3 otros monstruos \"Piña\" que controles; acóplalos a esta carta.\r\nUna vez por Cadena, cuando tu adversario activa un efecto de monstruo (Efecto Rápido): puedes desacoplar 1 material de esta carta; el efecto activado se convierte en \"Destruye 1 \\\"Ficha Happiña\\\" en el Campo\".",
+    "overallString": "[Monstruo|Efecto|Xyz] Ilusión/LUZ  [☆8] 3000/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308040.jpg?version=19.7"
+  },
+  {
+    "name": "Planeta Piña",
+    "desc": "Cuando esta carta es activada: puedes añadir a tu mano 1 carta \"Piña\" desde tu Deck, excepto \"Planeta Piña\".\r\nUna vez por turno: puedes seleccionar 1 monstruo de Ilusión que controles; incrementa su ATK en 400 por cada monstruo \"Piña\" actualmente en el Campo.\r\nUna vez por turno, durante la End Phase, si el jugador del turno controla una \"Ficha Happiña\": puede robar 1 carta.\r\nSólo puedes activar 1 \"Planeta Piña\" por turno.",
+    "overallString": "[Mágica|Campo]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308056.jpg?version=19.7"
+  },
+  {
+    "name": "Círculo Piña",
+    "desc": "Selecciona 1 monstruo en el Campo; Invoca de Modo Especial 1 \"Ficha Happiña\" (Ilusión/LUZ/Nivel 1/ATK 0/DEF 0) al Campo de su controlador en Posición de Defensa.\r\nDurante tu Main Phase: puedes desterrar esta carta en tu Cementerio; Invoca por Fusión 1 Monstruo de Fusión de Ilusión desde tu Deck Extra, usando monstruos que controles, incluyendo una Ficha, como material. También puedes usar Fichas que controle tu adversario como material.\r\nSólo puedes usar cada efecto de \"Círculo Piña\" una vez por turno.",
+    "overallString": "[Mágica|Juego Rápido]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308057.jpg?version=19.7"
+  },
+  {
+    "name": "Inmersión Piña",
+    "desc": "Selecciona cartas boca arriba en el Campo hasta el número de \"Fichas Happiña\" que controles; niega sus efectos hasta el final de este turno.\r\nSi uno o más Monstruos Xyz \"Piña\" boca arriba que controlas dejan el Campo por una carta de tu adversario mientras esta carta está en tu Cementerio (incluso durante el Damage Step): puedes desterrar esta carta; Invoca de Modo Especial tantos monstruos \"Piña\" desde tu Cementerio como sea posible.\r\nSólo puedes usar cada efecto de \"Inmersión Piña\" una vez por turno.",
+    "overallString": "[Trampa]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308075.jpg?version=19.7"
+  },
+  {
     "name": "Enano Inférnico ZERO",
     "desc": "(Esta carta se trata siempre como una carta \"Satisfacción\".)\t\r\nPuedes descartar esta carta; manda al Cementerio 1 carta \"Satisfacción\" desde tu Deck, excepto \"Enano Inférnico ZERO\".\r\nSi no tienes cartas en tu mano: puedes desterrar esta carta en tu Cementerio; Invoca de Modo Especial 1 monstruo \"Satisfacción\" desde tu Deck, excepto un monstruo de Nivel 2, y además no puedes Invocar de Modo Especial desde el Deck Extra por el resto de este turno, excepto Monstruos de Sincronía.\r\nSólo puedes usar cada efecto de \"Enano Inférnico ZERO\" una vez por turno.",
     "overallString": "[Monstruo|Efecto] Guerrero/OSCURIDAD  [★2] 0/0",
