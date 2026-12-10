@@ -1,5 +1,65 @@
 [
   {
+    "name": "Enano Inférnico ZERO",
+    "desc": "(Esta carta se trata siempre como una carta \"Satisfacción\".)\t\r\nPuedes descartar esta carta; manda al Cementerio 1 carta \"Satisfacción\" desde tu Deck, excepto \"Enano Inférnico ZERO\".\r\nSi no tienes cartas en tu mano: puedes desterrar esta carta en tu Cementerio; Invoca de Modo Especial 1 monstruo \"Satisfacción\" desde tu Deck, excepto un monstruo de Nivel 2, y además no puedes Invocar de Modo Especial desde el Deck Extra por el resto de este turno, excepto Monstruos de Sincronía.\r\nSólo puedes usar cada efecto de \"Enano Inférnico ZERO\" una vez por turno.",
+    "overallString": "[Monstruo|Efecto] Guerrero/OSCURIDAD  [★2] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308010.jpg?version=19.7"
+  },
+  {
+    "name": "Nigromante Inférnico ZERO",
+    "desc": "(Esta carta se trata siempre como una carta \"Satisfacción\".)\t\r\nPuedes descartar esta carta; inmediatamente después de que se resuelva este efecto, Invoca de Modo Normal 1 monstruo de OSCURIDAD con 0 ATK/DEF.\r\nPuedes seleccionar 1 monstruo de OSCURIDAD con 0 ATK/DEF en tu Cementerio o destierro, o puedes seleccionar 2 si no tienes cartas en tu mano; Invoca de Modo Especial ese o esos monstruos, y además no puedes Invocar de Modo Especial desde el Deck Extra por el resto de este turno, excepto Monstruos de Sincronía.\r\nSólo puedes usar cada efecto de \"Nigromante Inférnico ZERO\" una vez por turno.",
+    "overallString": "[Monstruo|Efecto] Demonio/OSCURIDAD  [★3] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308011.jpg?version=19.7"
+  },
+  {
+    "name": "Archidemonio Inférnico ZERO",
+    "desc": "(Esta carta se trata siempre como una carta \"Satisfacción\".)\t\r\nSi controlas un monstruo de OSCURIDAD con 0 ATK/DEF: puedes Invocar esta carta de Modo Especial desde tu mano.\r\nSi esta carta es Invocada de Modo Normal o Especial: puedes Colocar 1 Mágica/Trampa \"Satisfacción\" desde tu Deck y después, si no tienes cartas en tu mano, puedes añadir a tu mano 1 carta \"Satisfacción\" desde tu Deck.\r\nSólo puedes usar cada efecto de \"Archidemonio Inférnico ZERO\" una vez por turno.",
+    "overallString": "[Monstruo|Efecto] Demonio/OSCURIDAD  [★4] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308012.jpg?version=19.7"
+  },
+  {
+    "name": "Destructor Inférnico ZERO",
+    "desc": "(Esta carta se trata siempre como una carta \"Satisfacción\".)\t\r\n(Efecto Rápido): Durante la Main Phase: puedes descartar cualquier número de cartas, incluyendo esta carta; inflige 200 de daño a tu adversario por cada carta descartada y después, si tienes 4 o más cartas \"Satisfacción\" en tu Cementerio, puedes destruir 1 monstruo en el Campo.\r\nSi no tienes cartas en tu mano: puedes Invocar esta carta de Modo Especial desde tu Cementerio como un Cantante y, si lo haces, recibes 1600 de daño.\r\nSólo puedes usar cada efecto de \"Destructor Inférnico ZERO\" una vez por turno.",
+    "overallString": "[Monstruo|Efecto] Demonio/OSCURIDAD  [★6] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308013.jpg?version=19.7"
+  },
+  {
+    "name": "Dragón de los Cien Ojos, los Ojos del Inframundo",
+    "desc": "1 Cantante de OSCURIDAD + 1+ monstruos que no sean Cantantes\t\r\nSi esta carta es Invocada por Sincronía o destruida: puedes añadir a tu mano 1 carta \"Satisfacción\" o 1 Trampa \"Inférnico\" desde tu Deck.\r\nUna vez mientras está boca arriba en el Campo, si no tienes cartas en tu mano: puedes desterrar 1 Monstruo de Sincronía Demonio de OSCURIDAD desde tu Deck Extra; el nombre de esta carta se convierte en el nombre original de ese monstruo y gana los efectos originales de ese monstruo.\r\nSólo puedes usar cada efecto de \"Dragón de los Cien Ojos, los Ojos del Inframundo\" una vez por turno.",
+    "overallString": "[Monstruo|Efecto|Sincronía] Dragón/OSCURIDAD  [★8] 3000/2500",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308036.jpg?version=19.7"
+  },
+  {
+    "name": "Cantante Oscuro Pesadilla Inférnica",
+    "desc": "1 Cantante de OSCURIDAD + 1 monstruo que no sea Cantante\t\r\nDebe ser primero Invocado por Sincronía, o Invocado de Modo Especial (desde tu Deck Extra) Sacrificando 2 monstruos \"Satisfacción\" boca arriba.\r\nUna vez por turno, si no tienes cartas en tu mano (Efecto Rápido): puedes Sacrificar tanto esta carta boca arriba como 1 monstruo que no sea Cantante boca arriba con un Nivel menor y, si lo haces, Invoca de Modo Especial 1 Monstruo de Sincronía de OSCURIDAD desde tu Deck Extra con un Nivel igual a la diferencia de Niveles de esos monstruos (esto se trata como una Invocación por Sincronía).",
+    "overallString": "[Monstruo|Efecto|Cantante|Sincronía] Guerrero/OSCURIDAD  [★10] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308037.jpg?version=19.7"
+  },
+  {
+    "name": "Titán Terrestre Ccapac Apu",
+    "desc": "1 Cantante de OSCURIDAD + 1+ monstruos que no sean Cantantes\t\r\nMientras haya una carta en la Zona del Campo, esta carta puede atacar directamente, y además los monstruos de tu adversario no pueden seleccionarla para ataques. No es afectada por los efectos de Mágicas/Trampas activadas mientras no tengas cartas en tu mano.\r\nUna vez por turno (Efecto Rápido): puedes seleccionar 1 carta boca arriba en el Campo; destrúyela y, si era un monstruo, esta carta gana ATK igual al ATK original de ese monstruo hasta el final de este turno.",
+    "overallString": "[Monstruo|Efecto|Sincronía] Demonio/OSCURIDAD  [★12] 3500/3000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308038.jpg?version=19.7"
+  },
+  {
+    "name": "Satisfacción Cero",
+    "desc": "Durante tu Main Phase: puedes Invocar de Modo Especial 1 monstruo de OSCURIDAD con 0 ATK/DEF desde tu mano o Cementerio.\r\nPuedes mandar esta carta boca arriba desde tu Zona de Mágicas y Trampas al Cementerio; descarta toda tu mano y después añade a tu mano cartas \"Satisfacción\" con nombres diferentes entre sí desde tu Deck, excepto \"Satisfacción Cero\", hasta el número de cartas descartadas.\r\nSólo puedes usar cada efecto de \"Satisfacción Cero\" una vez por turno, y además no puedes Invocar de Modo Especial desde el Deck Extra el turno en que activas cualquiera de los efectos de esta carta, excepto Monstruos de Sincronía.",
+    "overallString": "[Mágica|Continua]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308055.jpg?version=19.7"
+  },
+  {
+    "name": "Satisfacción Máxima",
+    "desc": "Si tienes menos cartas en tu mano que tu adversario: Invoca de Modo Especial monstruos \"Satisfacción\" y/o Monstruos de Sincronía de OSCURIDAD desde tu mano y/o Cementerio hasta la diferencia entre el número de cartas en las manos, y además no puedes Invocar de Modo Especial desde el Deck Extra hasta el final de tu próximo turno después de que esta carta se resuelva, excepto Monstruos de Sincronía.\r\nSi esta carta está en tu Cementerio y no tienes cartas en tu mano: puedes Colocar esta carta.\r\nSólo puedes usar 1 efecto de \"Satisfacción Máxima\" por turno, y sólo una vez ese turno.",
+    "overallString": "[Trampa]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308074.jpg?version=19.7"
+  },
+  {
+    "name": "Orgullo de la Satisfacción",
+    "desc": "Para la Invocación por Sincronía de un Monstruo de Sincronía de OSCURIDAD, puedes tratar 1 monstruo \"Satisfacción\" que controles como un Cantante.\r\nSólo puedes usar cada uno de los siguientes efectos de \"Orgullo de la Satisfacción\" una vez por turno.\r\nSi no tienes cartas en tu mano: puedes añadir a tu mano 1 monstruo \"Satisfacción\" desde tu Deck.\r\nPuedes descartar 1 carta; Invoca de Modo Especial 2 \"Fichas de Satisfacción\" (Demonio/OSCURIDAD/Nivel 2/ATK 0/DEF 0), y además no puedes Invocar de Modo Especial desde el Deck Extra por el resto de este turno, excepto Monstruos de Sincronía.",
+    "overallString": "[Mágica|Campo]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308054.jpg?version=19.7"
+  },
+  {
     "name": "Estallido de Rayo",
     "desc": "Sólo puedes controlar 1 \"Estallido de Rayo\".\r\nCuando esta carta es activada: puedes añadir a tu mano 1 \"Slifer el Dragón del Cielo\" desde tu Cementerio.\r\nTu adversario no puede activar efectos de monstruos en respuesta a la activación de los efectos de tu \"Slifer el Dragón del Cielo\".\r\nSi tu \"Slifer el Dragón del Cielo\" activa su efecto mientras esta carta ya está boca arriba en la Zona de Mágicas y Trampas: puedes seleccionar 1 monstruo boca arriba que controle tu adversario; niega sus efectos y, si lo haces, destruye ese monstruo.",
     "overallString": "[Trampa|Continua]",
