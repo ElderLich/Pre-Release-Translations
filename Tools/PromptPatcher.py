@@ -854,6 +854,46 @@ def build_translation_pack(lang: str):
 
     # Extra phrases (keep phrase-level; avoid single-word glue)
     extras = {
+        "特殊召唤并回到手卡": {
+            "en": "Special Summon and return to the hand",
+            "fr": "Invoquer Spécialement et renvoyer à la main",
+            "de": "Als Spezialbeschwörung beschwören und auf die Hand zurückgeben",
+            "es": "Invocar de Modo Especial y devolver a la mano",
+            "pt": "Invocar por Invocação-Especial e devolver para a mão",
+            "it": "Evocare Specialmente e far ritornare in mano",
+            "ja": "特殊召喚し、手札に戻す",
+            "kr": "특수 소환하고 패로 되돌린다",
+        },
+        "特殊召唤并变更表示形式": {
+            "en": "Special Summon and change battle position",
+            "fr": "Invoquer Spécialement et changer la position de combat",
+            "de": "Als Spezialbeschwörung beschwören und die Kampfposition ändern",
+            "es": "Invocar de Modo Especial y cambiar la posición de batalla",
+            "pt": "Invocar por Invocação-Especial e mudar a posição de batalha",
+            "it": "Evocare Specialmente e cambiare la posizione di combattimento",
+            "ja": "特殊召喚し、表示形式を変更する",
+            "kr": "특수 소환하고 표시 형식을 변경한다",
+        },
+        "是否在自己的灵摆区域放置？": {
+            "en": "Place this card in your Pendulum Zone?",
+            "fr": "Placer cette carte dans votre Zone Pendule ?",
+            "de": "Diese Karte in deine Pendelzone legen?",
+            "es": "¿Colocar esta carta en tu Zona de Péndulo?",
+            "pt": "Colocar este card na sua Zona de Pêndulo?",
+            "it": "Mettere questa carta nella tua Zona Pendulum?",
+            "ja": "このカードを自分のＰゾーンに置きますか？",
+            "kr": "이 카드를 자신의 펜듈럼 존에 놓겠습니까?",
+        },
+        "变更效果": {
+            "en": "Change the effect",
+            "fr": "Changer l'effet",
+            "de": "Den Effekt ändern",
+            "es": "Cambiar el efecto",
+            "pt": "Mudar o efeito",
+            "it": "Cambiare l'effetto",
+            "ja": "効果を変更する",
+            "kr": "효과를 변경한다",
+        },
         "得到卡名与效果": {
             "en": "Gain the name and effects",
             "fr": "Obtenir le nom et les effets",
@@ -35180,6 +35220,17 @@ def build_translation_pack(lang: str):
         "ja": '「ゴーストリック」', "kr": '"고스트릭"',
     }[lang]
     named_exact_map = {
+        # Piña is an archetype, so no numeric card-name binding is appropriate.
+        "是否在8星「皮呐」怪兽上面重叠?": {
+            "en": 'Xyz Summon using a Level 8 "Piña" monster as material?',
+            "fr": 'Invoquer Xyz en utilisant un monstre "Piña" de Niveau 8 comme Matériel ?',
+            "de": 'Als Xyz-Beschwörung beschwören, indem du ein „Piña“-Monster der Stufe 8 als Material verwendest?',
+            "es": '¿Invocar Xyz usando un monstruo "Piña" de Nivel 8 como material?',
+            "pt": 'Invocar por Invocação-Xyz usando um monstro "Piña" de Nível 8 como matéria?',
+            "it": 'Evocare Xyz utilizzando un mostro "Piña" di Livello 8 come materiale?',
+            "ja": 'レベル８の「ピィニャ」モンスターに重ねてＸ召喚しますか？',
+            "kr": '레벨 8의 "피냐" 몬스터 위에 겹쳐 엑시즈 소환하겠습니까?',
+        }[lang],
         # These parenthesized conditions must survive card-name normalization.
         "特殊召唤衍生物(自己场上有连接怪兽)": {
             "en": "Special Summon a Token (you control a Link Monster)",
