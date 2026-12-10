@@ -1,5 +1,65 @@
 [
   {
+    "name": "Piña Punicore",
+    "desc": "During the Main Phase, if this card is in your hand or GY (Quick Effect): You can target 1 \"Piña\" monster you control; Special Summon this card (but banish it when it leaves the field), and if you do, return that monster to the hand. You can only use this effect of \"Piña Punicore\" once per turn. Once per Chain, when a card or effect is activated that targets this card on the field (Quick Effect): Place 1 \"Piña\" Pendulum Monster from your Extra Deck in your Pendulum Zone.",
+    "overallString": "[Monster|Effect] Illusion/Earth  [★8] 0/3000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308014.jpg?version=19.7"
+  },
+  {
+    "name": "Piña Peroro",
+    "desc": "Once per Chain, when a card or effect is activated that targets this card on the field (Quick Effect): Special Summon 1 \"Happiña Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0), also you cannot use Tokens as Link Material for the rest of this turn. You can only use each of the following effects of \"Piña Peroro\" once per turn. If your opponent controls a card: You can Special Summon this card from your hand. During your Main Phase: You can add 1 non-WATER \"Piña\" monster from your Deck to your hand.",
+    "overallString": "[Monster|Effect] Illusion/Water  [★4] 0/2000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308015.jpg?version=19.7"
+  },
+  {
+    "name": "Piña Rapapan",
+    "desc": "Once per Chain, when a card or effect is activated that targets this card on the field (Quick Effect): Special Summon 1 \"Happiña Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0) to your opponent's field in Defense Position. You can only use each of the following effects of \"Piña Rapapan\" once per turn. You can target 1 non-FIRE \"Piña\" monster on the field; Special Summon this card from your hand, and if you do, change that monster's battle position. During your Main Phase: You can add 1 \"Piña\" Spell/Trap from your Deck to your hand.",
+    "overallString": "[Monster|Effect|Tuner] Illusion/Fire  [★4] 0/1800",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308016.jpg?version=19.7"
+  },
+  {
+    "name": "Piña Poppom",
+    "desc": "You can target 1 non-WIND \"Piña\" monster on the field; Special Summon 1 \"Piña\" monster with a different Attribute from your Deck, also you cannot Special Summon for the rest of this turn, except Illusion monsters. You can only use this effect of \"Piña Poppom\" once per turn. Once per Chain, when a card or effect is activated that targets this card on the field (Quick Effect): Special Summon 1 \"Happiña Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0) to your opponent's field in Defense Position.",
+    "overallString": "[Monster|Effect|Tuner] Illusion/Wind  [★4] 0/1700",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308017.jpg?version=19.7"
+  },
+  {
+    "name": "Happiña! Papaparty!!",
+    "desc": "Pendulum Scale = 0\n[ Pendulum Effect ]\nGains these effects based on the number of \"Happiña Tokens\" on the field.\n● 2+: Your \"Piña\" Effect Monsters cannot be destroyed by battle.\n● 4+: Once per turn: You can add 1 \"Piña\" card from your Deck, GY, or banishment to your hand.\n----------------------------------------\n[ Monster Effect ]\n1 \"Piña\" monster + 1+ Tokens\nIf this card is Fusion Summoned: You can target cards on the field up to the number of Tokens used as its material; return them to the hand. When your opponent activates a card or effect that does not target any cards in the field or GY (Quick Effect): You can Tribute 1 Token; negate that effect, then you can place this card in your Pendulum Zone. You can only use each effect of \"Happiña! Papaparty!!\" once per turn.",
+    "overallString": "[Monster|Effect|Fusion|Pendulum] Illusion/Dark  [★8] 2400/0  0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308031.jpg?version=19.7"
+  },
+  {
+    "name": "Happiña! Papaparade!!",
+    "desc": "Pendulum Scale = 9\n[ Pendulum Effect ]\nGains these effects based on the number of \"Happiña Tokens\" on the field.\n● 3+: \"Piña\" Effect Monsters you control are unaffected by your opponent's activated effects, unless they target them.\n● 5+: Once per turn: You can target up to 2 cards on the field; destroy them.\n----------------------------------------\n[ Monster Effect ]\n1 Tuner + 1+ non-Tuners\nIf this card is Synchro Summoned: You can target 1 other \"Piña\" card you control; add 1 \"Piña\" card with a different name from your Deck to your hand. When your opponent would Special Summon a monster(s) from the Extra Deck (Quick Effect): You can Tribute 1 Token; negate the Summon, and if you do, destroy that monster(s), then you can place this card in your Pendulum Zone. You can only use each effect of \"Happiña! Papaparade!!\" once per turn.",
+    "overallString": "[Monster|Effect|Synchro|Pendulum] Illusion/Dark  [★8] 2800/0  9/9",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308039.jpg?version=19.7"
+  },
+  {
+    "name": "Happiña! Pupupunicore!!",
+    "desc": "2+ Level 8 monsters\nIf a Token is on the field, you can also Xyz Summon this card by using 1 Level 8 \"Piña\" monster you control. Once per turn: You can target up to 3 other \"Piña\" monsters you control; attach them to this card. Once per Chain, when your opponent activates a monster effect (Quick Effect): You can detach 1 material from this card; the activated effect becomes \"Destroy 1 \"Happiña Token\" on the field\".",
+    "overallString": "[Monster|Effect|Xyz] Illusion/Light  [☆8] 3000/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308040.jpg?version=19.7"
+  },
+  {
+    "name": "Piña Planet",
+    "desc": "When this card is activated: You can add 1 \"Piña\" card from your Deck to your hand, except \"Piña Planet\". Once per turn: You can target 1 Illusion monster you control; it gains 400 ATK for each \"Piña\" monster currently on the field. Once per turn, during the End Phase, if the turn player controls a \"Happiña Token\": They can draw 1 card. You can only activate 1 \"Piña Planet\" per turn.",
+    "overallString": "[Spell|Field]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308056.jpg?version=19.7"
+  },
+  {
+    "name": "Piña Circle",
+    "desc": "Target 1 monster on the field; Special Summon 1 \"Happiña Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0) to its controller's field in Defense Position. During your Main Phase: You can banish this card from your GY; Fusion Summon 1 Illusion Fusion Monster from your Extra Deck, using monsters you control, including a Token, as material. You can also use Tokens your opponent controls as material. You can only use each effect of \"Piña Circle\" once per turn.",
+    "overallString": "[Spell|Quick-Play]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308057.jpg?version=19.7"
+  },
+  {
+    "name": "Piña Dive",
+    "desc": "Target face-up cards on the field up to the number of \"Happiña Tokens\" you control; negate their effects until the end of this turn. If a face-up \"Piña\" Xyz Monster(s) you control leaves the field by an opponent's card while this card is in your GY, even during the Damage Step: You can banish this card; Special Summon as many \"Piña\" monsters from your GY as possible. You can only use each effect of \"Piña Dive\" once per turn.",
+    "overallString": "[Trap]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308075.jpg?version=19.7"
+  },
+  {
     "name": "Infernity Dwarf ZERO",
     "desc": "(This card is always treated as a \"Satisfaction\" card.)\nYou can discard this card; send 1 \"Satisfaction\" card from your Deck to the GY, except \"Infernity Dwarf ZERO\". If you have no cards in your hand: You can banish this card from your GY; Special Summon 1 \"Satisfaction\" monster from your Deck, except a Level 2 monster, also you cannot Special Summon from the Extra Deck for the rest of this turn, except Synchro Monsters. You can only use each effect of \"Infernity Dwarf ZERO\" once per turn.",
     "overallString": "[Monster|Effect] Warrior/Dark  [★2] 0/0",
@@ -25,7 +85,7 @@
   },
   {
     "name": "Hundred Eyes Dragon the Eyes of the Underworld",
-    "desc": "1 DARK Tuner + 1+ non-Tuners\nIf this card is Synchro Summoned or destroyed: You can add 1 \"Satisfaction\" card or \"Infernity\" Trap from your Deck to your hand. Once while face-up on the field, if you have no cards in your hand: You can banish 1 DARK Fiend Synchro Monster from your Extra Deck; this card's name becomes that monster's original name, and replace this effect with that monster's original effects. You can only use each effect of \"Hundred Eyes Dragon the Eyes of the Underworld\" once per turn.",
+    "desc": "1 DARK Tuner + 1+ non-Tuners\nIf this card is Synchro Summoned or destroyed: You can add 1 \"Satisfaction\" card or \"Infernity\" Trap from your Deck to your hand. Once while face-up on the field, if you have no cards in your hand: You can banish 1 DARK Fiend Synchro Monster from your Extra Deck; this card's name becomes that monster's original name, and it gains that monster's original effects. You can only use each effect of \"Hundred Eyes Dragon the Eyes of the Underworld\" once per turn.",
     "overallString": "[Monster|Effect|Synchro] Dragon/Dark  [★8] 3000/2500",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308036.jpg?version=19.7"
   },
