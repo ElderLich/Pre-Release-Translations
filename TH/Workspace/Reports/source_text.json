@@ -1,17 +1,45 @@
 {
   "language": "en",
   "mode": "refresh",
-  "candidates": 75,
-  "matched": 74,
+  "candidates": 84,
+  "matched": 84,
   "unmatched_ids": [
-    101308154
+    101308115,
+    101308116,
+    101308117,
+    101308154,
+    101308157
   ],
   "unresolved": [
     {
+      "id": 101308115,
+      "name": "Happiña Token",
+      "set_code": null,
+      "reason": "No printed set code mapping"
+    },
+    {
+      "id": 101308116,
+      "name": "Happiña Token",
+      "set_code": null,
+      "reason": "No printed set code mapping"
+    },
+    {
+      "id": 101308117,
+      "name": "Happiña Token",
+      "set_code": null,
+      "reason": "No printed set code mapping"
+    },
+    {
       "id": 101308154,
-      "name": "满足衍生物",
-      "set_code": "PASO-JP154",
-      "reason": "No source card page found"
+      "name": "Satisfaction Token",
+      "set_code": null,
+      "reason": "No printed set code mapping"
+    },
+    {
+      "id": 101308157,
+      "name": "Happiña Token",
+      "set_code": null,
+      "reason": "No printed set code mapping"
     }
   ],
   "matches": {
@@ -259,6 +287,22 @@
       "set_code": "PASO-JP013",
       "source": "https://yugipedia.com/wiki/Infernity_Destroyer_ZERO"
     },
+    "101308014": {
+      "set_code": "PASO-JP014",
+      "source": "https://yugipedia.com/wiki/Pi%C3%B1a_Punicore"
+    },
+    "101308015": {
+      "set_code": "PASO-JP015",
+      "source": "https://yugipedia.com/wiki/Pi%C3%B1a_Peroro"
+    },
+    "101308016": {
+      "set_code": "PASO-JP016",
+      "source": "https://yugipedia.com/wiki/Pi%C3%B1a_Rapapan"
+    },
+    "101308017": {
+      "set_code": "PASO-JP017",
+      "source": "https://yugipedia.com/wiki/Pi%C3%B1a_Poppom"
+    },
     "101308022": {
       "set_code": "PASO-JP022",
       "source": "https://yugipedia.com/wiki/White-Horned_Buster_Dragon"
@@ -271,6 +315,10 @@
       "set_code": "PASO-JP029",
       "source": "https://yugipedia.com/wiki/Neo_Blue-Eyes_Hyper_Ultimate_Dragon"
     },
+    "101308031": {
+      "set_code": "PASO-JP031",
+      "source": "https://yugipedia.com/wiki/Happi%C3%B1a%21_Papaparty%21%21"
+    },
     "101308036": {
       "set_code": "PASO-JP036",
       "source": "https://yugipedia.com/wiki/Hundred_Eyes_Dragon_the_Eyes_of_the_Underworld"
@@ -282,6 +330,14 @@
     "101308038": {
       "set_code": "PASO-JP038",
       "source": "https://yugipedia.com/wiki/Earthbound_Titan_Ccapac_Apu"
+    },
+    "101308039": {
+      "set_code": "PASO-JP039",
+      "source": "https://yugipedia.com/wiki/Happi%C3%B1a%21_Papaparade%21%21"
+    },
+    "101308040": {
+      "set_code": "PASO-JP040",
+      "source": "https://yugipedia.com/wiki/Happi%C3%B1a%21_Pupupunicore%21%21"
     },
     "101308049": {
       "set_code": "PASO-JP049",
@@ -303,6 +359,14 @@
       "set_code": "PASO-JP055",
       "source": "https://yugipedia.com/wiki/Zero_Satisfaction"
     },
+    "101308056": {
+      "set_code": "PASO-JP056",
+      "source": "https://yugipedia.com/wiki/Pi%C3%B1a_Planet"
+    },
+    "101308057": {
+      "set_code": "PASO-JP057",
+      "source": "https://yugipedia.com/wiki/Pi%C3%B1a_Circle"
+    },
     "101308071": {
       "set_code": "PASO-JP071",
       "source": "https://yugipedia.com/wiki/Pandemic_Infection"
@@ -310,6 +374,10 @@
     "101308074": {
       "set_code": "PASO-JP074",
       "source": "https://yugipedia.com/wiki/Max_Satisfaction"
+    },
+    "101308075": {
+      "set_code": "PASO-JP075",
+      "source": "https://yugipedia.com/wiki/Pi%C3%B1a_Dive"
     }
   }
 }

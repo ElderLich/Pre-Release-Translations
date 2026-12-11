@@ -4,12 +4,48 @@
     "cn_db": "",
     "lang": "th",
     "range_start_after_id": 0,
-    "range_end_id": 101308154,
-    "timestamp": "20261210_082723",
-    "rows_in_report": 0,
-    "unique_cn_strings": 0,
-    "total_cn_cells": 0
+    "range_end_id": 101308157,
+    "timestamp": "20261211_082748",
+    "rows_in_report": 1,
+    "unique_cn_strings": 1,
+    "total_cn_cells": 1
   },
-  "unique_strings": [],
-  "cards": []
+  "unique_strings": [
+    {
+      "string": "是否在8星「皮呐」怪兽上面重叠？",
+      "count": 1,
+      "is_new": true
+    }
+  ],
+  "cards": [
+    {
+      "id": 101308040,
+      "name": "Happiña! Pupupunicore!!",
+      "desc": "2+ Level 8 monsters\nIf a Token is on the field, you can also Xyz Summon this card by using 1 Level 8 \"Piña\" monster you control. Once per turn: You can target up to 3 other \"Piña\" monsters you control; attach them to this card. Once per Chain, when your opponent activates a monster effect (Quick Effect): You can detach 1 material from this card; the activated effect becomes \"Destroy 1 \"Happiña Token\" on the field\".",
+      "str1": "As Xyz Material",
+      "str2": "Change the effect",
+      "str3": "是否在8星「皮呐」怪兽上面重叠？",
+      "str4": "",
+      "str5": "",
+      "str6": "",
+      "str7": "",
+      "str8": "",
+      "str9": "",
+      "str10": "",
+      "str11": "",
+      "str12": "",
+      "str13": "",
+      "str14": "",
+      "str15": "",
+      "str16": "",
+      "flagged_cells": [
+        {
+          "col": "str3",
+          "value": "是否在8星「皮呐」怪兽上面重叠？",
+          "normalized": "是否在8星{CARD}怪兽上面重叠?"
+        }
+      ],
+      "desc_preview": "2+ Level 8 monsters\nIf a Token is on the field, you can also Xyz Summon this card by using 1 Level 8 \"Piña\" monster you control. Once per turn: You can target up to 3 other \"Piña\" monsters you control; attach them to this card. Once per Chain, when your opponent activates a monster effect (Quick Effect): You can detach 1 material from this card; the activated effect becomes \"Destroy 1 \"Happiña Token\" on the field\"."
+    }
+  ]
 }
