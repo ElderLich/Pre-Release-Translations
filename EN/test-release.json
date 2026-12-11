@@ -49,7 +49,7 @@
   },
   {
     "name": "Piña Circle",
-    "desc": "Target 1 monster on the field; Special Summon 1 \"Happiña Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0) to its controller's field in Defense Position. During your Main Phase: You can banish this card from your GY; Fusion Summon 1 Illusion Fusion Monster from your Extra Deck, using monsters you control, including a Token, as material. You can also use Tokens your opponent controls as material. You can only use each effect of \"Piña Circle\" once per turn.",
+    "desc": "Target 1 monster on the field; Special Summon 1 \"Happiña Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0) to its controller's field in Defense Position. During your Main Phase: You can banish this card from your GY; Fusion Summon 1 Illusion Fusion Monster from your Extra Deck, using monsters you control, including a Token, and/or Tokens your opponent controls. You can only use each effect of \"Piña Circle\" once per turn.",
     "overallString": "[Spell|Quick-Play]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308057.jpg?version=19.7"
   },
@@ -85,7 +85,7 @@
   },
   {
     "name": "Hundred Eyes Dragon the Eyes of the Underworld",
-    "desc": "1 DARK Tuner + 1+ non-Tuners\nIf this card is Synchro Summoned or destroyed: You can add 1 \"Satisfaction\" card or \"Infernity\" Trap from your Deck to your hand. Once while face-up on the field, if you have no cards in your hand: You can banish 1 DARK Fiend Synchro Monster from your Extra Deck; this card's name becomes that monster's original name, and it gains that monster's original effects. You can only use each effect of \"Hundred Eyes Dragon the Eyes of the Underworld\" once per turn.",
+    "desc": "1 DARK Tuner + 1+ non-Tuners\nIf this card is Synchro Summoned or destroyed: You can add 1 \"Satisfaction\" card or \"Infernity\" Trap from your Deck to your hand. Once while face-up on the field, if you have no cards in your hand: You can banish 1 DARK Fiend Synchro Monster from your Extra Deck; this card's name becomes that monster's original name, and replace this effect with that monster's original effects. You can only use each effect of \"Hundred Eyes Dragon the Eyes of the Underworld\" once per turn.",
     "overallString": "[Monster|Effect|Synchro] Dragon/Dark  [★8] 3000/2500",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308036.jpg?version=19.7"
   },
