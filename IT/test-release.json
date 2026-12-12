@@ -1,5 +1,65 @@
 [
   {
+    "name": "Piña Punicore",
+    "desc": "Durante la Main Phase, se questa carta è nella tua mano o Cimitero (Effetto Rapido): puoi scegliere come bersaglio 1 mostro \"Piña\" che controlli; Evoca Specialmente questa carta (ma bandiscila quando lascia il Terreno) e, se lo fai, fai ritornare quel mostro nella mano. Puoi utilizzare questo effetto di \"Piña Punicore\" una sola volta per turno.\nUna volta per Catena, quando viene attivata una carta o un effetto che sceglie come bersaglio questa carta sul Terreno (Effetto Rapido): metti 1 Mostro Pendulum \"Piña\" dal tuo Extra Deck nella tua Zona Pendulum.",
+    "overallString": "[Mostro|Effetto] Illusione/Terra  [★8] 0/3000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308014.jpg?version=19.7"
+  },
+  {
+    "name": "Piña Peroro",
+    "desc": "Una volta per Catena, quando viene attivata una carta o un effetto che sceglie come bersaglio questa carta sul Terreno (Effetto Rapido): Evoca Specialmente 1 \"Segna-Mostro Happiña\" (Illusione/LUCE/Livello 1/ATK 0/DEF 0), inoltre non puoi utilizzare Segna-Mostro come Materiale Link per il resto di questo turno.\nPuoi utilizzare ognuno dei seguenti effetti di \"Piña Peroro\" una sola volta per turno.\nSe il tuo avversario controlla una carta: puoi Evocare Specialmente questa carta dalla tua mano.\nDurante la tua Main Phase: puoi aggiungere 1 mostro \"Piña\" non-ACQUA dal tuo Deck alla tua mano.",
+    "overallString": "[Mostro|Effetto] Illusione/Acqua  [★4] 0/2000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308015.jpg?version=19.7"
+  },
+  {
+    "name": "Piña Rapapan",
+    "desc": "Una volta per Catena, quando viene attivata una carta o un effetto che sceglie come bersaglio questa carta sul Terreno (Effetto Rapido): Evoca Specialmente 1 \"Segna-Mostro Happiña\" (Illusione/LUCE/Livello 1/ATK 0/DEF 0) sul Terreno del tuo avversario in Posizione di Difesa.\nPuoi utilizzare ognuno dei seguenti effetti di \"Piña Rapapan\" una sola volta per turno.\nPuoi scegliere come bersaglio 1 mostro \"Piña\" non-FUOCO sul Terreno; Evoca Specialmente questa carta dalla tua mano e, se lo fai, cambia la posizione di battaglia di quel mostro.\nDurante la tua Main Phase: puoi aggiungere 1 carta Magia/Trappola \"Piña\" dal tuo Deck alla tua mano.",
+    "overallString": "[Mostro|Effetto|Tuner] Illusione/Fuoco  [★4] 0/1800",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308016.jpg?version=19.7"
+  },
+  {
+    "name": "Piña Poppom",
+    "desc": "Puoi scegliere come bersaglio 1 mostro \"Piña\" non-VENTO sul Terreno; Evoca Specialmente 1 mostro \"Piña\" con un Attributo diverso dal tuo Deck, inoltre non puoi Evocare Specialmente mostri per il resto di questo turno, eccetto mostri Illusione. Puoi utilizzare questo effetto di \"Piña Poppom\" una sola volta per turno.\nUna volta per Catena, quando viene attivata una carta o un effetto che sceglie come bersaglio questa carta sul Terreno (Effetto Rapido): Evoca Specialmente 1 \"Segna-Mostro Happiña\" (Illusione/LUCE/Livello 1/ATK 0/DEF 0) sul Terreno del tuo avversario in Posizione di Difesa.",
+    "overallString": "[Mostro|Effetto|Tuner] Illusione/Vento  [★4] 0/1700",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308017.jpg?version=19.7"
+  },
+  {
+    "name": "Happiña! Fefefesta!!",
+    "desc": "Scala Pendulum = 0\n[ Effetto Pendulum ]\nGuadagna questi effetti a seconda del numero di \"Segna-Mostro Happiña\" sul Terreno.\n● 2+: I tuoi Mostri con Effetto \"Piña\" non possono essere distrutti in battaglia.\n● 4+: Una volta per turno: puoi aggiungere 1 carta \"Piña\" dal tuo Deck, Cimitero o dalle tue carte bandite alla tua mano.\n----------------------------------------\n[ Effetto di un Mostro ]\n1 mostro \"Piña\" + 1+ Segna-Mostro\nSe questa carta viene Evocata tramite Fusione: puoi scegliere come bersaglio carte sul Terreno fino al numero di Segna-Mostro utilizzati come suoi materiali; falle ritornare nella mano.\nQuando il tuo avversario attiva una carta o un effetto che non sceglie come bersaglio alcuna carta sul Terreno o nel Cimitero (Effetto Rapido): puoi offrire come Tributo 1 Segna-Mostro; annulla quell'effetto, poi puoi mettere questa carta nella tua Zona Pendulum.\nPuoi utilizzare ogni effetto di \"Happiña! Fefefesta!!\" una sola volta per turno.",
+    "overallString": "[Mostro|Effetto|Fusione|Pendulum] Illusione/Oscurità  [★8] 2400/0  0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308031.jpg?version=19.7"
+  },
+  {
+    "name": "Happiña! Papaparata!!",
+    "desc": "Scala Pendulum = 9\r\n[ Effetto Pendulum ]\r\nGuadagna questi effetti a seconda del numero di \"Segna-Mostro Happiña\" sul Terreno.\r\n● 3+: I Mostri con Effetto \"Piña\" che controlli sono immuni agli effetti attivati del tuo avversario, a meno che quegli effetti non li scelgano come bersaglio.\r\n● 5+: Una volta per turno: puoi scegliere come bersaglio fino a 2 carte sul Terreno; distruggile.\r\n----------------------------------------\r\n[ Effetto di un Mostro ]\r\n1 Tuner + 1+ mostri non-Tuner\r\nSe questa carta viene Synchro Evocata: puoi scegliere come bersaglio 1 altra carta \"Piña\" che controlli; aggiungi 1 carta \"Piña\" con un nome diverso dal tuo Deck alla tua mano.\r\nQuando il tuo avversario sta per Evocare Specialmente uno o più mostri dall'Extra Deck (Effetto Rapido): puoi offrire come Tributo 1 Segna-Mostro; annulla l'Evocazione e, se lo fai, distruggi quei mostri, poi puoi mettere questa carta nella tua Zona Pendulum.\r\nPuoi utilizzare ogni effetto di \"Happiña! Papaparata!!\" una sola volta per turno.",
+    "overallString": "[Mostro|Effetto|Synchro|Pendulum] Illusione/Oscurità  [★8] 2800/0  9/9",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308039.jpg?version=19.7"
+  },
+  {
+    "name": "Happiña! Pupupunicore!!",
+    "desc": "2+ mostri di Livello 8\r\nSe c'è un Segna-Mostro sul Terreno, puoi anche Evocare Xyz questa carta utilizzando 1 mostro \"Piña\" di Livello 8 che controlli.\r\nUna volta per turno: puoi scegliere come bersaglio fino a 3 altri mostri \"Piña\" che controlli; attaccali a questa carta.\r\nUna volta per Catena, quando il tuo avversario attiva l'effetto di un mostro (Effetto Rapido): puoi staccare 1 materiale da questa carta; l'effetto attivato diventa \"Distruggi 1 \"Segna-Mostro Happiña\" sul terreno\".",
+    "overallString": "[Mostro|Effetto|Xyz] Illusione/Luce  [☆8] 3000/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308040.jpg?version=19.7"
+  },
+  {
+    "name": "Pianeta Piña",
+    "desc": "Quando questa carta viene attivata: puoi aggiungere 1 carta \"Piña\" dal tuo Deck alla tua mano, eccetto \"Pianeta Piña\".\nUna volta per turno: puoi scegliere come bersaglio 1 mostro Illusione che controlli; esso guadagna 400 ATK per ogni mostro \"Piña\" attualmente sul Terreno.\nUna volta per turno, durante la End Phase, se il giocatore di turno controlla un \"Segna-Mostro Happiña\": quel giocatore può pescare 1 carta.\nPuoi attivare solo 1 \"Pianeta Piña\" per turno.",
+    "overallString": "[Magia|Terreno]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308056.jpg?version=19.7"
+  },
+  {
+    "name": "Cerchio Piña",
+    "desc": "Scegli come bersaglio 1 mostro sul Terreno; Evoca Specialmente 1 \"Segna-Mostro Happiña\" (Illusione/LUCE/Livello 1/ATK 0/DEF 0) sul Terreno del suo controllore in Posizione di Difesa.\nDurante la tua Main Phase: puoi bandire questa carta dal tuo Cimitero; Evoca tramite Fusione 1 Mostro Fusione Illusione dal tuo Extra Deck, utilizzando mostri che controlli, compreso un Segna-Mostro, e/o Segna-Mostro controllati dal tuo avversario.\nPuoi utilizzare ogni effetto di \"Cerchio Piña\" una sola volta per turno.",
+    "overallString": "[Magia|Rapida]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308057.jpg?version=19.7"
+  },
+  {
+    "name": "Picchiata Piña",
+    "desc": "Scegli come bersaglio carte scoperte sul Terreno fino al numero di \"Segna-Mostro Happiña\" che controlli; annulla i loro effetti fino alla fine di questo turno.\nSe uno o più Mostri Xyz \"Piña\" scoperti che controlli lasciano il Terreno a causa di una carta dell'avversario mentre questa carta è nel tuo Cimitero, anche durante il Damage Step: puoi bandire questa carta; Evoca Specialmente tanti mostri \"Piña\" quanti possibile dal tuo Cimitero.\nPuoi utilizzare ogni effetto di \"Picchiata Piña\" una sola volta per turno.",
+    "overallString": "[Trappola]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308075.jpg?version=19.7"
+  },
+  {
     "name": "Nano Demoneterno ZERO",
     "desc": "(Questa carta viene sempre considerata come una carta \"Gli Esecutori\".)\nPuoi scartare questa carta; manda 1 carta \"Gli Esecutori\" dal tuo Deck al Cimitero, eccetto \"Nano Demoneterno ZERO\".\nSe non hai carte nella tua mano: puoi bandire questa carta dal tuo Cimitero; Evoca Specialmente 1 mostro \"Gli Esecutori\" dal tuo Deck, eccetto un mostro di Livello 2, inoltre non puoi Evocare Specialmente dall'Extra Deck per il resto di questo turno, eccetto Mostri Synchro.\nPuoi utilizzare ogni effetto di \"Nano Demoneterno ZERO\" una sola volta per turno.",
     "overallString": "[Mostro|Effetto] Guerriero/Oscurità  [★2] 0/0",
