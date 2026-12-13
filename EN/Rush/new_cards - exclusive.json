@@ -255,21 +255,6 @@
     "effectText": "Fight for the Light! Pure Finish!"
   },
   {
-    "id": 24317,
-    "name": "Enemy Controller",
-    "effectText": "[REQUIREMENT] During a turn you have not activated \"Enemy Controller\".\n[MULTI-CHOICE EFFECT] ●Change the battle position of 1 face-up monster on your opponent's field.\n●Send 1 monster from your field to the Graveyard. Then, take control of 1 face-up monster on your opponent's field that is not in Maximum Mode until the End Phase. This turn, that monster cannot attack."
-  },
-  {
-    "id": 24476,
-    "name": "Paletta the Foot Painter",
-    "effectText": "[REQUIREMENT] None\n[EFFECT] Take the bottom 3 cards of your Deck and show them. You can send 1 monster among the shown cards to the Graveyard. Shuffle the other cards into the Deck. Then, if you sent a monster to the Graveyard, you can make the Attribute and Type of 1 face-up monster on your opponent's field become the Attribute and Type of the monster sent to the Graveyard by this effect until the end of your opponent's next turn."
-  },
-  {
-    "id": 24477,
-    "name": "Genie of the Dead Tree",
-    "effectText": "[REQUIREMENT] Send the top card of your Deck to the Graveyard.\n[EFFECT] Equip this card to 1 face-up monster on your field that is not equipped with \"Genie of the Dead Tree\" as an Equip Spell Card with the following effect. Then, gain 500 LP.\n●The equipped monster on your field and face-up monsters on your opponent's field lose ATK equal to [the original Level of the equipped monster] x 100."
-  },
-  {
     "id": 24917,
     "name": "Transam Praime Armor Nova",
     "effectText": "You can Tribute Summon this card in Attack Position by Tributing 1 or 3 monsters. If you Tributed 1 this way, its original ATK becomes 1800.\n[REQUIREMENT] None\n[CONTINUOUS EFFECT] This card that was Normal Summoned by Tributing 3 monsters gains ATK equal to [the total original Levels of the monsters Tributed when Normal Summoning this card] x 100."

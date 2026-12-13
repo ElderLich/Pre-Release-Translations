@@ -255,21 +255,6 @@
     "effectText": "¡Lucha por la Luz! ¡Final Puro!"
   },
   {
-    "id": 24317,
-    "name": "Controlador de Enemigos",
-    "effectText": "[REQUISITO] Puedes activar esta carta durante un turno en el que no hayas activado \"Controlador de Enemigos\".\n[EFECTO DE OPCIÓN MÚLTIPLE] ● Cambia la posición de batalla de 1 monstruo boca arriba en el Campo de tu adversario.\n● Manda al Cementerio 1 monstruo en tu Campo. Después, toma el control hasta la Fase Final de 1 monstruo boca arriba en el Campo de tu adversario que no esté en Modo Máximo. Ese monstruo no puede atacar este turno."
-  },
-  {
-    "id": 24476,
-    "name": "Paletta, la Pintora de Pies",
-    "effectText": "[REQUISITO] Ninguno.\n[EFECTO] Toma las 3 cartas del fondo de tu Deck y muéstralas a ambos jugadores. Puedes mandar al Cementerio 1 monstruo entre ellas. Baraja las demás cartas al Deck. Si mandaste un monstruo al Cementerio, después puedes hacer que el Atributo y el Tipo de 1 monstruo boca arriba en el Campo de tu adversario se conviertan en los del monstruo mandado al Cementerio por este efecto hasta el final del próximo turno de tu adversario."
-  },
-  {
-    "id": 24477,
-    "name": "Genio del Árbol Muerto",
-    "effectText": "[REQUISITO] Manda al Cementerio la carta superior de tu Deck.\n[EFECTO] Equipa esta carta a 1 monstruo boca arriba en tu Campo que no esté equipado con \"Genio del Árbol Muerto\", como una Carta Mágica de Equipo con el siguiente efecto. Después, gana 500 LP.\n● El monstruo equipado en tu Campo y los monstruos boca arriba en el Campo de tu adversario pierden ATK igual al Nivel original del monstruo equipado x 100."
-  },
-  {
     "id": 24917,
     "name": "Armadura Nova Praime Transam",
     "effectText": "Puedes hacer un Tribute Summon de esta carta en Posición de Ataque Sacrificando 1 o 3 monstruos. Si Sacrificaste 1 de esta manera, su ATK original se convierte en 1800.\n[REQUISITO] Ninguno\n[EFECTO CONTINUO] Esta carta que fue Invocada de Modo Normal Sacrificando 3 monstruos gana ATK igual a [los Niveles originales totales de los monstruos Sacrificados para su Invocación Normal] x 100."

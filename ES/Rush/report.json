@@ -3,7 +3,29 @@
   "artwork_files": 58,
   "excluded_ids": [],
   "missing_artwork": [],
-  "pending_translations": [],
+  "pending_translations": [
+    {
+      "fields": [
+        "source_changed"
+      ],
+      "id": 120109070,
+      "name": "Controlador de Enemigos"
+    },
+    {
+      "fields": [
+        "source_changed"
+      ],
+      "id": 120312001,
+      "name": "Paletta, la Pintora de Pies"
+    },
+    {
+      "fields": [
+        "source_changed"
+      ],
+      "id": 120312002,
+      "name": "Genio del Árbol Muerto"
+    }
+  ],
   "published_source_fields": {
     "120109070": {
       "desc": "b156a38d8a9d836653d6a6abf5763a9c69eddbba761f2ae4b775d6641501e744",
