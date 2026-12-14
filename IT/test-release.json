@@ -1,5 +1,11 @@
 [
   {
+    "name": "Agnus Dia, la Stregoneria Ovina",
+    "desc": "Durante la Standby Phase del tuo avversario, se non controlli nessun mostro: puoi Evocare Specialmente questa carta dalla tua mano. Puoi utilizzare questo effetto di \"Agnus Dia, la Stregoneria Ovina\" una sola volta per turno.\nOgni volta che il tuo avversario Evoca uno o più mostri, metti 1 Segnalino Galleria su questa carta (massimo 3).\nQuando il tuo avversario attiva l'effetto di un mostro sul Terreno (Effetto Rapido): puoi rimuovere 3 Segnalini Galleria da questa carta; annulla l'attivazione, poi puoi mettere quel mostro coperto in Posizione di Difesa.",
+    "overallString": "[Mostro|Effetto] Bestia/Terra  [★2] 600/600",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308024.jpg?version=19.7"
+  },
+  {
     "name": "Piña Punicore",
     "desc": "Durante la Main Phase, se questa carta è nella tua mano o Cimitero (Effetto Rapido): puoi scegliere come bersaglio 1 mostro \"Piña\" che controlli; Evoca Specialmente questa carta (ma bandiscila quando lascia il Terreno) e, se lo fai, fai ritornare quel mostro nella mano. Puoi utilizzare questo effetto di \"Piña Punicore\" una sola volta per turno.\nUna volta per Catena, quando viene attivata una carta o un effetto che sceglie come bersaglio questa carta sul Terreno (Effetto Rapido): metti 1 Mostro Pendulum \"Piña\" dal tuo Extra Deck nella tua Zona Pendulum.",
     "overallString": "[Mostro|Effetto] Illusione/Terra  [★8] 0/3000",
