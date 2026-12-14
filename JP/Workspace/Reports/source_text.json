@@ -1,8 +1,8 @@
 {
   "language": "jp",
   "mode": "fill",
-  "candidates": 3,
-  "matched": 3,
+  "candidates": 4,
+  "matched": 4,
   "unmatched_ids": [],
   "unresolved": [],
   "matches": {
@@ -13,6 +13,10 @@
     "100275004": {
       "set_code": "MVB1-JP004",
       "source": "https://ocg-card.com/list/mvb1/"
+    },
+    "101308024": {
+      "set_code": "PASO-JP024",
+      "source": "https://ocg-card.com/list/paso/"
     },
     "101308051": {
       "set_code": "PASO-JP051",
