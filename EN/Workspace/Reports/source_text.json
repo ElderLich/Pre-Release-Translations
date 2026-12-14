@@ -1,8 +1,8 @@
 {
   "language": "en",
   "mode": "refresh",
-  "candidates": 84,
-  "matched": 84,
+  "candidates": 85,
+  "matched": 85,
   "unmatched_ids": [
     101308115,
     101308116,
@@ -306,6 +306,10 @@
     "101308022": {
       "set_code": "PASO-JP022",
       "source": "https://yugipedia.com/wiki/White-Horned_Buster_Dragon"
+    },
+    "101308024": {
+      "set_code": "PASO-JP024",
+      "source": "https://yugipedia.com/wiki/Agnus_Dia_the_Sheep_Sorcery"
     },
     "101308027": {
       "set_code": "PASO-JP027",
