@@ -1,5 +1,11 @@
 [
   {
+    "name": "Agnus Dia, das Zauberschaf",
+    "desc": "Während der Standby Phase deines Gegners, falls du keine Monster kontrollierst: Du kannst diese Karte als Spezialbeschwörung von deiner Hand beschwören. Du kannst diesen Effekt von „Agnus Dia, das Zauberschaf“ nur einmal pro Spielzug verwenden. Jedes Mal, wenn dein Gegner ein oder mehr Monster beschwört, lege 1 Publikums-Zählmarke auf diese Karte (max. 3). Wenn dein Gegner einen Monstereffekt auf dem Spielfeld aktiviert (Schnelleffekt): Du kannst 3 Publikums-Zählmarken von dieser Karte entfernen; annulliere die Aktivierung, dann kannst du jenes Monster in die verdeckte Verteidigungsposition ändern.",
+    "overallString": "[Monster|Effekt] Ungeheuer/Erde  [★2] 600/600",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308024.jpg?version=19.7"
+  },
+  {
     "name": "Piña-Punicore",
     "desc": "Während der Main Phase, falls sich diese Karte in deiner Hand oder deinem Friedhof befindet (Schnelleffekt): Du kannst 1 „Piña“-Monster wählen, das du kontrollierst; beschwöre diese Karte als Spezialbeschwörung (aber verbanne sie, wenn sie das Spielfeld verlässt) und falls du dies tust, gib jenes Monster auf die Hand zurück. Du kannst diesen Effekt von „Piña-Punicore“ nur einmal pro Spielzug verwenden. Einmal pro Kette, wenn eine Karte oder ein Effekt aktiviert wird, der diese Karte auf dem Spielfeld als Ziel wählt (Schnelleffekt): Lege 1 „Piña“-Pendelmonster von deinem Extra Deck in deine Pendelzone.",
     "overallString": "[Monster|Effekt] Illusion/Erde  [★8] 0/3000",
