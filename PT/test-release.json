@@ -1,5 +1,131 @@
 [
   {
+    "name": "Agnus Dia, a Feiticeira Ovelha",
+    "desc": "Durante a Fase de Apoio do seu oponente, se você não controla monstros: você pode Invocar por Invocação-Especial este card da sua mão. Você só pode usar este efeito de \"Agnus Dia, a Feiticeira Ovelha\" uma vez por turno.\r\nCada vez que seu oponente Invocar um ou mais monstros, coloque 1 Marcador de Galeria neste card (máx. 3).\r\nQuando seu oponente ativa um efeito de monstro no campo (Efeito Rápido): você pode remover 3 Marcadores de Galeria deste card; negue a ativação, então você pode mudar aquele monstro para Posição de Defesa com a face para baixo.",
+    "overallString": "[Monstro|Efeito] Besta/Terra  [★2] 600/600",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308024.jpg?version=19.7"
+  },
+  {
+    "name": "Piña Punicore",
+    "desc": "Durante a Fase Principal, se este card está na sua mão ou Cemitério (Efeito Rápido): você pode escolher 1 monstro \"Piña\" que você controla; Invoque por Invocação-Especial este card (mas bana-o quando deixar o campo), e se fizer, retorne aquele monstro à mão. Você só pode usar este efeito de \"Piña Punicore\" uma vez por turno.\r\nUma vez por Corrente, quando um card ou efeito é ativado que escolha este card no campo (Efeito Rápido): coloque 1 Monstro Pêndulo \"Piña\" do seu Deck Adicional na sua Zona de Pêndulo.",
+    "overallString": "[Monstro|Efeito] Ilusão/Terra  [★8] 0/3000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308014.jpg?version=19.7"
+  },
+  {
+    "name": "Piña Peroro",
+    "desc": "Uma vez por Corrente, quando um card ou efeito é ativado que escolha este card no campo (Efeito Rápido): Invoque por Invocação-Especial 1 \"Ficha de Happiña\" (Ilusão/LUZ/Nível 1/ATK 0/DEF 0), você também não pode usar esta Ficha como Matéria Link pelo resto deste turno.\r\nVocê só pode usar cada um dos seguintes efeitos de \"Piña Peroro\" uma vez por turno.\r\nSe um oponente controla um card: você pode Invocar por Invocação-Especial este card da sua mão.\r\nDurante sua Fase Principal: você pode adicionar 1 monstro \"Piña\" não-ÁGUA do seu Deck à sua mão.",
+    "overallString": "[Monstro|Efeito] Ilusão/Água  [★4] 0/2000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308015.jpg?version=19.7"
+  },
+  {
+    "name": "Piña Rapapan",
+    "desc": "Uma vez por Corrente, quando um card ou efeito é ativado que escolha este card no campo (Efeito Rápido): Invoque por Invocação-Especial 1 \"Ficha de Happiña\" (Ilusão/LUZ/Lível 1/ATK 0/DEF 0) para o campo do seu oponente em Posição de Defesa.\r\nVocê só pode usar cada um dos seguintes efeitos de \"Piña Rapapan\" uma vez por turno.\r\nVocê pode escolher 1 monstro \"Piña\" não-FOGO no campo; Invoque por Invocação-Especial este card da sua mão, e se fizer, altere a posição de batalha daquele monstro.\r\nDurante sua Fase Principal: você pode adicionar 1 Magia/Armadilha \"Piña\" do seu Deck à sua mão.",
+    "overallString": "[Monstro|Efeito|Regulador] Ilusão/Fogo  [★4] 0/1800",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308016.jpg?version=19.7"
+  },
+  {
+    "name": "Piña Poppom",
+    "desc": "Você pode escolher 1 monstro \"Piña\" não-VENTO no campo; Invoque por Invocação-Especial 1 monstro \"Piña\" com Atributos diferentes do seu Deck, você também não pode Invocar por Invocação-Especial pelo resto deste turno, exceto monstros Ilusão. Você só pode usar este efeito de \"Piña Poppom\" uma vez por turno.\r\nUma vez por Corrente, quando um card ou efeito é ativado que escolha este card no campo (Efeito Rápido): Invoque por Invocação-Especial 1 \"Ficha de Happiña\" (Ilusão/LUZ/Nível 1/ATK 0/DEF 0) para o campo do seu oponente em Posição de Defesa.",
+    "overallString": "[Monstro|Efeito|Regulador] Ilusão/Vento  [★4] 0/1700",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308017.jpg?version=19.7"
+  },
+  {
+    "name": "Happiña! Fefefesta!!",
+    "desc": "Escala de Pêndulo = 0\r\n[ Efeito de Pêndulo ]\r\nGanha esses efeitos baseados no número de \"Fichas de Happiña\" no campo.\r\n● 2+: Seus Monstros de Efeito \"Piña\" não podem ser destruídos por batalha.\r\n● 4+: Uma vez por turno: você pode adicionar 1 card \"Piña\" do seu Deck, Cemitério, ou banimento à sua mão.\r\n----------------------------------------\r\n[ Efeito de Monstro ]\r\n1 monstro \"Piña\" + 1+ Fichas\r\nSe este card é Invocado por Invocação-Fusão: você pode escolher cards no campo até o número de Fichas usadas como sua matéria; retorne-os à mão.\r\nQuando seu oponente ativa um card ou efeito que não escolha nenhum card no campo ou Cemitério (Efeito Rápido): você pode oferecer como Tributo 1 Ficha; negue aquele efeito, então você pode colocar este card na sua Zona de Pêndulo.\r\nVocê só pode usar cada um dos efeitos de \"Happiña! Fefefesta!!\" uma vez por turno.",
+    "overallString": "[Monstro|Efeito|Fusão|Pêndulo] Ilusão/Trevas  [★8] 2400/0  0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308031.jpg?version=19.7"
+  },
+  {
+    "name": "Happiña! Papaparada!!",
+    "desc": "Escala de Pêndulo = 9\r\n[ Efeito de Pêndulo ]\r\nGanha esses efeitos baseado no número de \"Fichas de Happiña\" no campo.\r\n● 3+: Monstros de Efeito \"Piña\" que você controla não são afetados por efeitos ativados do seu oponente, a menos que eles se escolham.\r\n● 5+: Uma vez por turno: você pode escolher até 2 cards no campo; destrua-os.\r\n----------------------------------------\r\n[ Efeito de Monstro ]\r\n1 Regulador + 1+ não-Reguladores\r\nSe este card é Invocado por Invocação-Sinchro: você pode escolher 1 outro card \"Piña\" que você controla; adicione 1 card \"Piña\" com nome diferente do seu Deck à sua mão.\r\nQuando seu oponente faria uma ou mais Invocações por Invocação-Especial de um ou mais monstro do Deck Adicional (Efeito Rápido): você pode oferecer como Tributo 1 Ficha; negue aquela Inocação, e se fizer, destrua aquele(s) monstro(s), então você pode colocar este card na sua Zona de Pêndulo.\r\nVocê só pode usar cada um dos efeitos de \"Happiña! Papaparada!!\" uma vez por turno.",
+    "overallString": "[Monstro|Efeito|Sincro|Pêndulo] Ilusão/Trevas  [★8] 2800/0  9/9",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308039.jpg?version=19.7"
+  },
+  {
+    "name": "Happiña! Pupupunicore!!",
+    "desc": "2+ monstros de Nível 8\r\nSe uma Ficha está no campo, você também pode Invocar por Invocação-Xyz este card usando um monstro \"Piña\" de Nível 8 que você controla.\r\nUma vez por turno: você pode escolher até 3 outros monstros \"Piña\" que você controla; associe-os a este card.\r\nUma vez por Corrente, quando seu oponente ativar um monstro de efeito (Efeito Rápido): você pode desassociar 1 matéria deste card; o efeito ativado se torna \"Destrói 1 \"Ficha de Happiña\" no campo\".",
+    "overallString": "[Monstro|Efeito|Xyz] Ilusão/Luz  [☆8] 3000/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308040.jpg?version=19.7"
+  },
+  {
+    "name": "Planeta Piña",
+    "desc": "Quando este card é ativado: você pode adicionar 1 card \"Piña\" do seu Deck à sua mão, exceto \"Planeta Piña\".\r\nUma vez por turno: você pode escolher 1 monstro Ilusão que você controla; ele ganha 400 de ATK para cada monstro \"Piña\" atualmente no campo.\r\nUma vez por turno, durante a Fase Final, se o jogador do turno controla uma \"Ficha de Happiña\": ele pode comprar 1 card.\r\nVocê só pode ativar 1 \"Planeta Piña\" por turno.",
+    "overallString": "[Magia|Magia de Campo]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308056.jpg?version=19.7"
+  },
+  {
+    "name": "Círculo Piña",
+    "desc": "Escolha 1 monstro no campo; Invoque por Invocação-Especial 1 \"Ficha de Happiña\" (Ilusão/LUZ/Nível 1/ATK 0/DEF 0) para o campo do seu controlador em Posição de Defesa.\r\nDurante sua Fase Principal: você pode banir este card do seu Cemitério; Invoque por Invocação-Fusão 1 Monstro Fusão Ilusão do seu Deck Adicional, usando monstros que você controla, incluindo uma Ficha, e/ou Fichas que seu oponente controla.\r\nVocê só pode usar cada um dos efeitos de \"Círculo Piña\" uma vez por turno.",
+    "overallString": "[Magia|Magia Rápida]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308057.jpg?version=19.7"
+  },
+  {
+    "name": "Mergulho Piña",
+    "desc": "Escolha cards com a face para cima no campo até o número de \"Fichas de Happiña\" que você controla; negue seus efeitos até o fim deste turno.\r\nSe um ou mais Monstros Xyz \"Piña\" com a face para cima que você controla dexar o campo por um efeito do oponente enquanto este card está no seu Cemitério, mesmo durante a Etapa de Dano: você pode banir este card; Invoque por Invocação-Especial quantos monstros \"Piña\" possível do seu Cemitério.\r\nVocê só pode usar cada um dos efeitos de \"Mergulho Piña\" uma vez por turno.",
+    "overallString": "[Armadilha]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308075.jpg?version=19.7"
+  },
+  {
+    "name": "Anão Inférnico ZERO",
+    "desc": "(Este card sempre é considerado como um card \"Satisfação\".)\r\nVocê pode descartar este card; envie 1 card \"Satisfação\" do seu Deck ao Cemitério, exceto \"Anão Inférnico ZERO\".\r\nSe você não tem cards na sua mão: você pode banir este card do seu Cemitério; Invoque por Invocação-Especial 1 monstro \"Satisfação\" do seu Deck, exceto um monstro de Nível 2, você também não pode Invocar por Invocação-Especial do seu Deck Adicional pelo resto deste turno, exceto Monstros Sinchro.\r\nVocê só pode usar cada um dos efeitos de \"Anão Inférnico ZERO\" uma vez por turno.",
+    "overallString": "[Monstro|Efeito] Guerreiro/Trevas  [★2] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308010.jpg?version=19.7"
+  },
+  {
+    "name": "Necromancer Inférnico ZERO",
+    "desc": "(Este card sempre é considerado como um card \"Satisfação\".)\r\nVocê pode descartar este card; imediatamente após ativar este efeito, Invoque por Invocação-Normal 1 monstro TREVAS com 0 de ATK/DEF.\r\nVocê pode escolher 1 monstro TREVAS com 0 de ATK/DEF no seu Cemitério ou banimento, ou você pode escolher 2 se você não tiver cards na sua mão; Invoque por Invocação-Especial aquele(s) monstro(s), você também não pode Invocar por Invocação-Especial do seu Deck Adicional pelo resto deste turno, exceto Monstros Sinchro.\r\nVocê só pode usar cada um dos efeitos de \"Necromancer Inférnico ZERO\" uma vez por turno.",
+    "overallString": "[Monstro|Efeito] Demônio/Trevas  [★3] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308011.jpg?version=19.7"
+  },
+  {
+    "name": "Arquidemônio Inférnico ZERO",
+    "desc": "(Este card sempre é considerado como um card \"Satisfação\".)\r\nSe você controla um monstro TREVAS com 0 de ATK/DEF: você pode Invocar por Invocação-Especial este card da sua mão.\r\nSe este card é Invocado por Invocação-Especial ou Normal: você pode Bauxar 1 Magia/Armadilha \"Satisfação\" do seu Deck, então se você não tem cards na sua mão, você pode adicionar 1 card \"Satisfação\" do seu Deck à sua mão.\r\nVocê só pode usar cada um dos efeitos de \"Arquidemônio Inférnico ZERO\" uma vez por turno.",
+    "overallString": "[Monstro|Efeito] Demônio/Trevas  [★4] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308012.jpg?version=19.7"
+  },
+  {
+    "name": "Destruidor Inférnico ZERO",
+    "desc": "(Este card sempre é considerado como um card \"Satisfação\".)\r\nDurante sua Fase Principal (Efeito Rápido): você pode descartar qualquer número de cards, incluindo este card; cause 200 de dano ao seu oponente para cada card descartado, então se você tem 4 ou mais cards \"Satisfação\" no seu Cemitério, você pode destruir 1 monstro no campo.\r\nSe você não tem cards em sua mão: você pode Invocar por Invocação-Especial este card do seu Cemitério como um Regulador, e se você fizer, receba 1600 de dano.\r\nVocê só pode usar cada um dos efeitos de \"Destruidor Inférnico ZERO\" uma vez por turno.",
+    "overallString": "[Monstro|Efeito] Demônio/Trevas  [★6] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308013.jpg?version=19.7"
+  },
+  {
+    "name": "Dragão de Cem Olhos os Olhos do Submundo",
+    "desc": "1 Regulador de TREVAS + 1+ não-Regulador\r\nSe este card é Invocação por Invocação-Sinchro ou destruído: você pode adicionar 1 card \"Satisfação\" ou Armadilha \"Inférnico(a)\" do seu Deck à sua mão.\r\nUma vez enquanto está com a face para cima, se você não tiver cards na sua mão: você pode banir 1 Monstro Sinchro Demônio de TREVAS do seu Deck Adicional; o nome deste card se torna o nome orginal daquele monstro, e ele ganha os efeitos daquele monstro original.\r\nVocê só pode usar cada um dos efeitos de \"Dragão de Cem Olhos os Olhos do Submundo\" uma vez por turno.",
+    "overallString": "[Monstro|Efeito|Sincro] Dragão/Trevas  [★8] 3000/2500",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308036.jpg?version=19.7"
+  },
+  {
+    "name": "Pesadelo Inférnico Regulador Negro",
+    "desc": "1 Regulador TREVAS + 1 não-Regulador\r\nPrimeiro deve ser Invocado por Invocação-Sinchro, ou por Invocação-Especial (do seu Deck Adicional) oferecendo como Tributo 2 monstros \"Satisfação\" com a face para cima.\r\nUma vez por turno, se você não tem cards na sua mão (Efeito Rápdio): você pode oferecer como Tributo ambos este card com a face para cima e 1 não-Regulador com a face para cima com um Nível menor, e se fizer, Invoque por Invocação-Especial 1 Monstro Sinchro TREVAS do seu Deck Adicional com um Nível igual a diferença de Níveis daqueles monstros (isso é considerado como uma Invocação-Sinchro).",
+    "overallString": "[Monstro|Efeito|Regulador|Sincro] Guerreiro/Trevas  [★10] 0/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308037.jpg?version=19.7"
+  },
+  {
+    "name": "Titã Terrestre Ccapac Apu",
+    "desc": "1 Regulador TREVAS + 1+ não-Regulador\r\nEnquanto este card está na Zona de Campo, este card pode atacar diretamente, os monstros do seu oponente também não podem escolhe-lo como alvo de ataques.\r\nNão é afetado por efeitos ativados de Magia/Armadilha enquanto você não tem cards na sua mão.\r\nUma vez por turno (Efeito Rápido): você pode escolher 1 card com a face para cima no campo; destrua-o, e se era um monstro, este card ganha ATK igual ao ATK original daquele monstro até o final deste turno.",
+    "overallString": "[Monstro|Efeito|Sincro] Demônio/Trevas  [★12] 3500/3000",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308038.jpg?version=19.7"
+  },
+  {
+    "name": "Satisfação Zero",
+    "desc": "Durante sua Fase Principal: você pode Invocar por Invocação-Especial 1 monstro TREVAS com 0 de ATK/DEF da sua mão ou Cemitério.\r\nVocê pode enviar este card com a face para cima da sua Zona de Magias & Armadilhas ao Cemitério; descarte toda sua mão, então adicione cards \"Satisfação\" com nomes diferentes de cada uma do seu Deck à sua mão, exceto \"Satisfação Zero\", até o número de cards descartados.\r\nVocê só pode usar cada efeito de \"Satisfação Zero\" uma vez por turno, você também não pode Invocar por Invocação-Especial do seu Deck Adicional no turno que você ativa qualquer efeito deste card, exceto Monstros Sinchro.",
+    "overallString": "[Magia|Magia Contínuo]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308055.jpg?version=19.7"
+  },
+  {
+    "name": "Satisfação Máxima",
+    "desc": "Se você tem menos cards na sua mão do que seu oponente: Invoque por Invocação-Especial monstros \"Satisfação\" e/ou Monstros Sinchro TREVAS da sua mão e/ou Cemitério até a diferença entre o número de cards na mão, você também não pode Invocar por Invocação-Especial do seu Deck Adicional até o final do seu próximo turno após ativar este card, exceto Monstros Sinchro.\r\nSe este card está no seu Cemitério e você não tem cards na sua mão: você pode Baixar este card.\r\nVocê só pode usar 1 dos efeitos de \"Satisfação Máxima\" por turno e somente uma vez por turno.",
+    "overallString": "[Armadilha]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308074.jpg?version=19.7"
+  },
+  {
+    "name": "Orgulho de Satisfação",
+    "desc": "Para uma Invocação-Sinchro de um Monstro Sinchro TREVAS, você pode considerar 1 monstro \"Satisfação\" que você controla como um Regulador.\r\nVocê só pode usar cada um dos seguintes efeitos de \"Orgulho de Satisfação\" uma vez por turno.\r\nSe você não tem cards na sua mão: você pode adicionar 1 monstro \"Satisfação\" do seu Deck à sua mão.\r\nVocê pode descartar 1 card; Invoque por Invocação-Especial 2 \"Fichas de Satisfação\" (Demônio/TREVAS/Nível 2/ATK 0/DEF 0), você também não pode Invocar por Invocação-Especial do Deck Adicional pelo resto deste turno, exceto Monstros Sinchro.",
+    "overallString": "[Magia|Magia de Campo]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308054.jpg?version=19.7"
+  },
+  {
     "name": "Rajada de Relâmpago",
     "desc": "Você só pode controlar 1 \"Rajada de Relâmpago\".\r\nQuando este card é ativado: você pode adicionar 1 \"Slifer, o Dragão Celeste\" do seu Cemitério à sua mão.\r\nSeu oponente não pode ativar efeitos de monstros em resposta a ativação dos efeitos do seu \"Slifer, o Dragão Celeste\".\r\nSe seu \"Slifer, o Dragão Celeste\" ativa seu efeito enquanto este card já está com a face para cima na sua Zona de Magia & Armadilha: você pode escolher 1 monstro com a face para cima que seu oponente control; negue seus efeitos, e se fizer, destrua-o.",
     "overallString": "[Armadilha|Magia Contínuo]",
