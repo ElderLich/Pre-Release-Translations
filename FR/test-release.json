@@ -1,5 +1,11 @@
 [
   {
+    "name": "Agnus Dia la Sorcellerie Ovine",
+    "desc": "Durant la Standby Phase de votre adversaire, si vous ne contrôlez aucun monstre : vous pouvez Invoquer Spécialement cette carte depuis votre main. Vous ne pouvez utiliser cet effet de \"Agnus Dia la Sorcellerie Ovine\" qu'une fois par tour. Chaque fois que votre adversaire Invoque un ou plusieurs monstres, placez 1 Compteur Galerie sur cette carte (max. 3). Lorsque votre adversaire active un effet de monstre sur le Terrain (Effet Rapide) : vous pouvez retirer 3 Compteurs Galerie de cette carte ; annulez l'activation, puis vous pouvez changer le monstre en Position de Défense face verso.",
+    "overallString": "[Monstre|Effet] Bête/Terre  [★2] 600/600",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308024.jpg?version=19.7"
+  },
+  {
     "name": "Punicorne Piña",
     "desc": "Durant la Main Phase, si cette carte est dans votre main ou Cimetière (Effet Rapide) : vous pouvez cibler 1 monstre \"Piña\" que vous contrôlez ; Invoquez Spécialement cette carte (mais bannissez-la lorsqu'elle quitte le Terrain), et si vous le faites, renvoyez le monstre à la main. Vous ne pouvez utiliser cet effet de \"Punicorne Piña\" qu'une fois par tour. Une fois par Chaîne, lorsqu'une carte ou un effet qui cible cette carte sur le Terrain est activé (Effet Rapide) : placez 1 Monstre Pendule \"Piña\" depuis votre Extra Deck dans votre Zone Pendule.",
     "overallString": "[Monstre|Effet] Illusion/Terre  [★8] 0/3000",
