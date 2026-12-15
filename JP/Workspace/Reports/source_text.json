@@ -1,26 +1,32 @@
 {
   "language": "jp",
   "mode": "fill",
-  "candidates": 4,
-  "matched": 4,
-  "unmatched_ids": [],
-  "unresolved": [],
-  "matches": {
-    "100270002": {
+  "candidates": 3,
+  "matched": 0,
+  "unmatched_ids": [
+    100270002,
+    100275004,
+    101308051
+  ],
+  "unresolved": [
+    {
+      "id": 100270002,
+      "name": "邪心教典",
       "set_code": "TFGX-JP002",
-      "source": "https://ocg-card.com/list/tfgx/"
+      "reason": "No verified source match"
     },
-    "100275004": {
+    {
+      "id": 100275004,
+      "name": "方界雷霆",
       "set_code": "MVB1-JP004",
-      "source": "https://ocg-card.com/list/mvb1/"
+      "reason": "No verified source match"
     },
-    "101308024": {
-      "set_code": "PASO-JP024",
-      "source": "https://ocg-card.com/list/paso/"
-    },
-    "101308051": {
+    {
+      "id": 101308051,
+      "name": "次元超越",
       "set_code": "PASO-JP051",
-      "source": "https://ocg-card.com/list/paso/"
+      "reason": "No verified source match"
     }
-  }
+  ],
+  "matches": {}
 }
