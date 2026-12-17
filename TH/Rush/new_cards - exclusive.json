@@ -273,5 +273,10 @@
     "id": 25067,
     "name": "Vampire Lady",
     "effectText": "[REQUIREMENT] None\n[EFFECT] Send the top card of either player's Deck to the Graveyard. Then, you can return that card to the top of its owner's Deck."
+  },
+  {
+    "id": 120109071,
+    "name": "Felt the Virtuous Lamb",
+    "effectText": "[REQUIREMENT] During the turn you Normal Summoned this card, send the top card of your Deck to the Graveyard.\n[EFFECT] Until the end of your opponent's next turn, neither player takes battle damage from battles involving this card. Then, if your opponent activated a Trap Card this turn, you can Set 1 non-Legend Trap Card from either Graveyard to your Spell & Trap Zone. If you do, you can only declare an attack once this turn."
   }
 ]

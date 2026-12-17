@@ -273,5 +273,10 @@
     "id": 25067,
     "name": "Dame Vampire",
     "effectText": "[CONDITION] Aucune\n[EFFET] Envoyez la carte du dessus du Deck de l'un des joueurs au Cimetière. Puis, vous pouvez remettre cette carte sur le dessus du Deck de son propriétaire."
+  },
+  {
+    "id": 120109071,
+    "name": "Felt l'Agneau Vertueux",
+    "effectText": "[CONDITION] Durant le tour où vous avez Invoqué Normalement cette carte, envoyez la carte du dessus de votre Deck au Cimetière.\n[EFFET] Jusqu'à la fin du prochain tour de votre adversaire, aucun joueur ne reçoit de dommages de combat de combats impliquant cette carte. Ensuite, si votre adversaire a activé une Carte Piège ce tour, vous pouvez Poser 1 Carte Piège non-Légende depuis l'un des Cimetières dans votre Zone Magie & Piège. Ce tour, vous ne pouvez déclarer qu'une seule attaque."
   }
 ]

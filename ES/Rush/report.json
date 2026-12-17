@@ -1,8 +1,10 @@
 {
-  "active_cards": 58,
+  "active_cards": 59,
   "artwork_files": 58,
   "excluded_ids": [],
-  "missing_artwork": [],
+  "missing_artwork": [
+    120109071
+  ],
   "pending_translations": [
     {
       "fields": [
@@ -10,6 +12,17 @@
       ],
       "id": 120109070,
       "name": "Controlador de Enemigos"
+    },
+    {
+      "fields": [
+        "desc",
+        "name",
+        "str1",
+        "str2",
+        "str3"
+      ],
+      "id": 120109071,
+      "name": "善良的羔羊 菲鲁特"
     },
     {
       "fields": [
@@ -1128,10 +1141,11 @@
     "120313021": "98c066e700d520c0872cf92e61baf96296b3f6085a27b6c96d0e196dfc14f851",
     "120313067": "311668480dbd498e5aad861ba517d37c91b128fbb80e312c04ac65c50e54259b"
   },
-  "script_files": 98,
-  "source_cards": 59,
+  "script_files": 99,
+  "source_cards": 60,
   "text_sha256": {
     "120109070": "ef0ef3460eb6a10d47ea813966c63042e0bac892dd1e622bf32ae8b804dc7f47",
+    "120109071": "f1ce8a6361d2bd77fe0fadf70e91c1a1f5a31ce4965f5c38a453ba00738b97b0",
     "120311001": "6e41f7cae2e588ba2f0e5996ada4dcbd3dfab9bccb0fc8c485bbdc8d17b5b2e1",
     "120311002": "96fafa0163b714af08223854988cae9d3eabc3d724715fde9955ef3578b714f4",
     "120311003": "ecbbc48ca4128711a576146ac1aab21dc3df4d9e0cdd3e0591602d16fcce8c33",

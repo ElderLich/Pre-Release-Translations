@@ -1,8 +1,10 @@
 {
-  "active_cards": 58,
+  "active_cards": 59,
   "artwork_files": 58,
   "excluded_ids": [],
-  "missing_artwork": [],
+  "missing_artwork": [
+    120109071
+  ],
   "pending_translations": [
     {
       "fields": [
@@ -10,6 +12,17 @@
       ],
       "id": 120109070,
       "name": "Controlla-Avversario"
+    },
+    {
+      "fields": [
+        "desc",
+        "name",
+        "str1",
+        "str2",
+        "str3"
+      ],
+      "id": 120109071,
+      "name": "善良的羔羊 菲鲁特"
     },
     {
       "fields": [
@@ -1127,10 +1140,11 @@
     "120313021": "8e43dcac8c1a4582d499d0090b695e2b595bf70b00088e90cbd2cfbdc39b603c",
     "120313067": "ba450a583256328314084a875ca515228c7337461d493b1ba4398037f1c03a64"
   },
-  "script_files": 98,
-  "source_cards": 59,
+  "script_files": 99,
+  "source_cards": 60,
   "text_sha256": {
     "120109070": "389250eddb51ac550aaecc714b5f192c2de0b79a2fd3ec9f7f58e4d7ca2cdb61",
+    "120109071": "b03299619ad780b937ee47224702e60a665ed02cff88a86f9591de5fc3a659ca",
     "120311001": "4fb54e872f014a4903378bb5f066e8e93a2faeefad128344a09d9baafbb6f380",
     "120311002": "33711b3fe67d9c0ee61729a9f0cfd9fa56e95d0bafef2f69f5fac02d103c4773",
     "120311003": "f40e554bc21d67795812879099ce04c30c1270b61c039704c1aea919dc8634f3",

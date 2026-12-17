@@ -142,6 +142,7 @@
   ],
   "card_ids": [
     120109070,
+    120109071,
     120311001,
     120311002,
     120311003,
@@ -201,25 +202,26 @@
     120313067
   ],
   "excluded_ids": [],
-  "local_inputs_sha256": "93be4b27482a48f343949720d1329a28e6b10a196de1c3cf65d460c37037915a",
+  "local_inputs_sha256": "9feff62fec329797f667782bb023b0a759020142b28172ab686c77d742a6c558",
   "next_reprint_release": "2027-02-13T00:00:00+09:00",
-  "patch_sha256": "b4e37977f4be55a6cbefca7cfb6e2788a6139290993cc6ed1c9e138ea64e30a0",
+  "patch_sha256": "1e4841ff40c004dee1548b3cd97c1a79d434e935bdb9b9571e0a3a9ce04a970e",
   "pending_locales": {
-    "DE": 3,
-    "EN": 3,
-    "ES": 3,
-    "FR": 3,
-    "IT": 3,
-    "JP": 3,
-    "KR": 3,
-    "PT": 3,
-    "TH": 3,
-    "ZH-TW": 3
+    "DE": 4,
+    "EN": 4,
+    "ES": 4,
+    "FR": 4,
+    "IT": 4,
+    "JP": 4,
+    "KR": 4,
+    "PT": 4,
+    "TH": 4,
+    "ZH-TW": 4
   },
-  "source_fingerprint": "b062c8d221e7f3620ab2436e05437cfd19b2b6318621186f2a1d64b438c638d8",
-  "source_revision": "0e56a6f80739712adc40821ed3aa3609d8e01362",
+  "source_fingerprint": "2de823d36be308e025d43c86f7f6d6618d57b404ba2962c7ad0bf966b4f4eed4",
+  "source_revision": "0d6da74092d073bdc3810257968992449f7904b9",
   "text_sha256": {
-    "120109070": "5e0f65fe2640626793689f99516a69a26be57526310c3127c18bc7339a038877",
+    "120109070": "74f9e8a53949d2ad031b33be86ff34f077b1076efc528db2b11a9cce81bbe686",
+    "120109071": "bd23486aaae511e2b26704b81b9932481889cd0ccfff4b704477d3219fe725ca",
     "120311001": "b9ae9ba1042b3ebf3424ece1bd0d033427b6b69742918c8d05b00c75573db3c0",
     "120311002": "ee467492244a0f89f5530ed8f7ad2ec8076cbc7581bf8a003dad13e856391346",
     "120311003": "3d9b28f58a0dad4eee9db39a68fcb1b8d7cfaabb10f81874b357bb79791b5a97",
@@ -278,6 +280,6 @@
     "120313021": "ddfd67bb51751cbf33d65086c069f9fbf42cb4a67af2d05f09dedc911713eb5c",
     "120313067": "eebc23e053b31c8d22a39fdab81632d367f2f2cdf914abb3601b73d066442351"
   },
-  "translations_revision": "4b8b659f615f3e93133dfdd4f0b8a6c022692fdc",
+  "translations_revision": "4da40c89c492204b80e61aabe70f1ee23680cb28",
   "version": 2
 }

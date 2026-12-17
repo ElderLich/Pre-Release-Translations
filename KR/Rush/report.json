@@ -1,8 +1,10 @@
 {
-  "active_cards": 58,
+  "active_cards": 59,
   "artwork_files": 58,
   "excluded_ids": [],
-  "missing_artwork": [],
+  "missing_artwork": [
+    120109071
+  ],
   "pending_translations": [
     {
       "fields": [
@@ -10,6 +12,17 @@
       ],
       "id": 120109070,
       "name": "에너미 컨트롤러"
+    },
+    {
+      "fields": [
+        "desc",
+        "name",
+        "str1",
+        "str2",
+        "str3"
+      ],
+      "id": 120109071,
+      "name": "善良的羔羊 菲鲁特"
     },
     {
       "fields": [
@@ -1127,10 +1140,11 @@
     "120313021": "1976a625d01cbe6790c13c548e672fcc4bd5720e19d76d5c29b717e071ef1659",
     "120313067": "c8cb35b9c2a93d4038d9555a5434c7708bfcc1de674a693daa3ef91325c08c72"
   },
-  "script_files": 98,
-  "source_cards": 59,
+  "script_files": 99,
+  "source_cards": 60,
   "text_sha256": {
     "120109070": "84fb82b72358f0441bf71d09143650f4b562cfe9a0c34bdf6bcaa73e82dcc987",
+    "120109071": "b22d14becd75a990a3f0ee025f1746a77cdb7676d2d16e4df4c59e34330d3a28",
     "120311001": "362ee5f6883f4fdbcae338f69f69c69d2f5bfc5c41eb13bec6169a0b654a8026",
     "120311002": "c8ed671bb82b2df4a06efe7c1736ae0b7a8da9cc8eabd097718f6c1a0522ec63",
     "120311003": "a554a641c8156347d2a6e17e9b4b5f2497debcc2b509ce01c3f8f67f9df3167e",

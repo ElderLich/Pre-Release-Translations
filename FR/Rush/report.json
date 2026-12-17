@@ -1,8 +1,10 @@
 {
-  "active_cards": 58,
+  "active_cards": 59,
   "artwork_files": 58,
   "excluded_ids": [],
-  "missing_artwork": [],
+  "missing_artwork": [
+    120109071
+  ],
   "pending_translations": [
     {
       "fields": [
@@ -10,6 +12,15 @@
       ],
       "id": 120109070,
       "name": "Contrôleur d'Ennemi"
+    },
+    {
+      "fields": [
+        "str1",
+        "str2",
+        "str3"
+      ],
+      "id": 120109071,
+      "name": "Felt l'Agneau Vertueux"
     },
     {
       "fields": [
@@ -1127,10 +1138,11 @@
     "120313021": "5d15dbc30bff556cacc8bb8fcf2703d5c5128e1b2310835ddf410cbe66c4b487",
     "120313067": "a0208a1538b786ff5e2e958f381210536e856b4466ec3b712ba29f5ccea4cc28"
   },
-  "script_files": 98,
-  "source_cards": 59,
+  "script_files": 99,
+  "source_cards": 60,
   "text_sha256": {
     "120109070": "f5dbb819fa28672e1d74c30de21f75b530ba8bd6feb08ac0c9b0ce684a8549d7",
+    "120109071": "62f9d8c84b4f8e779c03981b7e5ea287e3f51323e8db85af45bbbbc6bf5e9d01",
     "120311001": "3a4b515e4f47a44b3db24c9a2969079a515c7824e2635a821d3839c927875d96",
     "120311002": "e3b01a1ac5ede221c1daee870ebbe81256490a21fdb795931c759ccc82091d5c",
     "120311003": "d19a58fcb1ad5e96a50f2d111b4caeed53b48b5f59e43a955869cc2a7f4479bd",

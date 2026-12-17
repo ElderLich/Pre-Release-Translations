@@ -1,8 +1,10 @@
 {
-  "active_cards": 58,
+  "active_cards": 59,
   "artwork_files": 58,
   "excluded_ids": [],
-  "missing_artwork": [],
+  "missing_artwork": [
+    120109071
+  ],
   "pending_translations": [
     {
       "fields": [
@@ -10,6 +12,16 @@
       ],
       "id": 120109070,
       "name": "敵人控制器"
+    },
+    {
+      "fields": [
+        "desc",
+        "str2",
+        "str3",
+        "str4"
+      ],
+      "id": 120109071,
+      "name": "善良的羔羊 菲鲁特"
     },
     {
       "fields": [
@@ -1127,10 +1139,11 @@
     "120313021": "83e34483d9e899a2063302d7d7a7c49c135836adda8f9ca86549a660bf4076cb",
     "120313067": "15c4ae17d92c0ed103e80f65f2d97f1e4efe3a50e66345cbdc05b1e2bda24d94"
   },
-  "script_files": 98,
-  "source_cards": 59,
+  "script_files": 99,
+  "source_cards": 60,
   "text_sha256": {
     "120109070": "fc00607a22edd412bef36768435e38a787c910c2204e21a2e3eee3cf3c37c76e",
+    "120109071": "e211e5a331b92f3e9ae131c1a84e9e31e74cefb927417a8cb7074f9efe5e6d0e",
     "120311001": "110fa4c32f9102295c1a56b10aa5cd48177a568c840ae75c23aea40869a33000",
     "120311002": "59210e448d132cf895d810a984e78c4b394f09a50ff61cfa71f371a742cc766b",
     "120311003": "6b75f9e3ec80aa6f642c860cb022b516fa7acd753043aa0c5d8865224e87cd8e",

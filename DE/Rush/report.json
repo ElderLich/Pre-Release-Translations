@@ -1,8 +1,10 @@
 {
-  "active_cards": 58,
+  "active_cards": 59,
   "artwork_files": 58,
   "excluded_ids": [],
-  "missing_artwork": [],
+  "missing_artwork": [
+    120109071
+  ],
   "pending_translations": [
     {
       "fields": [
@@ -10,6 +12,17 @@
       ],
       "id": 120109070,
       "name": "Feindkontrolle"
+    },
+    {
+      "fields": [
+        "desc",
+        "name",
+        "str1",
+        "str2",
+        "str3"
+      ],
+      "id": 120109071,
+      "name": "善良的羔羊 菲鲁特"
     },
     {
       "fields": [
@@ -1127,10 +1140,11 @@
     "120313021": "ff1f7d8f97b9f8257a161ea04e98303b8d9acc12d1551608eccc53d971371779",
     "120313067": "292396b3166a6a6edbd52f29a004c58d128d9039cacf3accb1400cd34fa1ab1e"
   },
-  "script_files": 98,
-  "source_cards": 59,
+  "script_files": 99,
+  "source_cards": 60,
   "text_sha256": {
     "120109070": "2b1a79188063659fc2dfdf5c8a30fe5fae06862ba70d60bcdb9bc65bd6dd5840",
+    "120109071": "877436408f57c1acfaf9387127731e469cf70e0526f06042f3c998052c7d37b1",
     "120311001": "aa0fd88cc689096a0c33d0c38d3b7aeea4853856a92a2ddabd6344d4705297f2",
     "120311002": "a80a4e8be3cf33eca78c569921a3a78ebcc00d29f26f527dd464c7b52c6bf6e4",
     "120311003": "f1ee1bb79b336544422780f0d46ebe52a98b35d075d5d47579135ffcc45a6c73",

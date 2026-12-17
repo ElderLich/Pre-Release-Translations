@@ -1,8 +1,10 @@
 {
-  "active_cards": 58,
+  "active_cards": 59,
   "artwork_files": 58,
   "excluded_ids": [],
-  "missing_artwork": [],
+  "missing_artwork": [
+    120109071
+  ],
   "pending_translations": [
     {
       "fields": [
@@ -10,6 +12,14 @@
       ],
       "id": 120109070,
       "name": "エネミーコントローラー"
+    },
+    {
+      "fields": [
+        "str2",
+        "str3"
+      ],
+      "id": 120109071,
+      "name": "善良なる仔羊 フェルト"
     },
     {
       "fields": [
@@ -1127,10 +1137,11 @@
     "120313021": "e16c42c8d769ccdbd8fd1def0b2abcb1b5ee3c5f9b82b1ef1e6e2adacbd6b37f",
     "120313067": "655fcf85b17fea3357bfff05147f75cf169bc90e70a78924472a2e82abea48d0"
   },
-  "script_files": 98,
-  "source_cards": 59,
+  "script_files": 99,
+  "source_cards": 60,
   "text_sha256": {
     "120109070": "8bf61838d3d2ce4748ac646493e508600895a37243e5dfb6081af937617f4eff",
+    "120109071": "d50e370cc36ee863d27c9efe0706cd7b42aadc5bb8712b9f2388efbe8d59dbe3",
     "120311001": "75646bccb33fb0f21e603dd8285e9ed1209193fa210b08b673aa53cf68c96ff2",
     "120311002": "17092b16d886157fea0abaafe210acd13730c544796dfedb6fa4735a9aab2d92",
     "120311003": "18a42f9ae6ded04272b3e1ffac5b7dbc43b6d25061cba47f31d5727047f932c2",

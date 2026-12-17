@@ -1,8 +1,10 @@
 {
-  "active_cards": 58,
+  "active_cards": 59,
   "artwork_files": 58,
   "excluded_ids": [],
-  "missing_artwork": [],
+  "missing_artwork": [
+    120109071
+  ],
   "pending_translations": [
     {
       "fields": [
@@ -10,6 +12,15 @@
       ],
       "id": 120109070,
       "name": "Enemy Controller"
+    },
+    {
+      "fields": [
+        "str1",
+        "str2",
+        "str3"
+      ],
+      "id": 120109071,
+      "name": "Felt the Virtuous Lamb"
     },
     {
       "fields": [
@@ -1127,10 +1138,11 @@
     "120313021": "2d141807f52bf1a018c7ef1f1036c6846a158bf0344083204914dfd2e9d32d26",
     "120313067": "9d75a6fa73c0e25497f9c5128523cec3080da9fb46f9b870f6fc6e4475657172"
   },
-  "script_files": 98,
-  "source_cards": 59,
+  "script_files": 99,
+  "source_cards": 60,
   "text_sha256": {
     "120109070": "48fc1e7a1d06c3be84e1011bd38ac5acf2823393799727780ee8bce793319ded",
+    "120109071": "482bf91f7f756206c2f7cbded93451e0cdc62929b106ca7c0d3b897a13831ff3",
     "120311001": "e528ce9fa273eef4c12fe88904b58aac2c8cf78c9988e7b9c694229ab1b29f43",
     "120311002": "648a2953a7bf5e5573a9d8486b7d710591535d7ff20fed585e579d3767d4e32f",
     "120311003": "7230eef160738de10c16a4f96df6972dbdc2b23ba11e4fa4fbb49418183d264e",
