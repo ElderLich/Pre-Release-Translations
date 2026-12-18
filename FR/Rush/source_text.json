@@ -1,17 +1,6 @@
 {
   "language": "fr",
-  "matches": {
-    "120109071": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/SJMP-JP071",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18000&languages=fr"
-    }
-  },
-  "requested_ids": [
-    120109071
-  ],
+  "matches": {},
+  "requested_ids": [],
   "unresolved": []
 }
