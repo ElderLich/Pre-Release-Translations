@@ -1,5 +1,113 @@
 [
   {
+    "name": "Potato & Chips ~Norishio~",
+    "desc": "If this card is Normal or Special Summoned: You can pay 200 LP, then target 1 card in your GY; place that card on the bottom of the Deck, then you can add 1 \"Soul Unseal\" or \"Farm Delivery\" from your Deck to your hand. During your Main Phase: You can Special Summon 1 \"Potato & Chips\" from your hand or Deck. You can only use each effect of \"Potato & Chips ~Norishio~\" once per turn.",
+    "overallString": "[Monster|Effect] Plant/Earth  [★2] 200/200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100279001.jpg?version=19.7"
+  },
+  {
+    "name": "Ka Diabound",
+    "desc": "This card that was Special Summoned from the GY gains 100 ATK for each monster in the GYs. You can only use each of the following effects of \"Ka Diabound\" once per turn. If this card is in your hand: You can target 1 monster on the field; destroy it, and if you do, Special Summon this card, also you cannot Special Summon for the rest of this turn, except Fiend or Zombie monsters. If this card is Special Summoned: You can add 1 \"Spiral Wave\" or \"Shadow Camouflage\" from your Deck to your hand.",
+    "overallString": "[Monster|Effect] Fiend/Dark  [★8] 3000/2400",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100280001.jpg?version=19.7"
+  },
+  {
+    "name": "Spiral Wave",
+    "desc": "If you control a Level 8 Fiend monster: Destroy all face-up cards your opponent controls. You can banish this card from your GY, then target 1 Level 8 Fiend monster in your GY; Special Summon it, then you can discard 1 card, and if you do, destroy 1 card your opponent controls. You can only use 1 \"Spiral Wave\" effect per turn, and only once that turn.",
+    "overallString": "[Trap]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100280007.jpg?version=19.7"
+  },
+  {
+    "name": "Shadow Camouflage",
+    "desc": "Once per turn: You can target 1 Level 8 Fiend monster you control; send it to the GY, then you can Special Summon it. If a Fiend monster(s) you control would be destroyed by an opponent's card effect, you can send this card to the GY instead. If this card is in your GY: You can place 1 of your banished Traps on the bottom of the Deck; Set this card. You can only use this effect of \"Shadow Camouflage\" once per turn.",
+    "overallString": "[Trap|Continuous]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100280008.jpg?version=19.7"
+  },
+  {
+    "name": "Drillago, Drill Machine of the Sun God",
+    "desc": "If this card is in your hand and you control a \"Sun God\" monster: You can Special Summon this card, and if you do, it can attack directly this turn. If this card is Normal or Special Summoned: You can Special Summon 1 \"Sun God\" monster from your hand, except \"Drillago, Drill Machine of the Sun God\". During the End Phase, if \"The Immortal Sun God\" was sent to your GY this turn: You can add this card from the GY to your hand. You can only use each effect of \"Drillago, Drill Machine of the Sun God\" once per turn.",
+    "overallString": "[Monster|Effect] Machine/Dark  [★4] 1600/1100",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308020.jpg?version=19.7"
+  },
+  {
+    "name": "Loyal Servant Harpie's Pet Dragon",
+    "desc": "1 \"Harpie Lady\" monster + 1 Dragon or WIND monster\nFor each \"Harpie Lady\" in your field and GY, this card gains 300 ATK, also it can make up to that many attacks on monsters during each Battle Phase. Other WIND and EARTH monsters you control cannot be destroyed by card effects. If this face-up Fusion Summoned card in its owner's control leaves the field by an opponent's card: You can Special Summon 1 \"Harpie Lady\" from your GY. You can only use this effect of \"Loyal Servant Harpie's Pet Dragon\" once per turn.",
+    "overallString": "[Monster|Effect|Fusion] Dragon/Wind  [★7] 2000/2500",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308032.jpg?version=19.7"
+  },
+  {
+    "name": "Sun God Deunification",
+    "desc": "Activate 1 of these effects;\n● Tribute 1 \"The Winged Dragon of Ra\" monster; gain LP equal to the ATK it had on the field, then you can Special Summon 1 \"The Winged Dragon of Ra\" from your GY, ignoring its Summoning conditions, and if you do, its ATK/DEF become 4000.\n● Fusion Summon 1 \"Sun God\" Fusion Monster from your Extra Deck, by shuffling its materials from your GY into the Deck, but send it to the GY during the End Phase.\nYou can only activate 1 \"Sun God Deunification\" per turn.",
+    "overallString": "[Spell|Quick-Play]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308060.jpg?version=19.7"
+  },
+  {
+    "name": "Amazoness Pride",
+    "desc": "Fusion Summon 1 EARTH or WIND Fusion Monster from your Extra Deck, by shuffling its materials from your hand or field into the Deck. If you have an \"Amazoness\" monster in your field or GY, you can also use monsters in your GY and/or banishment. You can banish this card from your GY, then target 1 \"Amazoness\" monster you control; it gains 500 ATK for each \"Harpie Lady\" in your GY. You can only use each effect of \"Amazoness Pride\" once per turn.",
+    "overallString": "[Spell]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308061.jpg?version=19.7"
+  },
+  {
+    "name": "Last Time Magic",
+    "desc": "Fusion Summon 1 Fusion Monster that mentions \"Dark Time Wizard\" from your Extra Deck, using monsters from your hand or field. If this card was activated during your opponent's Battle Phase, you can also use 1 face-up monster your opponent controls, treating its name as \"Red-Eyes Black Dragon\". During your Main Phase: You can banish this card from your GY; roll a six-sided die twice, and if the total was 6 or higher, add 1 monster that mentions \"Dark Time Wizard\" or 1 \"Red-Eyes\" monster from your Deck to your hand.",
+    "overallString": "[Spell|Quick-Play]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308066.jpg?version=19.7"
+  },
+  {
+    "name": "Chaos Ultima",
+    "desc": "Activate 1 of these effects;\n● If you control a Level 8 monster that mentions \"Light and Darkness Ritual\": Banish (face-down) 1 card your opponent controls.\n● Add 1 monster that mentions \"Light and Darkness Ritual\" from your Deck to your hand.\nIf this card is discarded, or if this card in its owner's possession is destroyed by an opponent's card: You can add 1 monster that mentions \"Light and Darkness Ritual\" from your Deck to your hand. You can only use 1 \"Chaos Ultima\" effect per turn, and only once that turn.",
+    "overallString": "[Spell|Quick-Play]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308068.jpg?version=19.7"
+  },
+  {
+    "name": "Burn Stream of Destruction",
+    "desc": "(This card is always treated as \"Burst Stream of Destruction\".)\nShow any number of Monster Cards in your hand and/or face-up field, then destroy that many cards your opponent controls, or if you showed 1 Dragon Monster Card you control with 3000 or more ATK and 2500 or less DEF (and no other cards), you can destroy all monsters your opponent controls instead. You can only activate 1 \"Burn Stream of Destruction\" per turn.",
+    "overallString": "[Spell]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308069.jpg?version=19.7"
+  },
+  {
+    "name": "Live☆Twin feat. Magicaluna",
+    "desc": "When a card or effect is activated and this card is in your hand or GY (Quick Effect): You can Tribute 1 LIGHT or DARK monster; Special Summon this card, but if you Summon it from the GY, banish it when it leaves the field. If this card is Normal or Special Summoned: You can add 1 \"Secret Password\" from your Deck or GY to your hand. You can only use each effect of \"Live☆Twin feat. Magicaluna\" once per turn.",
+    "overallString": "[Monster|Effect] Cyberse/Light  [★2] 500/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308018.jpg?version=19.7"
+  },
+  {
+    "name": "Live☆Twins Ki-sikil & Lil-la",
+    "desc": "If this card is in your hand: You can target 1 \"Ki-sikil\" or \"Lil-la\" monster in your GY or banishment; shuffle it into the Deck, and if you do, Special Summon this card. During the Main Phase (Quick Effect): You can banish 1 \"Live☆Twin\" Spell or \"Secret Password\" from your GY and Tribute this card; Special Summon 1 \"Evil★Twin\" monster from your hand, Deck, or GY, ignoring its Summoning conditions. You can only use each effect of \"Live☆Twins Ki-sikil & Lil-la\" once per turn.",
+    "overallString": "[Monster|Effect] Cyberse/Light  [★8] 2200/2200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308019.jpg?version=19.7"
+  },
+  {
+    "name": "Evil★Twin Lil-la Jail",
+    "desc": "1 \"Lil-la\" monster\nYou can only Link Summon \"Evil★Twin Lil-la Jail\" once per turn. You can send 1 \"Ki-sikil\" monster from your Deck or Extra Deck to the GY; during the End Phase of this turn, destroy 1 monster your opponent controls that was Special Summoned this turn. You can only use this effect of \"Evil★Twin Lil-la Jail\" once per turn.",
+    "overallString": "[Monster|Effect|Link] Fiend/Dark  [LINK-1] 100/-  [←]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308044.jpg?version=19.7"
+  },
+  {
+    "name": "Evil★Twin's Techy Tikki",
+    "desc": "2 monsters, including a \"Live☆Twin\" or \"Evil★Twin\" monster\nIf this card is Special Summoned: You can target 1 face-up card your opponent controls; negate its effects until the end of this turn. You can target 1 \"Ki-sikil\" or \"Lil-la\" monster in your GY; Special Summon it, also you cannot Special Summon from the Extra Deck for the rest of this turn, except \"Evil★Twin\" monsters. You can only use each effect of \"Evil★Twin's Techy Tikki\" once per turn.",
+    "overallString": "[Monster|Effect|Link] Fiend/Dark  [LINK-2] 500/-  [↙][↘]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308045.jpg?version=19.7"
+  },
+  {
+    "name": "Evil★Twins Ki-sikil & Lil-la Lilitu",
+    "desc": "2+ monsters, including a \"Ki-sikil\" or \"Lil-la\" monster\nIf this card is Special Summoned: You can Set any number of \"Evil★Twin\" Traps with different names from your Deck and/or GY. (Quick Effect): You can banish 1 \"Evil★Twin\" card from your GY and Tribute this card; Special Summon 1 \"Evil★Twin\" Link Monster from your Extra Deck, except a Link-4 DARK monster. You can only use 1 \"Evil★Twins Ki-sikil & Lil-la Lilitu\" effect per turn, and only once that turn.",
+    "overallString": "[Monster|Effect|Link] Fiend/Dark  [LINK-4] 3300/-  [↑][←][→][↓]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308046.jpg?version=19.7"
+  },
+  {
+    "name": "Live☆Twin Premium",
+    "desc": "When this card is activated: You lose 1000 LP, then you can Special Summon up to 2 \"Live☆Twin\" monsters from your hand. You can discard 1 \"Live☆Twin\" or \"Evil★Twin\" card; add 1 \"Live☆Twin\" or \"Evil★Twin\" card of a different type (Monster, Spell, Trap) from your Deck or GY to your hand. You can only use each effect of \"Live☆Twin Premium\" once per turn.",
+    "overallString": "[Spell|Field]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308059.jpg?version=19.7"
+  },
+  {
+    "name": "Evil★Twin Legacy",
+    "desc": "When a Spell/Trap Card, or monster effect, is activated and you control an \"Evil★Twin\" monster: Negate the activation, then you can apply any of these effects in sequence, based on the monsters you control.\n● \"Ki-sikil\" monster: Draw 1 card.\n● \"Lil-la\" monster: Destroy 1 card on the field.\nYou can only activate 1 \"Evil★Twin Legacy\" per turn.",
+    "overallString": "[Trap|Counter]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308076.jpg?version=19.7"
+  },
+  {
     "name": "Agnus Dia the Sheep Sorcery",
     "desc": "During your opponent's Standby Phase, if you control no monsters: You can Special Summon this card from your hand. You can only use this effect of \"Agnus Dia the Sheep Sorcery\" once per turn. Each time your opponent Summons a monster(s), place 1 Gallery Counter on this card (max. 3). When your opponent activates a monster effect on the field (Quick Effect): You can remove 3 Gallery Counters from this card; negate the activation, then you can change that monster to face-down Defense Position.",
     "overallString": "[Monster|Effect] Beast/Earth  [★2] 600/600",
