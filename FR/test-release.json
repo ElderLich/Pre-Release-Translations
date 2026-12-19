@@ -1,5 +1,113 @@
 [
   {
+    "name": "Patate et Frite ~Norishio~",
+    "desc": "Si cette carte est Invoquée Normalement ou Spécialement : vous pouvez payer 200 LP, puis ciblez 1 carte dans votre Cimetière ; placez-la au-dessous du Deck, puis vous pouvez ajouter 1 \"Âme Descellée\" ou \"Livraison de la Ferme\" depuis votre Deck à votre main. Durant votre Main Phase : vous pouvez Invoquer Spécialement 1 \"Patate et Frite\" depuis votre main ou Deck. Vous ne pouvez utiliser chaque effet de \"Patate et Frite ~Norishio~\" qu'une fois par tour.",
+    "overallString": "[Monstre|Effet] Plante/Terre  [★2] 200/200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100279001.jpg?version=19.7"
+  },
+  {
+    "name": "Le Ka Diabound",
+    "desc": "Cette carte qui a été Invoquée Spécialement depuis le Cimetière gagne 100 ATK pour chaque monstre dans les Cimetières. Vous ne pouvez utiliser chacun des effets suivants de \"Le Ka Diabound\" qu'une fois par tour. Si cette carte est dans votre main : vous pouvez cibler 1 monstre sur le Terrain ; détruisez-le, et si vous le faites, Invoquez Spécialement cette carte, et aussi, vous ne pouvez pas Invoquer Spécialement (monstres Démon ou Zombie exclus) le reste de ce tour. Si cette carte est Invoquée Spécialement : vous pouvez ajouter 1 \"Onde Spirale\" ou \"Camouflage de l'Ombre\" depuis votre Deck à votre main.",
+    "overallString": "[Monstre|Effet] Démon/Ténébres  [★8] 3000/2400",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100280001.jpg?version=19.7"
+  },
+  {
+    "name": "Onde Spirale",
+    "desc": "Si vous contrôlez un monstre Démon de Niveau 8 : détruisez toutes les cartes face recto contrôlées par votre adversaire. Vous pouvez bannir cette carte depuis votre Cimetière, puis ciblez 1 monstre Démon de Niveau 8 dans votre Cimetière ; Invoquez-le Spécialement, puis vous pouvez défausser 1 carte, et si vous le faites, détruisez 1 carte contrôlée par votre adversaire. Vous ne pouvez utiliser qu'1 effet de \"Onde Spirale\" par tour, et uniquement une fois le tour.",
+    "overallString": "[Piège]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100280007.jpg?version=19.7"
+  },
+  {
+    "name": "Camouflage de l'Ombre",
+    "desc": "Une fois par tour : vous pouvez cibler 1 monstre Démon de Niveau 8 que vous contrôlez ; envoyez-le au Cimetière, puis vous pouvez l'Invoquer Spécialement. Si un ou plusieurs monstres Démon que vous contrôlez vont être détruits par un effet de carte de l'adversaire, vous pouvez envoyer cette carte au Cimetière à la place. Si cette carte est dans votre Cimetière : vous pouvez placer 1 de vos Pièges bannis au-dessous du Deck ; Posez cette carte. Vous ne pouvez utiliser cet effet de \"Camouflage de l'Ombre\" qu'une fois par tour.",
+    "overallString": "[Piège|Continu]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100280008.jpg?version=19.7"
+  },
+  {
+    "name": "Drillago, Perceuse du Dieu du Soleil",
+    "desc": "Si cette carte est dans votre main et que vous contrôlez un monstre \"Dieu du Soleil\" : vous pouvez Invoquer Spécialement cette carte, et si vous le faites, elle peut attaquer directement ce tour. Si cette carte est Invoquée Normalement ou Spécialement : vous pouvez Invoquer Spécialement 1 monstre \"Dieu du Soleil\" (\"Drillago, Perceuse du Dieu du Soleil\" exclu) depuis votre main. Durant la End Phase, si \"Le Dieu du Soleil Immortel\" a été envoyé à votre Cimetière ce tour : vous pouvez ajouter cette carte depuis le Cimetière à votre main. Vous ne pouvez utiliser chaque effet de \"Drillago, Perceuse du Dieu du Soleil\" qu'une fois par tour.",
+    "overallString": "[Monstre|Effet] Machine/Ténébres  [★4] 1600/1100",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308020.jpg?version=19.7"
+  },
+  {
+    "name": "Dragon de Harpie, Fidèle Serviteur",
+    "desc": "1 monstre \"Dame Harpie\" + 1 monstre Dragon ou VENT\nPour chaque \"Dame Harpie\" dans votre Terrain et Cimetière, cette carte gagne 300 ATK, et aussi, elle peut faire max. autant d'attaques sur des monstres durant chaque Battle Phase. Les autres monstres VENT et TERRE que vous contrôlez ne peuvent pas être détruits par des effets de carte. Si cette carte Invoquée par Fusion face recto contrôlée par son propriétaire quitte le Terrain par une carte de l'adversaire : vous pouvez Invoquer Spécialement 1 \"Dame Harpie\" depuis votre Cimetière. Vous ne pouvez utiliser cet effet de \"Dragon de Harpie, Fidèle Serviteur\" qu'une fois par tour.",
+    "overallString": "[Monstre|Effet|Fusion] Dragon/Vent  [★7] 2000/2500",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308032.jpg?version=19.7"
+  },
+  {
+    "name": "Désunification du Dieu du Soleil",
+    "desc": "Activez 1 de ces effets ;\n● Sacrifiez 1 monstre \"Le Dragon Ailé de Râ\" ; gagnez des LP égaux à l'ATK qu'il avait sur le Terrain, puis vous pouvez Invoquer Spécialement 1 \"Le Dragon Ailé de Râ\" depuis votre Cimetière, en ignorant ses conditions d'Invocation, et si vous le faites, son ATK/DEF deviennent 4000.\n● Invoquez par Fusion 1 Monstre Fusion \"Dieu du Soleil\" depuis votre Extra Deck, en mélangeant ses Matériels depuis votre Cimetière dans le Deck, mais envoyez-le au Cimetière durant la End Phase.\nVous ne pouvez activer qu'1 \"Désunification du Dieu du Soleil\" par tour.",
+    "overallString": "[Magie|Jeu-Rapide]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308060.jpg?version=19.7"
+  },
+  {
+    "name": "Fierté Amazonesse",
+    "desc": "Invoquez par Fusion 1 Monstre Fusion TERRE ou VENT depuis votre Extra Deck, en mélangeant ses Matériels depuis votre main ou Terrain dans le Deck. Si vous avez un monstre \"Amazonesse\" dans votre Terrain ou Cimetière, vous pouvez aussi utiliser des monstres dans votre Cimetière et/ou bannissement. Vous pouvez bannir cette carte depuis votre Cimetière, puis ciblez 1 monstre \"Amazonesse\" que vous contrôlez ; il gagne 500 ATK pour chaque \"Dame Harpie\" dans votre Cimetière. Vous ne pouvez utiliser chaque effet de \"Fierté Amazonesse\" qu'une fois par tour.",
+    "overallString": "[Magie]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308061.jpg?version=19.7"
+  },
+  {
+    "name": "Dernière Magie Temporelle",
+    "desc": "Invoquez par Fusion 1 Monstre Fusion qui mentionne \"Magicien du Temps des Ténèbres\" depuis votre Extra Deck, en utilisant des monstres depuis votre main ou Terrain. Si cette carte a été activée durant la Battle Phase de votre adversaire, vous pouvez aussi utiliser 1 monstre face recto contrôlé par votre adversaire, en traitant son nom comme \"Dragon Noir aux Yeux Rouges\". Durant votre Main Phase : vous pouvez bannir cette carte depuis votre Cimetière ; lancez un dé à six faces deux fois, et si le total était min. 6, ajoutez 1 monstre qui mentionne \"Magicien du Temps des Ténèbres\" ou 1 monstre \"Yeux Rouges\" depuis votre Deck à votre main.",
+    "overallString": "[Magie|Jeu-Rapide]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308066.jpg?version=19.7"
+  },
+  {
+    "name": "Ultima du Chaos",
+    "desc": "Activez 1 de ces effets ;\n● Si vous contrôlez un monstre de Niveau 8 qui mentionne \"Rituel de la Lumière et des Ténèbres\" : bannissez (face verso) 1 carte contrôlée par votre adversaire.\n● Ajoutez 1 monstre qui mentionne \"Rituel de la Lumière et des Ténèbres\" depuis votre Deck à votre main.\nSi cette carte est défaussée, ou si cette carte en possession de son propriétaire est détruite par une carte de l'adversaire : vous pouvez ajouter 1 monstre qui mentionne \"Rituel de la Lumière et des Ténèbres\" depuis votre Deck à votre main. Vous ne pouvez utiliser qu'1 effet de \"Ultima du Chaos\" par tour, et uniquement une fois le tour.",
+    "overallString": "[Magie|Jeu-Rapide]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308068.jpg?version=19.7"
+  },
+  {
+    "name": "Flot Brûlant de Destruction",
+    "desc": "(Cette carte est toujours traitée comme carte \"Flot Rugissant de Destruction\".)\nMontrez un nombre de votre choix de Cartes Monstre dans votre main et/ou Terrain face recto, puis détruisez autant de cartes contrôlées par votre adversaire, ou si vous avez montré 1 Carte Monstre Dragon que vous contrôlez avec min. 3000 ATK et max. 2500 DEF (et aucune autre carte), vous pouvez détruire tous les monstres contrôlés par votre adversaire à la place. Vous ne pouvez activer qu'1 \"Flot Brûlant de Destruction\" par tour.",
+    "overallString": "[Magie]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308069.jpg?version=19.7"
+  },
+  {
+    "name": "Live☆Jumelle avec Magica-luna",
+    "desc": "Lorsqu'une carte ou un effet est activé et que cette carte est dans votre main ou Cimetière (Effet Rapide) : vous pouvez Sacrifier 1 monstre LUMIÈRE ou TÉNÈBRES ; Invoquez Spécialement cette carte, mais si vous l'Invoquez depuis le Cimetière, bannissez-la lorsqu'elle quitte le Terrain. Si cette carte est Invoquée Normalement ou Spécialement : vous pouvez ajouter 1 \"Mot de Passe Secret\" depuis votre Deck ou Cimetière à votre main. Vous ne pouvez utiliser chaque effet de \"Live☆Jumelle avec Magica-luna\" qu'une fois par tour.",
+    "overallString": "[Monstre|Effet] Cyberse/Lumiére  [★2] 500/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308018.jpg?version=19.7"
+  },
+  {
+    "name": "Live☆Jumelles Ki-sikil et Lil-la",
+    "desc": "Si cette carte est dans votre main : vous pouvez cibler 1 monstre \"Ki-sikil\" ou \"Lil-la\" dans votre Cimetière ou bannissement ; mélangez-le dans le Deck, et si vous le faites, Invoquez Spécialement cette carte. Durant la Main Phase (Effet Rapide) : vous pouvez bannir 1 \"Mot de Passe Secret\" ou Magie \"Live☆Jumelle\" depuis votre Cimetière et Sacrifier cette carte ; Invoquez Spécialement 1 monstre \"Evil★Jumelle\" depuis votre main, Deck ou Cimetière, en ignorant ses conditions d'Invocation. Vous ne pouvez utiliser chaque effet de \"Live☆Jumelles Ki-sikil et Lil-la\" qu'une fois par tour.",
+    "overallString": "[Monstre|Effet] Cyberse/Lumiére  [★8] 2200/2200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308019.jpg?version=19.7"
+  },
+  {
+    "name": "Evil★Jumelle Lil-la Prison",
+    "desc": "1 monstre \"Lil-la\"\nVous ne pouvez Invoquer par Lien \"Evil★Jumelle Lil-la Prison\" qu'une fois par tour. Vous pouvez envoyer 1 monstre \"Ki-sikil\" depuis votre Deck ou Extra Deck au Cimetière ; durant la End Phase de ce tour, détruisez 1 monstre contrôlé par votre adversaire qui a été Invoqué Spécialement ce tour. Vous ne pouvez utiliser cet effet de \"Evil★Jumelle Lil-la Prison\" qu'une fois par tour.",
+    "overallString": "[Monstre|Effet|Lien] Démon/Ténébres  [LINK-1] 100/-  [←]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308044.jpg?version=19.7"
+  },
+  {
+    "name": "Evil★Jumelle Tikki l'Irritable",
+    "desc": "2 monstres (un monstre \"Live☆Jumelle\" ou \"Evil★Jumelle\" inclus)\nSi cette carte est Invoquée Spécialement : vous pouvez cibler 1 carte face recto contrôlée par votre adversaire ; annulez ses effets jusqu'à la fin de ce tour. Vous pouvez cibler 1 monstre \"Ki-sikil\" ou \"Lil-la\" dans votre Cimetière ; Invoquez-le Spécialement, et aussi, vous ne pouvez pas Invoquer Spécialement (monstres \"Evil★Jumelle\" exclus) depuis l'Extra Deck le reste de ce tour. Vous ne pouvez utiliser chaque effet de \"Evil★Jumelle Tikki l'Irritable\" qu'une fois par tour.",
+    "overallString": "[Monstre|Effet|Lien] Démon/Ténébres  [LINK-2] 500/-  [↙][↘]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308045.jpg?version=19.7"
+  },
+  {
+    "name": "Evil★Jumelles Ki-sikil et Lil-la Lilitu",
+    "desc": "2+ monstres (un monstre \"Ki-sikil\" ou \"Lil-la\" inclus)\nSi cette carte est Invoquée Spécialement : vous pouvez Poser un nombre de votre choix de Pièges \"Evil★Jumelle\" de noms différents depuis votre Deck et/ou Cimetière. (Effet Rapide) : vous pouvez bannir 1 carte \"Evil★Jumelle\" depuis votre Cimetière et Sacrifier cette carte ; Invoquez Spécialement 1 Monstre Lien \"Evil★Jumelle\" (Monstres Lien TÉNÈBRES de Link-4 exclus) depuis votre Extra Deck. Vous ne pouvez utiliser qu'1 effet de \"Evil★Jumelles Ki-sikil et Lil-la Lilitu\" par tour, et uniquement une fois le tour.",
+    "overallString": "[Monstre|Effet|Lien] Démon/Ténébres  [LINK-4] 3300/-  [↑][←][→][↓]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308046.jpg?version=19.7"
+  },
+  {
+    "name": "Premium Live☆Jumelle",
+    "desc": "Lorsque cette carte est activée : vous perdez 1000 LP, puis vous pouvez Invoquer Spécialement max. 2 monstres \"Live☆Jumelle\" depuis votre main. Vous pouvez défausser 1 carte \"Live☆Jumelle\" ou \"Evil★Jumelle\" ; ajoutez 1 carte \"Live☆Jumelle\" ou \"Evil★Jumelle\" de type différent (Monstre, Magie, Piège) depuis votre Deck ou Cimetière à votre main. Vous ne pouvez utiliser chaque effet de \"Premium Live☆Jumelle\" qu'une fois par tour.",
+    "overallString": "[Magie|Terrain]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308059.jpg?version=19.7"
+  },
+  {
+    "name": "Héritage Evil★Jumelle",
+    "desc": "Lorsqu'une Carte Magie/Piège ou un effet de monstre est activé et que vous contrôlez un monstre \"Evil★Jumelle\" : annulez l'activation, puis vous pouvez appliquer n'importe lequel de ces effets dans l'ordre, selon les monstres que vous contrôlez.\n● Monstre \"Ki-sikil\" : Piochez 1 carte.\n● Monstre \"Lil-la\" : Détruisez 1 carte sur le Terrain.\nVous ne pouvez activer qu'1 \"Héritage Evil★Jumelle\" par tour.",
+    "overallString": "[Piège|Contre-Piège]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308076.jpg?version=19.7"
+  },
+  {
     "name": "Agnus Dia la Sorcellerie Ovine",
     "desc": "Durant la Standby Phase de votre adversaire, si vous ne contrôlez aucun monstre : vous pouvez Invoquer Spécialement cette carte depuis votre main. Vous ne pouvez utiliser cet effet de \"Agnus Dia la Sorcellerie Ovine\" qu'une fois par tour. Chaque fois que votre adversaire Invoque un ou plusieurs monstres, placez 1 Compteur Galerie sur cette carte (max. 3). Lorsque votre adversaire active un effet de monstre sur le Terrain (Effet Rapide) : vous pouvez retirer 3 Compteurs Galerie de cette carte ; annulez l'activation, puis vous pouvez changer le monstre en Position de Défense face verso.",
     "overallString": "[Monstre|Effet] Bête/Terre  [★2] 600/600",
