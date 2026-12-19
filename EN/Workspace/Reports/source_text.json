@@ -1,8 +1,8 @@
 {
   "language": "en",
   "mode": "refresh",
-  "candidates": 85,
-  "matched": 85,
+  "candidates": 103,
+  "matched": 103,
   "unmatched_ids": [
     101308115,
     101308116,
@@ -251,6 +251,24 @@
       "set_code": "27PP-JP020",
       "source": "https://yugipedia.com/wiki/Protector_of_the_Grand_Tower"
     },
+    "100279001": {
+      "set_code": "YCP2-JP001",
+      "source": "https://ygorganization.com/calbee-potato-chip-collab",
+      "method": "manual",
+      "cross_check": "https://ocg-card.com/list/ycp2/"
+    },
+    "100280001": {
+      "set_code": "RC05-JP001",
+      "source": "https://yugipedia.com/wiki/Ka_Diabound"
+    },
+    "100280007": {
+      "set_code": "RC05-JP007",
+      "source": "https://yugipedia.com/wiki/Spiral_Wave"
+    },
+    "100280008": {
+      "set_code": "RC05-JP008",
+      "source": "https://yugipedia.com/wiki/Shadow_Camouflage"
+    },
     "101307081": {
       "set_code": "IMPH-EN081",
       "source": "https://yugipedia.com/wiki/Nahar-Dex%2C_Driver_of_the_Seven_Swords"
@@ -303,6 +321,18 @@
       "set_code": "PASO-JP017",
       "source": "https://yugipedia.com/wiki/Pi%C3%B1a_Poppom"
     },
+    "101308018": {
+      "set_code": "PASO-JP018",
+      "source": "https://yugipedia.com/wiki/Live%E2%98%86Twin_feat._Magicaluna"
+    },
+    "101308019": {
+      "set_code": "PASO-JP019",
+      "source": "https://yugipedia.com/wiki/Live%E2%98%86Twins_Ki-sikil_%26_Lil-la"
+    },
+    "101308020": {
+      "set_code": "PASO-JP020",
+      "source": "https://yugipedia.com/wiki/Drillago%2C_Drill_Machine_of_the_Sun_God"
+    },
     "101308022": {
       "set_code": "PASO-JP022",
       "source": "https://yugipedia.com/wiki/White-Horned_Buster_Dragon"
@@ -323,6 +353,10 @@
       "set_code": "PASO-JP031",
       "source": "https://yugipedia.com/wiki/Happi%C3%B1a%21_Papaparty%21%21"
     },
+    "101308032": {
+      "set_code": "PASO-JP032",
+      "source": "https://yugipedia.com/wiki/Loyal_Servant_Harpie%27s_Pet_Dragon"
+    },
     "101308036": {
       "set_code": "PASO-JP036",
       "source": "https://yugipedia.com/wiki/Hundred_Eyes_Dragon_the_Eyes_of_the_Underworld"
@@ -342,6 +376,18 @@
     "101308040": {
       "set_code": "PASO-JP040",
       "source": "https://yugipedia.com/wiki/Happi%C3%B1a%21_Pupupunicore%21%21"
+    },
+    "101308044": {
+      "set_code": "PASO-JP044",
+      "source": "https://yugipedia.com/wiki/Evil%E2%98%85Twin_Lil-la_Jail"
+    },
+    "101308045": {
+      "set_code": "PASO-JP045",
+      "source": "https://yugipedia.com/wiki/Evil%E2%98%85Twin%27s_Techy_Tikki"
+    },
+    "101308046": {
+      "set_code": "PASO-JP046",
+      "source": "https://yugipedia.com/wiki/Evil%E2%98%85Twins_Ki-sikil_%26_Lil-la_Lilitu"
     },
     "101308049": {
       "set_code": "PASO-JP049",
@@ -371,6 +417,30 @@
       "set_code": "PASO-JP057",
       "source": "https://yugipedia.com/wiki/Pi%C3%B1a_Circle"
     },
+    "101308059": {
+      "set_code": "PASO-JP059",
+      "source": "https://yugipedia.com/wiki/Live%E2%98%86Twin_Premium"
+    },
+    "101308060": {
+      "set_code": "PASO-JP060",
+      "source": "https://yugipedia.com/wiki/Sun_God_Deunification"
+    },
+    "101308061": {
+      "set_code": "PASO-JP061",
+      "source": "https://yugipedia.com/wiki/Amazoness_Pride"
+    },
+    "101308066": {
+      "set_code": "PASO-JP066",
+      "source": "https://yugipedia.com/wiki/Last_Time_Magic"
+    },
+    "101308068": {
+      "set_code": "PASO-JP068",
+      "source": "https://yugipedia.com/wiki/Chaos_Ultima"
+    },
+    "101308069": {
+      "set_code": "PASO-JP069",
+      "source": "https://yugipedia.com/wiki/Burn_Stream_of_Destruction"
+    },
     "101308071": {
       "set_code": "PASO-JP071",
       "source": "https://yugipedia.com/wiki/Pandemic_Infection"
@@ -382,6 +452,10 @@
     "101308075": {
       "set_code": "PASO-JP075",
       "source": "https://yugipedia.com/wiki/Pi%C3%B1a_Dive"
+    },
+    "101308076": {
+      "set_code": "PASO-JP076",
+      "source": "https://yugipedia.com/wiki/Evil%E2%98%85Twin_Legacy"
     }
   }
 }
