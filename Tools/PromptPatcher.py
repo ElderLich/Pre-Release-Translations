@@ -1792,7 +1792,7 @@ def build_translation_pack(lang: str, *, strings_path: str | Path | None = None)
         "这张卡特殊召唤": {
             "en": "Special Summon this card",
             "fr": "Invoquer Spécialement cette carte",
-            "de": "Diese Karte als Spezialbeschwörung beschören",
+            "de": "Diese Karte als Spezialbeschwörung beschwören",
             "es": "Invocar esta carta de Modo Especial",
             "pt": "Invocar este card por Invocação Especial",
             "it": "Evocare Specialmente questa carta",
@@ -34462,6 +34462,26 @@ def build_translation_pack(lang: str, *, strings_path: str | Path | None = None)
             "ja": "コントロールを移して破壊する",
             "kr": "컨트롤을 옮기고 파괴한다",
         },
+        "是否丢弃1张手卡并破坏对方场上1张卡?": {
+            "en": "Discard 1 card and destroy 1 card your opponent controls?",
+            "fr": "Défausser 1 carte et détruire 1 carte contrôlée par votre adversaire ?",
+            "de": "1 Karte abwerfen und 1 Karte zerstören, die dein Gegner kontrolliert?",
+            "es": "¿Descartar 1 carta y destruir 1 carta que controla tu adversario?",
+            "pt": "Descartar 1 card e destruir 1 card que seu oponente controla?",
+            "it": "Scartare 1 carta e distruggere 1 carta controllata dal tuo avversario?",
+            "ja": "手札を１枚捨て、相手フィールドのカード１枚を破壊しますか？",
+            "kr": "패를 1장 버리고 상대 필드의 카드 1장을 파괴하시겠습니까?",
+        },
+        "是否作为代替破坏全部怪兽?": {
+            "en": "Destroy all monsters your opponent controls instead?",
+            "fr": "Détruire tous les monstres contrôlés par votre adversaire à la place ?",
+            "de": "Stattdessen alle Monster zerstören, die dein Gegner kontrolliert?",
+            "es": "¿Destruir en su lugar todos los monstruos que controla tu adversario?",
+            "pt": "Em vez disso, destruir todos os monstros que seu oponente controla?",
+            "it": "Distruggere invece tutti i mostri controllati dal tuo avversario?",
+            "ja": "代わりに相手フィールドのモンスターを全て破壊しますか？",
+            "kr": "대신에 상대 필드의 몬스터를 전부 파괴하시겠습니까?",
+        },
         # Codaedalus: Atlantis allows this monster to be Link Summoned as Link-1.
         "适用作为连接1进行连接召唤({CARD})": {
             "en": "Link Summon as Link-1 ({CARD})",
@@ -34477,6 +34497,11 @@ def build_translation_pack(lang: str, *, strings_path: str | Path | None = None)
     }
     # Dimensional Ascension names Blue-Eyes White Dragon without source quotes.
     extras["特殊召唤青眼白龙"] = extras["特殊召唤{CARD}"]
+    # Japanese workspace normalization may already have widened the two digits.
+    extras["是否丢弃１张手卡并破坏对方场上１张卡?"] = extras["是否丢弃1张手卡并破坏对方场上1张卡?"]
+    # Chaos Ultima's Deck search and Evil★Twin Legacy's single-card destruction.
+    extras["卡组加入手卡"] = extras["从卡组加入手卡"]
+    extras["是否破坏卡片?"] = extras["是否破坏1张卡?"]
     for cn, out in extras.items():
         # Keep locale-specific text when available; fall back gracefully if one key is missing.
         picked = out.get(lang) or out.get("en")
