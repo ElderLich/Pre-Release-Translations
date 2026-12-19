@@ -24,11 +24,13 @@ class SourceTextTests(unittest.TestCase):
             100262301: "26TP-JP301", 100268201: "YAC1-JP009",
             100270002: "TFGX-JP002", 100270003: "TFGX-JP003",
             100271000: "CF02-JP000", 100273001: "SJRY-JP001",
+            100279001: "YCP2-JP001",
             101306281: "BETB-EN081",
         }
         upstream_packs = {
             100262301: "ETC", 100268201: "YAC1", 100270002: "ETC",
             100270003: "ETC", 100271000: "ETC", 100273001: "ETC",
+            100279001: "ETC",
             101306281: "BETB-EN",
         }
         entries.update({card_id: source.PackEntry(card_id, pack, pack + ".ydk")

@@ -87,6 +87,8 @@ EXTRA_SET_CODES_BY_ID = {
     101307070: "IMPH-JP070",
     100270201: "TFGX-JPB01",
     100277001: "YO13-JP001",
+    # Calbee's Norishio promo is in etc.ydk. https://ocg-card.com/list/ycp2/
+    100279001: "YCP2-JP001",
     100265003: "YOS3-JP003",
 }
 
