@@ -255,9 +255,24 @@
     "effectText": "Combat pour la Lumière ! Coup de grâce pur !"
   },
   {
+    "id": 24317,
+    "name": "Contrôleur d'Ennemi",
+    "effectText": "[CONDITION] Durant un tour où vous n'avez pas activé \"Contrôleur d'Ennemi\".\n[EFFET MULTI-CHOIX] ● Changez la position de combat d'1 monstre face recto sur le Terrain de votre adversaire.\n● Envoyez 1 monstre depuis votre Terrain au Cimetière. Ensuite, prenez le contrôle d'1 monstre face recto sur le Terrain de votre adversaire qui n'est pas en Mode Maximum jusqu'à la End Phase. Ce tour, le monstre ne peut pas attaquer."
+  },
+  {
     "id": 24470,
     "name": "Felt l'Agneau Vertueux",
-    "effectText": "[CONDITION] Durant le tour où vous avez Invoqué Normalement cette carte, envoyez la carte du dessus de votre Deck au Cimetière.\n[EFFET] Jusqu'à la fin du prochain tour de votre adversaire, aucun joueur ne reçoit de dommages de combat de combats impliquant cette carte. Ensuite, si votre adversaire a activé une Carte Piège ce tour, vous pouvez Poser 1 Carte Piège non-Légende depuis l'un des Cimetières dans votre Zone Magie & Piège. Ce tour, vous ne pouvez déclarer qu'une seule attaque."
+    "effectText": "[CONDITION] Durant le tour où vous avez Invoqué Normalement cette carte, envoyez la carte du dessus de votre Deck au Cimetière.\n[EFFET] Jusqu'à la fin du prochain tour de votre adversaire, aucun joueur ne reçoit de dommages de combat lors des combats impliquant cette carte. Ensuite, si votre adversaire a activé une Carte Piège ce tour, vous pouvez Poser 1 Carte Piège non-Légende depuis l'un des Cimetières dans votre Zone Magie & Piège. Si vous le faites, vous ne pouvez déclarer qu'une seule attaque ce tour."
+  },
+  {
+    "id": 24476,
+    "name": "Paletta le Peintre aux Pieds",
+    "effectText": "[CONDITION] Aucune\n[EFFET] Prenez les 3 cartes du dessous de votre Deck et montrez-les. Vous pouvez envoyer 1 monstre parmi les cartes montrées au Cimetière. Mélangez les autres cartes dans le Deck. Ensuite, si vous avez envoyé un monstre au Cimetière, vous pouvez choisir 1 monstre face recto sur le Terrain de votre adversaire. Jusqu'à la fin du prochain tour de votre adversaire, son Attribut et son Type deviennent ceux du monstre envoyé au Cimetière par cet effet."
+  },
+  {
+    "id": 24477,
+    "name": "Génie de l'Arbre Mort",
+    "effectText": "[CONDITION] Envoyez la carte du dessus de votre Deck au Cimetière.\n[EFFET] Équipez cette carte à 1 monstre face recto sur votre Terrain qui n'est pas équipé avec \"Génie de l'Arbre Mort\" comme Carte Magie d'Équipement avec l'effet suivant. Ensuite, gagnez 500 LP.\n●Le monstre équipé sur votre Terrain et les monstres face recto sur le Terrain de votre adversaire perdent une ATK égale au [Niveau d'origine du monstre équipé] x 100."
   },
   {
     "id": 24917,

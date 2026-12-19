@@ -255,6 +255,26 @@
     "effectText": "Kämpfe für das Licht! Reiner Abschluss!"
   },
   {
+    "id": 24317,
+    "name": "Feindkontrolle",
+    "effectText": "[BEDINGUNG] Du kannst diese Karte in einem Spielzug aktivieren, in dem du „Feindkontrolle“ noch nicht aktiviert hast.\n[MEHRFACHAUSWAHL-EFFEKT] ● Wähle 1 offenes Monster auf der Spielfeldseite deines Gegners und ändere seine Kampfposition.\n● Lege 1 Monster von deiner Spielfeldseite auf den Friedhof. Übernimm dann bis zur End Phase die Kontrolle über 1 offenes Monster auf der Spielfeldseite deines Gegners, das sich nicht im Maximum-Modus befindet. In diesem Spielzug kann jenes Monster nicht angreifen."
+  },
+  {
+    "id": 24470,
+    "name": "Felt, das tugendhafte Lamm",
+    "effectText": "[BEDINGUNG] Lege in dem Spielzug, in dem du diese Karte als Normalbeschwörung beschworen hast, die oberste Karte deines Decks auf den Friedhof.\n[EFFEKT] Bis zum Ende des nächsten Spielzugs deines Gegners erhält kein Spieler Kampfschaden aus Kämpfen mit dieser Karte. Falls dein Gegner in diesem Spielzug eine Fallenkarte aktiviert hat, kannst du zusätzlich 1 Fallenkarte, die keine Legendenkarte ist, von einem beliebigen Friedhof in deine Zauber- & Fallenzone setzen. Falls du dies tust, kannst du in diesem Spielzug nur 1 Angriff deklarieren."
+  },
+  {
+    "id": 24476,
+    "name": "Paletta die Fußmalerin",
+    "effectText": "[BEDINGUNG] Keine\n[EFFEKT] Nimm die untersten 3 Karten deines Decks und zeige sie beiden Spielern. Du kannst 1 Monster darunter auf den Friedhof legen. Mische die übrigen Karten ins Deck. Falls du ein Monster auf den Friedhof gelegt hast, kannst du dann die Eigenschaft und den Typ von 1 offenen Monster auf der Spielfeldseite deines Gegners bis zum Ende des nächsten Spielzugs deines Gegners zur Eigenschaft und zum Typ des Monsters werden lassen, das durch diesen Effekt auf den Friedhof gelegt wurde."
+  },
+  {
+    "id": 24477,
+    "name": "Dschinn des toten Baums",
+    "effectText": "[BEDINGUNG] Lege die oberste Karte deines Decks auf den Friedhof.\n[EFFEKT] Rüste 1 offenes Monster auf deiner Spielfeldseite, das nicht mit \"Dschinn des toten Baums\" ausgerüstet ist, mit dieser Karte als Ausrüstungszauberkarte mit dem folgenden Effekt aus. Dann erhältst du 500 LP.\n● Das ausgerüstete Monster auf deiner Spielfeldseite und offene Monster auf der Spielfeldseite deines Gegners verlieren ATK in Höhe der Grund-Stufe des ausgerüsteten Monsters x 100."
+  },
+  {
     "id": 24917,
     "name": "Transam Prime Armor Nova",
     "effectText": "Du kannst diese Karte als Tributbeschwörung in Angriffsposition beschwören, indem du 1 oder 3 Monster als Tribut anbietest. Falls du auf diese Art 1 Monster als Tribut angeboten hast, werden ihre Grund-ATK zu 1800.\n[BEDINGUNG] Keine\n[DAUEREFFEKT] Falls diese Karte als Normalbeschwörung beschworen wurde, indem du 3 Monster als Tribut angeboten hast, erhält sie ATK in Höhe der gemeinsamen Grund-Stufen jener Monster × 100."

@@ -255,6 +255,26 @@
     "effectText": "Lute pela Luz! Finalização Pura!"
   },
   {
+    "id": 24317,
+    "name": "Controlador de Inimigos",
+    "effectText": "[REQUISITO] Você pode ativar este card em um turno em que ainda não tenha ativado \"Controlador de Inimigos\".\n[EFEITO DE MÚLTIPLA ESCOLHA] ● Mude a posição de batalha de 1 monstro com a face para cima no campo do seu oponente.\n● Envie 1 monstro do seu campo para o Cemitério. Depois, até a Fase Final, assuma o controle de 1 monstro com a face para cima no campo do seu oponente que não esteja no Modo Máximo. Neste turno, esse monstro não pode atacar."
+  },
+  {
+    "id": 24470,
+    "name": "Felt, o Cordeiro Virtuoso",
+    "effectText": "[REQUISITO] Durante o turno em que você Invocou este card por Invocação-Normal, envie o card do topo do seu Deck para o Cemitério.\n[EFEITO] Até o final do próximo turno do seu oponente, nenhum duelista sofre dano de batalha de batalhas envolvendo este card. Além disso, se seu oponente ativou um Card de Armadilha neste turno, você pode Baixar 1 Card de Armadilha não Lendário de qualquer Cemitério na sua Zona de Magias & Armadilhas. Se isso acontecer, você só pode declarar 1 ataque neste turno."
+  },
+  {
+    "id": 24476,
+    "name": "Paletta, a Pintora com os Pés",
+    "effectText": "[REQUISITO] Nenhum\n[EFEITO] Retire os 3 cards do fundo do seu Deck e revele-os a ambos os jogadores. Pode enviar 1 monstro entre eles para o Cemitério. Baralhe os cards restantes no Deck. Se enviou um monstro para o Cemitério, depois pode fazer com que o Atributo e o Tipo de 1 monstro com a face para cima no campo do seu oponente se tornem os do monstro enviado para o Cemitério por este efeito até ao final do próximo turno do seu oponente."
+  },
+  {
+    "id": 24477,
+    "name": "Génio da Árvore Morta",
+    "effectText": "[REQUISITO] Envie o card do topo do seu Deck para o Cemitério.\n[EFEITO] Equipe este card a 1 monstro com a face para cima no seu campo que não esteja equipado com \"Génio da Árvore Morta\", como um Card de Magia de Equipamento com o seguinte efeito. Depois, ganhe 500 PV.\n● O monstro equipado no seu campo e os monstros com a face para cima no campo do seu oponente perdem ATK igual ao Nível original do monstro equipado x 100."
+  },
+  {
     "id": 24917,
     "name": "Transam Prime Nova Blindada",
     "effectText": "Pode Invocar este card por Invocação-Tributo em Posição de Ataque ao oferecer 1 ou 3 monstros como Tributo. Se ofereceu 1 monstro desta forma, o ATK original deste card torna-se 1800.\n[REQUISITO] Nenhum.\n[EFEITO CONTÍNUO] Se este card foi Invocado por Invocação-Normal oferecendo 3 monstros como Tributo, ganha ATK igual à [soma dos Níveis originais dos monstros oferecidos como Tributo para a sua Invocação-Normal] x 100."
