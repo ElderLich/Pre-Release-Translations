@@ -1,5 +1,113 @@
 [
   {
+    "name": "Patata & Frita ~Norishio~",
+    "desc": "Si esta carta es Invocada de Modo Normal o Especial: puedes pagar 200 LP y después seleccionar 1 carta en tu Cementerio; coloca esa carta en la parte inferior del Deck y después puedes añadir a tu mano 1 \"Sello del Alma\" o \"Entrega de la Granja\" desde tu Deck.\r\nDurante tu Main Phase: puedes Invocar de Modo Especial 1 \"Patata & Frita\" desde tu mano o Deck.\r\nSólo puedes usar cada efecto de \"Patata & Frita ~Norishio~\" una vez por turno.",
+    "overallString": "[Monstruo|Efecto] Planta/TIERRA  [★2] 200/200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100279001.jpg?version=19.7"
+  },
+  {
+    "name": "Ka Diabound",
+    "desc": "Esta carta que fue Invocada de Modo Especial desde el Cementerio gana 100 ATK por cada monstruo en los Cementerios.\r\nSólo puedes usar cada uno de los siguientes efectos de \"Ka Diabound\" una vez por turno.\r\nSi esta carta está en tu mano: puedes seleccionar 1 monstruo en el Campo; destrúyelo y, si lo haces, Invoca esta carta de Modo Especial, y además no puedes Invocar de Modo Especial por el resto de este turno, excepto monstruos Demonio o Zombi.\r\nSi esta carta es Invocada de Modo Especial: puedes añadir a tu mano 1 \"Onda Espiral\" o \"Camuflaje de Sombra\" desde tu Deck.",
+    "overallString": "[Monstruo|Efecto] Demonio/OSCURIDAD  [★8] 3000/2400",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100280001.jpg?version=19.7"
+  },
+  {
+    "name": "Onda Espiral",
+    "desc": "Si controlas un monstruo Demonio de Nivel 8: destruye todas las cartas boca arriba que controle tu adversario.\r\nPuedes desterrar esta carta de tu Cementerio y después seleccionar 1 monstruo Demonio de Nivel 8 en tu Cementerio; Invócalo de Modo Especial y después puedes descartar 1 carta y, si lo haces, destruye 1 carta que controle tu adversario.\r\nSólo puedes usar 1 efecto de \"Onda Espiral\" por turno, y sólo una vez ese turno.",
+    "overallString": "[Trampa]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100280007.jpg?version=19.7"
+  },
+  {
+    "name": "Camuflaje de Sombra",
+    "desc": "Una vez por turno: puedes seleccionar 1 monstruo Demonio de Nivel 8 que controles; mándalo al Cementerio y después puedes Invocarlo de Modo Especial.\r\nSi uno o más monstruos Demonio que controlas fueran a ser destruidos por el efecto de una carta de tu adversario, puedes mandar esta carta al Cementerio en su lugar.\r\nSi esta carta está en tu Cementerio: puedes colocar 1 de tus Trampas desterradas en la parte inferior del Deck; Coloca esta carta.\r\nSólo puedes usar este efecto de \"Camuflaje de Sombra\" una vez por turno.",
+    "overallString": "[Trampa|Continua]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100280008.jpg?version=19.7"
+  },
+  {
+    "name": "Drillago, Máquina Taladradora del Dios del Sol",
+    "desc": "Si esta carta está en tu mano y controlas un monstruo \"Dios del Sol\": puedes Invocar esta carta de Modo Especial y, si lo haces, puede atacar directamente este turno.\r\nSi esta carta es Invocada de Modo Normal o Especial: puedes Invocar de Modo Especial 1 monstruo \"Dios del Sol\" desde tu mano, excepto \"Drillago, Máquina Taladradora del Dios del Sol\".\r\nDurante la End Phase, si \"El Dios del Sol Inmortal\" fue mandado a tu Cementerio este turno: puedes añadir esta carta desde el Cementerio a tu mano.\r\nSólo puedes usar cada efecto de \"Drillago, Máquina Taladradora del Dios del Sol\" una vez por turno.",
+    "overallString": "[Monstruo|Efecto] Máquina/OSCURIDAD  [★4] 1600/1100",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308020.jpg?version=19.7"
+  },
+  {
+    "name": "Dragón Mascota de Arpía, Sirviente Leal",
+    "desc": "1 monstruo \"Dama Arpía\" + 1 monstruo Dragón o de VIENTO\t\r\nPor cada \"Dama Arpía\" en tu Campo y Cementerio, esta carta gana 300 ATK y además puede realizar hasta ese número de ataques a monstruos durante cada Battle Phase. Otros monstruos de VIENTO y TIERRA que controlas no pueden ser destruidos por efectos de cartas.\r\nSi esta carta boca arriba Invocada por Fusión en posesión de su dueño deja el Campo por una carta de tu adversario: puedes Invocar de Modo Especial 1 \"Dama Arpía\" desde tu Cementerio.\r\nSólo puedes usar este efecto de \"Dragón Mascota de Arpía, Sirviente Leal\" una vez por turno.",
+    "overallString": "[Monstruo|Efecto|Fusión] Dragón/VIENTO  [★7] 2000/2500",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308032.jpg?version=19.7"
+  },
+  {
+    "name": "Desunificación del Dios del Sol",
+    "desc": "Activa 1 de estos efectos;\r\n● Sacrifica 1 monstruo \"El Dragón Alado de Ra\"; gana LP iguales al ATK que tenía en el Campo y después puedes Invocar de Modo Especial 1 \"El Dragón Alado de Ra\" desde tu Cementerio, ignorando sus condiciones de Invocación y, si lo haces, su ATK/DEF se convierten en 4000.\r\n● Invoca por Fusión 1 Monstruo de Fusión \"Dios del Sol\" desde tu Deck Extra, barajando sus materiales desde tu Cementerio al Deck, pero mándalo al Cementerio durante la End Phase.\r\nSólo puedes activar 1 \"Desunificación del Dios del Sol\" por turno.",
+    "overallString": "[Mágica|Juego Rápido]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308060.jpg?version=19.7"
+  },
+  {
+    "name": "Orgullo Amazoness",
+    "desc": "Invoca por Fusión 1 Monstruo de Fusión de TIERRA o VIENTO desde tu Deck Extra, barajando sus materiales desde tu mano o Campo al Deck. Si tienes un monstruo \"Amazoness\" en tu Campo o Cementerio, también puedes usar monstruos en tu Cementerio y/o destierro.\r\nPuedes desterrar esta carta de tu Cementerio y después seleccionar 1 monstruo \"Amazoness\" que controles; incrementa su ATK en 500 por cada \"Dama Arpía\" en tu Cementerio.\r\nSólo puedes usar cada efecto de \"Orgullo Amazoness\" una vez por turno.",
+    "overallString": "[Mágica]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308061.jpg?version=19.7"
+  },
+  {
+    "name": "Magia de la Última Vez",
+    "desc": "Invoca por Fusión 1 Monstruo de Fusión que mencione \"Mago del Tiempo Oscuro\" desde tu Deck Extra, usando monstruos de tu mano o Campo. Si esta carta fue activada durante la Battle Phase de tu adversario, también puedes usar 1 monstruo boca arriba que controle tu adversario, tratando su nombre como \"Dragón Negro de Ojos Rojos\".\r\nDurante tu Main Phase: puedes desterrar esta carta de tu Cementerio; lanza un dado de seis caras dos veces y, si el total fue 6 o más, añade a tu mano 1 monstruo que mencione \"Mago del Tiempo Oscuro\" o 1 monstruo \"Ojos Rojos\" desde tu Deck.",
+    "overallString": "[Mágica|Juego Rápido]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308066.jpg?version=19.7"
+  },
+  {
+    "name": "Última del Caos",
+    "desc": "Activa 1 de estos efectos;\r\n● Si controlas un monstruo de Nivel 8 que mencione \"Ritual de Luz y Oscuridad\": destierra boca abajo 1 carta que controle tu adversario.\r\n● Añade a tu mano 1 monstruo que mencione \"Ritual de Luz y Oscuridad\" desde tu Deck.\r\nSi esta carta es descartada, o si esta carta en posesión de su dueño es destruida por una carta de tu adversario: puedes añadir a tu mano 1 monstruo que mencione \"Ritual de Luz y Oscuridad\" desde tu Deck.\r\nSólo puedes usar 1 efecto de \"Última del Caos\" por turno, y sólo una vez ese turno.",
+    "overallString": "[Mágica|Juego Rápido]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308068.jpg?version=19.7"
+  },
+  {
+    "name": "Torrente Ardiente de la Destrucción",
+    "desc": "(Esta carta se trata siempre como \"Torrente de la Destrucción\".)\t\r\nMuestra cualquier número de Cartas de Monstruo en tu mano y/o Campo boca arriba y después destruye ese número de cartas que controle tu adversario o, si mostraste 1 Carta de Monstruo Dragón que controlas con 3000 o más ATK y 2500 o menos DEF (y ninguna otra carta), puedes destruir en su lugar todos los monstruos que controle tu adversario.\r\nSólo puedes activar 1 \"Torrente Ardiente de la Destrucción\" por turno.",
+    "overallString": "[Mágica]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308069.jpg?version=19.7"
+  },
+  {
+    "name": "Live☆Gemela con Magicaluna",
+    "desc": "Cuando es activada una carta o efecto y esta carta está en tu mano o Cementerio (Efecto Rápido): puedes Sacrificar 1 monstruo de LUZ u OSCURIDAD; Invoca esta carta de Modo Especial, pero si la Invocas desde el Cementerio, destiérrala cuando deje el Campo.\r\nSi esta carta es Invocada de Modo Normal o Especial: puedes añadir a tu mano 1 \"Contraseña Secreta\" desde tu Deck o Cementerio.\r\nSólo puedes usar cada efecto de \"Live☆Gemela con Magicaluna\" una vez por turno.",
+    "overallString": "[Monstruo|Efecto] Ciberso/LUZ  [★2] 500/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308018.jpg?version=19.7"
+  },
+  {
+    "name": "Live☆Gemelas Ki-sikil & Lil-la",
+    "desc": "Si esta carta está en tu mano: puedes seleccionar 1 monstruo \"Ki-sikil\" o \"Lil-la\" en tu Cementerio o destierro; barájalo al Deck y, si lo haces, Invoca esta carta de Modo Especial.\r\nDurante la Main Phase (Efecto Rápido): puedes desterrar 1 Mágica \"Live☆Gemela\" o \"Contraseña Secreta\" de tu Cementerio y Sacrificar esta carta; Invoca de Modo Especial 1 monstruo \"Evil★Gemela\" desde tu mano, Deck o Cementerio, ignorando sus condiciones de Invocación.\r\nSólo puedes usar cada efecto de \"Live☆Gemelas Ki-sikil & Lil-la\" una vez por turno.",
+    "overallString": "[Monstruo|Efecto] Ciberso/LUZ  [★8] 2200/2200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308019.jpg?version=19.7"
+  },
+  {
+    "name": "Evil★Gemela Lil-la Cárcel",
+    "desc": "1 monstruo \"Lil-la\"\t\r\nSólo puedes Invocar por Enlace \"Evil★Gemela Lil-la Cárcel\" una vez por turno.\r\nPuedes mandar 1 monstruo \"Ki-sikil\" desde tu Deck o Deck Extra al Cementerio; durante la End Phase de este turno, destruye 1 monstruo que controle tu adversario que fue Invocado de Modo Especial este turno.\r\nSólo puedes usar este efecto de \"Evil★Gemela Lil-la Cárcel\" una vez por turno.",
+    "overallString": "[Monstruo|Efecto|Enlace] Demonio/OSCURIDAD  [LINK-1] 100/-  [←]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308044.jpg?version=19.7"
+  },
+  {
+    "name": "Evil★Gemela Tikki Tecno",
+    "desc": "2 monstruos, incluyendo un monstruo \"Live☆Gemela\" o \"Evil★Gemela\"\t\r\nSi esta carta es Invocada de Modo Especial: puedes seleccionar 1 carta boca arriba que controle tu adversario; niega sus efectos hasta el final de este turno.\r\nPuedes seleccionar 1 monstruo \"Ki-sikil\" o \"Lil-la\" en tu Cementerio; Invócalo de Modo Especial, y además no puedes Invocar de Modo Especial desde el Deck Extra por el resto de este turno, excepto monstruos \"Evil★Gemela\".\r\nSólo puedes usar cada efecto de \"Evil★Gemela Tikki Tecno\" una vez por turno.",
+    "overallString": "[Monstruo|Efecto|Enlace] Demonio/OSCURIDAD  [LINK-2] 500/-  [↙][↘]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308045.jpg?version=19.7"
+  },
+  {
+    "name": "Evil★Gemelas Ki-sikil & Lil-la Lilitu",
+    "desc": "2+ monstruos, incluyendo un monstruo \"Ki-sikil\" o \"Lil-la\"\t\r\nSi esta carta es Invocada de Modo Especial: puedes Colocar cualquier número de Trampas \"Evil★Gemela\" con nombres diferentes desde tu Deck y/o Cementerio.\r\n(Efecto Rápido): puedes desterrar 1 carta \"Evil★Gemela\" de tu Cementerio y Sacrificar esta carta; Invoca de Modo Especial 1 Monstruo de Enlace \"Evil★Gemela\" desde tu Deck Extra, excepto un monstruo de OSCURIDAD de Enlace-4.\r\nSólo puedes usar 1 efecto de \"Evil★Gemelas Ki-sikil & Lil-la Lilitu\" por turno, y sólo una vez ese turno.",
+    "overallString": "[Monstruo|Efecto|Enlace] Demonio/OSCURIDAD  [LINK-4] 3300/-  [↑][←][→][↓]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308046.jpg?version=19.7"
+  },
+  {
+    "name": "Live☆Gemela Premium",
+    "desc": "Cuando esta carta es activada: pierdes 1000 LP y después puedes Invocar de Modo Especial hasta 2 monstruos \"Live☆Gemela\" desde tu mano.\r\nPuedes descartar 1 carta \"Live☆Gemela\" o \"Evil★Gemela\"; añade a tu mano 1 carta \"Live☆Gemela\" o \"Evil★Gemela\" de un tipo diferente (Monstruo, Mágica, Trampa) desde tu Deck o Cementerio.\r\nSólo puedes usar cada efecto de \"Live☆Gemela Premium\" una vez por turno.",
+    "overallString": "[Mágica|Campo]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308059.jpg?version=19.7"
+  },
+  {
+    "name": "Evil★Gemela Legado",
+    "desc": "Cuando es activada una Carta Mágica/Trampa o un efecto de monstruo y controlas un monstruo \"Evil★Gemela\": niega la activación y después puedes aplicar cualquiera de estos efectos en secuencia, basados en los monstruos que controlas.\r\n● Monstruo \"Ki-sikil\": roba 1 carta.\r\n● Monstruo \"Lil-la\": destruye 1 carta en el Campo.\r\nSólo puedes activar 1 \"Evil★Gemela Legado\" por turno.",
+    "overallString": "[Trampa|Contraefecto]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308076.jpg?version=19.7"
+  },
+  {
     "name": "Yama, el Cordero Alabador",
     "desc": "Durante la Standby Phase de tu adversario, si no controlas monstruos: puedes Invocar esta carta de Modo Especial desde tu mano.\r\nSólo puedes usar este efecto de \"Yama, el Cordero Alabador\" una vez por turno.\r\nCada vez que tu adversario Invoca de Modo Normal, por Volteo o de Modo Especial uno o más monstruos: pon 1 Contador de Audiencia en esta carta (máx. 3).\r\nCuando tu adversario activa el efecto de un monstruo en el Campo: puedes retirar 3 Contadores de Audiencia de esta carta; niega la activación y, después, puedes cambiar ese monstruo a Posición de Defensa boca abajo.",
     "overallString": "[Monstruo|Efecto] Bestia/TIERRA  [★2] 600/600",
