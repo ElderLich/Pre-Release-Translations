@@ -467,6 +467,19 @@
     },
     "provenance": "existing_patcher"
   },
+  "伤害抗性": {
+    "translations": {
+      "en": "Prevent battle damage",
+      "fr": "Empêcher les dommages de combat",
+      "de": "Kampfschaden verhindern",
+      "es": "Evitar el daño de batalla",
+      "pt": "Evitar dano de batalha",
+      "it": "Evitare il danno da combattimento",
+      "ja": "戦闘ダメージを防ぐ",
+      "kr": "전투 데미지 방지"
+    },
+    "provenance": "reviewed_rush_patch_20261219"
+  },
   "伤害防御": {
     "translations": {
       "en": "Prevent damage",
@@ -4637,25 +4650,16 @@
   },
   "是否从那之中选1只怪兽送去墓地?": {
     "translations": {
-      "en": "Send 1 monster(s) from among those cards to the GY?",
-      "fr": "Envoyer au Cimetière: 1 monstre(s) (ces cartes) ?",
-      "de": "Auf den Friedhof legen: 1 Monster (diese Karten)?",
-      "es": "¿Mandar al Cementerio: 1 monstruo(s) (esas cartas)?",
-      "pt": "Enviar para o Cemitério: 1 monstro(s) (esses cards)?",
-      "it": "Manda al Cimitero: 1 mostro/i (quelle carte)?",
-      "ja": "墓地へ送る: 1 モンスター (そのカード)？",
-      "kr": "묘지로 보낸다: 1 몬스터 (그 카드)?"
+      "en": "Send 1 of the revealed monsters to the Graveyard?",
+      "fr": "Envoyer 1 des monstres révélés au Cimetière ?",
+      "de": "1 der vorgezeigten Monster auf den Friedhof legen?",
+      "es": "¿Mandar al Cementerio 1 de los monstruos mostrados?",
+      "pt": "Enviar 1 dos monstros revelados para o Cemitério?",
+      "it": "Mandare al Cimitero 1 dei mostri rivelati?",
+      "ja": "その中からモンスター１体を選んで墓地へ送りますか？",
+      "kr": "그 중에서 몬스터 1장을 골라 묘지로 보내시겠습니까?"
     },
-    "provenance": {
-      "en": "reviewed_bounded_grammar",
-      "fr": "reviewed_locale_template",
-      "de": "reviewed_locale_template",
-      "es": "reviewed_locale_template",
-      "pt": "reviewed_locale_template",
-      "it": "reviewed_locale_template",
-      "ja": "reviewed_locale_template",
-      "kr": "reviewed_locale_template"
-    }
+    "provenance": "reviewed_rush_patch_20261219"
   },
   "是否从那之中选1只效果怪兽(4星以下/光属性·暗属性·水属性/魔法使族)加入手卡?": {
     "translations": {
@@ -7863,6 +7867,19 @@
       "ja": "offline_machine_draft_segmented",
       "kr": "offline_machine_draft_segmented"
     }
+  },
+  "是否选双方墓地1张陷阱卡在自己场上盖放?": {
+    "translations": {
+      "en": "Set 1 non-Legend Trap Card from either Graveyard to your field?",
+      "fr": "Poser 1 Carte Piège non-Légende depuis l'un des Cimetières sur votre Terrain ?",
+      "de": "1 Fallenkarte, die keine Legendenkarte ist, von einem beliebigen Friedhof auf deine Spielfeldseite setzen?",
+      "es": "¿Colocar en tu Campo 1 Carta de Trampa que no sea Legendaria desde cualquier Cementerio?",
+      "pt": "Baixar no seu campo 1 Card de Armadilha que não seja Lendário de qualquer Cemitério?",
+      "it": "Posizionare sul tuo Terreno 1 Carta Trappola che non sia una Carta Leggenda da uno dei Cimiteri?",
+      "ja": "自分または相手の墓地からレジェンドカード以外の罠カード１枚を自分フィールドにセットしますか？",
+      "kr": "자신 또는 상대 묘지의 레전드 카드 이외의 함정 카드 1장을 자신 필드에 세트하시겠습니까?"
+    },
+    "provenance": "reviewed_rush_patch_20261219"
   },
   "是否选墓地1只怪兽(6~8星/岩石族)加入手卡?": {
     "translations": {
@@ -22296,24 +22313,15 @@
   "这个回合，只能有1次攻击宣言": {
     "translations": {
       "en": "You can only declare 1 attack this turn",
-      "fr": "Restriction : uniquement: déclarer l'attaque 1 ce tour",
-      "de": "Beschränkung: nur: erklären 1 Angriff in diesem Spielzug",
-      "es": "Restricción: solamente: declarar 1 ataque este turno",
-      "pt": "Restrição: somente: declarar 1 ataque neste turno",
-      "it": "Restrizione: solo: dichiarare 1 attacco in questo turno",
-      "ja": "制限：次の条件に限る: 1攻撃このターンを宣言",
-      "kr": "제한: 다음 조건에 한함: 1 공격 이 턴 선언"
+      "fr": "Vous ne pouvez déclarer qu'une seule attaque ce tour",
+      "de": "Du kannst in diesem Spielzug nur 1 Angriff deklarieren",
+      "es": "Este turno sólo puedes declarar 1 ataque",
+      "pt": "Você só pode declarar 1 ataque neste turno",
+      "it": "Puoi dichiarare solo 1 attacco in questo turno",
+      "ja": "このターン、自分は１回しか攻撃宣言できない",
+      "kr": "이 턴에 자신은 1번밖에 공격 선언할 수 없다"
     },
-    "provenance": {
-      "en": "reviewed_english",
-      "fr": "offline_machine_draft_explicit_restriction",
-      "de": "offline_machine_draft_explicit_restriction",
-      "es": "offline_machine_draft_explicit_restriction",
-      "pt": "offline_machine_draft_explicit_restriction",
-      "it": "offline_machine_draft_explicit_restriction",
-      "ja": "offline_machine_draft_explicit_restriction",
-      "kr": "offline_machine_draft_explicit_restriction"
-    }
+    "provenance": "reviewed_rush_patch_20261219"
   },
   "这个回合，只能有最多2张{CARD}发动": {
     "translations": {
@@ -23805,6 +23813,19 @@
     },
     "provenance": "reviewed_phrase"
   },
+  "这张卡的战斗不会让双方受到战斗伤害": {
+    "translations": {
+      "en": "Neither player takes battle damage from battles involving this card",
+      "fr": "Aucun joueur ne reçoit de dommages de combat lors des combats impliquant cette carte",
+      "de": "Kein Spieler erhält Kampfschaden aus Kämpfen mit dieser Karte",
+      "es": "Ningún jugador recibe daño de batalla de batallas que involucren esta carta",
+      "pt": "Nenhum duelista sofre dano de batalha de batalhas envolvendo este card",
+      "it": "Nessun giocatore subisce danno da combattimento da battaglie che coinvolgono questa carta",
+      "ja": "このカードの戦闘でお互いは戦闘ダメージを受けない",
+      "kr": "이 카드의 전투로 서로는 전투 데미지를 받지 않는다"
+    },
+    "provenance": "reviewed_rush_patch_20261219"
+  },
   "这张卡的战斗不会让自己受到战斗伤害": {
     "translations": {
       "en": "You take no battle damage from battles involving this card",
@@ -24607,7 +24628,10 @@
       "ja": "自分フィールドのモンスター１体を選んで墓地へ送る。その後、マキシマムモードではない相手フィールドの表側表示モンスター１体を選び、そのコントロールをエンドフェイズまで得る。このターン、そのモンスターは攻撃できない。",
       "kr": "자신 필드의 몬스터 1장을 고르고 묘지로 보낸다. 그 후, 맥시멈 모드가 아닌 상대 필드의 앞면 표시 몬스터 1장을 고르고, 그 컨트롤을 엔드 페이즈까지 얻는다. 이 턴에, 그 몬스터는 공격할 수 없다."
     },
-    "provenance": "reviewed_rush_patch_20261116"
+    "provenance": "reviewed_rush_patch_20261116",
+    "aliases": [
+      "选自己场上1只怪兽送去墓地。那之后，选不在极大模式的对方场上1只表侧表示怪兽，那个控制权直到结束阶段得到。这个回合，那只怪兽不能攻击"
+    ]
   },
   "选自己场上1只表侧表示怪兽(电子人族)，那个攻击力直到回合结束时上升［对方场上的表侧表示怪兽(战士族)的攻击力合计］": {
     "translations": {
