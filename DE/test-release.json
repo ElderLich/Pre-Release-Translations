@@ -1,5 +1,113 @@
 [
   {
+    "name": "Kartoffel & Chips ~Norishio~",
+    "desc": "Falls diese Karte als Normal- oder Spezialbeschwörung beschworen wird: Du kannst 200 LP zahlen und dann 1 Karte in deinem Friedhof wählen; lege sie unters Deck, dann kannst du deiner Hand 1 „Seelen Entsiegeln“ oder „Lieferung vom Bauernhof“ von deinem Deck hinzufügen. Während deiner Main Phase: Du kannst 1 „Kartoffel & Chips“ als Spezialbeschwörung von deiner Hand oder deinem Deck beschwören. Du kannst jeden Effekt von „Kartoffel & Chips ~Norishio~“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Monster|Effekt] Pflanze/Erde  [★2] 200/200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100279001.jpg?version=19.7"
+  },
+  {
+    "name": "Ka Diabound",
+    "desc": "Diese Karte, die als Spezialbeschwörung vom Friedhof beschworen wurde, erhält für jedes Monster in den Friedhöfen 100 ATK. Du kannst jeden der folgenden Effekte von „Ka Diabound“ nur einmal pro Spielzug verwenden. Falls sich diese Karte in deiner Hand befindet: Du kannst 1 Monster auf dem Spielfeld wählen; zerstöre es und falls du dies tust, beschwöre diese Karte als Spezialbeschwörung, zusätzlich kannst du für den Rest dieses Spielzugs keine Spezialbeschwörungen durchführen, außer von Unterweltler- oder Zombie-Monstern. Falls diese Karte als Spezialbeschwörung beschworen wird: Du kannst deiner Hand 1 „Spiralwelle“ oder „Schattentarnung“ von deinem Deck hinzufügen.",
+    "overallString": "[Monster|Effekt] Unterweltler/Finsternis  [★8] 3000/2400",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100280001.jpg?version=19.7"
+  },
+  {
+    "name": "Spiralwelle",
+    "desc": "Falls du ein Unterweltler-Monster der Stufe 8 kontrollierst: Zerstöre alle offenen Karten, die dein Gegner kontrolliert. Du kannst diese Karte von deinem Friedhof verbannen und dann 1 Unterweltler-Monster der Stufe 8 in deinem Friedhof wählen; beschwöre es als Spezialbeschwörung, dann kannst du 1 Karte abwerfen und falls du dies tust, zerstöre 1 Karte, die dein Gegner kontrolliert. Du kannst nur 1 Effekt von „Spiralwelle“ pro Spielzug verwenden und in jenem Spielzug nur einmal.",
+    "overallString": "[Falle]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100280007.jpg?version=19.7"
+  },
+  {
+    "name": "Schattentarnung",
+    "desc": "Einmal pro Spielzug: Du kannst 1 Unterweltler-Monster der Stufe 8 wählen, das du kontrollierst; lege es auf den Friedhof, dann kannst du es als Spezialbeschwörung beschwören. Falls ein oder mehr Unterweltler-Monster, die du kontrollierst, durch einen Karteneffekt deines Gegners zerstört würden, kannst du stattdessen diese Karte auf den Friedhof legen. Falls sich diese Karte in deinem Friedhof befindet: Du kannst 1 deiner verbannten Fallen unters Deck legen; setze diese Karte. Du kannst diesen Effekt von „Schattentarnung“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Falle|Permanente]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100280008.jpg?version=19.7"
+  },
+  {
+    "name": "Der Spiralbohrer des Sonnengotts – Drillago",
+    "desc": "Falls sich diese Karte in deiner Hand befindet und du ein „Sonnengott“-Monster kontrollierst: Du kannst diese Karte als Spezialbeschwörung beschwören und falls du dies tust, kann sie in diesem Spielzug direkt angreifen. Falls diese Karte als Normal- oder Spezialbeschwörung beschworen wird: Du kannst 1 „Sonnengott“-Monster als Spezialbeschwörung von deiner Hand beschwören, außer „Der Spiralbohrer des Sonnengotts – Drillago“. Während der End Phase, falls „Der unsterbliche Sonnengott“ in diesem Spielzug auf deinen Friedhof gelegt wurde: Du kannst diese Karte von deinem Friedhof deiner Hand hinzufügen. Du kannst jeden Effekt von „Der Spiralbohrer des Sonnengotts – Drillago“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Monster|Effekt] Maschine/Finsternis  [★4] 1600/1100",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308020.jpg?version=19.7"
+  },
+  {
+    "name": "Spieldrache der Harpyien – Treuer Diener",
+    "desc": "1 „Harpyie“-Monster + 1 Drache- oder WIND Monster\nFür jede „Harpyie“ auf deiner Spielfeldseite und in deinem Friedhof erhält diese Karte 300 ATK, zusätzlich kann sie während jeder Battle Phase bis zu so viele Angriffe gegen Monster durchführen. Andere WIND und ERDE Monster, die du kontrollierst, können nicht durch Karteneffekte zerstört werden. Falls diese offene als Fusionsbeschwörung beschworene Karte, die ihr Besitzer kontrolliert, durch eine Karte eines Gegners das Spielfeld verlässt: Du kannst 1 „Harpyie“ als Spezialbeschwörung von deinem Friedhof beschwören. Du kannst diesen Effekt von „Spieldrache der Harpyien – Treuer Diener“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Monster|Effekt|Fusion] Drache/Wind  [★7] 2000/2500",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308032.jpg?version=19.7"
+  },
+  {
+    "name": "Trennung des Sonnengotts",
+    "desc": "Aktiviere 1 dieser Effekte;\n● Biete 1 „Der geflügelte Drache von Ra“-Monster als Tribut an; du erhältst LP in Höhe der ATK, die es auf dem Spielfeld hatte, dann kannst du 1 „Der geflügelte Drache von Ra“ als Spezialbeschwörung von deinem Friedhof beschwören, ungeachtet seiner Beschwörungsbedingungen, und falls du dies tust, werden seine ATK/DEF zu 4000.\n● Beschwöre 1 „Sonnengott“-Fusionsmonster als Fusionsbeschwörung von deinem Extra Deck, indem du sein Material von deinem Friedhof ins Deck mischst, aber lege es während der End Phase auf den Friedhof.\nDu kannst nur 1 „Trennung des Sonnengotts“ pro Spielzug aktivieren.",
+    "overallString": "[Zauber|Schnell]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308060.jpg?version=19.7"
+  },
+  {
+    "name": "Amazonischer Stolz",
+    "desc": "Beschwöre 1 ERDE oder WIND Fusionsmonster als Fusionsbeschwörung von deinem Extra Deck, indem du sein Material von deiner Hand oder deiner Spielfeldseite ins Deck mischst. Falls sich ein „Amazonisch“-Monster auf deiner Spielfeldseite oder in deinem Friedhof befindet, kannst du auch Monster in deinem Friedhof und/oder deine verbannten Monster verwenden. Du kannst diese Karte von deinem Friedhof verbannen und dann 1 „Amazonisch“-Monster wählen, das du kontrollierst; es erhält für jede „Harpyie“ in deinem Friedhof 500 ATK. Du kannst jeden Effekt von „Amazonischer Stolz“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Zauber]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308061.jpg?version=19.7"
+  },
+  {
+    "name": "Letzte Zeitmagie",
+    "desc": "Beschwöre 1 Fusionsmonster, das „Dunkler Zeitzauberer“ erwähnt, als Fusionsbeschwörung von deinem Extra Deck, indem du Monster von deiner Hand oder deiner Spielfeldseite verwendest. Falls diese Karte während der Battle Phase deines Gegners aktiviert wurde, kannst du auch 1 offenes Monster verwenden, das dein Gegner kontrolliert, und seinen Namen als „Rotäugiger schwarzer Drache“ behandeln. Während deiner Main Phase: Du kannst diese Karte von deinem Friedhof verbannen; wirf zweimal einen sechsseitigen Würfel und falls die Summe 6 oder mehr beträgt, füge deiner Hand 1 Monster, das „Dunkler Zeitzauberer“ erwähnt, oder 1 „Rotäugig“-Monster von deinem Deck hinzu.",
+    "overallString": "[Zauber|Schnell]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308066.jpg?version=19.7"
+  },
+  {
+    "name": "Chaos-Ultima",
+    "desc": "Aktiviere 1 dieser Effekte;\n● Falls du ein Monster der Stufe 8 kontrollierst, das „Ritual von Licht und Finsternis“ erwähnt: Verbanne 1 Karte, die dein Gegner kontrolliert, verdeckt.\n● Füge deiner Hand 1 Monster, das „Ritual von Licht und Finsternis“ erwähnt, von deinem Deck hinzu.\nFalls diese Karte abgeworfen wird oder falls diese Karte in deinem Besitz durch eine Karte deines Gegners zerstört wird: Du kannst deiner Hand 1 Monster, das „Ritual von Licht und Finsternis“ erwähnt, von deinem Deck hinzufügen. Du kannst nur 1 Effekt von „Chaos-Ultima“ pro Spielzug verwenden und in jenem Spielzug nur einmal.",
+    "overallString": "[Zauber|Schnell]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308068.jpg?version=19.7"
+  },
+  {
+    "name": "Flammenodem der Zerstörung",
+    "desc": "(Diese Karte wird immer als „Drachenodem der Zerstörung“ behandelt.)\nZeige eine beliebige Anzahl Monsterkarten in deiner Hand und/oder offen auf deiner Spielfeldseite vor, dann zerstöre genauso viele Karten, die dein Gegner kontrolliert. Falls du nur 1 Drache-Monsterkarte mit 3000 oder mehr ATK und 2500 oder weniger DEF vorgezeigt hast, die du kontrollierst, kannst du stattdessen alle Monster zerstören, die dein Gegner kontrolliert. Du kannst nur 1 „Flammenodem der Zerstörung“ pro Spielzug aktivieren.",
+    "overallString": "[Zauber]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308069.jpg?version=19.7"
+  },
+  {
+    "name": "Live☆Zwilling feat. Magicaluna",
+    "desc": "Wenn eine Karte oder ein Effekt aktiviert wird und sich diese Karte in deiner Hand oder deinem Friedhof befindet (Schnelleffekt): Du kannst 1 LICHT oder FINSTERNIS Monster als Tribut anbieten; beschwöre diese Karte als Spezialbeschwörung, aber falls du sie vom Friedhof beschwörst, verbanne sie, wenn sie das Spielfeld verlässt. Falls diese Karte als Normal- oder Spezialbeschwörung beschworen wird: Du kannst deiner Hand 1 „Geheimes Passwort“ von deinem Deck oder Friedhof hinzufügen. Du kannst jeden Effekt von „Live☆Zwilling feat. Magicaluna“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Monster|Effekt] Cyberse/Licht  [★2] 500/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308018.jpg?version=19.7"
+  },
+  {
+    "name": "Live☆Zwillinge Ki-sikil und Lil-la",
+    "desc": "Falls sich diese Karte in deiner Hand befindet: Du kannst 1 „Ki-sikil“- oder „Lil-la“-Monster in deinem Friedhof oder unter deinen verbannten Karten wählen; mische es ins Deck und falls du dies tust, beschwöre diese Karte als Spezialbeschwörung. Während der Main Phase (Schnelleffekt): Du kannst 1 „Live☆Zwilling“-Zauber oder „Geheimes Passwort“ von deinem Friedhof verbannen und diese Karte als Tribut anbieten; beschwöre 1 „Evil★Zwilling“-Monster als Spezialbeschwörung von deiner Hand, deinem Deck oder deinem Friedhof, ungeachtet seiner Beschwörungsbedingungen. Du kannst jeden Effekt von „Live☆Zwillinge Ki-sikil und Lil-la“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Monster|Effekt] Cyberse/Licht  [★8] 2200/2200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308019.jpg?version=19.7"
+  },
+  {
+    "name": "Evil★Zwilling Lil-la-Gefängnis",
+    "desc": "1 „Lil-la“-Monster\nDu kannst „Evil★Zwilling Lil-la-Gefängnis“ nur einmal pro Spielzug als Linkbeschwörung beschwören. Du kannst 1 „Ki-sikil“-Monster von deinem Deck oder Extra Deck auf den Friedhof legen; zerstöre während der End Phase dieses Spielzugs 1 Monster, das dein Gegner kontrolliert und das in diesem Spielzug als Spezialbeschwörung beschworen wurde. Du kannst diesen Effekt von „Evil★Zwilling Lil-la-Gefängnis“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Monster|Effekt|Link] Unterweltler/Finsternis  [LINK-1] 100/-  [←]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308044.jpg?version=19.7"
+  },
+  {
+    "name": "Evil★Zwillings-Techie Tikki",
+    "desc": "2 Monster, darunter ein „Live☆Zwilling“- oder „Evil★Zwilling“-Monster\nFalls diese Karte als Spezialbeschwörung beschworen wird: Du kannst 1 offene Karte wählen, die dein Gegner kontrolliert; annulliere bis zum Ende dieses Spielzugs ihre Effekte. Du kannst 1 „Ki-sikil“- oder „Lil-la“-Monster in deinem Friedhof wählen; beschwöre es als Spezialbeschwörung, zusätzlich kannst du für den Rest dieses Spielzugs keine Spezialbeschwörungen vom Extra Deck durchführen, außer von „Evil★Zwilling“-Monstern. Du kannst jeden Effekt von „Evil★Zwillings-Techie Tikki“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Monster|Effekt|Link] Unterweltler/Finsternis  [LINK-2] 500/-  [↙][↘]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308045.jpg?version=19.7"
+  },
+  {
+    "name": "Evil★Zwillinge Ki-sikil und Lil-la Lilitu",
+    "desc": "2+ Monster, darunter ein „Ki-sikil“- oder „Lil-la“-Monster\nFalls diese Karte als Spezialbeschwörung beschworen wird: Du kannst eine beliebige Anzahl „Evil★Zwilling“-Fallen mit unterschiedlichen Namen von deinem Deck und/oder Friedhof setzen. (Schnelleffekt): Du kannst 1 „Evil★Zwilling“-Karte von deinem Friedhof verbannen und diese Karte als Tribut anbieten; beschwöre 1 „Evil★Zwilling“-Linkmonster als Spezialbeschwörung von deinem Extra Deck, außer einem FINSTERNIS Linkmonster mit Linkzahl 4. Du kannst nur 1 Effekt von „Evil★Zwillinge Ki-sikil und Lil-la Lilitu“ pro Spielzug verwenden und in jenem Spielzug nur einmal.",
+    "overallString": "[Monster|Effekt|Link] Unterweltler/Finsternis  [LINK-4] 3300/-  [↑][←][→][↓]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308046.jpg?version=19.7"
+  },
+  {
+    "name": "Live☆Zwilling Premium",
+    "desc": "Wenn diese Karte aktiviert wird: Du verlierst 1000 LP, dann kannst du bis zu 2 „Live☆Zwilling“-Monster als Spezialbeschwörung von deiner Hand beschwören. Du kannst 1 „Live☆Zwilling“- oder „Evil★Zwilling“-Karte abwerfen; füge deiner Hand 1 „Live☆Zwilling“- oder „Evil★Zwilling“-Karte eines anderen Typs (Monster, Zauber, Falle) als die abgeworfene Karte von deinem Deck oder Friedhof hinzu. Du kannst jeden Effekt von „Live☆Zwilling Premium“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Zauber|Spielfeld]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308059.jpg?version=19.7"
+  },
+  {
+    "name": "Vermächtnis der Evil★Zwillinge",
+    "desc": "Wenn eine Zauber-/Fallenkarte oder ein Monstereffekt aktiviert wird, solange du ein „Evil★Zwilling“-Monster kontrollierst: Annulliere die Aktivierung, dann kannst du je nach den Monstern, die du kontrollierst, einen oder beide der folgenden Effekte in der angegebenen Reihenfolge ausführen.\n● „Ki-sikil“-Monster: Ziehe 1 Karte.\n● „Lil-la“-Monster: Zerstöre 1 Karte auf dem Spielfeld.\nDu kannst nur 1 „Vermächtnis der Evil★Zwillinge“ pro Spielzug aktivieren.",
+    "overallString": "[Falle|Konterfallen]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308076.jpg?version=19.7"
+  },
+  {
     "name": "Agnus Dia, das Zauberschaf",
     "desc": "Während der Standby Phase deines Gegners, falls du keine Monster kontrollierst: Du kannst diese Karte als Spezialbeschwörung von deiner Hand beschwören. Du kannst diesen Effekt von „Agnus Dia, das Zauberschaf“ nur einmal pro Spielzug verwenden. Jedes Mal, wenn dein Gegner ein oder mehr Monster beschwört, lege 1 Publikums-Zählmarke auf diese Karte (max. 3). Wenn dein Gegner einen Monstereffekt auf dem Spielfeld aktiviert (Schnelleffekt): Du kannst 3 Publikums-Zählmarken von dieser Karte entfernen; annulliere die Aktivierung, dann kannst du jenes Monster in die verdeckte Verteidigungsposition ändern.",
     "overallString": "[Monster|Effekt] Ungeheuer/Erde  [★2] 600/600",
