@@ -21,6 +21,7 @@ import zipfile
 from contextlib import closing
 from datetime import date, datetime, time as day_time, timedelta, timezone
 from pathlib import Path
+from typing import NamedTuple
 
 ROOT = Path(__file__).resolve().parents[1]
 LANGS = {"en": ("EN", "en-US"), "de": ("DE", "de-DE"),
@@ -442,9 +443,18 @@ def approved_reprint_artwork(root: Path, workbench: Path | None, missing: list[i
     return files
 
 
+class FieldReview(NamedTuple):
+    """One manual review of an unchanged translation, bound to both complete text rows."""
+    lang: str
+    field: str
+    source: tuple
+    translation: tuple
+
+
 def synchronize(root: Path, source: Path, translations_root: Path | None,
                 languages: list[str], fetch_source_text: bool = False, *,
-                artwork_workbench: Path | None = None) -> dict:
+                artwork_workbench: Path | None = None,
+                reviewed_fields: frozenset[FieldReview] = frozenset()) -> dict:
     config = read_json(root / "Shared/Rush/config.json", {})
     excluded = {int(card_id): int(target) for card_id, target in config.get("retired_redirects", {}).items()}
     source_datas, source_texts = read_cdb(source / "RD Patch.cdb")
@@ -587,8 +597,13 @@ def synchronize(root: Path, source: Path, translations_root: Path | None,
                     after_fields = (review_fields if semantic_baseline else source_fields)[str(card_id)]
                     changed_fields = {field for field in TEXT_FIELDS[1:]
                                       if before_fields.get(field) != after_fields.get(field)}
-                    needs_review = any(old_text_fields[str(card_id)].get(field) == current_fields.get(field)
-                                       for field in changed_fields)
+                    # A corrected source can leave a printed translation exactly right.
+                    # Only explicit reviews of this precise pair count for this run.
+                    needs_review = any(
+                        old_text_fields[str(card_id)].get(field) == current_fields.get(field)
+                        and FieldReview(lang, field, raw, review_row) not in reviewed_fields
+                        for field in changed_fields
+                    )
                 else:
                     # Migration from receipts written before per-field review tracking.
                     needs_review = old_published_hashes.get(str(card_id)) == digest(json_bytes(list(review_row)))

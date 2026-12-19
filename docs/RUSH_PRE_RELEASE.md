@@ -231,6 +231,16 @@ only full-field hashes can use their saved native CDB snapshot when its hashes
 match that publication. Otherwise a changed source field remains pending until
 a translator reviews it.
 
+When a source correction leaves an existing translation accurate, a maintainer
+can confirm it once through the Python builder. Compare the script, printing
+and both text rows first. Pass a `frozenset` of
+`FieldReview(lang, field, source, translation)` to `synchronize` as
+`reviewed_fields`. Use the lowercase builder language, the individual field
+name and the complete reviewed `texts` tuples including their IDs. A different
+row, locale or field still needs review. The builder keeps all pending text
+checks and records the usual new baseline only after a successful build.
+Automatic builds never supply reviews.
+
 For an otherwise translated prompt with an exact `self` mapping, Rush can replace
 one quoted Chinese source-card name with the existing localized name. Other
 Chinese text, ambiguous references and translator-authored wording stay intact.

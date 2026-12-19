@@ -781,6 +781,27 @@ class RushPrereleaseTests(unittest.TestCase):
         self.write_source()
         self.assertEqual(self.sync()["pending_locales"], {})
 
+    def test_unchanged_translation_review_is_exact_and_one_time(self):
+        self.sync(["en", "de"])
+        localized = rush.read_cdb(self.workspace())[1][100]
+        self.texts[100] = (100, "修订名称", "修订效果", *self.texts[100][3:])
+        self.write_source()
+        name = rush.FieldReview("en", "name", self.texts[100], localized)
+        effect = name._replace(field="desc")
+
+        def build(*reviews):
+            return rush.synchronize(self.root, self.source, self.translations, ["en", "de"],
+                                    reviewed_fields=frozenset(reviews))["pending_locales"]
+
+        pending = {"DE": 1, "EN": 1, "TH": 1}
+        self.assertEqual(build(name), pending)
+        self.assertEqual(build(name, effect._replace(translation=localized[:2] + ("Other",) + localized[3:])), pending)
+        self.assertEqual(build(name, effect), {"DE": 1})
+        self.assertEqual(build(), {"DE": 1})
+        self.texts[100] = (100, "修订名称", "新效果", *self.texts[100][3:])
+        self.write_source()
+        self.assertEqual(build(name, effect), pending)
+
     def test_only_a_leading_print_code_line_is_metadata(self):
         for description in ("Note RD/KP27-JP062\nRule.", "RD/KP27-JP062 inline rule.",
                             "Rule.\nRD/KP27-JP062\nRule.", "RD/KP27-JP062\nRule.\nRD/KP27-JP063\n"):
