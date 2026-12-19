@@ -1,10 +1,8 @@
 {
   "active_cards": 59,
-  "artwork_files": 58,
+  "artwork_files": 59,
   "excluded_ids": [],
-  "missing_artwork": [
-    120109071
-  ],
+  "missing_artwork": [],
   "pending_translations": [],
   "published_source_fields": {
     "120109070": {
