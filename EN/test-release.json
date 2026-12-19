@@ -211,7 +211,7 @@
   },
   {
     "name": "White Prosperity",
-    "desc": "Special Summon up to 2 Level 4 or lower WATER monsters from your hand, then if you control 2 or more monsters with the same name, you can treat 1 of them as a Tuner. If a WATER monster(s) is Special Summoned from your GY while this card is in your GY, and you have another monster in your field or GY with the same name as 1 of them: You can banish this card from your GY; draw 2 cards. You can only use each effect of \"White Prosperity\" once per turn.",
+    "desc": "Special Summon up to 2 Level 4 or lower WATER monsters from your hand, then if you control 2 or more monsters with the same name, you can treat 1 of them as a Tuner. If a WATER monster(s) is Special Summoned from your GY while this card is in your GY, and you have another monster in your field or GY with the same name as 1 of them (except during the Damage Step): You can banish this card from your GY; draw 2 cards. You can only use each effect of \"White Prosperity\" once per turn.",
     "overallString": "[Spell]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278015.jpg?version=19.7"
   },
@@ -439,7 +439,7 @@
   },
   {
     "name": "Triad Proteus",
-    "desc": "2 Effect Monsters\nIf this card is Special Summoned: You can discard 1 card; this card gains this effect based on the discarded card's type (Monster, Spell, Trap).\n● Monster: Gains 800 ATK.\n● Spell: If a monster(s) you control would be destroyed by card effect, you can destroy this card instead.\n● Trap: Once per turn, if a monster(s) is Special Summoned to a zone(s) this card points to: You can destroy all monsters this card points to.\nYou can only use this effect of \"Triad Proteus\" once per turn.",
+    "desc": "2 Effect Monsters\nIf this card is Special Summoned: You can discard 1 card; this card gains this effect based on the discarded card's type (Monster, Spell, Trap).\n● Monster: Gains 800 ATK.\n● Spell: If a monster(s) you control would be destroyed by card effect, you can destroy this card instead.\n● Trap: Once per turn, if a monster(s) is Special Summoned to a zone(s) this card points to (except during the Damage Step): You can destroy all monsters this card points to.\nYou can only use this effect of \"Triad Proteus\" once per turn.",
     "overallString": "[Monster|Effect|Link] Rock/Earth  [LINK-2] 1500/-  [↖][↘]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100276004.jpg?version=19.7"
   },
@@ -457,7 +457,7 @@
   },
   {
     "name": "Time Chain",
-    "desc": "Destroy this card during your opponent's ② Standby Phase after activation. Activate this card when your monster is targeted for an attack: Neither battling monster can be destroyed by that battle, also banish them after damage calculation until their controller's ② Standby Phase. Negate the activated effects of monsters with the same original name as monsters that are currently banished by this card's effect. During your Draw Phase, before you draw: You can give up your normal draw this turn, and if you do, add 1 monster from your Deck to your hand.",
+    "desc": "Destroy this card during your opponent's ② Standby Phase after activation. Activate this card when your monster is targeted for an attack: Neither battling monster can be destroyed by that battle, also banish them after damage calculation until their controller's ② Standby Phase. Negate the activated effects of monsters with the same original name as monsters that are currently banished by this card's effect. During your Draw Phase, instead of conducting your normal draw: You can add 1 monster from your Deck to your hand.",
     "overallString": "[Trap|Continuous]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275005.jpg?version=19.7"
   },
