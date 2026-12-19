@@ -69,6 +69,13 @@ it from the configured repository, so future GUI updates need no wrapper copy.
 
 ## GitHub source downloads
 
+The Rush release and the daily freshness check use `windows-2025` with Git Bash.
+In December 2026 both the Git clone and the archive API returned HTTP 403 on
+AWS-hosted Linux runners while Azure-hosted runners fetched the same project.
+[GitHub hosts Windows runners on Azure](https://docs.github.com/en/actions/concepts/runners/github-hosted-runners#cloud-hosts-used-by-github-hosted-runners).
+The release job disables Git line-ending conversion so the Lua files in the
+packages and the source fingerprint match the upstream bytes.
+
 The workflow and daily freshness check use the project's advertised HTTPS URL,
 `https://code.moenext.com/mycard/ygopro-rush-duel.git`. `git.moenext.com` is its
 SSH hostname; it does not serve the HTTPS clone used by GitHub runners.

@@ -17,7 +17,17 @@ permissions:
 
 jobs:
   release:
-    runs-on: ubuntu-24.04
+    # Both Moenext Git and its archive API returned 403 from AWS-hosted Linux runners.
+    # GitHub hosts Windows runners on Azure. Keep the existing Bash release script.
+    runs-on: windows-2025
+    defaults:
+      run:
+        shell: bash
+    env:
+      # Preserve upstream Lua bytes in packages and source fingerprints on Windows.
+      GIT_CONFIG_COUNT: "1"
+      GIT_CONFIG_KEY_0: core.autocrlf
+      GIT_CONFIG_VALUE_0: "false"
     timeout-minutes: 30
     # Keep every locale queued; only one job may publish to this branch at a time.
     concurrency:
