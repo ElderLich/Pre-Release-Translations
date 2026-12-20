@@ -1,5 +1,113 @@
 [
   {
+    "name": "薯薯与片片～海苔盐味～",
+    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：这张卡召唤·特殊召唤的场合，支付200基本分，以自己墓地1张卡为对象才能发动。那张卡回到卡组最下面。那之后，可以从卡组把1张「魂之开封」或「来自农园的配送」加入手卡。\r\n②：自己主要阶段才能发动。从手卡·卡组把1只「薯薯与片片」特殊召唤。",
+    "overallString": "[Monstro|Efeito] Planta/Terra  [★2] 200/200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100279001.jpg?version=19.7"
+  },
+  {
+    "name": "精灵兽 迪亚邦德",
+    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：这张卡在手卡存在的场合，以场上1只怪兽为对象才能发动。那只怪兽破坏，这张卡特殊召唤。这个回合，自己不是恶魔族·不死族怪兽不能特殊召唤。\r\n②：这张卡特殊召唤的场合才能发动。从卡组把1张「螺旋波动」或「暗迷彩」加入手卡。\r\n③：从墓地特殊召唤的这张卡的攻击力，上升双方墓地的怪兽的数量×100。",
+    "overallString": "[Monstro|Efeito] Demônio/Trevas  [★8] 3000/2400",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100280001.jpg?version=19.7"
+  },
+  {
+    "name": "螺旋波动",
+    "desc": "这个卡名的①②的效果1回合只能有1次使用其中任意1个。\r\n①：自己场上有恶魔族·8星怪兽存在的场合才能发动。对方场上的表侧表示卡全部破坏。\r\n②：把墓地的这张卡除外，以自己墓地1只恶魔族·8星怪兽为对象才能发动。那只怪兽特殊召唤。那之后，可以适用以下效果。\r\n●选自己1张手卡丢弃，把对方场上1张卡破坏。",
+    "overallString": "[Armadilha]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100280007.jpg?version=19.7"
+  },
+  {
+    "name": "暗迷彩",
+    "desc": "这个卡名的③的效果1回合只能使用1次。\r\n①：1回合1次，以自己场上1只恶魔族·8星怪兽为对象才能发动。那只怪兽送去墓地。那之后，可以把这个效果送去墓地的怪兽特殊召唤。\r\n②：自己场上的恶魔族怪兽被对方的效果破坏的场合，可以作为代替把场上的这张卡送去墓地。\r\n③：这张卡在墓地存在的场合，让自己除外状态的1张陷阱卡回到卡组最下面才能发动。这张卡在自己场上盖放。",
+    "overallString": "[Armadilha|Magia Contínuo]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100280008.jpg?version=19.7"
+  },
+  {
+    "name": "太阳神的螺穿机-钢钻龙",
+    "desc": "这个卡名的①②③的效果1回合各能使用1次。\r\n①：这张卡在手卡存在，自己场上有「太阳神」怪兽存在的场合才能发动。这张卡从手卡特殊召唤。这个回合，这张卡不能直接攻击。\r\n②：这张卡召唤·特殊召唤的场合才能发动。从手卡把「太阳神的螺穿机-钢钻龙」以外的1只「太阳神」怪兽特殊召唤。\r\n③：这个回合有「不死的太阳神」被送去自己墓地的场合，结束阶段才能发动。墓地的这张卡加入手卡。",
+    "overallString": "[Monstro|Efeito] Máquina/Trevas  [★4] 1600/1100",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308020.jpg?version=19.7"
+  },
+  {
+    "name": "鹰身女妖的宠物龙 女王忠仆",
+    "desc": "「鹰身女郎」怪兽+龙族或风属性怪兽\r\n这个卡名的③的效果1回合只能使用1次。\r\n①：只要自己场上·墓地有「鹰身女郎」存在，这张卡的攻击力上升那个数量×300，在同1次的战斗阶段中可以向怪兽作出最多有那个数量的攻击。\r\n②：自己场上的其他风·地属性怪兽不会被效果破坏。\r\n③：融合召唤的表侧表示的这张卡因对方从场上离开的场合才能发动。从自己墓地把1只「鹰身女郎」特殊召唤。",
+    "overallString": "[Monstro|Efeito|Fusão] Dragão/Vento  [★7] 2000/2500",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308032.jpg?version=19.7"
+  },
+  {
+    "name": "太阳神解合",
+    "desc": "这个卡名的卡在1回合只能发动1张。\r\n①：可以从以下效果选择1个发动。\r\n●把自己场上1只「拉之翼神龙」怪兽解放才能发动。以那只怪兽的攻击力数值让让自己基本分回复。那之后，可以从自己墓地把1只「拉之翼神龙」无视召唤条件，攻击力·守备力变成4000特殊召唤。\r\n●自己墓地的怪兽作为融合素材回到卡组，把1只「太阳神」融合怪兽融合召唤。这个效果特殊召唤的怪兽在结束阶段送去墓地。",
+    "overallString": "[Magia|Magia Rápida]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308060.jpg?version=19.7"
+  },
+  {
+    "name": "亚马逊的骄傲",
+    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：自己手卡·场上的怪兽作为融合素材回到卡组，把1只地·风属性的融合怪兽融合召唤。自己场上或墓地有「亚马逊」怪兽存在的场合，自己墓地·除外状态的怪兽也能作为融合素材。\r\n②：把墓地的这张卡除外，以自己场上1只「亚马逊」怪兽为对象才能发动。那只怪兽的攻击力，上升自己墓地的「鹰身女郎」的数量×500。",
+    "overallString": "[Magia]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308061.jpg?version=19.7"
+  },
+  {
+    "name": "最后的赌博",
+    "desc": "①：自己手卡·场上的怪兽作为融合素材，把有「时间黑魔术师」的卡名记述的1只融合怪兽融合召唤。在对方战斗阶段发动的场合，对方场上的表侧表示怪兽也能有最多1只作为融合素材（那个卡名当作「真红眼黑龙」使用。\r\n②：自己主要阶段把墓地的这张卡除外才能发动。掷2次骰子，出现数目的合计是6以上的场合，从卡组把1只有「时间黑魔术师」的卡名记述的怪兽，或者「真红眼」怪兽加入手卡。",
+    "overallString": "[Magia|Magia Rápida]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308066.jpg?version=19.7"
+  },
+  {
+    "name": "混沌奥义",
+    "desc": "这个卡名的①②的效果1回合只能有1次使用其中任意1个。\r\n①：可以从以下效果选择1个发动。\r\n●自己场上存在有「光与暗的仪式」的卡名记述的8星怪兽的场合才能发动。对方场上1张卡以里侧除外。\r\n●从卡组把有「光与暗的仪式」的卡名记述的1只怪兽加入手卡。\r\n②：这张卡从手卡被丢弃的场合，或者被对方破坏的场合才能发动。从卡组把有「光与暗的仪式」的卡名记述的1只怪兽加入手卡。",
+    "overallString": "[Magia|Magia Rápida]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308068.jpg?version=19.7"
+  },
+  {
+    "name": "毁灭之爆炎疾风弹",
+    "desc": "这个卡名在规则上当作「毁灭之爆裂疾风弹」使用。这个卡名的卡在1回合只能发动1张。\r\n①：选自己手卡·场上（表侧表示）的任意数量怪兽卡，给双方确认。那之后，根据确认数量把对方场上的卡破坏。只把攻击力3000以上而守备力2500以下的自己场上1张龙族怪兽卡确认的场合，可以作为代替把对方场上的怪兽全部破坏。",
+    "overallString": "[Magia]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308069.jpg?version=19.7"
+  },
+  {
+    "name": "直播☆双子特邀嘉宾 魔法卢娜",
+    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：这张卡在手卡·墓地存在，卡的效果发动时，把自己场上1只光·暗属性怪兽解放才能发动。这张卡特殊召唤。这个效果从墓地特殊召唤的这张卡从场上离开的场合除外。\r\n②：这张卡召唤·特殊召唤的场合才能发动。从自己的卡组·墓地把1张「秘密口令句」加入手卡。",
+    "overallString": "[Monstro|Efeito] Ciberso/Luz  [★2] 500/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308018.jpg?version=19.7"
+  },
+  {
+    "name": "直播☆双子星 姬丝基勒·璃拉",
+    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：这张卡在手卡存在的场合，以自己墓地·除外状态的1只「姬丝基勒」怪兽或「璃拉」怪兽为对象才能发动。那只怪兽回到卡组，这张卡特殊召唤。\r\n②：自己·对方的主要阶段，从自己墓地把1张「直播☆双子」魔法卡或「秘密口令句」除外，把这张卡解放才能发动。从自己的手卡·卡组·墓地把1只「邪恶★双子」怪兽无视召唤条件特殊召唤。",
+    "overallString": "[Monstro|Efeito] Ciberso/Luz  [★8] 2200/2200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308019.jpg?version=19.7"
+  },
+  {
+    "name": "邪恶★双子 璃拉·收监",
+    "desc": "「璃拉」怪兽1只\r\n自己对「邪恶★双子 璃拉·收监」1回合只能有1次连接召唤。这个卡名的效果1回合只能使用1次。\r\n①：从卡组·额外卡组把1只「姬丝基勒」怪兽送去墓地才能发动。这个回合的结束阶段，把这个回合特殊召唤的对方场上1只怪兽破坏。",
+    "overallString": "[Monstro|Efeito|Link] Demônio/Trevas  [LINK-1] 100/-  [←]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308044.jpg?version=19.7"
+  },
+  {
+    "name": "邪恶★双子强敌 极客·特琪",
+    "desc": "包含「直播☆双子」、「邪恶★双子」怪兽之内任意的怪兽2只\r\n这个卡名的①②的效果1回合各能使用1次。\r\n①：这张卡特殊召唤的场合，以对方场上1张表侧表示卡为对象才能发动。那张卡的效果直到回合结束时无效。\r\n②：以自己墓地的1只「姬丝基勒」怪兽或「璃拉」怪兽为对象才能发动。那只怪兽特殊召唤。这个回合，自己不是「邪恶★双子」怪兽不能从额外卡组特殊召唤。",
+    "overallString": "[Monstro|Efeito|Link] Demônio/Trevas  [LINK-2] 500/-  [↙][↘]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308045.jpg?version=19.7"
+  },
+  {
+    "name": "邪恶★双子星 姬丝基勒·璃拉·莉莉图",
+    "desc": "包含「姬丝基勒」、「璃拉」怪兽之内任意的怪兽2只以上\r\n这个卡名的①②的效果1回合只能有1次使用其中任意1个。\r\n①：这张卡特殊召唤的场合才能发动。从自己的卡组·墓地把「邪恶★双子」陷阱卡任意数量在自己场上盖放（同名卡最多1张）。\r\n②：自己·对方回合，从自己墓地把1张「邪恶★双子」卡除外，把这张卡解放才能发动。从额外卡组把暗属性·连接4以外的1只「邪恶★双子」连接怪兽特殊召唤。",
+    "overallString": "[Monstro|Efeito|Link] Demônio/Trevas  [LINK-4] 3300/-  [↑][←][→][↓]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308046.jpg?version=19.7"
+  },
+  {
+    "name": "直播☆双子付费频道",
+    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：作为这张卡发动时的效果处理，自己失去1000基本分。那之后，可以从手卡把最多2只「直播☆双子」怪兽特殊召唤。\r\n②：从手卡把1张「直播☆双子」卡或「邪恶★双子」卡丢弃才能发动。从自己的卡组·墓地把和丢弃的卡种类（怪兽·魔法·陷阱）不同的，1张「直播☆双子」卡或「邪恶★双子」卡加入手卡。",
+    "overallString": "[Magia|Magia de Campo]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308059.jpg?version=19.7"
+  },
+  {
+    "name": "邪恶★双子遗留",
+    "desc": "这个卡名的卡在1回合只能发动1张。\r\n①：自己场上有「邪恶★双子」怪兽存在，怪兽的效果·魔法·陷阱卡发动时才能发动。那个发动无效。那之后，根据自己场上存在的怪兽，以下效果各能适用。\r\n●「姬丝基勒」怪兽：自己抽1张。\r\n●「璃拉」怪兽：场上1张卡破坏。",
+    "overallString": "[Armadilha|Armadilha de Resposta]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308076.jpg?version=19.7"
+  },
+  {
     "name": "Agnus Dia, a Feiticeira Ovelha",
     "desc": "Durante a Fase de Apoio do seu oponente, se você não controla monstros: você pode Invocar por Invocação-Especial este card da sua mão. Você só pode usar este efeito de \"Agnus Dia, a Feiticeira Ovelha\" uma vez por turno.\r\nCada vez que seu oponente Invocar um ou mais monstros, coloque 1 Marcador de Galeria neste card (máx. 3).\r\nQuando seu oponente ativa um efeito de monstro no campo (Efeito Rápido): você pode remover 3 Marcadores de Galeria deste card; negue a ativação, então você pode mudar aquele monstro para Posição de Defesa com a face para baixo.",
     "overallString": "[Monstro|Efeito] Besta/Terra  [★2] 600/600",
