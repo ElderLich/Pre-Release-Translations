@@ -1,7 +1,7 @@
 [
   {
     "name": "Potato & Chips ~Norishio~",
-    "desc": "If this card is Normal or Special Summoned: You can pay 200 LP, then target 1 card in your GY; place that card on the bottom of the Deck, then you can add 1 \"Soul Unseal\" or \"Farm Delivery\" from your Deck to your hand. During your Main Phase: You can Special Summon 1 \"Potato & Chips\" from your hand or Deck. You can only use each effect of \"Potato & Chips ~Norishio~\" once per turn.",
+    "desc": "If this card is Normal or Special Summoned: You can pay 200 LP, then target 1 card in your GY; place it on the bottom of the Deck, then you can add 1 \"Soul Unseal\" or \"Farm Delivery\" from your Deck to your hand. During your Main Phase: You can Special Summon 1 \"Potato & Chips\" from your hand or Deck. You can only use each effect of \"Potato & Chips ~Norishio~\" once per turn.",
     "overallString": "[Monster|Effect] Plant/Earth  [★2] 200/200",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100279001.jpg?version=19.7"
   },
@@ -55,7 +55,7 @@
   },
   {
     "name": "Chaos Ultima",
-    "desc": "Activate 1 of these effects;\n● If you control a Level 8 monster that mentions \"Light and Darkness Ritual\": Banish (face-down) 1 card your opponent controls.\n● Add 1 monster that mentions \"Light and Darkness Ritual\" from your Deck to your hand.\nIf this card is discarded, or if this card in its owner's possession is destroyed by an opponent's card: You can add 1 monster that mentions \"Light and Darkness Ritual\" from your Deck to your hand. You can only use 1 \"Chaos Ultima\" effect per turn, and only once that turn.",
+    "desc": "Activate 1 of these effects;\n● If you control a Level 8 monster that mentions \"Light and Darkness Ritual\": Banish (face-down) 1 card your opponent controls.\n● Add 1 monster that mentions \"Light and Darkness Ritual\" from your Deck to your hand.\n If this card is discarded, or if this card in its owner's possession is destroyed by an opponent's card: You can add 1 monster that mentions \"Light and Darkness Ritual\" from your Deck to your hand. You can only use 1 \"Chaos Ultima\" effect per turn, and only once that turn.",
     "overallString": "[Spell|Quick-Play]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308068.jpg?version=19.7"
   },
