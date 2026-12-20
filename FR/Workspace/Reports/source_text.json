@@ -1,84 +1,9 @@
 {
   "language": "fr",
   "mode": "fill",
-  "candidates": 18,
-  "matched": 18,
+  "candidates": 0,
+  "matched": 0,
   "unmatched_ids": [],
   "unresolved": [],
-  "matches": {
-    "100279001": {
-      "set_code": "YCP2-JP001",
-      "source": "https://ygorganization.com/calbee-potato-chip-collab",
-      "method": "manual",
-      "cross_check": "https://ocg-card.com/list/ycp2/"
-    },
-    "100280001": {
-      "set_code": "RC05-JP001",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18009&languages=fr"
-    },
-    "100280007": {
-      "set_code": "RC05-JP007",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18010&languages=fr"
-    },
-    "100280008": {
-      "set_code": "RC05-JP008",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18011&languages=fr"
-    },
-    "101308018": {
-      "set_code": "PASO-JP018",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18001&languages=fr"
-    },
-    "101308019": {
-      "set_code": "PASO-JP019",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18002&languages=fr"
-    },
-    "101308020": {
-      "set_code": "PASO-JP020",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18016&languages=fr"
-    },
-    "101308032": {
-      "set_code": "PASO-JP032",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18018&languages=fr"
-    },
-    "101308044": {
-      "set_code": "PASO-JP044",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18003&languages=fr"
-    },
-    "101308045": {
-      "set_code": "PASO-JP045",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18004&languages=fr"
-    },
-    "101308046": {
-      "set_code": "PASO-JP046",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18005&languages=fr"
-    },
-    "101308059": {
-      "set_code": "PASO-JP059",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18006&languages=fr"
-    },
-    "101308060": {
-      "set_code": "PASO-JP060",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18017&languages=fr"
-    },
-    "101308061": {
-      "set_code": "PASO-JP061",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18019&languages=fr"
-    },
-    "101308066": {
-      "set_code": "PASO-JP066",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18015&languages=fr"
-    },
-    "101308068": {
-      "set_code": "PASO-JP068",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18014&languages=fr"
-    },
-    "101308069": {
-      "set_code": "PASO-JP069",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18020&languages=fr"
-    },
-    "101308076": {
-      "set_code": "PASO-JP076",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18007&languages=fr"
-    }
-  }
+  "matches": {}
 }
