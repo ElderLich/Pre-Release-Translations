@@ -1,9 +1,124 @@
 {
-  "active_cards": 59,
+  "active_cards": 76,
   "artwork_files": 59,
   "excluded_ids": [],
-  "missing_artwork": [],
-  "pending_translations": [],
+  "missing_artwork": [
+    120313003,
+    120313004,
+    120313005,
+    120313006,
+    120313007,
+    120313036,
+    120313037,
+    120313038,
+    120313044,
+    120313047,
+    120313051,
+    120313061,
+    120315001,
+    120315002,
+    120315003,
+    120315004,
+    120315005
+  ],
+  "pending_translations": [
+    {
+      "fields": [
+        "source_changed"
+      ],
+      "id": 120109071,
+      "name": "善良なる仔羊 フェルト"
+    },
+    {
+      "fields": [
+        "str2",
+        "str3"
+      ],
+      "id": 120313003,
+      "name": "マグ・ラバーブ"
+    },
+    {
+      "fields": [
+        "str2"
+      ],
+      "id": 120313004,
+      "name": "解放吟歌－バンジョーティ"
+    },
+    {
+      "fields": [
+        "str2"
+      ],
+      "id": 120313005,
+      "name": "解放吟歌－プレクトラル"
+    },
+    {
+      "fields": [
+        "str3"
+      ],
+      "id": 120313006,
+      "name": "イギル・フラジオレイダー"
+    },
+    {
+      "fields": [
+        "str4"
+      ],
+      "id": 120313036,
+      "name": "吟風彩月のプロディジーフレーズ"
+    },
+    {
+      "fields": [
+        "str3",
+        "str4"
+      ],
+      "id": 120313038,
+      "name": "覇海風砕のアスポートレスパイレーツ"
+    },
+    {
+      "fields": [
+        "desc",
+        "str2"
+      ],
+      "id": 120313044,
+      "name": "悠悠王"
+    },
+    {
+      "fields": [
+        "desc"
+      ],
+      "id": 120313047,
+      "name": "凭依装着-希塔"
+    },
+    {
+      "fields": [
+        "str3"
+      ],
+      "id": 120313051,
+      "name": "ダブルタイム・ブリスシーフ"
+    },
+    {
+      "fields": [
+        "desc"
+      ],
+      "id": 120313061,
+      "name": "心之灯"
+    },
+    {
+      "fields": [
+        "str11",
+        "str9"
+      ],
+      "id": 120315001,
+      "name": "マッドレア・エイミ"
+    },
+    {
+      "fields": [
+        "str11",
+        "str9"
+      ],
+      "id": 120315002,
+      "name": "マッドレア・ビーコ"
+    }
+  ],
   "published_source_fields": {
     "120109070": {
       "desc": "74784e430e3277aa771ca5edc37d33355745284544b05cb0fec0b19de05ff2c8",
@@ -1131,8 +1246,8 @@
     "120313021": "e16c42c8d769ccdbd8fd1def0b2abcb1b5ee3c5f9b82b1ef1e6e2adacbd6b37f",
     "120313067": "655fcf85b17fea3357bfff05147f75cf169bc90e70a78924472a2e82abea48d0"
   },
-  "script_files": 99,
-  "source_cards": 60,
+  "script_files": 121,
+  "source_cards": 77,
   "text_sha256": {
     "120109070": "8bf61838d3d2ce4748ac646493e508600895a37243e5dfb6081af937617f4eff",
     "120109071": "c0bc44ef7261e51d49f5f91fa094f1f978bd4a3c67ce17794cac3d0fdf909c38",
@@ -1190,8 +1305,25 @@
     "120311064": "bd853406cc13f74de9582cd36dafd1c4d24d92d07143911e5b9129e4e321f4ed",
     "120312001": "b714aac9a6179ea0304ad93e240843fed5aec8284a4d3dd5e7c61eaa43d9f139",
     "120312002": "34797c9c877334026534a25b3e02400f6cb10c07ee490f4b1d82275bb21f5c08",
+    "120313003": "3f68b7e583807cd2f3f3bc411d9fadbfed91089ba2fb0de01d518110654674da",
+    "120313004": "99551b8028f6edbd93671dcee3fae4586e7fcc66a13ecfc97b956f0417905da1",
+    "120313005": "c10a80e60017ed79b0726de89298b7b901dac292b649da16f7368bea6b480322",
+    "120313006": "9a6c8bae1b0f01d8d7fdd124d5a3a882db5107cdecf13ac8334e150d49193144",
+    "120313007": "da3189af0e192184b449c7a95c2f69d8238ce023bc19ef8cbf17386c3cf7ea20",
     "120313019": "ffa7d0669c763c026277d2aa1f36fec618a5ac0b2c1439f2318ba71741e6a2d4",
     "120313021": "e16c42c8d769ccdbd8fd1def0b2abcb1b5ee3c5f9b82b1ef1e6e2adacbd6b37f",
-    "120313067": "655fcf85b17fea3357bfff05147f75cf169bc90e70a78924472a2e82abea48d0"
+    "120313036": "1b3dd99701e15b2a6fc3e58063d71c48fe43f35a8f41fe3dbfd7ad7970d0ac57",
+    "120313037": "7dc5f7e974b4224f1a3bf008640dbe3ce3e5f7323dec14b17080d6bf81e20b05",
+    "120313038": "f449de9598a8d4e6b9ef4a8ddb0c253b3cec4a4f2ffcc21f598a5b481787229c",
+    "120313044": "1352754f44f6bcb70205c364af50212793f60e72b30de8fd21e0f48f3bf31e32",
+    "120313047": "551495b65301d81c57d97573ede1008553d4ba91a2d5802bc01c5d061b6f9368",
+    "120313051": "53070988a88186c6cc74a5ff2a30c22219e55aea7febf4fd47e5b7b749a8a82f",
+    "120313061": "08ca54b5879c6f89083f79eca4db2163e822dcc89ec540cfe792d9f72e8b3bf0",
+    "120313067": "655fcf85b17fea3357bfff05147f75cf169bc90e70a78924472a2e82abea48d0",
+    "120315001": "cb76d196271a6f57996f2746b02e514d09ff6f51821e21119cab4f5a7be96a81",
+    "120315002": "7e6b233fda1f1ff703842daa36245d1e4c33ce85bd28114e27cfbaf69e727d23",
+    "120315003": "e754f5e94fdb17cadc8f155cdceebd062105108d6bed3c9a9e2e31b713b8fe82",
+    "120315004": "08a07d1caa11983413e4aeddd1e83fafcccaea4e4339ef5603e8eaa76f6cb74b",
+    "120315005": "88bf4083084e32dd9574c2f2fdafac58241c4631c02d0020c2ac44576eb0bce5"
   }
 }

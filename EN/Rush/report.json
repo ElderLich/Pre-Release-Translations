@@ -1,9 +1,127 @@
 {
-  "active_cards": 59,
+  "active_cards": 76,
   "artwork_files": 59,
   "excluded_ids": [],
-  "missing_artwork": [],
-  "pending_translations": [],
+  "missing_artwork": [
+    120313003,
+    120313004,
+    120313005,
+    120313006,
+    120313007,
+    120313036,
+    120313037,
+    120313038,
+    120313044,
+    120313047,
+    120313051,
+    120313061,
+    120315001,
+    120315002,
+    120315003,
+    120315004,
+    120315005
+  ],
+  "pending_translations": [
+    {
+      "fields": [
+        "source_changed"
+      ],
+      "id": 120109071,
+      "name": "Felt the Virtuous Lamb"
+    },
+    {
+      "fields": [
+        "str2",
+        "str3"
+      ],
+      "id": 120313003,
+      "name": "Mug Rebab"
+    },
+    {
+      "fields": [
+        "str2"
+      ],
+      "id": 120313004,
+      "name": "Open Serena - Banjyoti"
+    },
+    {
+      "fields": [
+        "str2"
+      ],
+      "id": 120313005,
+      "name": "Open Serena - Plectral"
+    },
+    {
+      "fields": [
+        "str3"
+      ],
+      "id": 120313006,
+      "name": "Igil Flageoraider"
+    },
+    {
+      "fields": [
+        "str4"
+      ],
+      "id": 120313036,
+      "name": "Prodigy Phrase the Ode to the Colors of the Moon"
+    },
+    {
+      "fields": [
+        "str3",
+        "str4"
+      ],
+      "id": 120313038,
+      "name": "Pirate of the Aportless Supreme Sea Winds"
+    },
+    {
+      "fields": [
+        "desc",
+        "name",
+        "str2"
+      ],
+      "id": 120313044,
+      "name": "悠悠王"
+    },
+    {
+      "fields": [
+        "desc",
+        "name"
+      ],
+      "id": 120313047,
+      "name": "凭依装着-希塔"
+    },
+    {
+      "fields": [
+        "str3"
+      ],
+      "id": 120313051,
+      "name": "Doubletime Bliss Thief"
+    },
+    {
+      "fields": [
+        "desc",
+        "name"
+      ],
+      "id": 120313061,
+      "name": "心之灯"
+    },
+    {
+      "fields": [
+        "str11",
+        "str9"
+      ],
+      "id": 120315001,
+      "name": "Mad Rare Amy"
+    },
+    {
+      "fields": [
+        "str11",
+        "str9"
+      ],
+      "id": 120315002,
+      "name": "Mad Rare Beeko"
+    }
+  ],
   "published_source_fields": {
     "120109070": {
       "desc": "74784e430e3277aa771ca5edc37d33355745284544b05cb0fec0b19de05ff2c8",
@@ -1131,8 +1249,8 @@
     "120313021": "2d141807f52bf1a018c7ef1f1036c6846a158bf0344083204914dfd2e9d32d26",
     "120313067": "9d75a6fa73c0e25497f9c5128523cec3080da9fb46f9b870f6fc6e4475657172"
   },
-  "script_files": 99,
-  "source_cards": 60,
+  "script_files": 121,
+  "source_cards": 77,
   "text_sha256": {
     "120109070": "48fc1e7a1d06c3be84e1011bd38ac5acf2823393799727780ee8bce793319ded",
     "120109071": "eff3195bf8e0123f5b51101e2f12e87ebea030cbe5eb0aadb2d1e7d7fbad88de",
@@ -1190,8 +1308,25 @@
     "120311064": "3b1a589de1ce0cd12bbdc598c4887c471a427f8d2a83904fd5f819f53d3b8348",
     "120312001": "be4d3e7d36b73902c91b4c4f9b70cc4d6b6db967adfa33230287c382e7bf312f",
     "120312002": "cfae5cd3e45912c2239ac24c44e10cd66a7dd71c89d5f8e2fb2bc18850c07f19",
+    "120313003": "ff64e705e5c7e51c15afe1fa851cd0390231c83325d35fae7c35a7e6a36645b2",
+    "120313004": "8a96e144371a5bdb943855d8c4726e8e16fef1982b44a78bbcdd179cc4744809",
+    "120313005": "d4455a35c5281bcb945e7e773dd9e7d231c8311428ebf2004bedab4dc2875623",
+    "120313006": "816720313da92a78dcf4c26800bea1d2fbda3187efe698a43589cd15e3f12622",
+    "120313007": "d435188ea8bea71ecf0678676b823f58937b58dbc6abbe52b93c324d1e01a582",
     "120313019": "e387f757c626a9b05f0ea7a5b068a42c96ec65b1aab02baa5bfd1a5d6b98011e",
     "120313021": "2d141807f52bf1a018c7ef1f1036c6846a158bf0344083204914dfd2e9d32d26",
-    "120313067": "9d75a6fa73c0e25497f9c5128523cec3080da9fb46f9b870f6fc6e4475657172"
+    "120313036": "321abc084141e27ce710d3760779fa321d8fb340cbcc1808d38a9482cedb7b8f",
+    "120313037": "ac12a54b8bf74fdda3522c32c1826f6c43ee475ab087680195d44217fd59180b",
+    "120313038": "36c80dcae0a1342e9990a9885fa39aa7bb857ea96c7fd5295a2390fb2e2897eb",
+    "120313044": "afa1a38b9e303dcd9bae8ced56cbebecb2f6df10b39018a2b3bb20dd95857922",
+    "120313047": "85de2df84131b6babf04b7f8e7db81c353a62ed55467dad04e71faf09900e5a9",
+    "120313051": "488a3b06cd292cd68d5ec601f3dbe77429dde38d07da1b9e0aa5e7a0ccde78e0",
+    "120313061": "d4e94269dcf27fcc2699ce9bf1465b52864470f5aef669a4ed874092fc8c9dad",
+    "120313067": "9d75a6fa73c0e25497f9c5128523cec3080da9fb46f9b870f6fc6e4475657172",
+    "120315001": "0b1a570f805cfe04cc3dc7e9956c2dfe7a9b14b2d2025c6c68aec45d15d2ba04",
+    "120315002": "3e0bd69758a7663c056991e5dd6415d2d0b7c3dd59c2494c8176f359ea99f9d3",
+    "120315003": "3987942a598fcfe519d34b7851646bbfafa672f1c7457421d8d2f54f48f8522a",
+    "120315004": "45f9310cc60d5c5702bdc64600528768e4626e6765f592883351b856d050689a",
+    "120315005": "889c916e57d20deb47fcf56caf8dc6eff0fde787d32df50a10958cf98878941e"
   }
 }

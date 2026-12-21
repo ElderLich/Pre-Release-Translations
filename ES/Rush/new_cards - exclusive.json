@@ -260,11 +260,6 @@
     "effectText": "[REQUISITO] Puedes activar esta carta durante un turno en el que no hayas activado \"Controlador de Enemigos\".\n[EFECTO DE OPCIÓN MÚLTIPLE] ● Cambia la posición de batalla de 1 monstruo boca arriba en el Campo de tu adversario.\n● Manda al Cementerio 1 monstruo en tu Campo. Después, toma el control hasta la Fase Final de 1 monstruo boca arriba en el Campo de tu adversario que no esté en Modo Máximo. Ese monstruo no puede atacar este turno."
   },
   {
-    "id": 24470,
-    "name": "Felt, el Cordero Virtuoso",
-    "effectText": "[REQUISITO] Durante el turno en el que Invocaste esta carta de Modo Normal, manda al Cementerio la carta superior de tu Deck.\n[EFECTO] Hasta el final del próximo turno de tu adversario, ningún jugador recibe daño de batalla de batallas que involucren esta carta. Además, si tu adversario activó una Carta de Trampa este turno, puedes Colocar en tu Zona de Magia y Trampas 1 Carta de Trampa que no sea Legendaria desde cualquier Cementerio. Si lo haces, este turno sólo puedes declarar 1 ataque."
-  },
-  {
     "id": 24476,
     "name": "Paletta, la Pintora de Pies",
     "effectText": "[REQUISITO] Ninguno.\n[EFECTO] Toma las 3 cartas del fondo de tu Deck y muéstralas a ambos jugadores. Puedes mandar al Cementerio 1 monstruo entre ellas. Baraja las demás cartas al Deck. Si mandaste un monstruo al Cementerio, después puedes hacer que el Atributo y el Tipo de 1 monstruo boca arriba en el Campo de tu adversario se conviertan en los del monstruo mandado al Cementerio por este efecto hasta el final del próximo turno de tu adversario."

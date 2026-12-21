@@ -260,11 +260,6 @@
     "effectText": "[REQUISITO] Puoi attivare questa carta durante un turno in cui non hai attivato \"Controlla-Avversario\".\n[EFFETTO A SCELTA] ● Cambia la posizione di 1 mostro scoperto sul Terreno del tuo avversario.\n● Manda 1 mostro dal tuo Terreno al Cimitero. Poi, prendi il controllo fino alla End Phase di 1 mostro scoperto sul Terreno del tuo avversario che non sia in Modalità Maximum. Quel mostro non può attaccare in questo turno."
   },
   {
-    "id": 24470,
-    "name": "Felt, l'Agnello Virtuoso",
-    "effectText": "[REQUISITO] Durante il turno in cui hai Evocato Normalmente questa carta, manda la prima carta del tuo Deck al Cimitero.\n[EFFETTO] Fino alla fine del prossimo turno del tuo avversario, nessun giocatore subisce danno da combattimento da battaglie che coinvolgono questa carta. Inoltre, se il tuo avversario ha attivato una Carta Trappola in questo turno, puoi Posizionare 1 Carta Trappola che non sia una Carta Leggenda da uno dei Cimiteri nella tua Zona Magie & Trappole. Se lo fai, puoi dichiarare solo 1 attacco in questo turno."
-  },
-  {
     "id": 24476,
     "name": "Paletta la Pittrice con i Piedi",
     "effectText": "[REQUISITO] Nessuno\n[EFFETTO] Prendi le 3 carte in fondo al tuo Deck e mostrale a entrambi i giocatori. Puoi mandare 1 mostro tra esse al Cimitero. Mischia le altre carte nel Deck. Se hai mandato un mostro al Cimitero, poi puoi far diventare l'Attributo e il Tipo di 1 mostro scoperto sul Terreno del tuo avversario uguali a quelli del mostro mandato al Cimitero da questo effetto fino alla fine del prossimo turno del tuo avversario."

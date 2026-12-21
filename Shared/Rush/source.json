@@ -135,20 +135,30 @@
     "120311064": {
       "base_password": 120264031,
       "set_code": "RD/KP18-JP031"
+    },
+    "120315001": {
+      "base_password": 120310014,
+      "set_code": "RD/KP27-JP014"
+    },
+    "120315002": {
+      "base_password": 120310015,
+      "set_code": "RD/KP27-JP015"
+    },
+    "120315003": {
+      "base_password": 120280006,
+      "set_code": "RD/SD0E-JP006"
+    },
+    "120315004": {
+      "base_password": 120277019,
+      "set_code": "RD/KP20-JP019"
+    },
+    "120315005": {
+      "base_password": 120217094,
+      "set_code": "RD/MRP1-JP094"
     }
   },
   "built_locales": [
-    "DE",
-    "EN",
-    "ES",
-    "FR",
-    "IT",
-    "JP",
-    "KR",
-    "PT",
-    "TH",
-    "ZH-CN",
-    "ZH-TW"
+    "ZH-CN"
   ],
   "card_ids": [
     120109070,
@@ -207,20 +217,48 @@
     120311064,
     120312001,
     120312002,
+    120313003,
+    120313004,
+    120313005,
+    120313006,
+    120313007,
     120313019,
     120313021,
-    120313067
+    120313036,
+    120313037,
+    120313038,
+    120313044,
+    120313047,
+    120313051,
+    120313061,
+    120313067,
+    120315001,
+    120315002,
+    120315003,
+    120315004,
+    120315005
   ],
   "excluded_ids": [],
-  "local_inputs_sha256": "bdf85961b6da04eb734c857b955c69a49bbe2f6c49c684879a7da71bc48594bc",
+  "local_inputs_sha256": "b7812adaefcbf4feee7c723539921394a32a22dc211d24fc5848ebb0873a2e1b",
   "next_reprint_release": "2027-02-13T00:00:00+09:00",
-  "patch_sha256": "1e4841ff40c004dee1548b3cd97c1a79d434e935bdb9b9571e0a3a9ce04a970e",
-  "pending_locales": {},
-  "source_fingerprint": "2c7eb6cf27c7e6b0f554fb8ecd66cfd79c39315ca25dce1f068679b557e35bf4",
-  "source_revision": "cb1536f478b307bd12426ff2181e88395e84ed3b",
+  "patch_sha256": "5f33fd78b6f428acf88e97b45ac3e107cc6a1c8b300397d16e118c56c7676850",
+  "pending_locales": {
+    "DE": 18,
+    "EN": 13,
+    "ES": 18,
+    "FR": 13,
+    "IT": 18,
+    "JP": 13,
+    "KR": 18,
+    "PT": 18,
+    "TH": 13,
+    "ZH-TW": 18
+  },
+  "source_fingerprint": "61c181ac5d89aa92ee74fcd9da8f2ca182f38b539676cb7bb1a02aad285f48b7",
+  "source_revision": "c66d7aaba6fbd43a3c95dee4dab338579554c3c5",
   "text_sha256": {
     "120109070": "74f9e8a53949d2ad031b33be86ff34f077b1076efc528db2b11a9cce81bbe686",
-    "120109071": "bd23486aaae511e2b26704b81b9932481889cd0ccfff4b704477d3219fe725ca",
+    "120109071": "5d3855f0dc1a2c59ef0544b66dea4ea5f05bf99a37b21ac00028aae7ed44913f",
     "120311001": "b9ae9ba1042b3ebf3424ece1bd0d033427b6b69742918c8d05b00c75573db3c0",
     "120311002": "ee467492244a0f89f5530ed8f7ad2ec8076cbc7581bf8a003dad13e856391346",
     "120311003": "3d9b28f58a0dad4eee9db39a68fcb1b8d7cfaabb10f81874b357bb79791b5a97",
@@ -275,9 +313,26 @@
     "120311064": "b4369a02a7a66a81fbcd514c6ee24609871e2aa1ccdf686dcb5135d347a4051a",
     "120312001": "a6bfee30b2ba257b554f144b2e9dc7cb16b41151439507c47e8d33904c2786e2",
     "120312002": "3def0095276d6218368203d290ad6ea5c8c7a54c1d08ce6d3db6c33dbc752077",
+    "120313003": "cda47932f60df289c8fbf80a3c5ba05cdaee536feca7d2d8ed334c2603f2d521",
+    "120313004": "b0c6b8618992f48108b839588aeed3811f6c65a7a9684b9d086dcfefa508a9b7",
+    "120313005": "e5d2fe94af702f3626c217cb18f5b56a2bafc6e39556d8407af206572e7d3adf",
+    "120313006": "ad460831d22eb4bee890d6481ee74eb26ae2b6905996f2223e570917ebccc816",
+    "120313007": "6dff06dd74a7dae09e2a3e7dbdfc39ab468d38ce15e05bb0560101ffdf4af785",
     "120313019": "c833f89b8f95b535a95422034ed16080296d003d128d076adcbe0a4582b4c563",
     "120313021": "ddfd67bb51751cbf33d65086c069f9fbf42cb4a67af2d05f09dedc911713eb5c",
-    "120313067": "eebc23e053b31c8d22a39fdab81632d367f2f2cdf914abb3601b73d066442351"
+    "120313036": "1726b555de404bbe0b54b495159ff98d501822e7bf38b1e7e65ef5d10a4aa72a",
+    "120313037": "c6211b90cd9c8ca79f7cc85471999469c5f0c1b81c668b7f4a88bb38f86a5670",
+    "120313038": "cdb8da91a85402f161b5cbe8851206b47cd0ba964512be1aca64fec66f2a0be9",
+    "120313044": "69f67cdb07b7928038a2c31d8d8c344fc5a15c58d7bdd264ece52a9d4ff95fc8",
+    "120313047": "3a8e324fc84b638e98740ba9d0c9487b50e893d5286c4c129bde831ccc27f172",
+    "120313051": "b48f4cbd415c37934fa7c41cf94a7dbd70be341cc9b411ff06eb1d8d06a34667",
+    "120313061": "ff9bafa20f59fba6c895e3f290399074448a63224d693381f7d74db4a80d2ee1",
+    "120313067": "eebc23e053b31c8d22a39fdab81632d367f2f2cdf914abb3601b73d066442351",
+    "120315001": "40bd091aef3bf191989358b15827216962e95926d36d402c5b7e2b118a557f50",
+    "120315002": "38d01710a86166a79f05cba2c37c21f53a012ea7f98626f1995de5ef4856d2a3",
+    "120315003": "eaba8eaa9ba95ca59bc1e0e91e64cba156ed598c3cb0b541d1cb2ca6ccbbf935",
+    "120315004": "c70c8cce2238090a82f6f009696d9f49e3a8c2d24ec3848be8b37051a3be7bee",
+    "120315005": "29584491ca04eab956f75946ac4d08db10f23d11fc76c431d3edbe473321ec06"
   },
   "translations_revision": "4da40c89c492204b80e61aabe70f1ee23680cb28",
   "version": 2

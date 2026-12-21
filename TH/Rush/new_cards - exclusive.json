@@ -260,11 +260,6 @@
     "effectText": "[REQUIREMENT] During a turn you have not activated \"Enemy Controller\".\n[MULTI-CHOICE EFFECT] ●Change the battle position of 1 face-up monster on your opponent's field.\n●Send 1 monster from your field to the Graveyard. Then, take control of 1 face-up monster on your opponent's field that is not in Maximum Mode until the End Phase. This turn, that monster cannot attack."
   },
   {
-    "id": 24470,
-    "name": "Felt the Virtuous Lamb",
-    "effectText": "[REQUIREMENT] During the turn you Normal Summoned this card, send the top card of your Deck to the Graveyard.\n[EFFECT] Until the end of your opponent's next turn, neither player takes battle damage from battles involving this card. Then, if your opponent activated a Trap Card this turn, you can Set 1 non-Legend Trap Card from either Graveyard to your Spell & Trap Zone. If you do, you can only declare an attack once this turn."
-  },
-  {
     "id": 24476,
     "name": "Paletta the Foot Painter",
     "effectText": "[REQUIREMENT] None\n[EFFECT] Take the bottom 3 cards of your Deck and show them. You can send 1 monster among the shown cards to the Graveyard. Shuffle the other cards into the Deck. Then, if you sent a monster to the Graveyard, you can make the Attribute and Type of 1 face-up monster on your opponent's field become the Attribute and Type of the monster sent to the Graveyard by this effect until the end of your opponent's next turn."
@@ -293,5 +288,75 @@
     "id": 25067,
     "name": "Vampire Lady",
     "effectText": "[REQUIREMENT] None\n[EFFECT] Send the top card of either player's Deck to the Graveyard. Then, you can return that card to the top of its owner's Deck."
+  },
+  {
+    "id": 120313003,
+    "name": "Mug Rebab",
+    "effectText": "[REQUIREMENT] Change the battle position of this card.\n[EFFECT] Excavate the top 3 cards of your Deck. You can add 1 excavated WIND Attribute Psychic Type monster and/or 1 Equip Spell Card to your hand. Place the other cards on the bottom of your Deck in any order. This turn, you cannot activate the effect of \"Mug Rebab\"."
+  },
+  {
+    "id": 120313004,
+    "name": "Open Serena - Banjyoti",
+    "effectText": "[REQUIREMENT] None\n[EFFECT] Equip this card to 1 face-up WIND Attribute Psychic Type monster on your field as an Equip Spell Card with the following effect. Then, you can Special Summon 1 Level 7 WIND Attribute Psychic Type Effect Monster from your hand face-up to your field.\n●The equipped monster gains 600 ATK/DEF."
+  },
+  {
+    "id": 120313005,
+    "name": "Open Serena - Plectral",
+    "effectText": "[REQUIREMENT] None\n[EFFECT] Equip this card to 1 face-up WIND Attribute Psychic Type monster on your field as an Equip Spell Card with the following effect. Then, you can destroy 1 face-up Spell Card on your opponent's field.\n●The equipped monster gains 400 ATK/DEF, and during your turn, your opponent cannot activate Trap Cards when it declares an attack."
+  },
+  {
+    "id": 120313006,
+    "name": "Igil Flageoraider",
+    "effectText": "[REQUIREMENT] Send 1 card from your hand to the Graveyard.\n[EFFECT] This turn, this face-up card can be treated as 2 Tributes for the Tribute Summon of a WIND Attribute Psychic Type monster in Attack Position. Then, you can add 1 Level 7 WIND Attribute Psychic Type monster from your Graveyard to your hand."
+  },
+  {
+    "id": 120313007,
+    "name": "Open Serena - Harpa Anima",
+    "effectText": "[REQUIREMENT] None\n[EFFECT] Equip this card to 1 face-up WIND Attribute Psychic Type monster on your field as an Equip Spell Card with the following effect. Then, if your opponent has 2 or less cards in their hand, they draw 3 cards.\n●The equipped monster gains 400 ATK/DEF, and cannot be destroyed by card effects."
+  },
+  {
+    "id": 120313036,
+    "name": "Prodigy Phrase the Ode to the Colors of the Moon",
+    "effectText": "\"Prophecy Phrase the Colors of the Wind\" + \"Open Serena - Harpa Anima\"\nThis card can be Union Fusioned.\n[REQUIREMENT] During your Main Phase that you Fusion Summoned this card.\n[EFFECT] Send your opponent's entire hand to the Graveyard. Then, inflict damage to your opponent equal to [the number of cards sent to the Graveyard by this effect] x 400. Then, this card inflicts piercing battle damage this turn. This turn, you cannot activate the effect of \"Prodigy Phrase the Ode to the Colors of the Moon\"."
+  },
+  {
+    "id": 120313037,
+    "name": "Mahavaioray the Melody Maker Whirlwind",
+    "effectText": "\"Mahavaio the Melody Maker\" + \"Open Serena - Banjyoti\"\nThis card can be Union Fusioned.\n[REQUIREMENT] During your Main Phase that you Fusion Summoned this card.\n[EFFECT] Equip 1 Equip Spell Card from your Graveyard to this card that can equip to it. Then, this card gains 500 ATK until the end of this turn."
+  },
+  {
+    "id": 120313038,
+    "name": "Pirate of the Aportless Supreme Sea Winds",
+    "effectText": "\"Pirate of the Apport Winds\" + \"Open Serena - Plectral\"\nThis card can be Union Fusioned.\n[REQUIREMENT] During your Main Phase that you Fusion Summoned this card.\n[EFFECT] Destroy 1 card on your opponent's field. Then, you can look at your opponent's hand. If you do, you can Special Summon 1 monster from their hand face-up to your field."
+  },
+  {
+    "id": 120313051,
+    "name": "Doubletime Bliss Thief",
+    "effectText": "[REQUIREMENT] During a turn you have not activated \"Doubletime Bliss Thief\".\n[EFFECT] Special Summon 1 Level 7 WIND Attribute Psychic Type monster from your Graveyard to your field in face-up Defense Position. Then, you can send the top 3 cards of your Deck to the Graveyard. If you do, you can add to your hand 1 Level 4 or lower WIND Attribute Psychic Type monster or 1 \"Psyquip Fusion\" from among the cards sent."
+  },
+  {
+    "id": 120315001,
+    "name": "Mad Rare Amy",
+    "effectText": "[REQUIREMENT] Send the top card of your Deck to the Graveyard.\n[EFFECT] Increase or reduce the Level of 1 face-up Level 4 or higher monster on the field by 1-3 until the end of this turn. Then, you can add 1 \"Mad Rare Beeko\" from your Graveyard to your hand. Until the end of this turn, you cannot Special Summon monsters or activate the effect of \"Mad Rare Amy\"."
+  },
+  {
+    "id": 120315002,
+    "name": "Mad Rare Beeko",
+    "effectText": "[REQUIREMENT] Send the top card of your Deck to the Graveyard.\n[EFFECT] Increase or reduce the Level of 1 face-up Level 4 or higher monster on the field by 1-3 until the end of this turn. Then, you can add 1 \"Mad Rare Amy\" from your Graveyard to your hand. Until the end of this turn, you cannot Special Summon monsters or activate the effect of \"Mad Rare Beeko\"."
+  },
+  {
+    "id": 120315003,
+    "name": "Chaos Winged Dragon",
+    "effectText": "[REQUIREMENT] During your Main Phase that you Normal or Special Summoned this card.\n[EFFECT] Set 1 \"Black Magic Ritual\" from your Graveyard to your Spell & Trap Zone. If you have not drawn a card during the Main Phase, you can also draw 1 card."
+  },
+  {
+    "id": 120315004,
+    "name": "Dynamajesty Dino Dynakaiser",
+    "effectText": "You can Tribute Summon this card in Attack Position by Tributing 1 Dinosaur Type monster.\n[REQUIREMENT] Send the top card of your Deck to the Graveyard.\n[EFFECT] Make 1 face-up monster on the field lose 800 ATK until the end of this turn. Then, you can add 1 Dinosaur Type Maximum Monster from your Graveyard to your hand."
+  },
+  {
+    "id": 120315005,
+    "name": "Sacrificial Summon",
+    "effectText": "[REQUIREMENT] Send 1 face-up monster with 1600 or more ATK from your field to the Graveyard.\n[EFFECT] Special Summon 1 Effect Monster from your hand face-up to your field. If you sent an Effect Monster whose original Level is 7 or higher to the Graveyard to meet the requirement, the monster Special Summoned by this effect can make up to 2 attacks on monsters this turn."
   }
 ]

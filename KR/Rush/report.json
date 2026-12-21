@@ -1,9 +1,185 @@
 {
-  "active_cards": 59,
+  "active_cards": 76,
   "artwork_files": 59,
   "excluded_ids": [],
-  "missing_artwork": [],
-  "pending_translations": [],
+  "missing_artwork": [
+    120313003,
+    120313004,
+    120313005,
+    120313006,
+    120313007,
+    120313036,
+    120313037,
+    120313038,
+    120313044,
+    120313047,
+    120313051,
+    120313061,
+    120315001,
+    120315002,
+    120315003,
+    120315004,
+    120315005
+  ],
+  "pending_translations": [
+    {
+      "fields": [
+        "source_changed"
+      ],
+      "id": 120109071,
+      "name": "선량한 어린양 펠트"
+    },
+    {
+      "fields": [
+        "desc",
+        "name",
+        "str2",
+        "str3"
+      ],
+      "id": 120313003,
+      "name": "玛格·拉巴布"
+    },
+    {
+      "fields": [
+        "desc",
+        "name",
+        "str2"
+      ],
+      "id": 120313004,
+      "name": "解放吟歌－班卓琴灵"
+    },
+    {
+      "fields": [
+        "desc",
+        "name",
+        "str2"
+      ],
+      "id": 120313005,
+      "name": "解放吟歌－星光琴拨"
+    },
+    {
+      "fields": [
+        "desc",
+        "name",
+        "str3"
+      ],
+      "id": 120313006,
+      "name": "伊吉尔·弗拉吉掠夺者"
+    },
+    {
+      "fields": [
+        "desc",
+        "name"
+      ],
+      "id": 120313007,
+      "name": "解放吟歌－竖琴之魂"
+    },
+    {
+      "fields": [
+        "desc",
+        "name",
+        "str4"
+      ],
+      "id": 120313036,
+      "name": "吟风彩月之深程预言乐句盗贼"
+    },
+    {
+      "fields": [
+        "desc",
+        "name"
+      ],
+      "id": 120313037,
+      "name": "疾风极装之小提琴马赫毗奥雷"
+    },
+    {
+      "fields": [
+        "desc",
+        "name",
+        "str3",
+        "str4"
+      ],
+      "id": 120313038,
+      "name": "霸海风碎之消物衣装哨管海盗"
+    },
+    {
+      "fields": [
+        "desc",
+        "name",
+        "str2"
+      ],
+      "id": 120313044,
+      "name": "悠悠王"
+    },
+    {
+      "fields": [
+        "desc",
+        "name"
+      ],
+      "id": 120313047,
+      "name": "凭依装着-希塔"
+    },
+    {
+      "fields": [
+        "desc",
+        "name",
+        "str3"
+      ],
+      "id": 120313051,
+      "name": "双时的幸福盜賊"
+    },
+    {
+      "fields": [
+        "desc",
+        "name"
+      ],
+      "id": 120313061,
+      "name": "心之灯"
+    },
+    {
+      "fields": [
+        "desc",
+        "name",
+        "str11",
+        "str9"
+      ],
+      "id": 120315001,
+      "name": "疯狂犯罪者·A猫女"
+    },
+    {
+      "fields": [
+        "desc",
+        "name",
+        "str11",
+        "str9"
+      ],
+      "id": 120315002,
+      "name": "疯狂犯罪者·B狗女"
+    },
+    {
+      "fields": [
+        "desc",
+        "name"
+      ],
+      "id": 120315003,
+      "name": "混沌之翼龙"
+    },
+    {
+      "fields": [
+        "desc",
+        "name"
+      ],
+      "id": 120315004,
+      "name": "恐龙驾帝 恐龙帝王"
+    },
+    {
+      "fields": [
+        "desc",
+        "name"
+      ],
+      "id": 120315005,
+      "name": "牺牲召唤"
+    }
+  ],
   "published_source_fields": {
     "120109070": {
       "desc": "74784e430e3277aa771ca5edc37d33355745284544b05cb0fec0b19de05ff2c8",
@@ -1131,8 +1307,8 @@
     "120313021": "1976a625d01cbe6790c13c548e672fcc4bd5720e19d76d5c29b717e071ef1659",
     "120313067": "c8cb35b9c2a93d4038d9555a5434c7708bfcc1de674a693daa3ef91325c08c72"
   },
-  "script_files": 99,
-  "source_cards": 60,
+  "script_files": 121,
+  "source_cards": 77,
   "text_sha256": {
     "120109070": "84fb82b72358f0441bf71d09143650f4b562cfe9a0c34bdf6bcaa73e82dcc987",
     "120109071": "f1ebec86c8b28ca96c1f431c56068c709824b697d4370626adbed5ef1e26cf90",
@@ -1190,8 +1366,25 @@
     "120311064": "e27eb5934d1cd7ed2d363911071b6f90e8d2938cd821d42ea4dd7c8a8c023d6d",
     "120312001": "45f44729d38db208aac1378fa7f3ab98ed372cb945f763212f3130dbce1a5027",
     "120312002": "c91c714ea829c9d68400d3a3cd9398587726b622531de4fe60b939cba7e6ab17",
+    "120313003": "913a75dcef21f63864f73e922aa82340d66b22d58a0f9ecfd7aab7fcb781f029",
+    "120313004": "f18ff8cd11465127ee6e44c6cab52f732aeebb60479a1ea41d113f137bbfeae4",
+    "120313005": "6eba066a3d28d0d05ff4fc64f87fc2ae7768f4b77ff05bac76e3e8d3d1eef8ae",
+    "120313006": "afe240c36cc53feddd5ef0782a047c1342bc84c936b28048019dc6fc29bc3702",
+    "120313007": "0247396d26181be8740fcf9b573548a44cec28e391271692ee295dd920d07608",
     "120313019": "b8b9eec7ee16fee9c443f9d01b9c5434d3e1a28b717fc9e5ef0a0fa7d1752b81",
     "120313021": "1976a625d01cbe6790c13c548e672fcc4bd5720e19d76d5c29b717e071ef1659",
-    "120313067": "c8cb35b9c2a93d4038d9555a5434c7708bfcc1de674a693daa3ef91325c08c72"
+    "120313036": "4d30b9a706221b8a0194a6c60d234eac00d88db90b0545f65ea012357c1c4ed1",
+    "120313037": "b71c334f8c44ef8e0cabea68b030957e51538215d6ff731a8ef18bbbd2b48e12",
+    "120313038": "39354feae3bc9d06b2e3422f9904b880048937e90da773f45ead8fc26772b3d6",
+    "120313044": "69029adc33bc498c7a690863809f5f526606544138a80858fa5c50edfb06ae4f",
+    "120313047": "4e2bc3a29a86c92aa5d58a451ec71bc22a642f3041fc487d17d07299b78accfc",
+    "120313051": "0eb91398d0ec175860f5e5f354c7315aef9905f976afeffc27f6e7c1b99aca29",
+    "120313061": "f80db92b65c5bfba83b3a01bfa2b2a38d5a33c37ce68aba26e03fe7ce30b8b3a",
+    "120313067": "c8cb35b9c2a93d4038d9555a5434c7708bfcc1de674a693daa3ef91325c08c72",
+    "120315001": "1f3314ea827d0b6aa86af52969d15ea5d802d2e840db528830d9a47f75533f76",
+    "120315002": "592027ebce43ff3cd36064cfa0de5117a6999cc702009d23fd6c17ad3cf8a1fb",
+    "120315003": "04702ff7a88308674af538846d1fa8382d69c377d4dce0e79fe7e1e1f142e3ba",
+    "120315004": "679bca7034bb72165312370e7e8e2626af92273e0c6021588ebe786ac1d20b63",
+    "120315005": "4af26719867d9ef89bd41ad1273083853d0bc41bb9c230e1d3660213cfae41de"
   }
 }
