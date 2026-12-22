@@ -1,19 +1,19 @@
 [
   {
-    "name": "有为转变之努恩",
-    "desc": "萨满以锁链一般连绵不断的话语传达神谕。据说，奇妙歌谣中出现的那些名字，都是掌握着多次元宇宙命运的拼图碎片。为了开启新的次元，就让这首歌成为宣告终结的歌谣吧。\r\n——「幸运之兽」「炎之龙马」「宇宙的来访者」「异形之诗」「缠雷之剑」「鸟魔人」「诅咒的末路」「寂静天使」「未解明之犬」「虚之观测者」「醒转之龙」\r\n……将它们连接起来，吟唱吧，有为转变♪",
+    "name": "Noun de la Décomposition Éternelle",
+    "desc": "Un chaman qui énonce des prophéties et la providence divine avec des mots enchaînés les uns aux autres comme des maillons.\nOn raconte que les êtres qui apparaissent dans son chant mystérieux sont les pièces dont dépend le destin du multivers.\nC'est un chant qui annonce la fin car il ouvre la voie vers une nouvelle dimension.\n- \"La bête de bonne fortune\" \"Le cheval-dragon flamboyant\" \"Le visiteur venu de l'espace\" \"Le poème aberrant\" \"L'épée drapée de foudre\" \"L'esprit sinistre mi-oiseau mi-homme\" \"Le destin maudit\" \"L'ange du silence éternel\" \"Le chien mystérieux\" \"L'observateur du vide\" \"Le dragon qui s'éveille\"\n... Tous se rejoindront pour proclamer que tout doit changer ♪",
     "overallString": "[Monstre|Normal] Illusion/Ténébres  [★2] 0/0",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100262401.jpg?version=19.7"
   },
   {
-    "name": "盈彩月夜之天 西艾萝-开牌决胜",
-    "desc": "7星怪兽×2只以上\r\n①：自己·对方的战斗阶段开始时才能发动。从自己的卡组上面·手卡把合计2张卡作为这张卡的超量素材。那之后，可以把以下任意1种组合的超量素材取除。那个场合，再适用那个效果。\r\n●7星怪兽2只：这张卡的攻击力直到回合结束时变成2倍。\r\n●同名卡3张：对方失去3000基本分。\r\n●卡名不同的「盈彩月夜」卡5张：这个回合，这张卡的攻击力变成5000，在同1次的战斗阶段中可以作5次攻击。",
+    "name": "Cielo, la Nuit Étoilée de Raise Moon - Cartes sur Table !",
+    "desc": "2+ monstres de Niveau 7\nAu début de la Battle Phase : vous pouvez attacher 2 cartes depuis votre main et/ou le dessus de votre Deck à cette carte, puis vous pouvez détacher 1 des groupes de Matériels suivants de cette carte et appliquer l'effet correspondant.\n● 2 monstres de Niveau 7 : Doublez l'ATK de cette carte jusqu'à la fin de ce tour.\n● 3 cartes du même nom : Votre adversaire perd 3000 LP.\n● 5 cartes \"Raise Moon\" de noms différents : Ce tour, l'ATK de cette carte devient 5000, et aussi, elle peut faire max. 5 attaques durant chaque Battle Phase.",
     "overallString": "[Monstre|Effet|Xyz] Magicien/Lumiére  [☆7] 2100/2100",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308041.jpg?version=19.7"
   },
   {
-    "name": "盈彩月夜之闪烁",
-    "desc": "把这张卡发动的决斗中，自己不能用抽卡以外的方法从卡组把卡加入手卡。\r\n①：这个回合对方是已把怪兽的效果发动的场合，可以从以下效果选择1个发动（这个卡名的以下效果1回合各能选择1次）。\r\n●自己抽2张。\r\n●以对方场上1张卡为对象才能发动（对方不能对应这张卡的发动把作为对象的卡的效果发动）。那张卡回到卡组最下面，自己抽1张。",
+    "name": "Les Lumières Scintillantes de Raise Moon",
+    "desc": "Si votre adversaire a activé un effet de monstre ce tour : activez 1 de ces effets (mais vous ne pouvez choisir chacun de ces effets de \"Les Lumières Scintillantes de Raise Moon\" qu'une fois par tour) ;\n● Piochez 2 cartes.\n● Ciblez 1 carte contrôlée par votre adversaire ; placez-la au-dessous du Deck, et si vous le faites, piochez 1 carte. Votre adversaire ne peut activer ni la carte ni ses effets en réponse à l'activation de cette carte.\nDurant le Duel où vous activez cette carte, vous ne pouvez pas ajouter de cartes depuis le Main Deck à votre main, sauf en les piochant.",
     "overallString": "[Magie]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308064.jpg?version=19.7"
   },
