@@ -34482,6 +34482,56 @@ def build_translation_pack(lang: str, *, strings_path: str | Path | None = None)
             "ja": "代わりに相手フィールドのモンスターを全て破壊しますか？",
             "kr": "대신에 상대 필드의 몬스터를 전부 파괴하시겠습니까?",
         },
+        "是否把手卡的卡作为超量素材?": {
+            "en": "Attach cards from your hand as Xyz Material?",
+            "fr": "Attacher des cartes de votre main comme Matériels Xyz ?",
+            "de": "Karten von deiner Hand als Xyz-Material anhängen?",
+            "es": "¿Acoplar cartas de tu mano como Material Xyz?",
+            "pt": "Associar cards da sua mão como Matéria Xyz?",
+            "it": "Attaccare carte dalla tua mano come Materiale Xyz?",
+            "ja": "手札のカードをＸ素材にしますか？",
+            "kr": "패의 카드를 엑시즈 소재로 하시겠습니까?",
+        },
+        "7星怪兽2只": {
+            "en": "2 Level 7 monsters",
+            "fr": "2 monstres de Niveau 7",
+            "de": "2 Monster der Stufe 7",
+            "es": "2 monstruos de Nivel 7",
+            "pt": "2 monstros de Nível 7",
+            "it": "2 mostri di Livello 7",
+            "ja": "レベル７モンスター２体",
+            "kr": "레벨 7 몬스터 2장",
+        },
+        "同名卡3张": {
+            "en": "3 cards with the same name",
+            "fr": "3 cartes du même nom",
+            "de": "3 Karten mit demselben Namen",
+            "es": "3 cartas con el mismo nombre",
+            "pt": "3 cards com o mesmo nome",
+            "it": "3 carte con lo stesso nome",
+            "ja": "同名カード３枚",
+            "kr": "같은 이름의 카드 3장",
+        },
+        "卡名不同的卡5张": {
+            "en": "5 cards with different names",
+            "fr": "5 cartes de noms différents",
+            "de": "5 Karten mit unterschiedlichen Namen",
+            "es": "5 cartas con nombres diferentes",
+            "pt": "5 cards com nomes diferentes",
+            "it": "5 carte con nomi diversi",
+            "ja": "カード名が異なるカード５枚",
+            "kr": "카드명이 다른 카드 5장",
+        },
+        "对方卡回到卡组最下面": {
+            "en": "Place 1 card your opponent controls on the bottom of the Deck",
+            "fr": "Placer 1 carte contrôlée par votre adversaire au-dessous du Deck",
+            "de": "1 Karte, die dein Gegner kontrolliert, unters Deck legen",
+            "es": "Poner 1 carta que controla tu adversario en la parte inferior del Deck",
+            "pt": "Colocar 1 card que seu oponente controla no fundo do Deck",
+            "it": "Mettere 1 carta controllata dal tuo avversario in fondo al Deck",
+            "ja": "相手フィールドのカード１枚をデッキの一番下に戻す",
+            "kr": "상대 필드의 카드 1장을 덱 맨 아래로 되돌린다",
+        },
         # Codaedalus: Atlantis allows this monster to be Link Summoned as Link-1.
         "适用作为连接1进行连接召唤({CARD})": {
             "en": "Link Summon as Link-1 ({CARD})",
@@ -34499,6 +34549,10 @@ def build_translation_pack(lang: str, *, strings_path: str | Path | None = None)
     extras["特殊召唤青眼白龙"] = extras["特殊召唤{CARD}"]
     # Japanese workspace normalization may already have widened the two digits.
     extras["是否丢弃１张手卡并破坏对方场上１张卡?"] = extras["是否丢弃1张手卡并破坏对方场上1张卡?"]
+    # Cielo's three material choices also occur with full-width digits in JP.
+    extras["７星怪兽２只"] = extras["7星怪兽2只"]
+    extras["同名卡３张"] = extras["同名卡3张"]
+    extras["卡名不同的卡５张"] = extras["卡名不同的卡5张"]
     # Chaos Ultima's Deck search and Evil★Twin Legacy's single-card destruction.
     extras["卡组加入手卡"] = extras["从卡组加入手卡"]
     extras["是否破坏卡片?"] = extras["是否破坏1张卡?"]
