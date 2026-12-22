@@ -16,19 +16,24 @@ import rush_prerelease as rush
 
 
 class SourceTextTests(unittest.TestCase):
+    def test_tournament_pack_uses_the_printed_volume(self):
+        for volume in range(1, 5):
+            self.assertEqual(source.official_slug_for_set_code(f"26TP-JP{volume}01"), f"26tp{volume}")
+        self.assertEqual(source.official_slug_for_set_code("PASO-JP041"), "paso")
+
     def test_standard_printed_code_exceptions_override_pack_guess_and_cover_missing_entry(self):
         entries = {card_id: source.PackEntry(card_id, "CH03", "CH03.ydk")
                    for card_id in range(100274001, 100274006)}
         entries[101307050] = source.PackEntry(101307050, "IMPH", "IMPH.ydk")
         exceptions = {
-            100262301: "26TP-JP301", 100268201: "YAC1-JP009",
+            100262301: "26TP-JP301", 100262401: "26TP-JP401", 100268201: "YAC1-JP009",
             100270002: "TFGX-JP002", 100270003: "TFGX-JP003",
             100271000: "CF02-JP000", 100273001: "SJRY-JP001",
             100279001: "YCP2-JP001",
             101306281: "BETB-EN081",
         }
         upstream_packs = {
-            100262301: "ETC", 100268201: "YAC1", 100270002: "ETC",
+            100262301: "ETC", 100262401: "ETC", 100268201: "YAC1", 100270002: "ETC",
             100270003: "ETC", 100271000: "ETC", 100273001: "ETC",
             100279001: "ETC",
             101306281: "BETB-EN",
@@ -191,6 +196,14 @@ class SourceTextTests(unittest.TestCase):
                     'オーバーラッシュ<br>オーバーラッシュ</td>'
                     '<td class="card-text" colspan="9">【条件】なし<br>【効果】引く。</td>')
         self.assertEqual(parser.cards["RD/KP27-JP034"].name, "パステルファインダー・ビビ")
+
+    def test_rush_new_artwork_count_is_not_part_of_the_printed_name(self):
+        for count in ("2", "２"):
+            parser = source.OcgCardListParser()
+            parser.feed('<td class="card-number-r">RD/LP02-JP057</td>'
+                        f'<td class="n-mon">E・HERO フェザーマン（新イラスト{count}種）</td>'
+                        '<td class="card-text" colspan="9">テキスト</td>')
+            self.assertEqual(parser.cards["RD/LP02-JP057"].name, "E・HERO フェザーマン")
 
     def test_ocg_name_cleanup_preserves_literal_names_and_nonterminal_notes(self):
         for name in ("オーバーラッシュ", "カード・オーバーラッシュ", "カード（特別版）",

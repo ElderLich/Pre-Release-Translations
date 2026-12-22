@@ -54,6 +54,8 @@ EXTRA_SET_CODES_BY_ID = {
     # Listed only in etc.ydk; verified printed number:
     # https://yugipedia.com/wiki/26TP-JP301
     100262301: "26TP-JP301",
+    # Tournament Pack 2026 Vol.4 is listed in MyCard's etc.ydk.
+    100262401: "26TP-JP401",
     100264002: "VP26-JP002",
     100264003: "VP26-JP003",
     100264005: "VP26-JP005",
@@ -93,7 +95,6 @@ EXTRA_SET_CODES_BY_ID = {
 }
 
 OFFICIAL_SLUGS_BY_SET_PREFIX = {
-    "26TP": "26tp",
     "VJMP": "vj7",
     "VP26": "vp26",
     "YO12": "yo",
@@ -201,6 +202,10 @@ def set_code_prefix(set_code: str) -> str:
 
 
 def official_slug_for_set_code(set_code: str) -> str:
+    # OCG lists the four Tournament Pack volumes separately, e.g. /list/26tp4/.
+    volume = re.fullmatch(r"26TP-JP([1-4])\d{2}", set_code)
+    if volume:
+        return "26tp" + volume[1]
     prefix = set_code_prefix(set_code)
     return OFFICIAL_SLUGS_BY_SET_CODE.get(set_code, OFFICIAL_SLUGS_BY_SET_PREFIX.get(prefix, prefix.lower()))
 
@@ -494,7 +499,7 @@ class OcgCardListParser(HTMLParser):
         elif "list-head" in self.td_class:
             self.expect_maximum = text == "MAXIMUM ATK"
         elif self.is_name_class(self.td_class):
-            self.current_name = re.sub(r"(?:NEW|UP|（(?:イラスト[０-９0-9]+種|新イラスト(?:もあり)?)）)\s*$", "", text).strip()
+            self.current_name = re.sub(r"(?:NEW|UP|（(?:新?イラスト[０-９0-9]+種|新イラスト(?:もあり)?)）)\s*$", "", text).strip()
         elif "card-p-scale" in self.td_class:
             self.pending_scale = text
         elif "card-text" in self.td_class and self.current_code and self.current_name:
