@@ -1,153 +1,35 @@
 {
   "language": "en",
   "matches": {
-    "120313003": {
+    "120313044": {
       "fields": [
         "name",
         "desc"
       ],
-      "set_code": "RD/KP28-JP003",
-      "source": "https://yugipedia.com/wiki/Mug_Rebab"
+      "set_code": "RD/KP28-JP044",
+      "source": "https://yugipedia.com/wiki/Mokey_Mokey_King_%28Rush_Duel%29"
     },
-    "120313004": {
+    "120313047": {
       "fields": [
         "name",
         "desc"
       ],
-      "set_code": "RD/KP28-JP004",
-      "source": "https://yugipedia.com/wiki/Open_Serena_-_Banjyoti"
+      "set_code": "RD/KP28-JP047",
+      "source": "https://yugipedia.com/wiki/Familiar-Possessed_-_Hiita_%28Rush_Duel%29"
     },
-    "120313005": {
+    "120313061": {
       "fields": [
         "name",
         "desc"
       ],
-      "set_code": "RD/KP28-JP005",
-      "source": "https://yugipedia.com/wiki/Open_Serena_-_Plectral"
-    },
-    "120313006": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP28-JP006",
-      "source": "https://yugipedia.com/wiki/Igil_Flageoraider"
-    },
-    "120313007": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP28-JP007",
-      "source": "https://yugipedia.com/wiki/Open_Serena_-_Harpa_Anima"
-    },
-    "120313036": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP28-JP036",
-      "source": "https://yugipedia.com/wiki/Prodigy_Phrase_the_Ode_to_the_Colors_of_the_Moon"
-    },
-    "120313037": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP28-JP037",
-      "source": "https://yugipedia.com/wiki/Mahavaioray_the_Melody_Maker_Whirlwind"
-    },
-    "120313038": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP28-JP038",
-      "source": "https://yugipedia.com/wiki/Pirate_of_the_Aportless_Supreme_Sea_Winds"
-    },
-    "120313051": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP28-JP051",
-      "source": "https://yugipedia.com/wiki/Doubletime_Bliss_Thief"
-    },
-    "120315001": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP27-JP014",
-      "source": "https://yugipedia.com/wiki/Mad_Rare_Amy"
-    },
-    "120315002": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP27-JP015",
-      "source": "https://yugipedia.com/wiki/Mad_Rare_Beeko"
-    },
-    "120315003": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/SD0E-JP006",
-      "source": "https://yugipedia.com/wiki/Chaos_Winged_Dragon"
-    },
-    "120315004": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP20-JP019",
-      "source": "https://yugipedia.com/wiki/Dynamajesty_Dino_Dynakaiser"
-    },
-    "120315005": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/MRP1-JP094",
-      "source": "https://yugipedia.com/wiki/Sacrificial_Summon"
+      "set_code": "RD/KP28-JP061",
+      "source": "https://yugipedia.com/wiki/Ever_Partner"
     }
   },
   "requested_ids": [
-    120313003,
-    120313004,
-    120313005,
-    120313006,
-    120313007,
-    120313036,
-    120313037,
-    120313038,
     120313044,
     120313047,
-    120313051,
-    120313061,
-    120315001,
-    120315002,
-    120315003,
-    120315004,
-    120315005
+    120313061
   ],
-  "unresolved": [
-    {
-      "id": 120313044,
-      "reason": "No source card page found",
-      "set_code": "RD/KP28-JP044"
-    },
-    {
-      "id": 120313047,
-      "reason": "No source card page found",
-      "set_code": "RD/KP28-JP047"
-    },
-    {
-      "id": 120313061,
-      "reason": "No source card page found",
-      "set_code": "RD/KP28-JP061"
-    }
-  ]
+  "unresolved": []
 }

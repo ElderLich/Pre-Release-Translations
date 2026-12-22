@@ -75,20 +75,10 @@
     },
     {
       "fields": [
-        "desc",
-        "name",
         "str2"
       ],
       "id": 120313044,
-      "name": "悠悠王"
-    },
-    {
-      "fields": [
-        "desc",
-        "name"
-      ],
-      "id": 120313047,
-      "name": "凭依装着-希塔"
+      "name": "Roi Mokey Mokey"
     },
     {
       "fields": [
@@ -96,14 +86,6 @@
       ],
       "id": 120313051,
       "name": "Voleuse Bienheureuse à Double Tempo"
-    },
-    {
-      "fields": [
-        "desc",
-        "name"
-      ],
-      "id": 120313061,
-      "name": "心之灯"
     },
     {
       "fields": [
@@ -1318,10 +1300,10 @@
     "120313036": "855911959835871f255deb8b9bc26defb47199f6a39c48c71ddc836296c1596f",
     "120313037": "b019f60e5604d4d69518dd066f98df6450d01e318af63d098ae351214a7acbb4",
     "120313038": "acde1652319a9007ad25d7aa33a8acb62ad0a05d31ced0bbf63245a1a819db94",
-    "120313044": "b05eaa01ed32f6e3719ae18162e81ef12c1697519ebd9387dc526b274caace57",
-    "120313047": "31519ef83f31a12059b9fc0a0f77b3018bcd6b512efed44a6b1b48f396bae56e",
+    "120313044": "758f22b0da30b322ae20a9880b4e3fadc9f16f1282722c7b5c27182dfcd91317",
+    "120313047": "872bfca36a603e71958f836c0a199d96576f57c3d563c5831653c672dee5371b",
     "120313051": "eeca809ef31f24892c40470de6e2e351bb0efa71979c52c3b37d6f06600690ec",
-    "120313061": "ebc63e1f5372030968354e587968c87e714e173607c98d734c399bbba2055ebc",
+    "120313061": "56777202e22485ef5305296e30429c07d31a97c87a982235a6b31f99c5a81a3a",
     "120313067": "a0208a1538b786ff5e2e958f381210536e856b4466ec3b712ba29f5ccea4cc28",
     "120315001": "b6fe0aa5da50256b3be5ca4d0db80a1f7a7914fa15a18296cf9c0abd3b411208",
     "120315002": "4955333d12048d56ce728ecd38361b4f378337abf8f62e72a4549a15edda6e7a",

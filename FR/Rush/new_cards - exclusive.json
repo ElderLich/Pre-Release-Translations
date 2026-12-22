@@ -330,9 +330,24 @@
     "effectText": "\"Pirate des Vents d'Apport\" + \"Sérénade Libératrice - Plectrale\"\nCette carte peut être Union Fusionnée.\n[CONDITION] Durant votre Main Phase où vous avez Invoqué par Fusion cette carte.\n[EFFET] Détruisez 1 carte sur le Terrain de votre adversaire. Ensuite, vous pouvez regarder la main de votre adversaire. Si vous le faites, vous pouvez Invoquer Spécialement 1 monstre depuis sa main face recto sur votre Terrain."
   },
   {
+    "id": 120313044,
+    "name": "Roi Mokey Mokey",
+    "effectText": "\"Mokey Mokey\" + \"Mokey Mokey\" + \"Mokey Mokey\"\n[CONDITION] Envoyez cette carte face recto depuis votre Terrain au Cimetière.\n[EFFET] Invoquez Spécialement max. 3 \"Mokey Mokey\" depuis votre Cimetière face recto sur votre Terrain. Ce tour, vous ne pouvez pas activer l'effet de \"Roi Mokey Mokey\"."
+  },
+  {
+    "id": 120313047,
+    "name": "Hiita - Familier Possédé",
+    "effectText": "\"Hiita la Charmeuse de Feu\" + 1 monstre possédant l'Attribut FEU\nCette carte peut être Contact Fusionnée.\n[CONDITION] Aucune\n[EFFET CONTINU] Cette carte ne peut pas être utilisée comme Matériel pour l'Invocation Fusion de \"Hiita - Familier Possédé\". Vos monstres possédant l'Attribut FEU infligent des dommages de combat perçants."
+  },
+  {
     "id": 120313051,
     "name": "Voleuse Bienheureuse à Double Tempo",
     "effectText": "[CONDITION] Durant un tour où vous n'avez pas activé \"Voleuse Bienheureuse à Double Tempo\".\n[EFFET] Invoquez Spécialement 1 monstre de Type Psychique possédant l'Attribut VENT de Niveau 7 depuis votre Cimetière sur votre Terrain en Position de Défense face recto. Ensuite, vous pouvez envoyer les 3 cartes du dessus de votre Deck au Cimetière. Si vous le faites, vous pouvez ajouter 1 monstre de Type Psychique possédant l'Attribut VENT de max. Niveau 4 ou 1 \"Fusion Psyquipement\" parmi les cartes envoyées au Cimetière par cet effet à votre main."
+  },
+  {
+    "id": 120313061,
+    "name": "Partenaire Éternel",
+    "effectText": "[CONDITION] Vous avez une carte dans votre Zone Terrain ou une Carte Magie de Terrain dans votre Cimetière.\n[EFFET] Invoquez Rituellement un monstre de Type Galaxie possédant l'Attribut TERRE en mélangeant des monstres dont la somme des Niveaux est supérieure ou égale au Niveau du monstre que vous Invoquez Rituellement depuis le Cimetière de votre adversaire dans le Deck comme Matériel (impossible d'utiliser des monstres supplémentaires comme Matériel). Ce tour, vous pouvez uniquement attaquer avec des monstres de Type Galaxie possédant l'Attribut TERRE."
   },
   {
     "id": 120315001,

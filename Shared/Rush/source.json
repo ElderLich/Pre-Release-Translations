@@ -239,19 +239,19 @@
     120315005
   ],
   "excluded_ids": [],
-  "local_inputs_sha256": "b7812adaefcbf4feee7c723539921394a32a22dc211d24fc5848ebb0873a2e1b",
+  "local_inputs_sha256": "fd3307b1e18eb8717ef76a3b2930c4c41e971d852b5fcc01c75fdf14d84d7ecb",
   "next_reprint_release": "2027-02-13T00:00:00+09:00",
   "patch_sha256": "5f33fd78b6f428acf88e97b45ac3e107cc6a1c8b300397d16e118c56c7676850",
   "pending_locales": {
     "DE": 18,
-    "EN": 13,
+    "EN": 11,
     "ES": 18,
-    "FR": 13,
+    "FR": 11,
     "IT": 18,
     "JP": 13,
     "KR": 18,
     "PT": 18,
-    "TH": 13,
+    "TH": 11,
     "ZH-TW": 18
   },
   "source_fingerprint": "61c181ac5d89aa92ee74fcd9da8f2ca182f38b539676cb7bb1a02aad285f48b7",

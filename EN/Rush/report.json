@@ -75,20 +75,10 @@
     },
     {
       "fields": [
-        "desc",
-        "name",
         "str2"
       ],
       "id": 120313044,
-      "name": "悠悠王"
-    },
-    {
-      "fields": [
-        "desc",
-        "name"
-      ],
-      "id": 120313047,
-      "name": "凭依装着-希塔"
+      "name": "Mokey Mokey King"
     },
     {
       "fields": [
@@ -96,14 +86,6 @@
       ],
       "id": 120313051,
       "name": "Doubletime Bliss Thief"
-    },
-    {
-      "fields": [
-        "desc",
-        "name"
-      ],
-      "id": 120313061,
-      "name": "心之灯"
     },
     {
       "fields": [
@@ -1318,10 +1300,10 @@
     "120313036": "321abc084141e27ce710d3760779fa321d8fb340cbcc1808d38a9482cedb7b8f",
     "120313037": "ac12a54b8bf74fdda3522c32c1826f6c43ee475ab087680195d44217fd59180b",
     "120313038": "36c80dcae0a1342e9990a9885fa39aa7bb857ea96c7fd5295a2390fb2e2897eb",
-    "120313044": "afa1a38b9e303dcd9bae8ced56cbebecb2f6df10b39018a2b3bb20dd95857922",
-    "120313047": "85de2df84131b6babf04b7f8e7db81c353a62ed55467dad04e71faf09900e5a9",
+    "120313044": "1d734166fd9487372c74c2d4b56e6c06b69cb9e8c57d02ba083e6ddf3167a335",
+    "120313047": "2c28ccf12bbf0ebaba28b93a26c4f3ffe55ac359df85a2d00eccd5a6acfc7ab1",
     "120313051": "488a3b06cd292cd68d5ec601f3dbe77429dde38d07da1b9e0aa5e7a0ccde78e0",
-    "120313061": "d4e94269dcf27fcc2699ce9bf1465b52864470f5aef669a4ed874092fc8c9dad",
+    "120313061": "8c38cefff65f33f9c869fd0a83101a398cd6cf24c0cb7b97872ad2eb66b36620",
     "120313067": "9d75a6fa73c0e25497f9c5128523cec3080da9fb46f9b870f6fc6e4475657172",
     "120315001": "0b1a570f805cfe04cc3dc7e9956c2dfe7a9b14b2d2025c6c68aec45d15d2ba04",
     "120315002": "3e0bd69758a7663c056991e5dd6415d2d0b7c3dd59c2494c8176f359ea99f9d3",
