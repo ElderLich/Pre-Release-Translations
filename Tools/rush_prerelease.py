@@ -325,6 +325,8 @@ def apply_prompt_translations(row: tuple, source_row: tuple, lang: str,
                               pack: dict, mappings: dict, names: dict,
                               name_repairs: dict | None = None) -> tuple:
     patcher, _, parse_ids, replace_tokens = prompt_tools()
+    if lang == "jp":
+        from ocg_autopr import replace_placeholders as replace_tokens
     result = list(row)
     for index in range(3, len(TEXT_FIELDS)):
         current = repair_self_prompt(result[index] or "", row, source_row,
@@ -341,6 +343,8 @@ def apply_prompt_translations(row: tuple, source_row: tuple, lang: str,
                 localized = [row[1] if token == "self" else names.get(int(token), (None, None))[1]
                              for token in tokens]
                 if all(localized):
+                    # The locale formatter supplies its own pair of name quotes.
+                    value = value.replace('"{CARD}"', "{CARD}").replace("「{CARD}」", "{CARD}")
                     value = replace_tokens(value, localized)
         if name_repairs is not None and current != (row[index] or "") and value == current:
             name_repairs[TEXT_FIELDS[index]] = row[index]

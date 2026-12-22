@@ -4283,6 +4283,19 @@
       "kr": "reviewed_locale_template"
     }
   },
+  "是否从那之中选1只怪兽(4星以下/念动力族)或者1张{CARD}加入手卡?": {
+    "translations": {
+      "en": "Add 1 Level 4 or lower Psychic monster or 1 \"{CARD}\" from among those cards to your hand?",
+      "fr": "Ajouter à votre main 1 monstre Psychique de max. Niveau 4 ou 1 \"{CARD}\" parmi ces cartes ?",
+      "de": "Deiner Hand davon 1 Psi-Monster der Stufe 4 oder niedriger oder 1 \"{CARD}\" hinzufügen?",
+      "es": "¿Quieres añadir a tu mano 1 monstruo (Nivel 4 o menor/Psíquico) o 1 \"{CARD}\"?",
+      "pt": "Adicionar à sua mão 1 monstro Psíquico de Nível 4 ou menos ou 1 \"{CARD}\" dentre esses cards?",
+      "it": "Aggiungere alla mano 1 mostro (Livello 4 o inferiore/Psichico) oppure 1 \"{CARD}\" tra quelle carte?",
+      "ja": "その中からモンスター（レベル４以下／サイキック族）１体または「{CARD}」１枚を手札に加えますか？",
+      "kr": "그 중에서 레벨 4 이하의 사이킥족 몬스터 1장 또는 \"{CARD}\" 1장을 패에 넣으시겠습니까?"
+    },
+    "provenance": "reviewed_rush_patch_20261222"
+  },
   "是否从那之中选1只怪兽(4星以下/雷族/守备力800)或者1张{CARD}加入手卡?": {
     "translations": {
       "en": "Add 1 monster(s) (Level 4 or lower; Thunder; DEF 800) or 1 {CARD} from among those cards to your hand?",
@@ -4625,6 +4638,19 @@
       "kr": "넘긴 카드 중에서 몬스터 1장을 패에 넣으시겠습니까?"
     },
     "provenance": "reviewed_rush_patch"
+  },
+  "是否从那之中选1只怪兽在自己场上特殊召唤?": {
+    "translations": {
+      "en": "Special Summon 1 of those monsters face-up to your field?",
+      "fr": "Invoquer Spécialement 1 de ces monstres face recto sur votre Terrain ?",
+      "de": "1 dieser Monster offen als Spezialbeschwörung auf deine Spielfeldseite beschwören?",
+      "es": "¿Invocar de Modo Especial 1 de esos monstruos boca arriba a tu Campo?",
+      "pt": "Invocar por Invocação-Especial 1 desses monstros com a face para cima no seu campo?",
+      "it": "Evocare Specialmente 1 di quei mostri scoperto sul tuo Terreno?",
+      "ja": "その中からモンスター１体を選んで自分フィールドに表側表示で特殊召喚しますか？",
+      "kr": "그 중에서 몬스터 1장을 골라 자신 필드에 앞면 표시로 특수 소환하시겠습니까?"
+    },
+    "provenance": "reviewed_rush_patch_20261222"
   },
   "是否从那之中选1只怪兽特殊召唤?": {
     "translations": {
@@ -5100,6 +5126,19 @@
       "ja": "offline_machine_draft_protected",
       "kr": "offline_machine_draft_protected"
     }
+  },
+  "是否从那之中选怪兽(风属性/念动力族)和装备魔法卡加入手卡?": {
+    "translations": {
+      "en": "Add 1 WIND Psychic monster and/or 1 Equip Spell from the excavated cards to your hand?",
+      "fr": "Ajouter à votre main 1 monstre Psychique VENT et/ou 1 Magie d'Équipement parmi les cartes dévoilées ?",
+      "de": "Von den ausgegrabenen Karten 1 WIND Psi-Monster und/oder 1 Ausrüstungszauberkarte deiner Hand hinzufügen?",
+      "es": "¿Quieres añadir a tu mano 1 monstruo (VIENTO/Psíquico) y/o 1 Mágica de Equipo?",
+      "pt": "Adicionar à sua mão 1 monstro Psíquico de VENTO e/ou 1 Card de Magia de Equipamento dentre os cards escavados?",
+      "it": "Aggiungere alla mano 1 mostro (VENTO/Psichico) e/o 1 Carta Magia Equipaggiamento tra quelle carte?",
+      "ja": "その中から風属性・サイキック族のモンスターと装備魔法カードをそれぞれ１枚まで手札に加えますか？",
+      "kr": "그 중에서 바람 속성 사이킥족 몬스터와 장착 마법 카드를 각각 1장까지 패에 넣으시겠습니까?"
+    },
+    "provenance": "reviewed_rush_patch_20261222"
   },
   "是否从那之中选最多2只怪兽(暗属性/昆虫族/守备力400)加入手卡?": {
     "translations": {
@@ -5759,6 +5798,19 @@
     },
     "provenance": "existing_patcher"
   },
+  "是否把对方手卡确认?": {
+    "translations": {
+      "en": "Look at your opponent's hand?",
+      "fr": "Regarder la main de votre adversaire ?",
+      "de": "Die Hand deines Gegners ansehen?",
+      "es": "¿Mirar la mano de tu adversario?",
+      "pt": "Olhar a mão do seu oponente?",
+      "it": "Guardare la mano dell'avversario?",
+      "ja": "相手の手札を確認しますか？",
+      "kr": "상대의 패를 확인하시겠습니까?"
+    },
+    "provenance": "reviewed_rush_patch_20261222"
+  },
   "是否把对方手卡随机选1张送去墓地?": {
     "translations": {
       "en": "Send 1 random card from your opponent's hand to the GY?",
@@ -6145,6 +6197,19 @@
       "ja": "reviewed_locale_template",
       "kr": "reviewed_locale_template"
     }
+  },
+  "是否把手卡1只效果怪兽(7星/风属性/念动力族)特殊召唤?": {
+    "translations": {
+      "en": "Special Summon 1 Level 7 WIND Psychic Effect Monster from your hand?",
+      "fr": "Invoquer Spécialement 1 Monstre à Effet Psychique VENT de Niveau 7 depuis votre main ?",
+      "de": "1 WIND Psi-Effektmonster der Stufe 7 als Spezialbeschwörung von deiner Hand beschwören?",
+      "es": "¿Quieres Invocar de Modo Especial 1 monstruo de Efecto (Nivel 7/VIENTO/Psíquico) desde tu mano?",
+      "pt": "Invocar por Invocação-Especial 1 Monstro de Efeito Psíquico de VENTO de Nível 7 da sua mão?",
+      "it": "Evocare Specialmente 1 Mostro con Effetto (Livello 7/VENTO/Psichico) dalla mano?",
+      "ja": "手札の効果モンスター（レベル７／風属性／サイキック族）１体を特殊召喚しますか？",
+      "kr": "패에서 레벨 7의 바람 속성 사이킥족 효과 몬스터 1장을 앞면 표시로 특수 소환하시겠습니까?"
+    },
+    "provenance": "reviewed_rush_patch_20261222"
   },
   "是否把手卡1只通常怪兽特殊召唤?": {
     "translations": {
@@ -9432,6 +9497,19 @@
       "ja": "reviewed_locale_template",
       "kr": "reviewed_locale_template"
     }
+  },
+  "是否选对方场上1张表侧表示的魔法卡破坏?": {
+    "translations": {
+      "en": "Destroy 1 face-up Spell Card on your opponent's field?",
+      "fr": "Détruire 1 Carte Magie face recto sur le Terrain de votre adversaire ?",
+      "de": "1 offene Zauberkarte auf der Spielfeldseite deines Gegners zerstören?",
+      "es": "¿Quieres destruir 1 Mágica boca arriba que controle tu adversario?",
+      "pt": "Destruir 1 Card de Magia com a face para cima no campo do seu oponente?",
+      "it": "Scegliere e distruggere 1 Carta Magia scoperta sul Terreno dell'avversario?",
+      "ja": "相手フィールドの表側表示の魔法カード１枚を選んで破壊しますか？",
+      "kr": "상대 필드의 앞면 표시 마법 카드 1장을 파괴하시겠습니까?"
+    },
+    "provenance": "reviewed_rush_patch_20261222"
   },
   "是否选对方场上1张里侧表示的卡回到卡组上面?": {
     "translations": {
@@ -12839,6 +12917,19 @@
       "ja": "reviewed_locale_template",
       "kr": "reviewed_locale_template"
     }
+  },
+  "是否选自己墓地1只怪兽(7星/风属性/念动力族)加入手卡?": {
+    "translations": {
+      "en": "Add 1 Level 7 WIND Psychic monster from your Graveyard to your hand?",
+      "fr": "Ajouter 1 monstre Psychique VENT de Niveau 7 depuis votre Cimetière à votre main ?",
+      "de": "Deiner Hand 1 WIND Psi-Monster der Stufe 7 von deinem Friedhof hinzufügen?",
+      "es": "¿Quieres añadir a tu mano 1 monstruo (Nivel 7/VIENTO/Psíquico) desde tu Cementerio?",
+      "pt": "Adicionar 1 monstro Psíquico de VENTO de Nível 7 do seu Cemitério à sua mão?",
+      "it": "Aggiungere 1 mostro (Livello 7/VENTO/Psichico) dal tuo Cimitero alla tua mano?",
+      "ja": "自分の墓地のモンスター（レベル７／風属性／サイキック族）１体を手札に加えますか？",
+      "kr": "자신 묘지의 레벨 7의 바람 속성 사이킥족 몬스터 1장을 패에 넣으시겠습니까?"
+    },
+    "provenance": "reviewed_rush_patch_20261222"
   },
   "是否选自己墓地1只怪兽(7星/龙族)特殊召唤?": {
     "translations": {
@@ -17539,6 +17630,19 @@
       "ja": "offline_machine_draft_protected",
       "kr": "existing_patcher"
     }
+  },
+  "装备": {
+    "translations": {
+      "en": "Equip",
+      "fr": "Équiper",
+      "de": "Ausrüsten",
+      "es": "Equipar",
+      "pt": "Equipar",
+      "it": "Equipaggiare",
+      "ja": "装備",
+      "kr": "장착"
+    },
+    "provenance": "reviewed_rush_patch_20261222"
   },
   "解放代替": {
     "translations": {
