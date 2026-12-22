@@ -1,32 +1,22 @@
 {
   "language": "fr",
   "mode": "fill",
-  "candidates": 2,
-  "matched": 0,
-  "unmatched_ids": [
-    100262401,
-    101308041,
-    101308064
-  ],
-  "unresolved": [
-    {
-      "id": 100262401,
-      "name": "有为转变之努恩",
-      "set_code": null,
-      "reason": "No printed set code mapping"
+  "candidates": 3,
+  "matched": 3,
+  "unmatched_ids": [],
+  "unresolved": [],
+  "matches": {
+    "100262401": {
+      "set_code": "26TP-JP401",
+      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18030&languages=fr"
     },
-    {
-      "id": 101308041,
-      "name": "盈彩月夜之天 西艾萝-开牌决胜",
+    "101308041": {
       "set_code": "PASO-JP041",
-      "reason": "No source card page found"
+      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18031&languages=fr"
     },
-    {
-      "id": 101308064,
-      "name": "盈彩月夜之闪烁",
+    "101308064": {
       "set_code": "PASO-JP064",
-      "reason": "No source card page found"
+      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18032&languages=fr"
     }
-  ],
-  "matches": {}
+  }
 }
