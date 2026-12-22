@@ -288,5 +288,90 @@
     "id": 25067,
     "name": "Dama Vampiro",
     "effectText": "[REQUISITO] Ninguno.\n[EFECTO] Manda al Cementerio la carta de la parte superior del Deck de cualquier jugador. Después de eso, puedes devolver esa carta a la parte superior del Deck de su dueño."
+  },
+  {
+    "id": 120313003,
+    "name": "Mag Rabab",
+    "effectText": "[REQUISITO] Cambia la posición de batalla de esta carta para activar.\n[EFECTO] Excava las 3 cartas superiores de tu Deck y muéstralas a ambos jugadores. Puedes elegir hasta 1 monstruo (VIENTO/Psíquico) y hasta 1 Mágica de Equipo de entre ellas y añadirlas a tu mano. Devuelve las cartas restantes a la parte inferior de tu Deck en el orden que quieras.\nEste turno, no puedes activar los efectos de \"Mag Rabab\"."
+  },
+  {
+    "id": 120313004,
+    "name": "Canto de Liberación - Espíritu del Banjo",
+    "effectText": "[REQUISITO] Ninguno.\n[EFECTO] Selecciona 1 monstruo boca arriba (VIENTO/Psíquico) que controles y equipa esta carta a ese monstruo como una Mágica de Equipo con el siguiente efecto.\n● El monstruo equipado gana 600 ATK/DEF.\nDespués de eso, puedes Invocar de Modo Especial 1 monstruo de Efecto (Nivel 7/VIENTO/Psíquico) desde tu mano boca arriba en tu Campo."
+  },
+  {
+    "id": 120313005,
+    "name": "Canto de Liberación - Plectro de Luz Estelar",
+    "effectText": "[REQUISITO] Ninguno.\n[EFECTO] Selecciona 1 monstruo boca arriba (VIENTO/Psíquico) que controles y equipa esta carta a ese monstruo como una Mágica de Equipo con el siguiente efecto.\n● El monstruo equipado gana 400 ATK/DEF y, durante tu turno, cuando declare un ataque, tu adversario no puede activar Cartas de Trampa.\nDespués de eso, puedes seleccionar 1 Carta Mágica boca arriba que controle tu adversario y destruirla."
+  },
+  {
+    "id": 120313006,
+    "name": "Egil Frugi, el Saqueador",
+    "effectText": "[REQUISITO] Manda 1 carta de tu mano al Cementerio para activar.\n[EFECTO] Este turno, cuando Invocas por Sacrificio un monstruo (VIENTO/Psíquico) en Posición de Ataque, puedes tratar esta carta boca arriba como 2 Sacrificios. Además, puedes seleccionar 1 monstruo (Nivel 7/VIENTO/Psíquico) en tu Cementerio y añadirlo a tu mano."
+  },
+  {
+    "id": 120313007,
+    "name": "Canto de Liberación - Alma del Arpa",
+    "effectText": "[REQUISITO] Ninguno.\n[EFECTO] Selecciona 1 monstruo boca arriba (VIENTO/Psíquico) que controles y equipa esta carta a ese monstruo como una Mágica de Equipo con el siguiente efecto.\n● El monstruo equipado gana 400 ATK/DEF y no puede ser destruido por efectos.\nSi tu adversario tiene 2 o menos cartas en la mano, además tu adversario roba 3 cartas."
+  },
+  {
+    "id": 120313036,
+    "name": "Ladrón de la Melodía Profética del Viento y la Luna de Colores",
+    "effectText": "\"Ladrón de la Melodía Profética del Viento de Colores\" + \"Canto de Liberación - Alma del Arpa\"\nEsta carta puede ser Invocada por Fusión de Unión.\n[REQUISITO] Durante tu Main Phase después de que esta carta sea Invocada por Fusión.\n[EFECTO] Manda todas las cartas de la mano de tu adversario al Cementerio. Después, inflige a tu adversario daño igual al [número de cartas mandadas al Cementerio por este efecto] x 400. Además, este turno, los ataques de esta carta ganan penetración.\nEste turno, no puedes activar los efectos de \"Ladrón de la Melodía Profética del Viento y la Luna de Colores\"."
+  },
+  {
+    "id": 120313037,
+    "name": "Violín Mach Viole de la Armadura Extrema del Viento Rápido",
+    "effectText": "\"Violín Mach Viole de la Música Extrema\" + \"Canto de Liberación - Espíritu del Banjo\"\nEsta carta puede ser Invocada por Fusión de Unión.\n[REQUISITO] Durante tu Main Phase después de que esta carta sea Invocada por Fusión.\n[EFECTO] Equipa 1 Mágica de Equipo de tu Cementerio que pueda equiparse a esta carta. Después, esta carta gana 500 ATK hasta el final del turno."
+  },
+  {
+    "id": 120313038,
+    "name": "Pirata del Silbato de la Indumentaria de la Destrucción del Viento del Mar",
+    "effectText": "\"Pirata del Silbato de la Destrucción del Viento\" + \"Canto de Liberación - Plectro de Luz Estelar\"\nEsta carta puede ser Invocada por Fusión de Unión.\n[REQUISITO] Durante tu Main Phase después de que esta carta sea Invocada por Fusión.\n[EFECTO] Selecciona 1 carta que controle tu adversario y destrúyela. Después, puedes confirmar la mano de tu adversario. Si la confirmas, puedes seleccionar 1 monstruo de entre ella e Invocarlo de Modo Especial boca arriba en tu Campo."
+  },
+  {
+    "id": 120313044,
+    "name": "Rey Yuyu",
+    "effectText": "\"Yuyu\" + \"Yuyu\" + \"Yuyu\"\n[REQUISITO] Manda esta carta boca arriba que controlas al Cementerio para activar.\n[EFECTO] Selecciona hasta 3 \"Yuyu\" en tu Cementerio y Invócalos de Modo Especial boca arriba en tu Campo.\nEste turno, no puedes activar los efectos de \"Rey Yuyu\"."
+  },
+  {
+    "id": 120313047,
+    "name": "Posesión Familiar - Hiita",
+    "effectText": "\"Hiita la Encantadora del Fuego\" + monstruo (FUEGO)\nEsta carta puede ser Invocada por Fusión de Contacto.\n[REQUISITO] Ninguno.\n[EFECTO CONTINUO] Esta carta no puede ser usada como Material de Fusión para la Invocación por Fusión de \"Posesión Familiar - Hiita\". Los ataques de tus monstruos (FUEGO) ganan penetración."
+  },
+  {
+    "id": 120313051,
+    "name": "Ladrón de la Felicidad del Doble Tiempo",
+    "effectText": "[REQUISITO] Sólo puedes activar esto durante un turno en el que no hayas activado \"Ladrón de la Felicidad del Doble Tiempo\".\n[EFECTO] Selecciona 1 monstruo (Nivel 7/VIENTO/Psíquico) en tu Cementerio e Invócalo de Modo Especial boca arriba en Posición de Defensa. Después, puedes mandar las 3 cartas superiores de tu Deck al Cementerio. Si las mandas, puedes seleccionar 1 monstruo (Nivel 4 o menor/Psíquico) o 1 \"Fusión de Equipo Psíquico\" de entre ellas y añadirlo a tu mano."
+  },
+  {
+    "id": 120313061,
+    "name": "Lámpara del Corazón",
+    "effectText": "[REQUISITO] Si tienes una carta en tu Zona del Campo o una Mágica de Campo en tu Cementerio.\n[EFECTO] Invoca por Ritual 1 monstruo (TIERRA/Galaxia) desde tu mano, devolviendo monstruos del Cementerio de tu adversario al Deck cuyos Niveles totales sean iguales o superen el Nivel del Monstruo de Ritual (no puedes usar monstruos excedentes como material).\nEste turno, sólo puedes atacar con monstruos (TIERRA/Galaxia)."
+  },
+  {
+    "id": 120315001,
+    "name": "Criminal Demente A - Chica Gato",
+    "effectText": "[REQUISITO] Manda la carta superior de tu Deck al Cementerio para activar.\n[EFECTO] Selecciona 1 monstruo boca arriba (Nivel 4 o mayor) en cualquier Campo; su Nivel aumenta o disminuye en 1 a 3 hasta el final del turno. Después, puedes seleccionar 1 \"Criminal Demente B - Chica Perro\" en tu Cementerio y añadirlo a tu mano.\nDespués de que se resuelva este efecto, hasta el final del turno no puedes Invocar de Modo Especial monstruos, y no puedes activar los efectos de \"Criminal Demente A - Chica Gato\"."
+  },
+  {
+    "id": 120315002,
+    "name": "Criminal Demente B - Chica Perro",
+    "effectText": "[REQUISITO] Manda la carta superior de tu Deck al Cementerio para activar.\n[EFECTO] Selecciona 1 monstruo boca arriba (Nivel 4 o mayor) en cualquier Campo; su Nivel aumenta o disminuye en 1 a 3 hasta el final del turno. Después, puedes seleccionar 1 \"Criminal Demente A - Chica Gato\" en tu Cementerio y añadirlo a tu mano.\nDespués de que se resuelva este efecto, hasta el final del turno no puedes Invocar de Modo Especial monstruos, y no puedes activar los efectos de \"Criminal Demente B - Chica Perro\"."
+  },
+  {
+    "id": 120315003,
+    "name": "Dragón Alado del Caos",
+    "effectText": "[REQUISITO] Durante tu Main Phase después de que esta carta sea Invocada de Modo Normal o Especial.\n[EFECTO] Selecciona 1 \"Ritual del Mago Oscuro del Caos\" en tu Cementerio y Colócalo en tu Zona de Magia y Trampas. Si no robaste durante esta Main Phase, puedes robar 1 carta."
+  },
+  {
+    "id": 120315004,
+    "name": "Emperador Dinosaurio",
+    "effectText": "Esta carta puede ser Invocada por Sacrificio en Posición de Ataque Sacrificando 1 monstruo (Dinosaurio).\n[REQUISITO] Manda la carta superior de tu Deck al Cementerio para activar.\n[EFECTO] Selecciona 1 monstruo boca arriba en cualquier Campo; su ATK disminuye en 800 hasta el final del turno. Después, puedes seleccionar 1 Monstruo Máximo (Dinosaurio) en tu Cementerio y añadirlo a tu mano."
+  },
+  {
+    "id": 120315005,
+    "name": "Invocación por Sacrificio",
+    "effectText": "[REQUISITO] Manda 1 monstruo boca arriba (ATK 1600 o mayor) que controles al Cementerio para activar.\n[EFECTO] Invoca de Modo Especial 1 monstruo de Efecto desde tu mano boca arriba en tu Campo. Si el monstruo mandado como condición era un monstruo de Efecto con Nivel original 7 o mayor, el monstruo Invocado de Modo Especial por este efecto puede atacar a monstruos 2 veces este turno."
   }
 ]

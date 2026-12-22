@@ -31,153 +31,19 @@
     },
     {
       "fields": [
-        "desc",
-        "name",
-        "str2",
-        "str3"
-      ],
-      "id": 120313003,
-      "name": "玛格·拉巴布"
-    },
-    {
-      "fields": [
-        "desc",
-        "name",
-        "str2"
-      ],
-      "id": 120313004,
-      "name": "解放吟歌－班卓琴灵"
-    },
-    {
-      "fields": [
-        "desc",
-        "name",
-        "str2"
-      ],
-      "id": 120313005,
-      "name": "解放吟歌－星光琴拨"
-    },
-    {
-      "fields": [
-        "desc",
-        "name",
-        "str3"
-      ],
-      "id": 120313006,
-      "name": "伊吉尔·弗拉吉掠夺者"
-    },
-    {
-      "fields": [
-        "desc",
-        "name"
-      ],
-      "id": 120313007,
-      "name": "解放吟歌－竖琴之魂"
-    },
-    {
-      "fields": [
-        "desc",
-        "name",
-        "str4"
-      ],
-      "id": 120313036,
-      "name": "吟风彩月之深程预言乐句盗贼"
-    },
-    {
-      "fields": [
-        "desc",
-        "name"
-      ],
-      "id": 120313037,
-      "name": "疾风极装之小提琴马赫毗奥雷"
-    },
-    {
-      "fields": [
-        "desc",
-        "name",
-        "str3",
-        "str4"
-      ],
-      "id": 120313038,
-      "name": "霸海风碎之消物衣装哨管海盗"
-    },
-    {
-      "fields": [
-        "desc",
-        "name",
-        "str2"
-      ],
-      "id": 120313044,
-      "name": "悠悠王"
-    },
-    {
-      "fields": [
-        "desc",
-        "name"
-      ],
-      "id": 120313047,
-      "name": "凭依装着-希塔"
-    },
-    {
-      "fields": [
-        "desc",
-        "name",
-        "str3"
-      ],
-      "id": 120313051,
-      "name": "双时的幸福盜賊"
-    },
-    {
-      "fields": [
-        "desc",
-        "name"
-      ],
-      "id": 120313061,
-      "name": "心之灯"
-    },
-    {
-      "fields": [
-        "desc",
-        "name",
         "str11",
         "str9"
       ],
       "id": 120315001,
-      "name": "疯狂犯罪者·A猫女"
+      "name": "Criminal Demente A - Chica Gato"
     },
     {
       "fields": [
-        "desc",
-        "name",
         "str11",
         "str9"
       ],
       "id": 120315002,
-      "name": "疯狂犯罪者·B狗女"
-    },
-    {
-      "fields": [
-        "desc",
-        "name"
-      ],
-      "id": 120315003,
-      "name": "混沌之翼龙"
-    },
-    {
-      "fields": [
-        "desc",
-        "name"
-      ],
-      "id": 120315004,
-      "name": "恐龙驾帝 恐龙帝王"
-    },
-    {
-      "fields": [
-        "desc",
-        "name"
-      ],
-      "id": 120315005,
-      "name": "牺牲召唤"
+      "name": "Criminal Demente B - Chica Perro"
     }
   ],
   "published_source_fields": {
@@ -1311,7 +1177,7 @@
   "source_cards": 77,
   "text_sha256": {
     "120109070": "e4a306862410e3f2cc7a5483f6e8e392b2885ee821bc596be669126f2ba157aa",
-    "120109071": "76b4be8ffd6320809d80e65d606e8f68fe64c5e86c0553cf75a7ae7289f77864",
+    "120109071": "8f2509f7c12a4095a1f894c13f1e1acba93b753808146f1f8f84c2093063f3ba",
     "120311001": "6e41f7cae2e588ba2f0e5996ada4dcbd3dfab9bccb0fc8c485bbdc8d17b5b2e1",
     "120311002": "96fafa0163b714af08223854988cae9d3eabc3d724715fde9955ef3578b714f4",
     "120311003": "ecbbc48ca4128711a576146ac1aab21dc3df4d9e0cdd3e0591602d16fcce8c33",
@@ -1366,25 +1232,25 @@
     "120311064": "0c200bf382e74437848f52860c2fbd9bcbd9bcba434ff90f76743b505537f435",
     "120312001": "a0c9af5737ab4be2c17028af5eb18a71ed539b2520b00d1bf04646f76caae895",
     "120312002": "cb0eb5748adb0ce9e426b0fd57e953e8fa43a6f52f526631c2a47cab183f432d",
-    "120313003": "8b95f7cfc184d51e3262671fc911a4635a15193799cf6efa71e93b1aaed8a832",
-    "120313004": "fb6344f042439a93323b930fffaf1616868f927636aa709ea3e7989a8c02f88a",
-    "120313005": "f7dfe91bfedcd72fb179b1df3f88aaee65f358ccd20522e9cdc4bf7d5092b8a3",
-    "120313006": "8bee676505e041c16f72895cb85b1815c33840834289a3eedc379597c25bf96d",
-    "120313007": "37781c477fd06befe4f11528abddd9ffa3f140aa300677f465cbed93795de045",
+    "120313003": "9dd81ea2fff66bf5344ab34a47e957f996341b3a476d440b3e52bc21ecb9d750",
+    "120313004": "c27c86c926d07ed4d2e32679c77ed9296131e42219336f454badf53078572095",
+    "120313005": "7d799de047d5084565e53bb73cede6d2c8f3d369f07818e1a63d49ed0b4a3250",
+    "120313006": "526a1c82dfb5281168d328f71d899674c894aed7b7fed1760bed82a36484f82b",
+    "120313007": "ac2c87c03f7a137321e20b6dbe984b069f8167111dc3bf6c25c16a6451230a0b",
     "120313019": "9b74197a976b857c11ba1bb8812535036aaac5dd41667a41e60417616fefb668",
     "120313021": "98c066e700d520c0872cf92e61baf96296b3f6085a27b6c96d0e196dfc14f851",
-    "120313036": "484a669127eea7f350fec7f058b2f51ad36224a02f3ef35d526cdd030a8a6a1d",
-    "120313037": "6e1dec23ca0e3c468a3a91188cbaca050b223760c9989e6ec58f109b2d05d69f",
-    "120313038": "6f236880eb2cf30c9304e13f4671e81102d8b89859838005b21960c90f315cbc",
-    "120313044": "3cac4267869a5a059e9d0802fc2cae68eae9b50e385eeafa898f548c1b3fadc9",
-    "120313047": "41ec23917254c9bdbb7c6de9aa79a2f16d63fd25cde008bcbeba397b365fc3c4",
-    "120313051": "1a24dc4b02472e8c69bc3e1bb90d7db98c2b3876903b694009890a9c4db5cbf0",
-    "120313061": "fb8ac59e03f795e3395747c950fe40c395bd6b59c2c564576aa591a016ee876c",
+    "120313036": "f2fe73e9d5bf02b0935aa325dc3469699826fa0eced494df64b4af25f6d0f800",
+    "120313037": "334de9b0a3905c1fb662f903ec395a56edf7e4d74432d0ea2b15b57f61541ba3",
+    "120313038": "39bc1a1806b2bac6bac6e11b2747e4d5b019bfbbf7fd2740205c83b8c1dd67ea",
+    "120313044": "0bf40581edf0e983dcc708e588dd0e398c923af326544de3c4a1a7d6bc8b73ba",
+    "120313047": "39805cf14ed99c7c448d935921e33b4cf263eebad76b421f610139a9e21e7bfc",
+    "120313051": "319091d54c219fb3c4d4a00ad27bf4a07da569b2d64e9a0c7f2bea0e7fe69535",
+    "120313061": "b5e71bddb0291b6c6fe34fdec4fa58cf457e2d0260839427ee4cb4fb9aeaade2",
     "120313067": "311668480dbd498e5aad861ba517d37c91b128fbb80e312c04ac65c50e54259b",
-    "120315001": "b5ae0c356c5b0ae7efe072e79f0638290c6329e3bd409224fcc40de96a256eab",
-    "120315002": "2bb7df4bca384c85cc7eef9412dafbf760dd75e32349255f287ad2c3b5fd13a6",
-    "120315003": "0c88a63b603a4728ec0f7a281c8f3105331d7473829e95f278838fd3429c0d8a",
-    "120315004": "84aac2b48d4e919454451f5aff8b6bca6d19ae45d0476281312af71e71b92da9",
-    "120315005": "aaf47ab78aea6356d96e959c67b9ad9147afe6dacfc978787d7a539b8dcf78cc"
+    "120315001": "86c510d62f45b950b17e7b97b053a1502b618e6bb8340d011ac28edf2c038c7d",
+    "120315002": "c6b20ae86f7e7f8f601ee740ceac9e9ea4127e2f769ba67f3f654e8e20aa0ac9",
+    "120315003": "fa62869b57b0b5485e9ca7d98b93ba2c83c4580ac9259bc488cdfba76791de83",
+    "120315004": "2a22fa3a3b3db894c39cda4f5c510dd2176ea8e892c23846b66af637de9470f8",
+    "120315005": "c2c02bd550166f62305d8aaaadb6e6e0bb3d8bc2834afe434a898e46fe1b19f8"
   }
 }
