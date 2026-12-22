@@ -288,5 +288,90 @@
     "id": 25067,
     "name": "Lady Vampira",
     "effectText": "[REQUISITO] Nessuno\n[EFFETTO] Manda al Cimitero la prima carta del Deck di uno dei due giocatori. Poi, puoi mettere quella carta in cima al Deck del suo proprietario."
+  },
+  {
+    "id": 120313003,
+    "name": "Mag Rabab",
+    "effectText": "[REQUISITO] Cambia la posizione di questa carta.\n[EFFETTO] Dissotterra le prime 3 carte del tuo Deck e mostrale a entrambi i giocatori. Puoi scegliere tra esse fino a 1 mostro (VENTO/Psichico) e fino a 1 Carta Magia Equipaggiamento e aggiungerli alla tua mano. Metti le carte rimanenti in fondo al Deck in qualsiasi ordine.\nIn questo turno, non puoi attivare gli effetti di \"Mag Rabab\"."
+  },
+  {
+    "id": 120313004,
+    "name": "Open Serena - Banjyoti",
+    "effectText": "[REQUISITO] Nessuno\n[EFFETTO] Scegli 1 mostro scoperto (VENTO/Psichico) sul tuo Terreno ed equipaggialo con questa carta, trattandola come una Carta Magia Equipaggiamento con il seguente effetto. Poi, puoi Evocare Specialmente 1 Mostro con Effetto (Livello 7/VENTO/Psichico) dalla tua mano scoperto sul tuo Terreno.\n● Il mostro equipaggiato guadagna 600 ATK/DEF."
+  },
+  {
+    "id": 120313005,
+    "name": "Open Serena - Plectral",
+    "effectText": "[REQUISITO] Nessuno\n[EFFETTO] Scegli 1 mostro scoperto (VENTO/Psichico) sul tuo Terreno ed equipaggialo con questa carta, trattandola come una Carta Magia Equipaggiamento con il seguente effetto. Poi, puoi scegliere e distruggere 1 Carta Magia scoperta sul Terreno del tuo avversario.\n● Il mostro equipaggiato guadagna 400 ATK/DEF. Durante il tuo turno, il tuo avversario non può attivare Carte Trappola quando il mostro equipaggiato dichiara un attacco."
+  },
+  {
+    "id": 120313006,
+    "name": "Igil Flageoraider",
+    "effectText": "[REQUISITO] Manda 1 carta dalla tua mano al Cimitero.\n[EFFETTO] In questo turno, questa carta scoperta può essere considerata come 2 Tributi per l'Evocazione tramite Tributo in Posizione di Attacco di un mostro (VENTO/Psichico). Inoltre, puoi scegliere 1 mostro (Livello 7/VENTO/Psichico) nel tuo Cimitero e aggiungerlo alla tua mano."
+  },
+  {
+    "id": 120313007,
+    "name": "Open Serena - Arpa Anima",
+    "effectText": "[REQUISITO] Nessuno\n[EFFETTO] Scegli 1 mostro scoperto (VENTO/Psichico) sul tuo Terreno ed equipaggialo con questa carta, trattandola come una Carta Magia Equipaggiamento con il seguente effetto. Poi, se il tuo avversario ha 2 o meno carte nella sua mano, il tuo avversario pesca 3 carte.\n● Il mostro equipaggiato guadagna 400 ATK/DEF e non può essere distrutto dagli effetti delle carte."
+  },
+  {
+    "id": 120313036,
+    "name": "Frase Prodigiosa, Ode ai Colori della Luna",
+    "effectText": "\"Bandiva Duo l'Elegia dei Venti Lamentosi\" + \"Open Serena - Arpa Anima\"\nQuesta carta può essere Evocata tramite Fusione Contatto.\n[REQUISITO] Durante la tua Main Phase in cui questa carta è stata Evocata tramite Fusione.\n[EFFETTO] Manda tutte le carte nella mano del tuo avversario al Cimitero. Poi, infliggi al tuo avversario danno pari a [il numero di carte mandate al Cimitero da questo effetto] x 400. Inoltre, in questo turno, gli attacchi di questa carta infliggono danno da combattimento perforante.\nIn questo turno, non puoi attivare gli effetti di \"Frase Prodigiosa, Ode ai Colori della Luna\"."
+  },
+  {
+    "id": 120313037,
+    "name": "Mahavaioray, Turbine Generatore di Melodie",
+    "effectText": "\"Mahavaio il Creatore di Melodie\" + \"Open Serena - Banjyoti\"\nQuesta carta può essere Evocata tramite Fusione Contatto.\n[REQUISITO] Durante la tua Main Phase in cui questa carta è stata Evocata tramite Fusione.\n[EFFETTO] Scegli 1 Carta Magia Equipaggiamento nel tuo Cimitero che può essere equipaggiata a questa carta ed equipaggiala a questa carta. Poi, questa carta guadagna 500 ATK fino alla fine di questo turno."
+  },
+  {
+    "id": 120313038,
+    "name": "Pirata dei Supremi Venti Marini Aportless",
+    "effectText": "\"Pirata dei Venti di Apport\" + \"Open Serena - Plectral\"\nQuesta carta può essere Evocata tramite Fusione Contatto.\n[REQUISITO] Durante la tua Main Phase in cui questa carta è stata Evocata tramite Fusione.\n[EFFETTO] Scegli e distruggi 1 carta sul Terreno del tuo avversario. Poi, puoi guardare la mano del tuo avversario. Se lo fai, puoi scegliere 1 mostro tra quelle carte ed Evocarlo Specialmente scoperto sul tuo Terreno."
+  },
+  {
+    "id": 120313044,
+    "name": "Re Mokey Mokey",
+    "effectText": "\"Mokey Mokey\" + \"Mokey Mokey\" + \"Mokey Mokey\"\n[REQUISITO] Manda questa carta scoperta dal tuo Terreno al Cimitero.\n[EFFETTO] Scegli fino a 3 \"Mokey Mokey\" nel tuo Cimitero ed Evocali Specialmente scoperti sul tuo Terreno.\nIn questo turno, non puoi attivare gli effetti di \"Re Mokey Mokey\"."
+  },
+  {
+    "id": 120313047,
+    "name": "Posseduta dal Famiglio - Hiita",
+    "effectText": "\"Hiita l'Ammaliatrice del Fuoco\" + 1 mostro (FUOCO)\nQuesta carta può essere Evocata tramite Fusione Contatto.\n[REQUISITO] Nessuno\n[EFFETTO CONTINUO] Questa carta non può essere utilizzata come materiale per l'Evocazione tramite Fusione di \"Hiita Posseduta dal Famiglio\".\nGli attacchi dei tuoi mostri (FUOCO) infliggono danno da combattimento perforante."
+  },
+  {
+    "id": 120313051,
+    "name": "Ladro della Felicità Doppiotempo",
+    "effectText": "[REQUISITO] Durante un turno in cui non hai attivato \"Ladro della Felicità Doppiotempo\".\n[EFFETTO] Scegli 1 mostro (Livello 7/VENTO/Psichico) nel tuo Cimitero ed Evocalo Specialmente scoperto in Posizione di Difesa sul tuo Terreno. Poi, puoi mandare le prime 3 carte del tuo Deck al Cimitero. Se lo fai, puoi scegliere tra quelle carte 1 mostro (Livello 4 o inferiore/Psichico) oppure 1 \"Fusione Psyquip\" e aggiungerlo alla tua mano."
+  },
+  {
+    "id": 120313061,
+    "name": "Partner del Cuore",
+    "effectText": "[REQUISITO] Hai una carta nella tua Zona Terreno oppure una Carta Magia Terreno nel tuo Cimitero.\n[EFFETTO] Rimetti nel Deck come materiali mostri nel Cimitero del tuo avversario fino a quando il loro Livello totale è pari o superiore al Livello del mostro da Evocare tramite Rituale, ed Evoca tramite Rituale 1 mostro (TERRA/Galassia). (Non puoi utilizzare più mostri del necessario come materiali.\nIn questo turno, non puoi attaccare, eccetto con mostri (TERRA/Galassia)."
+  },
+  {
+    "id": 120315001,
+    "name": "Mad Rare Amy",
+    "effectText": "[REQUISITO] Manda la prima carta del tuo Deck al Cimitero.\n[EFFETTO] Scegli 1 mostro scoperto (Livello 4 o superiore) sul tuo Terreno o su quello del tuo avversario. Aumenta o diminuisci il suo Livello da 1 a 3 fino alla fine di questo turno. Poi, puoi scegliere 1 \"Mad Rare Beeko\" nel tuo Cimitero e aggiungerlo alla tua mano. Dopo l'attivazione di questo effetto, fino alla fine di questo turno, non puoi Evocare Specialmente mostri né attivare gli effetti di \"Mad Rare Amy\"."
+  },
+  {
+    "id": 120315002,
+    "name": "Mad Rare Beeko",
+    "effectText": "[REQUISITO] Manda la prima carta del tuo Deck al Cimitero.\n[EFFETTO] Scegli 1 mostro scoperto (Livello 4 o superiore) sul tuo Terreno o su quello del tuo avversario. Aumenta o diminuisci il suo Livello da 1 a 3 fino alla fine di questo turno. Poi, puoi scegliere 1 \"Mad Rare Amy\" nel tuo Cimitero e aggiungerlo alla tua mano. Dopo l'attivazione di questo effetto, fino alla fine di questo turno, non puoi Evocare Specialmente mostri né attivare gli effetti di \"Mad Rare Beeko\"."
+  },
+  {
+    "id": 120315003,
+    "name": "Drago Alato del Chaos",
+    "effectText": "[REQUISITO] Durante la tua Main Phase in cui questa carta è stata Evocata Normalmente o Specialmente.\n[EFFETTO] Scegli 1 \"Rito Magia Oscura\" nel tuo Cimitero e Posizionala nella tua Zona Magie & Trappole. Poi, se non hai pescato carte durante questa Main Phase, puoi pescare 1 carta."
+  },
+  {
+    "id": 120315004,
+    "name": "Dynamajesty Dino Dynakaiser",
+    "effectText": "Puoi Evocare tramite Tributo questa carta in Posizione di Attacco offrendo come Tributo 1 Mostro Dinosauro.\n[REQUISITO] Manda la prima carta del tuo Deck al Cimitero.\n[EFFETTO] Scegli 1 mostro scoperto sul tuo Terreno o su quello del tuo avversario. Esso perde 800 ATK fino alla fine di questo turno. Poi, puoi scegliere 1 Mostro Maximum Dinosauro nel tuo Cimitero e aggiungerlo alla tua mano."
+  },
+  {
+    "id": 120315005,
+    "name": "Evocazione Sacrificale",
+    "effectText": "[REQUISITO] Manda 1 mostro scoperto (1600 o più ATK) dal tuo Terreno al Cimitero.\n[EFFETTO] Evoca Specialmente 1 Mostro con Effetto dalla tua mano scoperto sul tuo Terreno. Se hai mandato al Cimitero un Mostro con Effetto con Livello originale pari o superiore a 7 per soddisfare il requisito di questo effetto, il mostro Evocato Specialmente da questo effetto può attaccare 2 Mostri in questo turno."
   }
 ]
