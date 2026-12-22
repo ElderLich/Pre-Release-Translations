@@ -1,19 +1,19 @@
 [
   {
-    "name": "有为转变之努恩",
-    "desc": "萨满以锁链一般连绵不断的话语传达神谕。据说，奇妙歌谣中出现的那些名字，都是掌握着多次元宇宙命运的拼图碎片。为了开启新的次元，就让这首歌成为宣告终结的歌谣吧。\r\n——「幸运之兽」「炎之龙马」「宇宙的来访者」「异形之诗」「缠雷之剑」「鸟魔人」「诅咒的末路」「寂静天使」「未解明之犬」「虚之观测者」「醒转之龙」\r\n……将它们连接起来，吟唱吧，有为转变♪",
+    "name": "Nun de la Decadencia Eterna",
+    "desc": "Un chamán que profetiza el destino y la providencia divina con palabras entrelazadas como cadenas. Se dice que los seres que aparecen en su misteriosa canción son las piezas que sostienen el destino del multiverso. Es una canción que anuncia el final porque abre el camino a una nueva dimensión.\r\n--- \"La bestia de la buena suerte\" \"El dragón caballo llameante\" \"El visitante del espacio exterior\" \"El poema aberrante\" \"La espada vestida de relámpago\" \"El espíritu siniestro de ave y hombre\" \"El destino maldito\" \"El ángel del silencio eterno\" \"El perro misterioso\" \"El observador del vacío\" \"El dragón del despertar\"\r\n... Se unirán y gritarán que todo debe cambiar♪",
     "overallString": "[Monstruo|Normal] Ilusión/OSCURIDAD  [★2] 0/0",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100262401.jpg?version=19.7"
   },
   {
-    "name": "盈彩月夜之天 西艾萝-开牌决胜",
-    "desc": "7星怪兽×2只以上\r\n①：自己·对方的战斗阶段开始时才能发动。从自己的卡组上面·手卡把合计2张卡作为这张卡的超量素材。那之后，可以把以下任意1种组合的超量素材取除。那个场合，再适用那个效果。\r\n●7星怪兽2只：这张卡的攻击力直到回合结束时变成2倍。\r\n●同名卡3张：对方失去3000基本分。\r\n●卡名不同的「盈彩月夜」卡5张：这个回合，这张卡的攻击力变成5000，在同1次的战斗阶段中可以作5次攻击。",
+    "name": "Cielo, el Cielo de Raise Moon - ¡Todo o Nada!",
+    "desc": "2+ monstruos de Nivel 7\r\n\tAl comienzo de la Battle Phase: puedes acoplar a esta carta 2 cartas de tu mano y/o de la parte superior de tu Deck, y después puedes desacoplar cualquier combinación del siguiente grupo de materiales para aplicar estos efectos, en secuencia.\r\n● 2 monstruos de Nivel 7: duplica el ATK de esta carta hasta el final de este turno.\r\n● 3 cartas con el mismo nombre: tu adversario pierde 3000 LP.\r\n● 5 cartas \"Raise Moon\" con nombres diferentes: hasta el final de este turno, el ATK de esta carta se convierte en 5000, y además puede hacer hasta 5 ataques durante cada Battle Phase.",
     "overallString": "[Monstruo|Efecto|Xyz] Lanzador de Conjuros/LUZ  [☆7] 2100/2100",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308041.jpg?version=19.7"
   },
   {
-    "name": "盈彩月夜之闪烁",
-    "desc": "把这张卡发动的决斗中，自己不能用抽卡以外的方法从卡组把卡加入手卡。\r\n①：这个回合对方是已把怪兽的效果发动的场合，可以从以下效果选择1个发动（这个卡名的以下效果1回合各能选择1次）。\r\n●自己抽2张。\r\n●以对方场上1张卡为对象才能发动（对方不能对应这张卡的发动把作为对象的卡的效果发动）。那张卡回到卡组最下面，自己抽1张。",
+    "name": "Las Brillantes Luces de Raise Moon",
+    "desc": "No puedes añadir cartas del Deck a la mano el Duelo en que activas esta carta, excepto robándolas.\r\nDurante el turno en que tu adversario activó un efecto de monstruo: activa 1 de estos efectos;\r\n● Roba 2 cartas.\r\n● Selecciona 1 carta que controle tu adversario; colócala en el fondo del Deck y, si lo haces, roba 1 carta. Tu adversario no puede activar esa carta o sus efectos en respuesta a la activación de esta carta.\r\nSólo puedes usar cada uno de los siguientes efectos de \"Las Brillantes Luces de Raise Moon\" una vez por turno.",
     "overallString": "[Mágica]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308064.jpg?version=19.7"
   },
