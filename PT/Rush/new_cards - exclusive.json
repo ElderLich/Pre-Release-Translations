@@ -260,6 +260,11 @@
     "effectText": "[REQUISITO] Você pode ativar este card em um turno em que ainda não tenha ativado \"Controlador de Inimigos\".\n[EFEITO DE MÚLTIPLA ESCOLHA] ● Mude a posição de batalha de 1 monstro com a face para cima no campo do seu oponente.\n● Envie 1 monstro do seu campo para o Cemitério. Depois, até a Fase Final, assuma o controle de 1 monstro com a face para cima no campo do seu oponente que não esteja no Modo Máximo. Neste turno, esse monstro não pode atacar."
   },
   {
+    "id": 24470,
+    "name": "Felt, o Cordeiro Virtuoso",
+    "effectText": "[REQUISITO] Durante o turno em que você Invocou este card por Invocação-Normal, envie o card do topo do seu Deck para o Cemitério.\n[EFEITO] Até o final do próximo turno do seu oponente, nenhum duelista sofre dano de batalha de batalhas envolvendo este card. Além disso, se seu oponente ativou um Card de Armadilha neste turno, você pode Baixar 1 Card de Armadilha não Lendário de qualquer Cemitério na sua Zona de Magias & Armadilhas. Se isso acontecer, você só pode declarar 1 ataque neste turno."
+  },
+  {
     "id": 24476,
     "name": "Paletta, a Pintora com os Pés",
     "effectText": "[REQUISITO] Nenhum\n[EFEITO] Retire os 3 cards do fundo do seu Deck e revele-os a ambos os jogadores. Pode enviar 1 monstro entre eles para o Cemitério. Baralhe os cards restantes no Deck. Se enviou um monstro para o Cemitério, depois pode fazer com que o Atributo e o Tipo de 1 monstro com a face para cima no campo do seu oponente se tornem os do monstro enviado para o Cemitério por este efeito até ao final do próximo turno do seu oponente."
@@ -288,5 +293,90 @@
     "id": 25067,
     "name": "Lady Vampira",
     "effectText": "[REQUISITO] Nenhum\n[EFEITO] Envie o card do topo do Deck de qualquer jogador para o Cemitério. Depois, você pode devolver esse card ao topo do Deck do dono."
+  },
+  {
+    "id": 120313003,
+    "name": "Rebabe Ladra",
+    "effectText": "[REQUISITO] Altere a posição de batalha deste card.\n[EFEITO] Escave os 3 cards do topo do seu Deck. Dentre os cards escavados, pode adicionar à sua mão até 1 monstro Psíquico de VENTO e até 1 Card de Magia de Equipamento. Coloque os restantes no fundo do seu Deck em qualquer ordem. Neste turno, não pode ativar o efeito de \"Rebabe Ladra\"."
+  },
+  {
+    "id": 120313004,
+    "name": "Serenata Livre - Banjyoti",
+    "effectText": "[REQUISITO] Nenhum.\n[EFEITO] Equipe esta carta a 1 monstro Psíquico de VENTO com a face para cima no seu campo como um Card de Magia de Equipamento com o seguinte efeito. Depois, pode Invocar por Invocação-Especial 1 Monstro de Efeito Psíquico de VENTO de Nível 7 da sua mão com a face para cima no seu campo.\n● O monstro equipado ganha 600 ATK/DEF."
+  },
+  {
+    "id": 120313005,
+    "name": "Serenata Livre - Plectral",
+    "effectText": "[REQUISITO] Nenhum.\n[EFEITO] Equipe esta carta a 1 monstro Psíquico de VENTO com a face para cima no seu campo como um Card de Magia de Equipamento com o seguinte efeito. Depois, pode destruir 1 Card de Magia com a face para cima no campo do seu oponente.\n● O monstro equipado ganha 400 ATK/DEF e, durante o seu turno, o seu oponente não pode ativar Cards de Armadilha quando o monstro equipado declarar um ataque."
+  },
+  {
+    "id": 120313006,
+    "name": "Igil, o Saqueador de Flageoletes",
+    "effectText": "[REQUISITO] Envie 1 card da sua mão para o Cemitério.\n[EFEITO] Neste turno, este card com a face para cima pode ser considerado como 2 Tributos para a Invocação-Tributo de um monstro Psíquico de VENTO em Posição de Ataque. Além disso, pode adicionar 1 monstro Psíquico de VENTO de Nível 7 do seu Cemitério à sua mão."
+  },
+  {
+    "id": 120313007,
+    "name": "Serenata Livre - Harpa Anima",
+    "effectText": "[REQUISITO] Nenhum.\n[EFEITO] Equipe esta carta a 1 monstro Psíquico de VENTO com a face para cima no seu campo como um Card de Magia de Equipamento com o seguinte efeito. Depois, se o seu oponente tiver 2 ou menos cards na mão, ele compra 3 cards.\n● O monstro equipado ganha 400 ATK/DEF e não pode ser destruído por efeitos de cards."
+  },
+  {
+    "id": 120313036,
+    "name": "Frase Prodigiosa, a Ode às Cores da Lua",
+    "effectText": "\"Frase Profética das Cores do Vento\" + \"Serenata Livre - Harpa Anima\"\nEste card pode ser Invocado por Fusão Union.\n[REQUISITO] Durante a sua Fase Principal em que Invocou este card por Invocação-Fusão.\n[EFEITO] Envie toda a mão do seu oponente para o Cemitério. Depois, cause dano ao seu oponente igual ao [número de cards enviados para o Cemitério por este efeito] × 400. Além disso, neste turno, este card causa dano de batalha perfurante. Neste turno, não pode ativar o efeito de \"Frase Prodigiosa, a Ode às Cores da Lua\"."
+  },
+  {
+    "id": 120313037,
+    "name": "Machvioray, o Turbilhão da Ária Suprema",
+    "effectText": "\"Machvio da Ária Suprema\" + \"Serenata Livre - Banjyoti\"\nEste card pode ser Invocado por Fusão Union.\n[REQUISITO] Durante a sua Fase Principal em que Invocou este card por Invocação-Fusão.\n[EFEITO] Equipe a este card 1 Card de Magia de Equipamento do seu Cemitério que possa ser equipado a ele. Depois, este card ganha 500 ATK até ao final deste turno."
+  },
+  {
+    "id": 120313038,
+    "name": "Pirata dos Ventos Marinhos Supremos",
+    "effectText": "\"Pirata dos Ventos de Apport\" + \"Serenata Livre - Plectral\"\nEste card pode ser Invocado por Fusão Union.\n[REQUISITO] Durante a sua Fase Principal em que Invocou este card por Invocação-Fusão.\n[EFEITO] Destrua 1 card no campo do seu oponente. Depois, pode olhar a mão do seu oponente. Se o fizer, pode Invocar por Invocação-Especial 1 monstro da mão dele com a face para cima no seu campo."
+  },
+  {
+    "id": 120313044,
+    "name": "Rei Mokey Mokey",
+    "effectText": "\"Mokey Mokey\" + \"Mokey Mokey\" + \"Mokey Mokey\"\n[REQUISITO] Envie este card com a face para cima do seu campo para o Cemitério.\n[EFEITO] Invoque por Invocação-Especial até 3 \"Mokey Mokey\" do seu Cemitério com a face para cima no seu campo. Neste turno, não pode ativar o efeito de \"Rei Mokey Mokey\"."
+  },
+  {
+    "id": 120313047,
+    "name": "Espírito-Possuído - Hiita",
+    "effectText": "\"Hiita, a Encantadora do Fogo\" + 1 monstro de FOGO\nEste card pode ser Invocado por Fusão de Contato.\n[REQUISITO] Nenhum.\n[EFEITO CONTÍNUO] Este card não pode ser usado como matéria para a Invocação-Fusão de \"Espírito-Possuído - Hiita\". Os seus monstros de FOGO causam dano de batalha perfurante."
+  },
+  {
+    "id": 120313051,
+    "name": "Ladrão da Felicidade em Tempo Duplo",
+    "effectText": "[REQUISITO] Num turno em que ainda não tenha ativado \"Ladrão da Felicidade em Tempo Duplo\".\n[EFEITO] Invoque por Invocação-Especial 1 monstro Psíquico de VENTO de Nível 7 do seu Cemitério em Posição de Defesa com a face para cima no seu campo. Depois, pode enviar os 3 cards do topo do seu Deck para o Cemitério. Se o fizer, pode adicionar à sua mão 1 monstro Psíquico de Nível 4 ou menos ou 1 \"Psyquip Fusion\" dentre os cards enviados para o Cemitério por este efeito."
+  },
+  {
+    "id": 120313061,
+    "name": "Parceiro Eterno",
+    "effectText": "[REQUISITO] Tem um card na sua Zona do Campo ou um Card de Magia de Campo no seu Cemitério.\n[EFEITO] Invoque por Invocação-Ritual 1 monstro Galáxia de TERRA, embaralhando no Deck, como matéria, monstros do Cemitério do seu oponente cuja soma dos Níveis seja igual ou superior ao Nível do monstro que Invocar por Invocação-Ritual. Não pode usar monstros em excesso como matéria. Neste turno, só pode atacar com monstros Galáxia de TERRA."
+  },
+  {
+    "id": 120315001,
+    "name": "Amy Mad Rare",
+    "effectText": "[REQUISITO] Envie o card do topo do seu Deck para o Cemitério.\n[EFEITO] Aumente ou diminua entre 1 e 3 o Nível de 1 monstro de Nível 4 ou mais com a face para cima no campo até ao final deste turno. Depois, pode adicionar 1 \"Beeko Mad Rare\" do seu Cemitério à sua mão. Até ao final deste turno, não pode Invocar monstros por Invocação-Especial nem ativar o efeito de \"Amy Mad Rare\"."
+  },
+  {
+    "id": 120315002,
+    "name": "Beeko Mad Rare",
+    "effectText": "[REQUISITO] Envie o card do topo do seu Deck para o Cemitério.\n[EFEITO] Aumente ou diminua entre 1 e 3 o Nível de 1 monstro de Nível 4 ou mais com a face para cima no campo até ao final deste turno. Depois, pode adicionar 1 \"Amy Mad Rare\" do seu Cemitério à sua mão. Até ao final deste turno, não pode Invocar monstros por Invocação-Especial nem ativar o efeito de \"Beeko Mad Rare\"."
+  },
+  {
+    "id": 120315003,
+    "name": "Dragão Alado do Caos",
+    "effectText": "[REQUISITO] Durante a sua Fase Principal em que Invocou este card por Invocação-Normal ou Especial.\n[EFEITO] Baixe 1 \"Ritual de Magia Negra\" do seu Cemitério na sua Zona de Magias e Armadilhas. Se ainda não comprou um card durante esta Fase Principal, também pode comprar 1 card."
+  },
+  {
+    "id": 120315004,
+    "name": "Dinamajesty Dino Dynakaiser",
+    "effectText": "Pode Invocar este card por Invocação-Tributo em Posição de Ataque ao oferecer 1 monstro Dinossauro como Tributo.\n[REQUISITO] Envie o card do topo do seu Deck para o Cemitério.\n[EFEITO] Faça com que 1 monstro com a face para cima no campo perca 800 ATK até ao final deste turno. Depois, pode adicionar 1 Monstro Máximo do Tipo Dinossauro do seu Cemitério à sua mão."
+  },
+  {
+    "id": 120315005,
+    "name": "Invocação Sacrificial",
+    "effectText": "[REQUISITO] Envie 1 monstro com a face para cima com 1600 ou mais ATK do seu campo para o Cemitério.\n[EFEITO] Invoque por Invocação-Especial 1 Monstro de Efeito da sua mão com a face para cima no seu campo. Se você enviou um Monstro de Efeito cujo Nível original é 7 ou maior para o Cemitério para cumprir o requisito, o monstro Invocado por Invocação-Especial por este efeito pode atacar monstros até 2 vezes neste turno."
   }
 ]

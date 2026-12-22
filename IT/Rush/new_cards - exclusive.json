@@ -260,6 +260,11 @@
     "effectText": "[REQUISITO] Puoi attivare questa carta durante un turno in cui non hai attivato \"Controlla-Avversario\".\n[EFFETTO A SCELTA] ● Cambia la posizione di 1 mostro scoperto sul Terreno del tuo avversario.\n● Manda 1 mostro dal tuo Terreno al Cimitero. Poi, prendi il controllo fino alla End Phase di 1 mostro scoperto sul Terreno del tuo avversario che non sia in Modalità Maximum. Quel mostro non può attaccare in questo turno."
   },
   {
+    "id": 24470,
+    "name": "Felt, l'Agnello Virtuoso",
+    "effectText": "[REQUISITO] Durante il turno in cui hai Evocato Normalmente questa carta, manda la prima carta del tuo Deck al Cimitero.\n[EFFETTO] Fino alla fine del prossimo turno del tuo avversario, nessun giocatore subisce danno da combattimento da battaglie che coinvolgono questa carta. Inoltre, se il tuo avversario ha attivato una Carta Trappola in questo turno, puoi Posizionare 1 Carta Trappola che non sia una Carta Leggenda da uno dei Cimiteri nella tua Zona Magie & Trappole. Se lo fai, puoi dichiarare solo 1 attacco in questo turno."
+  },
+  {
     "id": 24476,
     "name": "Paletta la Pittrice con i Piedi",
     "effectText": "[REQUISITO] Nessuno\n[EFFETTO] Prendi le 3 carte in fondo al tuo Deck e mostrale a entrambi i giocatori. Puoi mandare 1 mostro tra esse al Cimitero. Mischia le altre carte nel Deck. Se hai mandato un mostro al Cimitero, poi puoi far diventare l'Attributo e il Tipo di 1 mostro scoperto sul Terreno del tuo avversario uguali a quelli del mostro mandato al Cimitero da questo effetto fino alla fine del prossimo turno del tuo avversario."
@@ -317,17 +322,17 @@
   {
     "id": 120313036,
     "name": "Frase Prodigiosa, Ode ai Colori della Luna",
-    "effectText": "\"Bandiva Duo l'Elegia dei Venti Lamentosi\" + \"Open Serena - Arpa Anima\"\nQuesta carta può essere Evocata tramite Fusione Contatto.\n[REQUISITO] Durante la tua Main Phase in cui questa carta è stata Evocata tramite Fusione.\n[EFFETTO] Manda tutte le carte nella mano del tuo avversario al Cimitero. Poi, infliggi al tuo avversario danno pari a [il numero di carte mandate al Cimitero da questo effetto] x 400. Inoltre, in questo turno, gli attacchi di questa carta infliggono danno da combattimento perforante.\nIn questo turno, non puoi attivare gli effetti di \"Frase Prodigiosa, Ode ai Colori della Luna\"."
+    "effectText": "\"Frase Profetica i Colori del Vento\" + \"Open Serena - Arpa Anima\"\nQuesta carta può essere Evocata tramite Fusione Unione.\n[REQUISITO] Durante la tua Main Phase in cui questa carta è stata Evocata tramite Fusione.\n[EFFETTO] Manda tutte le carte nella mano del tuo avversario al Cimitero. Poi, infliggi al tuo avversario danno pari a [il numero di carte mandate al Cimitero da questo effetto] x 400. Inoltre, in questo turno, gli attacchi di questa carta infliggono danno da combattimento perforante.\nIn questo turno, non puoi attivare gli effetti di \"Frase Prodigiosa, Ode ai Colori della Luna\"."
   },
   {
     "id": 120313037,
     "name": "Mahavaioray, Turbine Generatore di Melodie",
-    "effectText": "\"Mahavaio il Creatore di Melodie\" + \"Open Serena - Banjyoti\"\nQuesta carta può essere Evocata tramite Fusione Contatto.\n[REQUISITO] Durante la tua Main Phase in cui questa carta è stata Evocata tramite Fusione.\n[EFFETTO] Scegli 1 Carta Magia Equipaggiamento nel tuo Cimitero che può essere equipaggiata a questa carta ed equipaggiala a questa carta. Poi, questa carta guadagna 500 ATK fino alla fine di questo turno."
+    "effectText": "\"Mahavaio il Creatore di Melodie\" + \"Open Serena - Banjyoti\"\nQuesta carta può essere Evocata tramite Fusione Unione.\n[REQUISITO] Durante la tua Main Phase in cui questa carta è stata Evocata tramite Fusione.\n[EFFETTO] Scegli 1 Carta Magia Equipaggiamento nel tuo Cimitero che può essere equipaggiata a questa carta ed equipaggiala a questa carta. Poi, questa carta guadagna 500 ATK fino alla fine di questo turno."
   },
   {
     "id": 120313038,
     "name": "Pirata dei Supremi Venti Marini Aportless",
-    "effectText": "\"Pirata dei Venti di Apport\" + \"Open Serena - Plectral\"\nQuesta carta può essere Evocata tramite Fusione Contatto.\n[REQUISITO] Durante la tua Main Phase in cui questa carta è stata Evocata tramite Fusione.\n[EFFETTO] Scegli e distruggi 1 carta sul Terreno del tuo avversario. Poi, puoi guardare la mano del tuo avversario. Se lo fai, puoi scegliere 1 mostro tra quelle carte ed Evocarlo Specialmente scoperto sul tuo Terreno."
+    "effectText": "\"Pirata dei Venti di Apport\" + \"Open Serena - Plectral\"\nQuesta carta può essere Evocata tramite Fusione Unione.\n[REQUISITO] Durante la tua Main Phase in cui questa carta è stata Evocata tramite Fusione.\n[EFFETTO] Scegli e distruggi 1 carta sul Terreno del tuo avversario. Poi, puoi guardare la mano del tuo avversario. Se lo fai, puoi scegliere 1 mostro tra quelle carte ed Evocarlo Specialmente scoperto sul tuo Terreno."
   },
   {
     "id": 120313044,
@@ -336,7 +341,7 @@
   },
   {
     "id": 120313047,
-    "name": "Posseduta dal Famiglio - Hiita",
+    "name": "Hiita Posseduta dal Famiglio",
     "effectText": "\"Hiita l'Ammaliatrice del Fuoco\" + 1 mostro (FUOCO)\nQuesta carta può essere Evocata tramite Fusione Contatto.\n[REQUISITO] Nessuno\n[EFFETTO CONTINUO] Questa carta non può essere utilizzata come materiale per l'Evocazione tramite Fusione di \"Hiita Posseduta dal Famiglio\".\nGli attacchi dei tuoi mostri (FUOCO) infliggono danno da combattimento perforante."
   },
   {
@@ -347,7 +352,7 @@
   {
     "id": 120313061,
     "name": "Partner del Cuore",
-    "effectText": "[REQUISITO] Hai una carta nella tua Zona Terreno oppure una Carta Magia Terreno nel tuo Cimitero.\n[EFFETTO] Rimetti nel Deck come materiali mostri nel Cimitero del tuo avversario fino a quando il loro Livello totale è pari o superiore al Livello del mostro da Evocare tramite Rituale, ed Evoca tramite Rituale 1 mostro (TERRA/Galassia). (Non puoi utilizzare più mostri del necessario come materiali.\nIn questo turno, non puoi attaccare, eccetto con mostri (TERRA/Galassia)."
+    "effectText": "[REQUISITO] Hai una carta nella tua Zona Terreno oppure una Carta Magia Terreno nel tuo Cimitero.\n[EFFETTO] Rimetti nel Deck come materiali mostri nel Cimitero del tuo avversario fino a quando il loro Livello totale è pari o superiore al Livello del mostro da Evocare tramite Rituale, ed Evoca tramite Rituale 1 mostro (TERRA/Galassia). (Non puoi utilizzare più mostri del necessario come materiali.)\nIn questo turno, non puoi attaccare, eccetto con mostri (TERRA/Galassia)."
   },
   {
     "id": 120315001,
@@ -361,8 +366,8 @@
   },
   {
     "id": 120315003,
-    "name": "Drago Alato del Chaos",
-    "effectText": "[REQUISITO] Durante la tua Main Phase in cui questa carta è stata Evocata Normalmente o Specialmente.\n[EFFETTO] Scegli 1 \"Rito Magia Oscura\" nel tuo Cimitero e Posizionala nella tua Zona Magie & Trappole. Poi, se non hai pescato carte durante questa Main Phase, puoi pescare 1 carta."
+    "name": "Drago Alato del Caos",
+    "effectText": "[REQUISITO] Durante la tua Main Phase in cui questa carta è stata Evocata Normalmente o Specialmente.\n[EFFETTO] Scegli 1 \"Rito Magia Oscura\" nel tuo Cimitero e Posizionalo nella tua Zona Magie & Trappole. Poi, se non hai pescato carte durante questa Main Phase, puoi pescare 1 carta."
   },
   {
     "id": 120315004,
@@ -372,6 +377,6 @@
   {
     "id": 120315005,
     "name": "Evocazione Sacrificale",
-    "effectText": "[REQUISITO] Manda 1 mostro scoperto (1600 o più ATK) dal tuo Terreno al Cimitero.\n[EFFETTO] Evoca Specialmente 1 Mostro con Effetto dalla tua mano scoperto sul tuo Terreno. Se hai mandato al Cimitero un Mostro con Effetto con Livello originale pari o superiore a 7 per soddisfare il requisito di questo effetto, il mostro Evocato Specialmente da questo effetto può attaccare 2 Mostri in questo turno."
+    "effectText": "[REQUISITO] Manda 1 mostro scoperto (1600 o più ATK) dal tuo Terreno al Cimitero.\n[EFFETTO] Evoca Specialmente 1 Mostro con Effetto dalla tua mano scoperto sul tuo Terreno. Se hai mandato al Cimitero un Mostro con Effetto con Livello originale pari o superiore a 7 per soddisfare il requisito di questo effetto, il mostro Evocato Specialmente da questo effetto può effettuare fino a 2 attacchi contro mostri in questo turno."
   }
 ]

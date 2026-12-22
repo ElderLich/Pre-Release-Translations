@@ -1,26 +1,6 @@
 {
   "language": "jp",
   "matches": {},
-  "requested_ids": [
-    120313044,
-    120313047,
-    120313061
-  ],
-  "unresolved": [
-    {
-      "id": 120313044,
-      "reason": "No complete localized card text at the verified set code (or source unavailable)",
-      "set_code": "RD/KP28-JP044"
-    },
-    {
-      "id": 120313047,
-      "reason": "No complete localized card text at the verified set code (or source unavailable)",
-      "set_code": "RD/KP28-JP047"
-    },
-    {
-      "id": 120313061,
-      "reason": "No complete localized card text at the verified set code (or source unavailable)",
-      "set_code": "RD/KP28-JP061"
-    }
-  ]
+  "requested_ids": [],
+  "unresolved": []
 }

@@ -260,6 +260,11 @@
     "effectText": "[BEDINGUNG] Du kannst diese Karte in einem Spielzug aktivieren, in dem du „Feindkontrolle“ noch nicht aktiviert hast.\n[MEHRFACHAUSWAHL-EFFEKT] ● Wähle 1 offenes Monster auf der Spielfeldseite deines Gegners und ändere seine Kampfposition.\n● Lege 1 Monster von deiner Spielfeldseite auf den Friedhof. Übernimm dann bis zur End Phase die Kontrolle über 1 offenes Monster auf der Spielfeldseite deines Gegners, das sich nicht im Maximum-Modus befindet. In diesem Spielzug kann jenes Monster nicht angreifen."
   },
   {
+    "id": 24470,
+    "name": "Felt, das tugendhafte Lamm",
+    "effectText": "[BEDINGUNG] Lege in dem Spielzug, in dem du diese Karte als Normalbeschwörung beschworen hast, die oberste Karte deines Decks auf den Friedhof.\n[EFFEKT] Bis zum Ende des nächsten Spielzugs deines Gegners erhält kein Spieler Kampfschaden aus Kämpfen mit dieser Karte. Falls dein Gegner in diesem Spielzug eine Fallenkarte aktiviert hat, kannst du zusätzlich 1 Fallenkarte, die keine Legendenkarte ist, von einem beliebigen Friedhof in deine Zauber- & Fallenzone setzen. Falls du dies tust, kannst du in diesem Spielzug nur 1 Angriff deklarieren."
+  },
+  {
     "id": 24476,
     "name": "Paletta die Fußmalerin",
     "effectText": "[BEDINGUNG] Keine\n[EFFEKT] Nimm die untersten 3 Karten deines Decks und zeige sie beiden Spielern. Du kannst 1 Monster darunter auf den Friedhof legen. Mische die übrigen Karten ins Deck. Falls du ein Monster auf den Friedhof gelegt hast, kannst du dann die Eigenschaft und den Typ von 1 offenen Monster auf der Spielfeldseite deines Gegners bis zum Ende des nächsten Spielzugs deines Gegners zur Eigenschaft und zum Typ des Monsters werden lassen, das durch diesen Effekt auf den Friedhof gelegt wurde."
@@ -288,5 +293,90 @@
     "id": 25067,
     "name": "Vampirlady",
     "effectText": "[BEDINGUNG] Keine\n[EFFEKT] Lege die oberste Karte vom Deck eines beliebigen Spielers auf den Friedhof. Dann kannst du jene Karte auf das Deck ihres Besitzers zurücklegen."
+  },
+  {
+    "id": 120313003,
+    "name": "Raub-Rebab",
+    "effectText": "[BEDINGUNG] Ändere die Kampfposition dieser Karte.\n[EFFEKT] Grabe die obersten 3 Karten deines Decks aus. Du kannst deiner Hand von den ausgegrabenen Karten bis zu 1 WIND Psi-Monster und bis zu 1 Ausrüstungszauberkarte hinzufügen. Lege die übrigen Karten in beliebiger Reihenfolge unters Deck. Du kannst in diesem Spielzug den Effekt von \"Raub-Rebab\" nicht aktivieren."
+  },
+  {
+    "id": 120313004,
+    "name": "Freie Serenade - Banjyoti",
+    "effectText": "[BEDINGUNG] Keine\n[EFFEKT] Rüste 1 offenes WIND Psi-Monster auf deiner Spielfeldseite mit dieser Karte als Ausrüstungszauberkarte mit dem folgenden Effekt aus. Danach kannst du 1 WIND Psi-Effektmonster der Stufe 7 als Spezialbeschwörung von deiner Hand offen auf deine Spielfeldseite beschwören.\n● Das ausgerüstete Monster erhält 600 ATK/DEF."
+  },
+  {
+    "id": 120313005,
+    "name": "Freie Serenade - Plectral",
+    "effectText": "[BEDINGUNG] Keine\n[EFFEKT] Rüste 1 offenes WIND Psi-Monster auf deiner Spielfeldseite mit dieser Karte als Ausrüstungszauberkarte mit dem folgenden Effekt aus. Danach kannst du 1 offene Zauberkarte auf der Spielfeldseite deines Gegners zerstören.\n● Das ausgerüstete Monster erhält 400 ATK/DEF, zusätzlich kann dein Gegner während deines Spielzugs keine Fallenkarten aktivieren, wenn das ausgerüstete Monster einen Angriff deklariert."
+  },
+  {
+    "id": 120313006,
+    "name": "Igil der Flageolett-Räuber",
+    "effectText": "[BEDINGUNG] Lege 1 Karte von deiner Hand auf den Friedhof.\n[EFFEKT] In diesem Spielzug kann diese offene Karte als 2 Tribute für die Tributbeschwörung eines WIND Psi-Monsters in Angriffsposition behandelt werden. Zusätzlich kannst du deiner Hand 1 WIND Psi-Monster der Stufe 7 von deinem Friedhof hinzufügen."
+  },
+  {
+    "id": 120313007,
+    "name": "Freie Serenade - Harpa Anima",
+    "effectText": "[BEDINGUNG] Keine\n[EFFEKT] Rüste 1 offenes WIND Psi-Monster auf deiner Spielfeldseite mit dieser Karte als Ausrüstungszauberkarte mit dem folgenden Effekt aus. Falls dein Gegner 2 oder weniger Karten in seiner Hand hat, zieht er dann 3 Karten.\n● Das ausgerüstete Monster erhält 400 ATK/DEF und kann nicht durch Karteneffekte zerstört werden."
+  },
+  {
+    "id": 120313036,
+    "name": "Prodigy Phrase, die Ode an die Farben des Mondes",
+    "effectText": "\"Prophecy Phrase die Farben des Windes\" + \"Freie Serenade - Harpa Anima\"\nDiese Karte kann als Union-Fusion beschworen werden.\n[BEDINGUNG] Während deiner Main Phase, in der du diese Karte als Fusionsbeschwörung beschworen hast.\n[EFFEKT] Lege die gesamte Hand deines Gegners auf den Friedhof. Füge deinem Gegner danach Schaden in Höhe der Anzahl der durch diesen Effekt auf den Friedhof gelegten Karten × 400 zu. Zusätzlich fügt diese Karte in diesem Spielzug durchschlagenden Kampfschaden zu. Du kannst in diesem Spielzug den Effekt von \"Prodigy Phrase, die Ode an die Farben des Mondes\" nicht aktivieren."
+  },
+  {
+    "id": 120313037,
+    "name": "Machvioray, der Wirbelwind der ultimativen Arie",
+    "effectText": "\"Machvio der ultimativen Arie\" + \"Freie Serenade - Banjyoti\"\nDiese Karte kann als Union-Fusion beschworen werden.\n[BEDINGUNG] Während deiner Main Phase, in der du diese Karte als Fusionsbeschwörung beschworen hast.\n[EFFEKT] Rüste diese Karte mit 1 Ausrüstungszauberkarte von deinem Friedhof aus, mit der sie ausgerüstet werden kann. Danach erhält diese Karte bis zum Ende dieses Spielzugs 500 ATK."
+  },
+  {
+    "id": 120313038,
+    "name": "Pirat der entfesselten Meereswinde",
+    "effectText": "\"Pirat der Apport Winds\" + \"Freie Serenade - Plectral\"\nDiese Karte kann als Union-Fusion beschworen werden.\n[BEDINGUNG] Während deiner Main Phase, in der du diese Karte als Fusionsbeschwörung beschworen hast.\n[EFFEKT] Zerstöre 1 Karte auf der Spielfeldseite deines Gegners. Danach kannst du dir die Hand deines Gegners ansehen. Falls du dies tust, kannst du 1 Monster von seiner Hand als Spezialbeschwörung offen auf deine Spielfeldseite beschwören."
+  },
+  {
+    "id": 120313044,
+    "name": "König der Mokey Mokey",
+    "effectText": "\"Mokey Mokey\" + \"Mokey Mokey\" + \"Mokey Mokey\"\n[BEDINGUNG] Lege diese offene Karte von deiner Spielfeldseite auf den Friedhof.\n[EFFEKT] Beschwöre bis zu 3 \"Mokey Mokey\" als Spezialbeschwörung von deinem Friedhof offen auf deine Spielfeldseite. Du kannst in diesem Spielzug den Effekt von \"König der Mokey Mokey\" nicht aktivieren."
+  },
+  {
+    "id": 120313047,
+    "name": "Hiita mit ihrem Vertrauten",
+    "effectText": "\"Hiita, die Feuerverzaubererin\" + 1 FEUER Monster\nDiese Karte kann als Kontaktfusion beschworen werden.\n[BEDINGUNG] Keine\n[DAUEREFFEKT] Diese Karte kann nicht als Material für die Fusionsbeschwörung von \"Hiita mit ihrem Vertrauten\" verwendet werden. Deine FEUER Monster fügen durchschlagenden Kampfschaden zu."
+  },
+  {
+    "id": 120313051,
+    "name": "Glücksdieb im doppelten Tempo",
+    "effectText": "[BEDINGUNG] Du kannst diese Karte in einem Spielzug aktivieren, in dem du \"Glücksdieb im doppelten Tempo\" noch nicht aktiviert hast.\n[EFFEKT] Beschwöre 1 WIND Psi-Monster der Stufe 7 als Spezialbeschwörung von deinem Friedhof in offener Verteidigungsposition auf deine Spielfeldseite. Danach kannst du die obersten 3 Karten deines Decks auf den Friedhof legen. Falls du dies tust, kannst du deiner Hand von den auf den Friedhof gelegten Karten 1 Psi-Monster der Stufe 4 oder niedriger oder 1 \"Psyquip-Fusion\" hinzufügen."
+  },
+  {
+    "id": 120313061,
+    "name": "Ewiger Partner",
+    "effectText": "[BEDINGUNG] Du hast eine Karte in deiner Spielfeldzone oder eine Spielfeldzauberkarte in deinem Friedhof.\n[EFFEKT] Beschwöre 1 ERDE Galaxie-Monster als Ritualbeschwörung, indem du Monster vom Friedhof deines Gegners als Material ins Deck mischst, deren gemeinsame Stufe größer oder gleich der Stufe des Monsters ist, das du als Ritualbeschwörung beschwörst. Du kannst keine überzähligen Monster als Material verwenden. In diesem Spielzug kannst du nur mit ERDE Galaxie-Monstern angreifen."
+  },
+  {
+    "id": 120315001,
+    "name": "Mad Rare Amy",
+    "effectText": "[BEDINGUNG] Lege die oberste Karte deines Decks auf den Friedhof.\n[EFFEKT] Erhöhe oder verringere die Stufe von 1 offenen Monster der Stufe 4 oder höher auf einer beliebigen Spielfeldseite bis zum Ende dieses Spielzugs um 1 bis 3. Danach kannst du deiner Hand 1 \"Mad Rare Beeko\" von deinem Friedhof hinzufügen. Nach der Aktivierung dieses Effekts kannst du bis zum Ende dieses Spielzugs keine Monster als Spezialbeschwörung beschwören und den Effekt von \"Mad Rare Amy\" nicht aktivieren."
+  },
+  {
+    "id": 120315002,
+    "name": "Mad Rare Beeko",
+    "effectText": "[BEDINGUNG] Lege die oberste Karte deines Decks auf den Friedhof.\n[EFFEKT] Erhöhe oder verringere die Stufe von 1 offenen Monster der Stufe 4 oder höher auf einer beliebigen Spielfeldseite bis zum Ende dieses Spielzugs um 1 bis 3. Danach kannst du deiner Hand 1 \"Mad Rare Amy\" von deinem Friedhof hinzufügen. Nach der Aktivierung dieses Effekts kannst du bis zum Ende dieses Spielzugs keine Monster als Spezialbeschwörung beschwören und den Effekt von \"Mad Rare Beeko\" nicht aktivieren."
+  },
+  {
+    "id": 120315003,
+    "name": "Geflügelter Drache des Chaos",
+    "effectText": "[BEDINGUNG] Während deiner Main Phase, in der du diese Karte als Normal- oder Spezialbeschwörung beschworen hast.\n[EFFEKT] Setze 1 \"Schwarzes magisches Ritual\" von deinem Friedhof in deine Zauber- und Fallenzone. Falls du während dieser Main Phase noch keine Karte gezogen hast, kannst du dann 1 Karte ziehen."
+  },
+  {
+    "id": 120315004,
+    "name": "Dynamajesty Dino Dynakaiser",
+    "effectText": "Du kannst diese Karte als Tributbeschwörung in Angriffsposition beschwören, indem du 1 Dinosaurier-Monster als Tribut anbietest.\n[BEDINGUNG] Lege die oberste Karte deines Decks auf den Friedhof.\n[EFFEKT] Lasse 1 offenes Monster auf dem Spielfeld bis zum Ende dieses Spielzugs 800 ATK verlieren. Danach kannst du deiner Hand 1 Dinosaurier-Maximum-Monster von deinem Friedhof hinzufügen."
+  },
+  {
+    "id": 120315005,
+    "name": "Opferbeschwörung",
+    "effectText": "[BEDINGUNG] Lege 1 offenes Monster mit 1600 oder mehr ATK von deiner Spielfeldseite auf den Friedhof.\n[EFFEKT] Beschwöre 1 Effektmonster als Spezialbeschwörung von deiner Hand offen auf deine Spielfeldseite. Falls du ein Effektmonster mit einer Grund-Stufe von 7 oder höher auf den Friedhof gelegt hast, um die Bedingung zu erfüllen, kann das durch diesen Effekt als Spezialbeschwörung beschworene Monster in diesem Spielzug bis zu 2 Angriffe auf Monster durchführen."
   }
 ]

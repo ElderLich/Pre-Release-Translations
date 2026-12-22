@@ -260,6 +260,11 @@
     "effectText": "[REQUIREMENT] During a turn you have not activated \"Enemy Controller\".\n[MULTI-CHOICE EFFECT] ●Change the battle position of 1 face-up monster on your opponent's field.\n●Send 1 monster from your field to the Graveyard. Then, take control of 1 face-up monster on your opponent's field that is not in Maximum Mode until the End Phase. This turn, that monster cannot attack."
   },
   {
+    "id": 24470,
+    "name": "Felt the Virtuous Lamb",
+    "effectText": "[REQUIREMENT] During the turn you Normal Summoned this card, send the top card of your Deck to the Graveyard.\n[EFFECT] Until the end of your opponent's next turn, neither player takes battle damage from battles involving this card. Then, if your opponent activated a Trap Card this turn, you can Set 1 non-Legend Trap Card from either Graveyard to your Spell & Trap Zone. If you do, you can only declare an attack once this turn."
+  },
+  {
     "id": 24476,
     "name": "Paletta the Foot Painter",
     "effectText": "[REQUIREMENT] None\n[EFFECT] Take the bottom 3 cards of your Deck and show them. You can send 1 monster among the shown cards to the Graveyard. Shuffle the other cards into the Deck. Then, if you sent a monster to the Graveyard, you can make the Attribute and Type of 1 face-up monster on your opponent's field become the Attribute and Type of the monster sent to the Graveyard by this effect until the end of your opponent's next turn."
@@ -312,7 +317,7 @@
   {
     "id": 120313007,
     "name": "Open Serena - Harpa Anima",
-    "effectText": "[REQUIREMENT] None\n[EFFECT] Equip this card to 1 face-up WIND Attribute Psychic Type monster on your field as an Equip Spell Card with the following effect. Then, if your opponent has 2 or less cards in their hand, they draw 3 cards.\n●The equipped monster gains 400 ATK/DEF, and cannot be destroyed by card effects."
+    "effectText": "[REQUIREMENT] None\n[EFFECT] Equip this card to 1 face-up WIND Attribute Psychic Type monster on your field as an Equip Spell Card with the following effect. Then, if your opponent has 2 or fewer cards in their hand, they draw 3 cards.\n●The equipped monster gains 400 ATK/DEF, and cannot be destroyed by card effects."
   },
   {
     "id": 120313036,
@@ -322,7 +327,7 @@
   {
     "id": 120313037,
     "name": "Mahavaioray the Melody Maker Whirlwind",
-    "effectText": "\"Mahavaio the Melody Maker\" + \"Open Serena - Banjyoti\"\nThis card can be Union Fusioned.\n[REQUIREMENT] During your Main Phase that you Fusion Summoned this card.\n[EFFECT] Equip 1 Equip Spell Card from your Graveyard to this card that can equip to it. Then, this card gains 500 ATK until the end of this turn."
+    "effectText": "\"Mahavaio the Melody Maker\" + \"Open Serena - Banjyoti\"\nThis card can be Union Fusioned.\n[REQUIREMENT] During your Main Phase that you Fusion Summoned this card.\n[EFFECT] Equip this card with 1 Equip Spell Card from your Graveyard that can be equipped to it. Then, this card gains 500 ATK until the end of this turn."
   },
   {
     "id": 120313038,
@@ -342,12 +347,12 @@
   {
     "id": 120313051,
     "name": "Doubletime Bliss Thief",
-    "effectText": "[REQUIREMENT] During a turn you have not activated \"Doubletime Bliss Thief\".\n[EFFECT] Special Summon 1 Level 7 WIND Attribute Psychic Type monster from your Graveyard to your field in face-up Defense Position. Then, you can send the top 3 cards of your Deck to the Graveyard. If you do, you can add to your hand 1 Level 4 or lower WIND Attribute Psychic Type monster or 1 \"Psyquip Fusion\" from among the cards sent."
+    "effectText": "[REQUIREMENT] During a turn you have not activated \"Doubletime Bliss Thief\".\n[EFFECT] Special Summon 1 Level 7 WIND Attribute Psychic Type monster from your Graveyard to your field in face-up Defense Position. Then, you can send the top 3 cards of your Deck to the Graveyard. If you do, you can add to your hand 1 Level 4 or lower Psychic Type monster or 1 \"Psyquip Fusion\" from among the cards sent."
   },
   {
     "id": 120313061,
     "name": "Ever Partner",
-    "effectText": "[REQUIREMENT] You have a card in your Field Zone or a Field Spell Card in your Graveyard.\n[EFFECT] Ritual Summon an EARTH Attribute Galaxy Type monster by shuffling monsters whose total Levels equal or exceed the Level of the monster you Ritual Summon from your opponent's Graveyard into the Deck as material (cannot use additional monsters as material). This turn, you can only attack with EARTH Attribute Galaxy Type monsters."
+    "effectText": "[REQUIREMENT] You have a card in your Field Zone or a Field Spell Card in your Graveyard.\n[EFFECT] Ritual Summon an EARTH Attribute Galaxy Type monster by shuffling monsters from your opponent's Graveyard into the Deck as material. Their total Levels must equal or exceed the Level of the monster you Ritual Summon. You cannot use more monsters than necessary. This turn, you can only attack with EARTH Attribute Galaxy Type monsters."
   },
   {
     "id": 120315001,
@@ -362,7 +367,7 @@
   {
     "id": 120315003,
     "name": "Chaos Winged Dragon",
-    "effectText": "[REQUIREMENT] During your Main Phase that you Normal or Special Summoned this card.\n[EFFECT] Set 1 \"Black Magic Ritual\" from your Graveyard to your Spell & Trap Zone. If you have not drawn a card during the Main Phase, you can also draw 1 card."
+    "effectText": "[REQUIREMENT] During your Main Phase that you Normal or Special Summoned this card.\n[EFFECT] Set 1 \"Black Magic Ritual\" from your Graveyard to your Spell & Trap Zone. If you have not drawn a card during this Main Phase, you can also draw 1 card."
   },
   {
     "id": 120315004,

@@ -260,6 +260,11 @@
     "effectText": "[CONDITION] Durant un tour où vous n'avez pas activé \"Contrôleur d'Ennemi\".\n[EFFET MULTI-CHOIX] ● Changez la position de combat d'1 monstre face recto sur le Terrain de votre adversaire.\n● Envoyez 1 monstre depuis votre Terrain au Cimetière. Ensuite, prenez le contrôle d'1 monstre face recto sur le Terrain de votre adversaire qui n'est pas en Mode Maximum jusqu'à la End Phase. Ce tour, le monstre ne peut pas attaquer."
   },
   {
+    "id": 24470,
+    "name": "Felt l'Agneau Vertueux",
+    "effectText": "[CONDITION] Durant le tour où vous avez Invoqué Normalement cette carte, envoyez la carte du dessus de votre Deck au Cimetière.\n[EFFET] Jusqu'à la fin du prochain tour de votre adversaire, aucun joueur ne reçoit de dommages de combat lors des combats impliquant cette carte. Ensuite, si votre adversaire a activé une Carte Piège ce tour, vous pouvez Poser 1 Carte Piège non-Légende depuis l'un des Cimetières dans votre Zone Magie & Piège. Si vous le faites, vous ne pouvez déclarer qu'une seule attaque ce tour."
+  },
+  {
     "id": 24476,
     "name": "Paletta le Peintre aux Pieds",
     "effectText": "[CONDITION] Aucune\n[EFFET] Prenez les 3 cartes du dessous de votre Deck et montrez-les. Vous pouvez envoyer 1 monstre parmi les cartes montrées au Cimetière. Mélangez les autres cartes dans le Deck. Ensuite, si vous avez envoyé un monstre au Cimetière, vous pouvez choisir 1 monstre face recto sur le Terrain de votre adversaire. Jusqu'à la fin du prochain tour de votre adversaire, son Attribut et son Type deviennent ceux du monstre envoyé au Cimetière par cet effet."
@@ -302,7 +307,7 @@
   {
     "id": 120313005,
     "name": "Sérénade Libératrice - Plectrale",
-    "effectText": "[CONDITION] Aucune\n[EFFET] Équipez cette carte à 1 monstre de Type Psychique possédant l'Attribut VENT face recto sur votre Terrain comme Carte Magie d'Équipement avec l'effet suivant. Ensuite, vous pouvez détruire 1 Carte Magie face recto sur le Terrain de votre adversaire.\n●Le monstre équipé gagne 400 ATK/DEF, et durant votre tour, votre adversaire ne peut pas activer de Cartes Piège lorsqu'il déclare une attaque."
+    "effectText": "[CONDITION] Aucune\n[EFFET] Équipez cette carte à 1 monstre de Type Psychique possédant l'Attribut VENT face recto sur votre Terrain comme Carte Magie d'Équipement avec l'effet suivant. Ensuite, vous pouvez détruire 1 Carte Magie face recto sur le Terrain de votre adversaire.\n●Le monstre équipé gagne 400 ATK/DEF, et durant votre tour, votre adversaire ne peut pas activer de Cartes Piège lorsque le monstre équipé déclare une attaque."
   },
   {
     "id": 120313006,
@@ -317,12 +322,12 @@
   {
     "id": 120313036,
     "name": "Phrase Prodigieuse l'Ode aux Couleurs de la Lune",
-    "effectText": "\"Phrase Prophétique les Couleurs du Vent\" + \"Sérénade Libératrice - Harpa Anima\"\nCette carte peut être Union Fusionnée.\n[CONDITION] Durant votre Main Phase où vous avez Invoqué par Fusion cette carte.\n[EFFET] Envoyez toute la main de votre adversaire au Cimetière. Ensuite, infligez des dommages à votre adversaire égaux au [nombre de cartes envoyées au Cimetière par cet effet] x 400. Également, cette carte inflige des dommages de combat perçants. Ce tour, vous ne pouvez pas activer l'effet de \"Phrase Prodigieuse l'Ode aux Couleurs de la Lune\"."
+    "effectText": "\"Phrase Prophétique les Couleurs du Vent\" + \"Sérénade Libératrice - Harpa Anima\"\nCette carte peut être Union Fusionnée.\n[CONDITION] Durant votre Main Phase où vous avez Invoqué par Fusion cette carte.\n[EFFET] Envoyez toute la main de votre adversaire au Cimetière. Ensuite, infligez des dommages à votre adversaire égaux au [nombre de cartes envoyées au Cimetière par cet effet] x 400. De plus, ce tour, cette carte inflige des dommages de combat perçants. Ce tour, vous ne pouvez pas activer l'effet de \"Phrase Prodigieuse l'Ode aux Couleurs de la Lune\"."
   },
   {
     "id": 120313037,
     "name": "Mahavaiorayon le Tourbillon Créateur de Mélodies",
-    "effectText": "\"Mahavaio la Créatrice de Mélodies\" + \"Sérénade Libératrice - Banjyotin\"\nCette carte peut être Union Fusionnée.\n[CONDITION] Durant votre Main Phase où vous avez Invoqué par Fusion cette carte.\n[EFFET] Équipez 1 Carte Magie d'Équipement depuis votre Cimetière à cette carte qui peut lui être équipée. Ensuite, cette carte gagne 500 ATK jusqu'à la fin de ce tour."
+    "effectText": "\"Mahavaio la Créatrice de Mélodies\" + \"Sérénade Libératrice - Banjyotin\"\nCette carte peut être Union Fusionnée.\n[CONDITION] Durant votre Main Phase où vous avez Invoqué par Fusion cette carte.\n[EFFET] Équipez cette carte avec 1 Carte Magie d'Équipement depuis votre Cimetière qui peut lui être équipée. Ensuite, cette carte gagne 500 ATK jusqu'à la fin de ce tour."
   },
   {
     "id": 120313038,
@@ -342,27 +347,27 @@
   {
     "id": 120313051,
     "name": "Voleuse Bienheureuse à Double Tempo",
-    "effectText": "[CONDITION] Durant un tour où vous n'avez pas activé \"Voleuse Bienheureuse à Double Tempo\".\n[EFFET] Invoquez Spécialement 1 monstre de Type Psychique possédant l'Attribut VENT de Niveau 7 depuis votre Cimetière sur votre Terrain en Position de Défense face recto. Ensuite, vous pouvez envoyer les 3 cartes du dessus de votre Deck au Cimetière. Si vous le faites, vous pouvez ajouter 1 monstre de Type Psychique possédant l'Attribut VENT de max. Niveau 4 ou 1 \"Fusion Psyquipement\" parmi les cartes envoyées au Cimetière par cet effet à votre main."
+    "effectText": "[CONDITION] Durant un tour où vous n'avez pas activé \"Voleuse Bienheureuse à Double Tempo\".\n[EFFET] Invoquez Spécialement 1 monstre de Type Psychique possédant l'Attribut VENT de Niveau 7 depuis votre Cimetière sur votre Terrain en Position de Défense face recto. Ensuite, vous pouvez envoyer les 3 cartes du dessus de votre Deck au Cimetière. Si vous le faites, vous pouvez ajouter 1 monstre de Type Psychique de max. Niveau 4 ou 1 \"Fusion Psyquipement\" parmi les cartes envoyées au Cimetière par cet effet à votre main."
   },
   {
     "id": 120313061,
     "name": "Partenaire Éternel",
-    "effectText": "[CONDITION] Vous avez une carte dans votre Zone Terrain ou une Carte Magie de Terrain dans votre Cimetière.\n[EFFET] Invoquez Rituellement un monstre de Type Galaxie possédant l'Attribut TERRE en mélangeant des monstres dont la somme des Niveaux est supérieure ou égale au Niveau du monstre que vous Invoquez Rituellement depuis le Cimetière de votre adversaire dans le Deck comme Matériel (impossible d'utiliser des monstres supplémentaires comme Matériel). Ce tour, vous pouvez uniquement attaquer avec des monstres de Type Galaxie possédant l'Attribut TERRE."
+    "effectText": "[CONDITION] Vous avez une carte dans votre Zone Terrain ou une Carte Magie de Terrain dans votre Cimetière.\n[EFFET] Invoquez Rituellement un monstre de Type Galaxie possédant l'Attribut TERRE en mélangeant dans le Deck des monstres du Cimetière de votre adversaire comme Matériels. La somme de leurs Niveaux doit être supérieure ou égale au Niveau du monstre que vous Invoquez Rituellement. Vous ne pouvez pas utiliser plus de monstres que nécessaire. Ce tour, vous pouvez uniquement attaquer avec des monstres de Type Galaxie possédant l'Attribut TERRE."
   },
   {
     "id": 120315001,
     "name": "Amy Rhéa Folle",
-    "effectText": "[CONDITION] Envoyez la carte du dessus de votre Deck au Cimetière.\n[EFFET] Augmentez ou réduisez le Niveau d'1 monstre de min. Niveau 4 sur le Terrain de 1 à 3 jusqu'à la fin de ce tour. Ensuite, vous pouvez ajouter 1 \"Beeko Rhéa Folle\" depuis votre Cimetière à votre main. Jusqu'à la fin de ce tour, vous ne pouvez ni Invoquer Spécialement de monstres ni activer l'effet de \"Amy Rhéa Folle\"."
+    "effectText": "[CONDITION] Envoyez la carte du dessus de votre Deck au Cimetière.\n[EFFET] Augmentez ou réduisez le Niveau d'1 monstre face recto de min. Niveau 4 sur le Terrain de 1 à 3 jusqu'à la fin de ce tour. Ensuite, vous pouvez ajouter 1 \"Beeko Rhéa Folle\" depuis votre Cimetière à votre main. Jusqu'à la fin de ce tour, vous ne pouvez ni Invoquer Spécialement de monstres ni activer l'effet de \"Amy Rhéa Folle\"."
   },
   {
     "id": 120315002,
     "name": "Beeko Rhéa Folle",
-    "effectText": "[CONDITION] Envoyez la carte du dessus de votre Deck au Cimetière.\n[EFFET] Augmentez ou réduisez le Niveau d'1 monstre de min. Niveau 4 sur le Terrain de 1 à 3 jusqu'à la fin de ce tour. Ensuite, vous pouvez ajouter 1 \"Amy Rhéa Folle\" depuis votre Cimetière à votre main. Jusqu'à la fin de ce tour, vous ne pouvez ni Invoquer Spécialement de monstres ni activer l'effet de \"Beeko Rhéa Folle\"."
+    "effectText": "[CONDITION] Envoyez la carte du dessus de votre Deck au Cimetière.\n[EFFET] Augmentez ou réduisez le Niveau d'1 monstre face recto de min. Niveau 4 sur le Terrain de 1 à 3 jusqu'à la fin de ce tour. Ensuite, vous pouvez ajouter 1 \"Amy Rhéa Folle\" depuis votre Cimetière à votre main. Jusqu'à la fin de ce tour, vous ne pouvez ni Invoquer Spécialement de monstres ni activer l'effet de \"Beeko Rhéa Folle\"."
   },
   {
     "id": 120315003,
     "name": "Dragon Ailé du Chaos",
-    "effectText": "[CONDITION] Durant votre Main Phase où vous avez Invoqué Normalement ou Spécialement cette carte.\n[EFFET] Posez 1 \"Rituel de Magie Noire\" de votre Cimetière dans votre Zone Magie & Piège. Si vous n'avez pas pioché de carte pendant la Main Phase, vous pouvez aussi piocher 1 carte."
+    "effectText": "[CONDITION] Durant votre Main Phase où vous avez Invoqué Normalement ou Spécialement cette carte.\n[EFFET] Posez 1 \"Rituel de Magie Noire\" de votre Cimetière dans votre Zone Magie & Piège. Si vous n'avez pas pioché de carte pendant cette Main Phase, vous pouvez aussi piocher 1 carte."
   },
   {
     "id": 120315004,

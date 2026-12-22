@@ -158,7 +158,17 @@
     }
   },
   "built_locales": [
-    "ZH-CN"
+    "DE",
+    "EN",
+    "ES",
+    "FR",
+    "IT",
+    "JP",
+    "KR",
+    "PT",
+    "TH",
+    "ZH-CN",
+    "ZH-TW"
   ],
   "card_ids": [
     120109070,
@@ -239,21 +249,10 @@
     120315005
   ],
   "excluded_ids": [],
-  "local_inputs_sha256": "ed31fbb3cc778e4f2b5b48bfc087a771a35c74bf2f4a15102503d4af7c2440b3",
+  "local_inputs_sha256": "4c7715325bbf90f32f470adbb90fb7e8be58092f30c3dbd910a1ffc70979809c",
   "next_reprint_release": "2027-02-13T00:00:00+09:00",
   "patch_sha256": "5f33fd78b6f428acf88e97b45ac3e107cc6a1c8b300397d16e118c56c7676850",
-  "pending_locales": {
-    "DE": 18,
-    "EN": 11,
-    "ES": 3,
-    "FR": 11,
-    "IT": 1,
-    "JP": 13,
-    "KR": 18,
-    "PT": 18,
-    "TH": 11,
-    "ZH-TW": 18
-  },
+  "pending_locales": {},
   "source_fingerprint": "61c181ac5d89aa92ee74fcd9da8f2ca182f38b539676cb7bb1a02aad285f48b7",
   "source_revision": "c66d7aaba6fbd43a3c95dee4dab338579554c3c5",
   "text_sha256": {
