@@ -1,9 +1,32 @@
 {
   "language": "fr",
   "mode": "fill",
-  "candidates": 0,
+  "candidates": 2,
   "matched": 0,
-  "unmatched_ids": [],
-  "unresolved": [],
+  "unmatched_ids": [
+    100262401,
+    101308041,
+    101308064
+  ],
+  "unresolved": [
+    {
+      "id": 100262401,
+      "name": "有为转变之努恩",
+      "set_code": null,
+      "reason": "No printed set code mapping"
+    },
+    {
+      "id": 101308041,
+      "name": "盈彩月夜之天 西艾萝-开牌决胜",
+      "set_code": "PASO-JP041",
+      "reason": "No source card page found"
+    },
+    {
+      "id": 101308064,
+      "name": "盈彩月夜之闪烁",
+      "set_code": "PASO-JP064",
+      "reason": "No source card page found"
+    }
+  ],
   "matches": {}
 }
