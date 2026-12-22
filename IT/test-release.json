@@ -1,127 +1,127 @@
 [
   {
-    "name": "有为转变之努恩",
-    "desc": "萨满以锁链一般连绵不断的话语传达神谕。据说，奇妙歌谣中出现的那些名字，都是掌握着多次元宇宙命运的拼图碎片。为了开启新的次元，就让这首歌成为宣告终结的歌谣吧。\r\n——「幸运之兽」「炎之龙马」「宇宙的来访者」「异形之诗」「缠雷之剑」「鸟魔人」「诅咒的末路」「寂静天使」「未解明之犬」「虚之观测者」「醒转之龙」\r\n……将它们连接起来，吟唱吧，有为转变♪",
+    "name": "Suora dell'Eterno Decadimento",
+    "desc": "Una sciamana che annuncia profezie e disegni della divina provvidenza, con parole intrecciate come anelli di una catena. Si dice che gli esseri che compaiono nel suo misterioso canto siano le pedine che recano in sé il destino del multiverso. È un canto che preannuncia la fine, poiché apre la via a una nuova dimensione.\n\r\n«La bestia della buona sorte» «Il destriero draconico ardente» «Il visitatore dallo spazio profondo» «Il poema aberrante» «La spada avvolta dai fulmini» «Il sinistro spirito dell'uccello e dell'uomo» «Il fato maledetto» «L'angelo dell'eterno silenzio» «Il cane misterioso» «L'osservatore del vuoto» «Il drago del risveglio»\r\n\n\n...Si riuniranno e grideranno che ogni cosa dovrà cambiare ♪",
     "overallString": "[Mostro|Normale] Illusione/Oscurità  [★2] 0/0",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100262401.jpg?version=19.7"
   },
   {
-    "name": "盈彩月夜之天 西艾萝-开牌决胜",
-    "desc": "7星怪兽×2只以上\r\n①：自己·对方的战斗阶段开始时才能发动。从自己的卡组上面·手卡把合计2张卡作为这张卡的超量素材。那之后，可以把以下任意1种组合的超量素材取除。那个场合，再适用那个效果。\r\n●7星怪兽2只：这张卡的攻击力直到回合结束时变成2倍。\r\n●同名卡3张：对方失去3000基本分。\r\n●卡名不同的「盈彩月夜」卡5张：这个回合，这张卡的攻击力变成5000，在同1次的战斗阶段中可以作5次攻击。",
+    "name": "Cielo, il Paradiso di Raise Moon - All In!",
+    "desc": "2+ mostri di Livello 7\r\nAll'inizio della Battle Phase tua o del tuo avversario: Attacca a questa carta come materiali Xyz un totale di 2 carte dalla cima del tuo Deck e/o dalla tua mano. Poi, puoi staccare da questa carta una qualsiasi delle seguenti combinazioni di materiali Xyz. Se lo fai, applica il relativo effetto.\r\n● 2 mostri di Livello 7: L'ATK di questa carta raddoppia fino alla fine di questo turno.\r\n● 3 carte con lo stesso nome: Il tuo avversario perde 3000 LP.\r\n● 5 carte \"Raise Moon\" con nomi diversi: In questo turno, l'ATK di questa carta diventa 5000 ed essa può effettuare 5 attacchi durante una singola Battle Phase.",
     "overallString": "[Mostro|Effetto|Xyz] Incantatore/Luce  [☆7] 2100/2100",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308041.jpg?version=19.7"
   },
   {
-    "name": "盈彩月夜之闪烁",
-    "desc": "把这张卡发动的决斗中，自己不能用抽卡以外的方法从卡组把卡加入手卡。\r\n①：这个回合对方是已把怪兽的效果发动的场合，可以从以下效果选择1个发动（这个卡名的以下效果1回合各能选择1次）。\r\n●自己抽2张。\r\n●以对方场上1张卡为对象才能发动（对方不能对应这张卡的发动把作为对象的卡的效果发动）。那张卡回到卡组最下面，自己抽1张。",
+    "name": "Luci Scintillanti del Raise Moon",
+    "desc": "Se il tuo avversario ha attivato un effetto di mostro in questo turno, puoi attivare 1 dei seguenti effetti, ma puoi usare ognuno dei seguenti effetti di \"Luci Scintillanti del Raise Moon\" una sola volta per turno.\n● Pesca 2 carte.\n● Scegli come bersaglio 1 carta controllata dal tuo avversario (il tuo avversario non può attivare gli effetti della carta scelta come bersaglio in risposta all'attivazione di questa carta); metti quella carta in fondo al Deck e pesca 1 carta.\nNon puoi aggiungere carte dal tuo Deck alla tua mano, eccetto pescandole, nel Duello in cui attivi questa carta.",
     "overallString": "[Magia]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308064.jpg?version=19.7"
   },
   {
-    "name": "薯薯与片片～海苔盐味～",
-    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：这张卡召唤·特殊召唤的场合，支付200基本分，以自己墓地1张卡为对象才能发动。那张卡回到卡组最下面。那之后，可以从卡组把1张「魂之开封」或「来自农园的配送」加入手卡。\r\n②：自己主要阶段才能发动。从手卡·卡组把1只「薯薯与片片」特殊召唤。",
+    "name": "Patata e Patatina - Gusto Alghe e Sale",
+    "desc": "Se questa carta viene Evocata Normalmente o Specialmente: Puoi pagare 200 LP, poi scegliere come bersaglio 1 carta nel tuo Cimitero; mettila in fondo al Deck, poi puoi aggiungere 1 \"Desigillamento dell'Anima\" o \"Consegna della Fattoria\" dal tuo Deck alla tua mano.\nDurante la tua Main Phase: Puoi Evocare Specialmente 1 \"Patata e Patatina\" dalla tua mano o Deck.\nPuoi utilizzare ogni effetto di \"Patata e Patatina - Gusto Alghe e Sale\" una sola volta per turno.",
     "overallString": "[Mostro|Effetto] Pianta/Terra  [★2] 200/200",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100279001.jpg?version=19.7"
   },
   {
-    "name": "精灵兽 迪亚邦德",
-    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：这张卡在手卡存在的场合，以场上1只怪兽为对象才能发动。那只怪兽破坏，这张卡特殊召唤。这个回合，自己不是恶魔族·不死族怪兽不能特殊召唤。\r\n②：这张卡特殊召唤的场合才能发动。从卡组把1张「螺旋波动」或「暗迷彩」加入手卡。\r\n③：从墓地特殊召唤的这张卡的攻击力，上升双方墓地的怪兽的数量×100。",
+    "name": "Ka Diabound",
+    "desc": "Questa carta Evocata Specialmente dal Cimitero guadagna 100 ATK per ogni mostro nei Cimiteri.\nPuoi utilizzare ognuno dei seguenti effetti di \"Ka Diabound\" una sola volta per turno.\nSe questa carta è nella tua mano: Puoi scegliere come bersaglio 1 mostro sul Terreno; distruggilo e, se lo fai, Evoca Specialmente questa carta, inoltre non puoi Evocare Specialmente mostri per il resto di questo turno, eccetto mostri Demone o Zombie.\nSe questa carta viene Evocata Specialmente: Puoi aggiungere 1 \"Onda a Spirale\" o \"Mimetismo dell'Ombra\" dal tuo Deck alla tua mano.",
     "overallString": "[Mostro|Effetto] Demone/Oscurità  [★8] 3000/2400",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100280001.jpg?version=19.7"
   },
   {
-    "name": "螺旋波动",
-    "desc": "这个卡名的①②的效果1回合只能有1次使用其中任意1个。\r\n①：自己场上有恶魔族·8星怪兽存在的场合才能发动。对方场上的表侧表示卡全部破坏。\r\n②：把墓地的这张卡除外，以自己墓地1只恶魔族·8星怪兽为对象才能发动。那只怪兽特殊召唤。那之后，可以适用以下效果。\r\n●选自己1张手卡丢弃，把对方场上1张卡破坏。",
+    "name": "Onda a Spirale",
+    "desc": "Se controlli un mostro Demone di Livello 8: Distruggi tutte le carte scoperte controllate dal tuo avversario.\nPuoi bandire questa carta dal tuo Cimitero, poi scegliere come bersaglio 1 mostro Demone di Livello 8 nel tuo Cimitero; Evocalo Specialmente, poi puoi scartare 1 carta e, se lo fai, distruggere 1 carta controllata dal tuo avversario.\nPuoi utilizzare solo 1 effetto di \"Onda a Spirale\" per turno, e solo una volta in quel turno.",
     "overallString": "[Trappola]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100280007.jpg?version=19.7"
   },
   {
-    "name": "暗迷彩",
-    "desc": "这个卡名的③的效果1回合只能使用1次。\r\n①：1回合1次，以自己场上1只恶魔族·8星怪兽为对象才能发动。那只怪兽送去墓地。那之后，可以把这个效果送去墓地的怪兽特殊召唤。\r\n②：自己场上的恶魔族怪兽被对方的效果破坏的场合，可以作为代替把场上的这张卡送去墓地。\r\n③：这张卡在墓地存在的场合，让自己除外状态的1张陷阱卡回到卡组最下面才能发动。这张卡在自己场上盖放。",
+    "name": "Mimetismo dell'Ombra",
+    "desc": "Una volta per turno: Puoi scegliere come bersaglio 1 mostro Demone di Livello 8 che controlli; mandalo al Cimitero, poi puoi Evocarlo Specialmente.\nSe dei mostri Demone che controlli stanno per essere distrutti dall'effetto di una carta dell'avversario, puoi invece mandare questa carta al Cimitero.\nSe questa carta è nel tuo Cimitero: Puoi mettere 1 delle tue Trappole bandite in fondo al Deck; Posiziona questa carta. Puoi utilizzare questo effetto di \"Mimetismo dell'Ombra\" una sola volta per turno.",
     "overallString": "[Trappola|Continua]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100280008.jpg?version=19.7"
   },
   {
-    "name": "太阳神的螺穿机-钢钻龙",
-    "desc": "这个卡名的①②③的效果1回合各能使用1次。\r\n①：这张卡在手卡存在，自己场上有「太阳神」怪兽存在的场合才能发动。这张卡从手卡特殊召唤。这个回合，这张卡不能直接攻击。\r\n②：这张卡召唤·特殊召唤的场合才能发动。从手卡把「太阳神的螺穿机-钢钻龙」以外的1只「太阳神」怪兽特殊召唤。\r\n③：这个回合有「不死的太阳神」被送去自己墓地的场合，结束阶段才能发动。墓地的这张卡加入手卡。",
+    "name": "Drillago, Macchina Perforatrice della Divinità del Sole",
+    "desc": "Se questa carta è nella tua mano e controlli un mostro \"Divinità del Sole\": Puoi Evocare Specialmente questa carta e, se lo fai, essa può attaccare direttamente in questo turno.\nSe questa carta viene Evocata Normalmente o Specialmente: Puoi Evocare Specialmente 1 mostro \"Divinità del Sole\" dalla tua mano, eccetto \"Drillago, Macchina Perforatrice della Divinità del Sole\".\nDurante la End Phase, se \"La Divinità del Sole Immortale\" è stato mandato al tuo Cimitero in questo turno: Puoi aggiungere questa carta dal Cimitero alla tua mano.\nPuoi utilizzare ogni effetto di \"Drillago, Macchina Perforatrice della Divinità del Sole\" una sola volta per turno.",
     "overallString": "[Mostro|Effetto] Macchina/Oscurità  [★4] 1600/1100",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308020.jpg?version=19.7"
   },
   {
-    "name": "鹰身女妖的宠物龙 女王忠仆",
-    "desc": "「鹰身女郎」怪兽+龙族或风属性怪兽\r\n这个卡名的③的效果1回合只能使用1次。\r\n①：只要自己场上·墓地有「鹰身女郎」存在，这张卡的攻击力上升那个数量×300，在同1次的战斗阶段中可以向怪兽作出最多有那个数量的攻击。\r\n②：自己场上的其他风·地属性怪兽不会被效果破坏。\r\n③：融合召唤的表侧表示的这张卡因对方从场上离开的场合才能发动。从自己墓地把1只「鹰身女郎」特殊召唤。",
+    "name": "Draghetto delle Arpie Fedele Servitore",
+    "desc": "1 mostro \"Lady Arpia\" + 1 mostro Drago o VENTO\nPer ogni \"Lady Arpia\" sul tuo Terreno e nel tuo Cimitero, questa carta guadagna 300 ATK, inoltre può effettuare fino a quel numero di attacchi ai mostri durante ogni Battle Phase.\nGli altri mostri VENTO e TERRA che controlli non possono essere distrutti dagli effetti delle carte.\nSe questa carta scoperta Evocata tramite Fusione sotto il controllo del suo proprietario lascia il Terreno a causa di una carta dell'avversario: Puoi Evocare Specialmente 1 \"Lady Arpia\" dal tuo Cimitero. Puoi utilizzare questo effetto di \"Draghetto delle Arpie Fedele Servitore\" una sola volta per turno.",
     "overallString": "[Mostro|Effetto|Fusione] Drago/Vento  [★7] 2000/2500",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308032.jpg?version=19.7"
   },
   {
-    "name": "太阳神解合",
-    "desc": "这个卡名的卡在1回合只能发动1张。\r\n①：可以从以下效果选择1个发动。\r\n●把自己场上1只「拉之翼神龙」怪兽解放才能发动。以那只怪兽的攻击力数值让让自己基本分回复。那之后，可以从自己墓地把1只「拉之翼神龙」无视召唤条件，攻击力·守备力变成4000特殊召唤。\r\n●自己墓地的怪兽作为融合素材回到卡组，把1只「太阳神」融合怪兽融合召唤。这个效果特殊召唤的怪兽在结束阶段送去墓地。",
+    "name": "Separazione del Divinità del Sole",
+    "desc": "Attiva 1 di questi effetti;\n● Offri come Tributo 1 mostro \"Drago Alato di Ra\"; guadagna LP pari all'ATK che aveva sul Terreno, poi puoi Evocare Specialmente 1 \"Drago Alato di Ra\" dal tuo Cimitero, ignorando le sue condizioni di Evocazione e, se lo fai, i suoi ATK/DEF diventano 4000.\n● Evoca tramite Fusione 1 Mostro Fusione \"Divinità del Sole\" dal tuo Extra Deck, mischiando i suoi materiali dal tuo Cimitero nel Deck, ma mandalo al Cimitero durante la End Phase.\nPuoi attivare solo 1 \"Separazione del Divinità del Sole\" per turno.",
     "overallString": "[Magia|Rapida]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308060.jpg?version=19.7"
   },
   {
-    "name": "亚马逊的骄傲",
-    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：自己手卡·场上的怪兽作为融合素材回到卡组，把1只地·风属性的融合怪兽融合召唤。自己场上或墓地有「亚马逊」怪兽存在的场合，自己墓地·除外状态的怪兽也能作为融合素材。\r\n②：把墓地的这张卡除外，以自己场上1只「亚马逊」怪兽为对象才能发动。那只怪兽的攻击力，上升自己墓地的「鹰身女郎」的数量×500。",
+    "name": "Orgoglio Amazoness",
+    "desc": "Evoca tramite Fusione 1 Mostro Fusione TERRA o VENTO dal tuo Extra Deck, mischiando i suoi materiali dalla tua mano o Terreno nel Deck. Se hai un mostro \"Amazoness\" sul tuo Terreno o nel tuo Cimitero, puoi anche utilizzare mostri nel tuo Cimitero e/o tuoi mostri banditi.\nPuoi bandire questa carta dal tuo Cimitero, poi scegliere come bersaglio 1 mostro \"Amazoness\" che controlli; esso guadagna 500 ATK per ogni \"Lady Arpia\" nel tuo Cimitero.\nPuoi utilizzare ogni effetto di \"Orgoglio Amazoness\" una sola volta per turno.",
     "overallString": "[Magia]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308061.jpg?version=19.7"
   },
   {
-    "name": "最后的赌博",
-    "desc": "①：自己手卡·场上的怪兽作为融合素材，把有「时间黑魔术师」的卡名记述的1只融合怪兽融合召唤。在对方战斗阶段发动的场合，对方场上的表侧表示怪兽也能有最多1只作为融合素材（那个卡名当作「真红眼黑龙」使用。\r\n②：自己主要阶段把墓地的这张卡除外才能发动。掷2次骰子，出现数目的合计是6以上的场合，从卡组把1只有「时间黑魔术师」的卡名记述的怪兽，或者「真红眼」怪兽加入手卡。",
+    "name": "Ultima Magia del Tempo",
+    "desc": "Evoca tramite Fusione 1 Mostro Fusione che menziona \"Stregone del Tempo Oscuro\" dal tuo Extra Deck, utilizzando mostri dalla tua mano o Terreno.\nSe questa carta è stata attivata durante la Battle Phase del tuo avversario, puoi anche utilizzare 1 mostro scoperto controllato dal tuo avversario, considerando il suo nome come \"Drago Nero Occhi Rossi\".\nDurante la tua Main Phase: Puoi bandire questa carta dal tuo Cimitero; tira un dado a sei facce due volte e, se il totale è 6 o superiore, aggiungi 1 mostro che menziona \"Stregone del Tempo Oscuro\" o 1 mostro \"Occhi Rossi\" dal tuo Deck alla tua mano.",
     "overallString": "[Magia|Rapida]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308066.jpg?version=19.7"
   },
   {
-    "name": "混沌奥义",
-    "desc": "这个卡名的①②的效果1回合只能有1次使用其中任意1个。\r\n①：可以从以下效果选择1个发动。\r\n●自己场上存在有「光与暗的仪式」的卡名记述的8星怪兽的场合才能发动。对方场上1张卡以里侧除外。\r\n●从卡组把有「光与暗的仪式」的卡名记述的1只怪兽加入手卡。\r\n②：这张卡从手卡被丢弃的场合，或者被对方破坏的场合才能发动。从卡组把有「光与暗的仪式」的卡名记述的1只怪兽加入手卡。",
+    "name": "Chaos Ultima",
+    "desc": "Attiva 1 di questi effetti;\n● Se controlli un mostro di Livello 8 che menziona \"Rituale di Luce e Oscurità\": Bandisci coperta 1 carta controllata dal tuo avversario.\n● Aggiungi 1 mostro che menziona \"Rituale di Luce e Oscurità\" dal tuo Deck alla tua mano.\nSe questa carta viene scartata, o se questa carta in possesso del suo proprietario viene distrutta da una carta dell'avversario: Puoi aggiungere 1 mostro che menziona \"Rituale di Luce e Oscurità\" dal tuo Deck alla tua mano.\nPuoi utilizzare solo 1 effetto di \"Chaos Ultima\" per turno, e solo una volta in quel turno.",
     "overallString": "[Magia|Rapida]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308068.jpg?version=19.7"
   },
   {
-    "name": "毁灭之爆炎疾风弹",
-    "desc": "这个卡名在规则上当作「毁灭之爆裂疾风弹」使用。这个卡名的卡在1回合只能发动1张。\r\n①：选自己手卡·场上（表侧表示）的任意数量怪兽卡，给双方确认。那之后，根据确认数量把对方场上的卡破坏。只把攻击力3000以上而守备力2500以下的自己场上1张龙族怪兽卡确认的场合，可以作为代替把对方场上的怪兽全部破坏。",
+    "name": "Soffio Incandescente di Distruzione",
+    "desc": "(Questa carta viene sempre considerata come \"Soffio Esplosivo di Distruzione\".)\nMostra un qualsiasi numero di Carte Mostro nella tua mano e/o scoperte sul tuo Terreno, poi distruggi altrettante carte controllate dal tuo avversario, oppure, se hai mostrato 1 Carta Mostro Drago che controlli con ATK di 3000 o superiore e DEF di 2500 o inferiore (e nessun'altra carta), puoi invece distruggere tutti i mostri controllati dal tuo avversario.\nPuoi attivare solo 1 \"Soffio Incandescente di Distruzione\" per turno.",
     "overallString": "[Magia]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308069.jpg?version=19.7"
   },
   {
-    "name": "直播☆双子特邀嘉宾 魔法卢娜",
-    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：这张卡在手卡·墓地存在，卡的效果发动时，把自己场上1只光·暗属性怪兽解放才能发动。这张卡特殊召唤。这个效果从墓地特殊召唤的这张卡从场上离开的场合除外。\r\n②：这张卡召唤·特殊召唤的场合才能发动。从自己的卡组·墓地把1张「秘密口令句」加入手卡。",
+    "name": "Live☆Gemella con Magicaluna",
+    "desc": "Quando viene attivata una carta o un effetto e questa carta è nella tua mano o Cimitero (Effetto Rapido): Puoi offrire come Tributo 1 mostro LUCE o OSCURITÀ; Evoca Specialmente questa carta, ma se la Evochi dal Cimitero, bandiscila quando lascia il Terreno.\nSe questa carta viene Evocata Normalmente o Specialmente: Puoi aggiungere 1 \"Password Segreta\" dal tuo Deck o Cimitero alla tua mano.\nPuoi utilizzare ogni effetto di \"Live☆Gemella con Magicaluna\" una sola volta per turno.",
     "overallString": "[Mostro|Effetto] Cyberso/Luce  [★2] 500/0",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308018.jpg?version=19.7"
   },
   {
-    "name": "直播☆双子星 姬丝基勒·璃拉",
-    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：这张卡在手卡存在的场合，以自己墓地·除外状态的1只「姬丝基勒」怪兽或「璃拉」怪兽为对象才能发动。那只怪兽回到卡组，这张卡特殊召唤。\r\n②：自己·对方的主要阶段，从自己墓地把1张「直播☆双子」魔法卡或「秘密口令句」除外，把这张卡解放才能发动。从自己的手卡·卡组·墓地把1只「邪恶★双子」怪兽无视召唤条件特殊召唤。",
+    "name": "Live☆Gemella Ki-sikil & Lil-la",
+    "desc": "Se questa carta è nella tua mano: Puoi scegliere come bersaglio 1 tuo mostro \"Ki-sikil\" o \"Lil-la\" nel tuo Cimitero o bandito; mischialo nel Deck e, se lo fai, Evoca Specialmente questa carta.\nDurante la Main Phase (Effetto Rapido): Puoi bandire 1 Magia \"Live☆Gemella\" o \"Password Segreta\" dal tuo Cimitero e offrire come Tributo questa carta; Evoca Specialmente 1 mostro \"Evil★Gemella\" dalla tua mano, Deck o Cimitero, ignorando le sue condizioni di Evocazione.\nPuoi utilizzare ogni effetto di \"Live☆Gemella Ki-sikil & Lil-la\" una sola volta per turno.",
     "overallString": "[Mostro|Effetto] Cyberso/Luce  [★8] 2200/2200",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308019.jpg?version=19.7"
   },
   {
-    "name": "邪恶★双子 璃拉·收监",
-    "desc": "「璃拉」怪兽1只\r\n自己对「邪恶★双子 璃拉·收监」1回合只能有1次连接召唤。这个卡名的效果1回合只能使用1次。\r\n①：从卡组·额外卡组把1只「姬丝基勒」怪兽送去墓地才能发动。这个回合的结束阶段，把这个回合特殊召唤的对方场上1只怪兽破坏。",
+    "name": "Prigionia Evil★Gemella Lil-la",
+    "desc": "1 mostro \"Lil-la\"\r\nPuoi Evocare Link \"Prigionia Evil★Gemella Lil-la\" una sola volta per turno.\r\nPuoi mandare 1 mostro \"Ki-sikil\" dal tuo Deck o Extra Deck al Cimitero; durante la End Phase di questo turno, distruggi 1 mostro controllato dal tuo avversario che è stato Evocato Specialmente in questo turno.\r\nPuoi utilizzare questo effetto di \"Prigionia Evil★Gemella Lil-la\" una sola volta per turno.",
     "overallString": "[Mostro|Effetto|Link] Demone/Oscurità  [LINK-1] 100/-  [←]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308044.jpg?version=19.7"
   },
   {
-    "name": "邪恶★双子强敌 极客·特琪",
-    "desc": "包含「直播☆双子」、「邪恶★双子」怪兽之内任意的怪兽2只\r\n这个卡名的①②的效果1回合各能使用1次。\r\n①：这张卡特殊召唤的场合，以对方场上1张表侧表示卡为对象才能发动。那张卡的效果直到回合结束时无效。\r\n②：以自己墓地的1只「姬丝基勒」怪兽或「璃拉」怪兽为对象才能发动。那只怪兽特殊召唤。这个回合，自己不是「邪恶★双子」怪兽不能从额外卡组特殊召唤。",
+    "name": "Techy Tikki di Evil★Gemella",
+    "desc": "2 mostri, compreso un mostro \"Live☆Gemella\" o \"Evil★Gemella\"\nSe questa carta viene Evocata Specialmente: Puoi scegliere come bersaglio 1 carta scoperta controllata dal tuo avversario; annulla i suoi effetti fino alla fine di questo turno.\nPuoi scegliere come bersaglio 1 mostro \"Ki-sikil\" o \"Lil-la\" nel tuo Cimitero; Evocalo Specialmente, inoltre non puoi Evocare Specialmente dall'Extra Deck per il resto di questo turno, eccetto mostri \"Evil★Gemella\".\nPuoi utilizzare ogni effetto di \"Techy Tikki di Evil★Gemella\" una sola volta per turno.",
     "overallString": "[Mostro|Effetto|Link] Demone/Oscurità  [LINK-2] 500/-  [↙][↘]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308045.jpg?version=19.7"
   },
   {
-    "name": "邪恶★双子星 姬丝基勒·璃拉·莉莉图",
-    "desc": "包含「姬丝基勒」、「璃拉」怪兽之内任意的怪兽2只以上\r\n这个卡名的①②的效果1回合只能有1次使用其中任意1个。\r\n①：这张卡特殊召唤的场合才能发动。从自己的卡组·墓地把「邪恶★双子」陷阱卡任意数量在自己场上盖放（同名卡最多1张）。\r\n②：自己·对方回合，从自己墓地把1张「邪恶★双子」卡除外，把这张卡解放才能发动。从额外卡组把暗属性·连接4以外的1只「邪恶★双子」连接怪兽特殊召唤。",
+    "name": "Evil★Gemella Ki-sikil & Lil-la Lilitu",
+    "desc": "2+ mostri, compreso un mostro \"Ki-sikil\" o \"Lil-la\"\nSe questa carta viene Evocata Specialmente: Puoi Posizionare un qualsiasi numero di Trappole \"Evil★Gemella\" con nomi diversi dal tuo Deck e/o Cimitero.\n(Effetto Rapido): Puoi bandire 1 carta \"Evil★Gemella\" dal tuo Cimitero e offrire come Tributo questa carta; Evoca Specialmente 1 Mostro Link \"Evil★Gemella\" dal tuo Extra Deck, eccetto un mostro OSCURITÀ Link-4.\nPuoi utilizzare solo 1 effetto di \"Evil★Gemella Ki-sikil & Lil-la Lilitu\" per turno, e solo una volta in quel turno.",
     "overallString": "[Mostro|Effetto|Link] Demone/Oscurità  [LINK-4] 3300/-  [↑][←][→][↓]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308046.jpg?version=19.7"
   },
   {
-    "name": "直播☆双子付费频道",
-    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：作为这张卡发动时的效果处理，自己失去1000基本分。那之后，可以从手卡把最多2只「直播☆双子」怪兽特殊召唤。\r\n②：从手卡把1张「直播☆双子」卡或「邪恶★双子」卡丢弃才能发动。从自己的卡组·墓地把和丢弃的卡种类（怪兽·魔法·陷阱）不同的，1张「直播☆双子」卡或「邪恶★双子」卡加入手卡。",
+    "name": "Live☆Gemella Premium",
+    "desc": "Quando questa carta viene attivata: Perdi 1000 LP, poi puoi Evocare Specialmente fino a 2 mostri \"Live☆Gemella\" dalla tua mano.\nPuoi scartare 1 carta \"Live☆Gemella\" o \"Evil★Gemella\"; aggiungi 1 carta \"Live☆Gemella\" o \"Evil★Gemella\" di un tipo diverso (Mostro, Magia, Trappola) dal tuo Deck o Cimitero alla tua mano.\nPuoi utilizzare ogni effetto di \"Live☆Gemella Premium\" una sola volta per turno.",
     "overallString": "[Magia|Terreno]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308059.jpg?version=19.7"
   },
   {
-    "name": "邪恶★双子遗留",
-    "desc": "这个卡名的卡在1回合只能发动1张。\r\n①：自己场上有「邪恶★双子」怪兽存在，怪兽的效果·魔法·陷阱卡发动时才能发动。那个发动无效。那之后，根据自己场上存在的怪兽，以下效果各能适用。\r\n●「姬丝基勒」怪兽：自己抽1张。\r\n●「璃拉」怪兽：场上1张卡破坏。",
+    "name": "Eredità Evil★Gemella",
+    "desc": "Quando viene attivata una Carta Magia/Trappola o un effetto di mostro e controlli un mostro \"Evil★Gemella\": Annulla l'attivazione, poi puoi applicare qualsiasi dei seguenti effetti in sequenza, a seconda dei mostri che controlli.\n● Mostro \"Ki-sikil\": Pesca 1 carta.\n● Mostro \"Lil-la\": Distruggi 1 carta sul Terreno.\nPuoi attivare solo 1 \"Eredità Evil★Gemella\" per turno.",
     "overallString": "[Trappola|Contro]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308076.jpg?version=19.7"
   },
@@ -277,7 +277,7 @@
   },
   {
     "name": "Epistola Magistus",
-    "desc": "Attiva 1 dei seguenti effetti.\n● Aggiungi dal tuo Deck alla tua mano 1 carta Magia/Trappola \"Magistus\", \"Endymion\" o \"Stregartigiana\", eccetto \"Epistola Magistus\".\n● Se ci sono 4 o più carte Magia scoperte sul Terreno: Evoca Specialmente 1 mostro Incantatore dal tuo Deck.\nPuoi attivare solo 1 \"Epistola Magistus\" per turno. Nel turno in cui attivi questa carta, non puoi Evocare Specialmente mostri dalla tua mano, Deck o Cimitero, eccetto mostri Incantatore.",
+    "desc": "Attiva 1 dei seguenti effetti.\r\n● Aggiungi dal tuo Deck alla tua mano 1 carta Magia/Trappola \"Magistus\", \"Endymion\" o \"Stregartigiana\", eccetto \"Epistola Magistus\".\r\n● Se ci sono 4 o più carte Magia scoperte sul Terreno: Evoca Specialmente 1 mostro Incantatore dal tuo Deck.\r\nPuoi attivare solo 1 \"Epistola Magistus\" per turno.\r\nNel turno in cui attivi questa carta, non puoi Evocare Specialmente mostri dalla tua mano, Deck o Cimitero, eccetto mostri Incantatore.",
     "overallString": "[Magia]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274027.jpg?version=19.7"
   },
@@ -553,13 +553,13 @@
   },
   {
     "name": "Wisprath Magistus",
-    "desc": "Scegli come bersaglio 1 mostro \"Magistus\" o Incantatore che controlli e 1 mostro scoperto controllato dal tuo avversario; equipaggia il mostro scoperto del tuo avversario al tuo mostro come Magia Equipaggiamento che fa guadagnare 500 ATK al tuo mostro. Durante la tua Main Phase, se questa carta è nel tuo Cimitero: Puoi scegliere come bersaglio 1 Mostro Fusione, Synchro, Xyz o Link nel tuo Cimitero; rimischia entrambi nel Deck. Puoi utilizzare solo 1 effetto di \"Wisprath Magistus\" per turno, e solo una volta in quel turno.",
+    "desc": "Scegli come bersaglio 1 mostro \"Magistus\" o Incantatore che controlli e 1 mostro scoperto controllato dal tuo avversario; equipaggia il mostro scoperto del tuo avversario al tuo mostro come Magia Equipaggiamento che fa guadagnare 500 ATK al tuo mostro.\r\nDurante la tua Main Phase, se questa carta è nel tuo Cimitero: Puoi scegliere come bersaglio 1 Mostro Fusione, Synchro, Xyz o Link nel tuo Cimitero; rimischia entrambi nel Deck.\r\nPuoi utilizzare solo 1 effetto di \"Wisprath Magistus\" per turno, e solo una volta in quel turno.",
     "overallString": "[Magia|Rapida]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274005.jpg?version=19.7"
   },
   {
     "name": "Dunamis Magistus",
-    "desc": "Scegli come bersaglio 1 Carta Mostro Fusione, Synchro, Xyz o Link che controlli; falla ritornare nell’Extra Deck, poi puoi Evocare Specialmente 1 mostro \"Magistus\" dello stesso tipo (Fusione, Synchro, Xyz, Link) dal tuo Extra Deck. Durante la tua Main Phase: Puoi bandire questa carta dal tuo Cimitero, poi scegli come bersaglio 1 Mostro Xyz che controlli; attaccagli 1 mostro \"Magistus\" dal tuo Deck come materiale. Puoi utilizzare ogni effetto di \"Dunamis Magistus\" una sola volta per turno.",
+    "desc": "Scegli come bersaglio 1 Carta Mostro Fusione, Synchro, Xyz o Link che controlli; falla ritornare nell'Extra Deck, poi puoi Evocare Specialmente 1 mostro \"Magistus\" dello stesso tipo (Fusione, Synchro, Xyz, Link) dal tuo Extra Deck.\r\nDurante la tua Main Phase: Puoi bandire questa carta dal tuo Cimitero, poi scegli come bersaglio 1 Mostro Xyz che controlli; attaccagli 1 mostro \"Magistus\" dal tuo Deck come materiale.\r\nPuoi utilizzare ogni effetto di \"Dunamis Magistus\" una sola volta per turno.",
     "overallString": "[Magia|Rapida]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274028.jpg?version=19.7"
   },
