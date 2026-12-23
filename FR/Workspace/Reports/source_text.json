@@ -1,22 +1,9 @@
 {
   "language": "fr",
   "mode": "fill",
-  "candidates": 3,
-  "matched": 3,
+  "candidates": 0,
+  "matched": 0,
   "unmatched_ids": [],
   "unresolved": [],
-  "matches": {
-    "100262401": {
-      "set_code": "26TP-JP401",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18030&languages=fr"
-    },
-    "101308041": {
-      "set_code": "PASO-JP041",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18031&languages=fr"
-    },
-    "101308064": {
-      "set_code": "PASO-JP064",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18032&languages=fr"
-    }
-  }
+  "matches": {}
 }
