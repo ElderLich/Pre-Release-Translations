@@ -1,5 +1,17 @@
 [
   {
+    "name": "Croisade de la Faille du Triroyaume",
+    "desc": "Lorsque cette carte est activée : bannissez (face verso) 8 cartes du dessus de votre Deck. Durant votre Main Phase : vous pouvez activer cet effet ; votre adversaire déclare 1 Attribut (LUMIÈRE, TÉNÈBRES, TERRE, EAU, FEU ou VENT), et s'il le fait, vous pouvez mélanger un nombre de votre choix de vos monstres \"Faille du Triroyaume\" de cet Attribut bannis face verso dans le Deck, puis piochez autant de cartes. Si vous ne mélangez aucune carte, tous les monstres que vous contrôlez actuellement (monstres de l'Attribut déclaré exclus) gagnent 500 ATK/DEF. Vous ne pouvez utiliser cet effet de \"Croisade de la Faille du Triroyaume\" qu'une fois par tour.",
+    "overallString": "[Magie|Continu]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308065.jpg?version=19.7"
+  },
+  {
+    "name": "Portail de la Faille du Triroyaume Dénouée",
+    "desc": "2+ monstres (un monstre \"Faille du Triroyaume\" inclus)\nNon utilisable comme Matériel Lien le tour où elle est Invoquée par Lien. Tant que vous contrôlez une autre carte \"Faille du Triroyaume\", les monstres de votre adversaire ne peuvent pas cibler cette carte avec une attaque. Durant votre Main Phase : vous pouvez Invoquer Spécialement 1 de vos monstres \"Faille du Triroyaume\" bannis face verso. Vous ne pouvez utiliser cet effet de \"Portail de la Faille du Triroyaume Dénouée\" qu'une fois par tour. Tant qu'il y a min. 40 cartes bannies face verso, les monstres \"Faille du Triroyaume\" que vous contrôlez gagnent 3000 ATK.",
+    "overallString": "[Monstre|Effet|Lien] Psychique/Ténébres  [LINK-3] 0/-  ",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308047.jpg?version=19.7"
+  },
+  {
     "name": "Noun de la Décomposition Éternelle",
     "desc": "Un chaman qui énonce des prophéties et la providence divine avec des mots enchaînés les uns aux autres comme des maillons.\nOn raconte que les êtres qui apparaissent dans son chant mystérieux sont les pièces dont dépend le destin du multivers.\nC'est un chant qui annonce la fin car il ouvre la voie vers une nouvelle dimension.\n- \"La bête de bonne fortune\" \"Le cheval-dragon flamboyant\" \"Le visiteur venu de l'espace\" \"Le poème aberrant\" \"L'épée drapée de foudre\" \"L'esprit sinistre mi-oiseau mi-homme\" \"Le destin maudit\" \"L'ange du silence éternel\" \"Le chien mystérieux\" \"L'observateur du vide\" \"Le dragon qui s'éveille\"\n... Tous se rejoindront pour proclamer que tout doit changer ♪",
     "overallString": "[Monstre|Normal] Illusion/Ténébres  [★2] 0/0",
