@@ -1,5 +1,17 @@
 [
   {
+    "name": "Trirealm Rift Crusade",
+    "desc": "When this card is activated: Banish (face-down) 8 cards from the top of your Deck. During your Main Phase: You can activate this effect; your opponent declares 1 Attribute (LIGHT, DARK, EARTH, WATER, FIRE, or WIND), and if they do, you can shuffle any number of your face-down banished \"Trirealm Rift\" monsters with that Attribute into the Deck, then draw that many cards. If you do not shuffle any card, all monsters you currently control gain 500 ATK/DEF, except those with the declared Attribute. You can only use this effect of \"Trirealm Rift Crusade\" once per turn.",
+    "overallString": "[Spell|Continuous]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308065.jpg?version=19.7"
+  },
+  {
+    "name": "Gate of the Unraveled Trirealm Rift",
+    "desc": "2+ monsters, including a \"Trirealm Rift\" monster\nCannot be used as Link Material the turn it is Link Summoned. While you control another \"Trirealm Rift\" card, your opponent's monsters cannot target this card for attacks. During your Main Phase: You can Special Summon 1 of your face-down banished \"Trirealm Rift\" monsters. You can only use this effect of \"Gate of the Unraveled Trirealm Rift\" once per turn. While there are 40 or more face-down banished cards, \"Trirealm Rift\" monsters you control gain 3000 ATK.",
+    "overallString": "[Monster|Effect|Link] Psychic/Dark  [LINK-3] 0/-  ",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308047.jpg?version=19.7"
+  },
+  {
     "name": "Nun of Eternal Decay",
     "desc": "A shaman who speaks prophecy and divine providence with words strung together like chains. It is said that the beings who appear in their mysterious song are the pieces that carry the fate of the multiverse. It is a song that announces the end because it opens the way to a new dimension.\n- \"The beast of good luck\" \"The blazing dragon horse\" \"The visitor from outer space\" \"The aberrant poem\" \"The lightning-clad sword\" \"The sinister spirit of bird and man\" \"The cursed fate\" \"The angel of eternal silence\" \"The mysterious dog\" \"The observer of the void\" \"The awakening dragon\"\n...Shall come together and shout all things must change ♪",
     "overallString": "[Monster|Normal] Illusion/Dark  [★2] 0/0",
@@ -7,13 +19,13 @@
   },
   {
     "name": "Cielo, the Night Sky of Raise Moon - Showdown!",
-    "desc": "2+ Level 7 monsters\nAt the start of the Battle Phase: You can attach 2 cards from your hand and/or the top of your Deck to this card, then you can detach the following materials from this card, then apply the appropriate effect.\n● 2 Level 7 monsters: Double this card's ATK until the end of this turn.\n● 3 cards with the same name: Your opponent loses 3000 LP.\n● 5 \"Raise Moon\" cards with different names: This turn, this card's ATK becomes 5000, also it can make up to 5 attacks during each Battle Phase.",
+    "desc": "2+ Level 7 monsters\nAt the start of the Battle Phase: You can attach 2 cards from your hand and/or the top of your Deck to this card, then you can detach 1 of the following groups of materials from this card and apply the corresponding effect.\n● 2 Level 7 monsters: Double this card's ATK until the end of this turn.\n● 3 cards with the same name: Your opponent loses 3000 LP.\n● 5 \"Raise Moon\" cards with different names: This turn, this card's ATK becomes 5000, also it can make up to 5 attacks during each Battle Phase.",
     "overallString": "[Monster|Effect|Xyz] Spellcaster/Light  [☆7] 2100/2100",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308041.jpg?version=19.7"
   },
   {
     "name": "The Twinkling Lights of Raise Moon",
-    "desc": "If your opponent has activated a monster effect during this turn: Activate 1 of these effects (but you can only use each of these effects of \"The Twinkling Lights of Raise Moon\" once per turn);\n● Draw 2 cards.\n● Target 1 card your opponent controls; place it on the bottom of the Deck, and if you do, draw 1 card. Your opponent cannot activate that card or its effects in response to this card's activation.\nYou cannot add cards from the Main Deck to the hand during the Duel you activate this card, except by drawing them.",
+    "desc": "If your opponent has activated a monster effect during this turn: Activate 1 of these effects (but you can only choose each of these effects of \"The Twinkling Lights of Raise Moon\" once per turn);\n● Draw 2 cards.\n● Target 1 card your opponent controls; place it on the bottom of the Deck, and if you do, draw 1 card. Your opponent cannot activate that card or its effects in response to this card's activation.\nYou cannot add cards from the Main Deck to the hand during the Duel you activate this card, except by drawing them.",
     "overallString": "[Spell]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308064.jpg?version=19.7"
   },
@@ -42,20 +54,20 @@
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100280008.jpg?version=19.7"
   },
   {
-    "name": "Drillago, Drill Machine of the Sun God",
-    "desc": "If this card is in your hand and you control a \"Sun God\" monster: You can Special Summon this card, and if you do, it can attack directly this turn. If this card is Normal or Special Summoned: You can Special Summon 1 \"Sun God\" monster from your hand, except \"Drillago, Drill Machine of the Sun God\". During the End Phase, if \"The Immortal Sun God\" was sent to your GY this turn: You can add this card from the GY to your hand. You can only use each effect of \"Drillago, Drill Machine of the Sun God\" once per turn.",
+    "name": "Drillago, Auger of the Sun God",
+    "desc": "If this card is in your hand and you control a \"Sun God\" monster: You can Special Summon this card, and if you do, it can attack directly this turn. If this card is Normal or Special Summoned: You can Special Summon 1 \"Sun God\" monster from your hand, except \"Drillago, Auger of the Sun God\". During the End Phase, if \"The Immortal Sun God\" was sent to your GY this turn: You can add this card from the GY to your hand. You can only use each effect of \"Drillago, Auger of the Sun God\" once per turn.",
     "overallString": "[Monster|Effect] Machine/Dark  [★4] 1600/1100",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308020.jpg?version=19.7"
   },
   {
-    "name": "Loyal Servant Harpie's Pet Dragon",
-    "desc": "1 \"Harpie Lady\" monster + 1 Dragon or WIND monster\nFor each \"Harpie Lady\" in your field and GY, this card gains 300 ATK, also it can make up to that many attacks on monsters during each Battle Phase. Other WIND and EARTH monsters you control cannot be destroyed by card effects. If this face-up Fusion Summoned card in its owner's control leaves the field by an opponent's card: You can Special Summon 1 \"Harpie Lady\" from your GY. You can only use this effect of \"Loyal Servant Harpie's Pet Dragon\" once per turn.",
+    "name": "Harpie's Pet Dragon - Loyal Servant",
+    "desc": "1 \"Harpie Lady\" monster + 1 Dragon or WIND monster\nFor each \"Harpie Lady\" in your field and GY, this card gains 300 ATK, also it can make up to that many attacks on monsters during each Battle Phase. Other WIND and EARTH monsters you control cannot be destroyed by card effects. If this face-up Fusion Summoned card in its owner's control leaves the field by an opponent's card: You can Special Summon 1 \"Harpie Lady\" from your GY. You can only use this effect of \"Harpie's Pet Dragon - Loyal Servant\" once per turn.",
     "overallString": "[Monster|Effect|Fusion] Dragon/Wind  [★7] 2000/2500",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308032.jpg?version=19.7"
   },
   {
-    "name": "Sun God Deunification",
-    "desc": "Activate 1 of these effects;\n● Tribute 1 \"The Winged Dragon of Ra\" monster; gain LP equal to the ATK it had on the field, then you can Special Summon 1 \"The Winged Dragon of Ra\" from your GY, ignoring its Summoning conditions, and if you do, its ATK/DEF become 4000.\n● Fusion Summon 1 \"Sun God\" Fusion Monster from your Extra Deck, by shuffling its materials from your GY into the Deck, but send it to the GY during the End Phase.\nYou can only activate 1 \"Sun God Deunification\" per turn.",
+    "name": "Sun God Synthesis",
+    "desc": "Activate 1 of these effects;\n● Tribute 1 \"The Winged Dragon of Ra\" monster; gain LP equal to the ATK it had on the field, then you can Special Summon 1 \"The Winged Dragon of Ra\" from your GY, ignoring its Summoning conditions, and if you do, its ATK/DEF become 4000.\n● Fusion Summon 1 \"Sun God\" Fusion Monster from your Extra Deck, by shuffling its materials from your GY into the Deck, but send it to the GY during the End Phase.\nYou can only activate 1 \"Sun God Synthesis\" per turn.",
     "overallString": "[Spell|Quick-Play]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308060.jpg?version=19.7"
   },
@@ -72,8 +84,8 @@
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308066.jpg?version=19.7"
   },
   {
-    "name": "Chaos Ultima",
-    "desc": "Activate 1 of these effects;\n● If you control a Level 8 monster that mentions \"Light and Darkness Ritual\": Banish (face-down) 1 card your opponent controls.\n● Add 1 monster that mentions \"Light and Darkness Ritual\" from your Deck to your hand.\n If this card is discarded, or if this card in its owner's possession is destroyed by an opponent's card: You can add 1 monster that mentions \"Light and Darkness Ritual\" from your Deck to your hand. You can only use 1 \"Chaos Ultima\" effect per turn, and only once that turn.",
+    "name": "Chaos Ultima Slash",
+    "desc": "Activate 1 of these effects;\n● If you control a Level 8 monster that mentions \"Light and Darkness Ritual\": Banish (face-down) 1 card your opponent controls.\n● Add 1 monster that mentions \"Light and Darkness Ritual\" from your Deck to your hand.\n If this card is discarded, or if this card in its owner's possession is destroyed by an opponent's card: You can add 1 monster that mentions \"Light and Darkness Ritual\" from your Deck to your hand. You can only use 1 \"Chaos Ultima Slash\" effect per turn, and only once that turn.",
     "overallString": "[Spell|Quick-Play]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308068.jpg?version=19.7"
   },
@@ -126,68 +138,68 @@
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308076.jpg?version=19.7"
   },
   {
-    "name": "Agnus Dia the Sheep Sorcery",
-    "desc": "During your opponent's Standby Phase, if you control no monsters: You can Special Summon this card from your hand. You can only use this effect of \"Agnus Dia the Sheep Sorcery\" once per turn. Each time your opponent Summons a monster(s), place 1 Gallery Counter on this card (max. 3). When your opponent activates a monster effect on the field (Quick Effect): You can remove 3 Gallery Counters from this card; negate the activation, then you can change that monster to face-down Defense Position.",
+    "name": "Lullabaal Agnudia",
+    "desc": "During your opponent's Standby Phase, if you control no monsters: You can Special Summon this card from your hand. You can only use this effect of \"Lullabaal Agnudia\" once per turn. Each time your opponent Summons a monster(s), place 1 Gallery Counter on this card (max. 3). When your opponent activates a monster effect on the field (Quick Effect): You can remove 3 Gallery Counters from this card; negate the activation, then you can change that monster to face-down Defense Position.",
     "overallString": "[Monster|Effect] Beast/Earth  [★2] 600/600",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308024.jpg?version=19.7"
   },
   {
-    "name": "Piña Punicore",
-    "desc": "During the Main Phase, if this card is in your hand or GY (Quick Effect): You can target 1 \"Piña\" monster you control; Special Summon this card (but banish it when it leaves the field), and if you do, return that monster to the hand. You can only use this effect of \"Piña Punicore\" once per turn. Once per Chain, when a card or effect is activated that targets this card on the field (Quick Effect): Place 1 \"Piña\" Pendulum Monster from your Extra Deck in your Pendulum Zone.",
+    "name": "Pinya Punicore",
+    "desc": "During the Main Phase, if this card is in your hand or GY (Quick Effect): You can target 1 \"Pinya\" monster you control; Special Summon this card (but banish it when it leaves the field), and if you do, return that monster to the hand. You can only use this effect of \"Pinya Punicore\" once per turn. Once per Chain, when a card or effect is activated that targets this card on the field (Quick Effect): Place 1 \"Pinya\" Pendulum Monster from your Extra Deck in your Pendulum Zone.",
     "overallString": "[Monster|Effect] Illusion/Earth  [★8] 0/3000",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308014.jpg?version=19.7"
   },
   {
-    "name": "Piña Peroro",
-    "desc": "Once per Chain, when a card or effect is activated that targets this card on the field (Quick Effect): Special Summon 1 \"Happiña Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0), also you cannot use Tokens as Link Material for the rest of this turn. You can only use each of the following effects of \"Piña Peroro\" once per turn. If your opponent controls a card: You can Special Summon this card from your hand. During your Main Phase: You can add 1 non-WATER \"Piña\" monster from your Deck to your hand.",
+    "name": "Pinya Peroro",
+    "desc": "Once per Chain, when a card or effect is activated that targets this card on the field (Quick Effect): Special Summon 1 \"Happy Pinya Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0), also you cannot use Tokens as Link Material for the rest of this turn. You can only use each of the following effects of \"Pinya Peroro\" once per turn. If your opponent controls a card: You can Special Summon this card from your hand. During your Main Phase: You can add 1 non-WATER \"Pinya\" monster from your Deck to your hand.",
     "overallString": "[Monster|Effect] Illusion/Water  [★4] 0/2000",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308015.jpg?version=19.7"
   },
   {
-    "name": "Piña Rapapan",
-    "desc": "Once per Chain, when a card or effect is activated that targets this card on the field (Quick Effect): Special Summon 1 \"Happiña Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0) to your opponent's field in Defense Position. You can only use each of the following effects of \"Piña Rapapan\" once per turn. You can target 1 non-FIRE \"Piña\" monster on the field; Special Summon this card from your hand, and if you do, change that monster's battle position. During your Main Phase: You can add 1 \"Piña\" Spell/Trap from your Deck to your hand.",
+    "name": "Pinya Rapapan",
+    "desc": "Once per Chain, when a card or effect is activated that targets this card on the field (Quick Effect): Special Summon 1 \"Happy Pinya Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0) to your opponent's field in Defense Position. You can only use each of the following effects of \"Pinya Rapapan\" once per turn. You can target 1 non-FIRE \"Pinya\" monster on the field; Special Summon this card from your hand, and if you do, change that monster's battle position. During your Main Phase: You can add 1 \"Pinya\" Spell/Trap from your Deck to your hand.",
     "overallString": "[Monster|Effect|Tuner] Illusion/Fire  [★4] 0/1800",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308016.jpg?version=19.7"
   },
   {
-    "name": "Piña Poppom",
-    "desc": "You can target 1 non-WIND \"Piña\" monster on the field; Special Summon 1 \"Piña\" monster with a different Attribute from your Deck, also you cannot Special Summon for the rest of this turn, except Illusion monsters. You can only use this effect of \"Piña Poppom\" once per turn. Once per Chain, when a card or effect is activated that targets this card on the field (Quick Effect): Special Summon 1 \"Happiña Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0) to your opponent's field in Defense Position.",
+    "name": "Pinya Poppom",
+    "desc": "You can target 1 non-WIND \"Pinya\" monster on the field; Special Summon 1 \"Pinya\" monster with a different Attribute from your Deck, also you cannot Special Summon for the rest of this turn, except Illusion monsters. You can only use this effect of \"Pinya Poppom\" once per turn. Once per Chain, when a card or effect is activated that targets this card on the field (Quick Effect): Special Summon 1 \"Happy Pinya Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0) to your opponent's field in Defense Position.",
     "overallString": "[Monster|Effect|Tuner] Illusion/Wind  [★4] 0/1700",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308017.jpg?version=19.7"
   },
   {
-    "name": "Happiña! Papaparty!!",
-    "desc": "Pendulum Scale = 0\n[ Pendulum Effect ]\nGains these effects based on the number of \"Happiña Tokens\" on the field.\n● 2+: Your \"Piña\" Effect Monsters cannot be destroyed by battle.\n● 4+: Once per turn: You can add 1 \"Piña\" card from your Deck, GY, or banishment to your hand.\n----------------------------------------\n[ Monster Effect ]\n1 \"Piña\" monster + 1+ Tokens\nIf this card is Fusion Summoned: You can target cards on the field up to the number of Tokens used as its material; return them to the hand. When your opponent activates a card or effect that does not target any cards in the field or GY (Quick Effect): You can Tribute 1 Token; negate that effect, then you can place this card in your Pendulum Zone. You can only use each effect of \"Happiña! Papaparty!!\" once per turn.",
+    "name": "Happy Pinya! Papaparty!!",
+    "desc": "Pendulum Scale = 0\n[ Pendulum Effect ]\nGains these effects based on the number of \"Happy Pinya Tokens\" on the field.\n● 2+: Your \"Pinya\" Effect Monsters cannot be destroyed by battle.\n● 4+: Once per turn: You can add 1 \"Pinya\" card from your Deck, GY, or banishment to your hand.\n----------------------------------------\n[ Monster Effect ]\n1 \"Pinya\" monster + 1+ Tokens\nIf this card is Fusion Summoned: You can target cards on the field up to the number of Tokens used as its material; return them to the hand. When your opponent activates a card or effect that does not target any cards in the field or GY (Quick Effect): You can Tribute 1 Token; negate that effect, then you can place this card in your Pendulum Zone. You can only use each effect of \"Happy Pinya! Papaparty!!\" once per turn.",
     "overallString": "[Monster|Effect|Fusion|Pendulum] Illusion/Dark  [★8] 2400/0  0/0",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308031.jpg?version=19.7"
   },
   {
-    "name": "Happiña! Papaparade!!",
-    "desc": "Pendulum Scale = 9\n[ Pendulum Effect ]\nGains these effects based on the number of \"Happiña Tokens\" on the field.\n● 3+: \"Piña\" Effect Monsters you control are unaffected by your opponent's activated effects, unless they target them.\n● 5+: Once per turn: You can target up to 2 cards on the field; destroy them.\n----------------------------------------\n[ Monster Effect ]\n1 Tuner + 1+ non-Tuners\nIf this card is Synchro Summoned: You can target 1 other \"Piña\" card you control; add 1 \"Piña\" card with a different name from your Deck to your hand. When your opponent would Special Summon a monster(s) from the Extra Deck (Quick Effect): You can Tribute 1 Token; negate the Summon, and if you do, destroy that monster(s), then you can place this card in your Pendulum Zone. You can only use each effect of \"Happiña! Papaparade!!\" once per turn.",
+    "name": "Happy Pinya! Papaparade!!",
+    "desc": "Pendulum Scale = 9\n[ Pendulum Effect ]\nGains these effects based on the number of \"Happy Pinya Tokens\" on the field.\n● 3+: \"Pinya\" Effect Monsters you control are unaffected by your opponent's activated effects, unless they target them.\n● 5+: Once per turn: You can target up to 2 cards on the field; destroy them.\n----------------------------------------\n[ Monster Effect ]\n1 Tuner + 1+ non-Tuners\nIf this card is Synchro Summoned: You can target 1 other \"Pinya\" card you control; add 1 \"Pinya\" card with a different name from your Deck to your hand. When your opponent would Special Summon a monster(s) from the Extra Deck (Quick Effect): You can Tribute 1 Token; negate the Summon, and if you do, destroy that monster(s), then you can place this card in your Pendulum Zone. You can only use each effect of \"Happy Pinya! Papaparade!!\" once per turn.",
     "overallString": "[Monster|Effect|Synchro|Pendulum] Illusion/Dark  [★8] 2800/0  9/9",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308039.jpg?version=19.7"
   },
   {
-    "name": "Happiña! Pupupunicore!!",
-    "desc": "2+ Level 8 monsters\nIf a Token is on the field, you can also Xyz Summon this card by using 1 Level 8 \"Piña\" monster you control. Once per turn: You can target up to 3 other \"Piña\" monsters you control; attach them to this card. Once per Chain, when your opponent activates a monster effect (Quick Effect): You can detach 1 material from this card; the activated effect becomes \"Destroy 1 \"Happiña Token\" on the field\".",
+    "name": "Happy Pinya! Pupupunicore!!",
+    "desc": "2+ Level 8 monsters\nIf a Token is on the field, you can also Xyz Summon this card by using 1 Level 8 \"Pinya\" monster you control. Once per turn: You can target up to 3 other \"Pinya\" monsters you control; attach them to this card. Once per Chain, when your opponent activates a monster effect (Quick Effect): You can detach 1 material from this card; the activated effect becomes \"Destroy 1 \"Happy Pinya Token\" on the field\".",
     "overallString": "[Monster|Effect|Xyz] Illusion/Light  [☆8] 3000/0",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308040.jpg?version=19.7"
   },
   {
-    "name": "Piña Planet",
-    "desc": "When this card is activated: You can add 1 \"Piña\" card from your Deck to your hand, except \"Piña Planet\". Once per turn: You can target 1 Illusion monster you control; it gains 400 ATK for each \"Piña\" monster currently on the field. Once per turn, during the End Phase, if the turn player controls a \"Happiña Token\": They can draw 1 card. You can only activate 1 \"Piña Planet\" per turn.",
+    "name": "Pinya Planet",
+    "desc": "When this card is activated: You can add 1 \"Pinya\" card from your Deck to your hand, except \"Pinya Planet\". Once per turn: You can target 1 Illusion monster you control; it gains 400 ATK for each \"Pinya\" monster currently on the field. Once per turn, during the End Phase, if the turn player controls a \"Happy Pinya Token\": They can draw 1 card. You can only activate 1 \"Pinya Planet\" per turn.",
     "overallString": "[Spell|Field]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308056.jpg?version=19.7"
   },
   {
-    "name": "Piña Circle",
-    "desc": "Target 1 monster on the field; Special Summon 1 \"Happiña Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0) to its controller's field in Defense Position. During your Main Phase: You can banish this card from your GY; Fusion Summon 1 Illusion Fusion Monster from your Extra Deck, using monsters you control, including a Token, and/or Tokens your opponent controls. You can only use each effect of \"Piña Circle\" once per turn.",
+    "name": "Pinya Circle",
+    "desc": "Target 1 monster on the field; Special Summon 1 \"Happy Pinya Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0) to its controller's field in Defense Position. During your Main Phase: You can banish this card from your GY; Fusion Summon 1 Illusion Fusion Monster from your Extra Deck, using monsters you control, including a Token, and/or Tokens your opponent controls. You can only use each effect of \"Pinya Circle\" once per turn.",
     "overallString": "[Spell|Quick-Play]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308057.jpg?version=19.7"
   },
   {
-    "name": "Piña Dive",
-    "desc": "Target face-up cards on the field up to the number of \"Happiña Tokens\" you control; negate their effects until the end of this turn. If a face-up \"Piña\" Xyz Monster(s) you control leaves the field by an opponent's card while this card is in your GY, even during the Damage Step: You can banish this card; Special Summon as many \"Piña\" monsters from your GY as possible. You can only use each effect of \"Piña Dive\" once per turn.",
+    "name": "Pinya Dive",
+    "desc": "Target face-up cards on the field up to the number of \"Happy Pinya Tokens\" you control; negate their effects until the end of this turn. If a face-up \"Pinya\" Xyz Monster(s) you control leaves the field by an opponent's card while this card is in your GY, even during the Damage Step: You can banish this card; Special Summon as many \"Pinya\" monsters from your GY as possible. You can only use each effect of \"Pinya Dive\" once per turn.",
     "overallString": "[Trap]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308075.jpg?version=19.7"
   },
@@ -228,7 +240,7 @@
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308037.jpg?version=19.7"
   },
   {
-    "name": "Earthbound Titan Ccapac Apu",
+    "name": "Immortal Earthbound Giant Ccapac Apu",
     "desc": "1 DARK Tuner + 1+ non-Tuners\nWhile a card is in the Field Zone, this card can attack directly, also your opponent's monsters cannot target it for attacks. Unaffected by activated Spell/Trap effects while you have no cards in your hand. Once per turn (Quick Effect): You can target 1 face-up card on the field; destroy it, and if it was a monster, this card gains ATK equal to that monster's original ATK until the end of this turn.",
     "overallString": "[Monster|Effect|Synchro] Fiend/Dark  [★12] 3500/3000",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308038.jpg?version=19.7"
