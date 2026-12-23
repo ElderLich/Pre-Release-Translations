@@ -1,15 +1,11 @@
 {
   "language": "jp",
   "mode": "fill",
-  "candidates": 6,
-  "matched": 6,
+  "candidates": 3,
+  "matched": 3,
   "unmatched_ids": [],
   "unresolved": [],
   "matches": {
-    "100262401": {
-      "set_code": "26TP-JP401",
-      "source": "https://ocg-card.com/list/26tp4/"
-    },
     "100270002": {
       "set_code": "TFGX-JP002",
       "source": "https://ocg-card.com/list/tfgx/"
@@ -20,14 +16,6 @@
     },
     "101308051": {
       "set_code": "PASO-JP051",
-      "source": "https://ocg-card.com/list/paso/"
-    },
-    "101308041": {
-      "set_code": "PASO-JP041",
-      "source": "https://ocg-card.com/list/paso/"
-    },
-    "101308064": {
-      "set_code": "PASO-JP064",
       "source": "https://ocg-card.com/list/paso/"
     }
   }
