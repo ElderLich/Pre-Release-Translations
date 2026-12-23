@@ -1,5 +1,17 @@
 [
   {
+    "name": "Dreireich-Riss-Kreuzzug",
+    "desc": "Wenn diese Karte aktiviert wird: Verbanne die obersten 8 Karten deines Decks (verdeckt). Während deiner Main Phase: Du kannst diesen Effekt aktivieren; dein Gegner deklariert 1 Eigenschaft (LICHT, FINSTERNIS, ERDE, WASSER, FEUER oder WIND) und falls er dies tut, kannst du eine beliebige Anzahl deiner verdeckt verbannten „Dreireich-Riss“-Monster mit der deklarierten Eigenschaft ins Deck mischen, dann ziehe genauso viele Karten. Falls du keine Karte ins Deck mischst, erhalten alle Monster, die du derzeit kontrollierst, außer Monstern mit der deklarierten Eigenschaft, 500 ATK/DEF. Du kannst diesen Effekt von „Dreireich-Riss-Kreuzzug“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Zauber|Permanente]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308065.jpg?version=19.7"
+  },
+  {
+    "name": "Tor des entsiegelten Dreireich-Risses",
+    "desc": "2+ Monster, darunter ein „Dreireich-Riss“-Monster\nKann in dem Spielzug, in dem sie als Linkbeschwörung beschworen wurde, nicht als Linkmaterial verwendet werden. Solange du eine andere „Dreireich-Riss“-Karte kontrollierst, können Monster deines Gegners diese Karte nicht als Angriffsziel wählen. Während deiner Main Phase: Du kannst 1 deiner verdeckt verbannten „Dreireich-Riss“-Monster als Spezialbeschwörung beschwören. Du kannst diesen Effekt von „Tor des entsiegelten Dreireich-Risses“ nur einmal pro Spielzug verwenden. Solange insgesamt 40 oder mehr Karten verdeckt verbannt sind, erhalten „Dreireich-Riss“-Monster, die du kontrollierst, 3000 ATK.",
+    "overallString": "[Monster|Effekt|Link] Psi/Finsternis  [LINK-3] 0/-  ",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308047.jpg?version=19.7"
+  },
+  {
     "name": "Nun des ewigen Wandels",
     "desc": "Ein Schamane, der mit Worten, die sich wie die Glieder einer Kette aneinanderreihen, den Willen der Götter verkündet. Die Namen in seinem rätselhaften Lied sollen die Teile eines Puzzles sein, von dem das Schicksal des Multiversums abhängt. Möge dieses Lied das Ende verkünden und so das Tor zu einer neuen Dimension öffnen.\n– „Das Glückstier“, „Das feurige Drachenross“, „Der Besucher aus dem All“, „Das fremdartige Gedicht“, „Das blitzumhüllte Schwert“, „Der Vogeldämon“, „Das Ende des Fluchs“, „Der Engel der Stille“, „Der rätselhafte Hund“, „Der Beobachter der Leere“, „Der erwachende Drache“ …\nReih sie aneinander und sing mit mir vom ewigen Wandel♪",
     "overallString": "[Monster|Normal] Illusion/Finsternis  [★2] 0/0",
