@@ -1,5 +1,17 @@
 [
   {
+    "name": "Cruzada del Trirreino del Desgarro",
+    "desc": "Cuando esta carta es activada: destierra boca abajo las 8 cartas superiores de tu Deck.\r\nDurante tu Main Phase: puedes activar este efecto; tu adversario declara 1 Atributo (LUZ, OSCURIDAD, TIERRA, AGUA, FUEGO o VIENTO) y, si lo hace, puedes barajar al Deck cualquier número de tus monstruos \"Trirreino del Desgarro\" desterrados boca abajo con ese Atributo y después robar esa misma cantidad de cartas. Si no barajas ninguna carta, todos los monstruos que controles actualmente ganan 500 ATK/DEF, excepto los que tengan el Atributo declarado.\r\nSólo puedes usar este efecto de \"Cruzada del Trirreino del Desgarro\" una vez por turno.",
+    "overallString": "[Mágica|Continua]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308065.jpg?version=19.7"
+  },
+  {
+    "name": "Puerta del Trirreino del Desgarro Desvelado",
+    "desc": "2+ monstruos, incluyendo un monstruo \"Trirreino del Desgarro\"\t\r\nNo puede ser usado como Material de Enlace el turno en que es Invocado por Enlace.\r\nMientras controles otra carta \"Trirreino del Desgarro\", los monstruos de tu adversario no pueden seleccionar esta carta para ataques.\r\nDurante tu Main Phase: puedes Invocar de Modo Especial 1 de tus monstruos \"Trirreino del Desgarro\" desterrados boca abajo.\r\nSólo puedes usar este efecto de \"Puerta del Trirreino del Desgarro Desvelado\" una vez por turno.\r\nMientras haya 40 o más cartas desterradas boca abajo, los monstruos \"Trirreino del Desgarro\" que controlas ganan 3000 ATK.",
+    "overallString": "[Monstruo|Efecto|Enlace] Psíquico/OSCURIDAD  [LINK-3] 0/-  ",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308047.jpg?version=19.7"
+  },
+  {
     "name": "Nun de la Decadencia Eterna",
     "desc": "Un chamán que profetiza el destino y la providencia divina con palabras entrelazadas como cadenas. Se dice que los seres que aparecen en su misteriosa canción son las piezas que sostienen el destino del multiverso. Es una canción que anuncia el final porque abre el camino a una nueva dimensión.\r\n--- \"La bestia de la buena suerte\" \"El dragón caballo llameante\" \"El visitante del espacio exterior\" \"El poema aberrante\" \"La espada vestida de relámpago\" \"El espíritu siniestro de ave y hombre\" \"El destino maldito\" \"El ángel del silencio eterno\" \"El perro misterioso\" \"El observador del vacío\" \"El dragón del despertar\"\r\n... Se unirán y gritarán que todo debe cambiar♪",
     "overallString": "[Monstruo|Normal] Ilusión/OSCURIDAD  [★2] 0/0",
@@ -7,7 +19,7 @@
   },
   {
     "name": "Cielo, el Cielo de Raise Moon - ¡Todo o Nada!",
-    "desc": "2+ monstruos de Nivel 7\r\n\tAl comienzo de la Battle Phase: puedes acoplar a esta carta 2 cartas de tu mano y/o de la parte superior de tu Deck, y después puedes desacoplar cualquier combinación del siguiente grupo de materiales para aplicar estos efectos, en secuencia.\r\n● 2 monstruos de Nivel 7: duplica el ATK de esta carta hasta el final de este turno.\r\n● 3 cartas con el mismo nombre: tu adversario pierde 3000 LP.\r\n● 5 cartas \"Raise Moon\" con nombres diferentes: hasta el final de este turno, el ATK de esta carta se convierte en 5000, y además puede hacer hasta 5 ataques durante cada Battle Phase.",
+    "desc": "2+ monstruos de Nivel 7\t\r\nAl comienzo de la Battle Phase: puedes acoplar a esta carta 2 cartas de tu mano y/o de la parte superior de tu Deck, y después puedes desacoplar cualquier combinación del siguiente grupo de materiales para aplicar estos efectos, en secuencia.\r\n● 2 monstruos de Nivel 7: duplica el ATK de esta carta hasta el final de este turno.\r\n● 3 cartas con el mismo nombre: tu adversario pierde 3000 LP.\r\n● 5 cartas \"Raise Moon\" con nombres diferentes: hasta el final de este turno, el ATK de esta carta se convierte en 5000, y además puede hacer hasta 5 ataques durante cada Battle Phase.",
     "overallString": "[Monstruo|Efecto|Xyz] Lanzador de Conjuros/LUZ  [☆7] 2100/2100",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308041.jpg?version=19.7"
   },
