@@ -1,8 +1,8 @@
 {
   "language": "en",
   "mode": "refresh",
-  "candidates": 106,
-  "matched": 106,
+  "candidates": 108,
+  "matched": 108,
   "unmatched_ids": [
     101308115,
     101308116,
@@ -13,19 +13,19 @@
   "unresolved": [
     {
       "id": 101308115,
-      "name": "Happiña Token",
+      "name": "Happy Pinya Token",
       "set_code": null,
       "reason": "No printed set code mapping"
     },
     {
       "id": 101308116,
-      "name": "Happiña Token",
+      "name": "Happy Pinya Token",
       "set_code": null,
       "reason": "No printed set code mapping"
     },
     {
       "id": 101308117,
-      "name": "Happiña Token",
+      "name": "Happy Pinya Token",
       "set_code": null,
       "reason": "No printed set code mapping"
     },
@@ -37,7 +37,7 @@
     },
     {
       "id": 101308157,
-      "name": "Happiña Token",
+      "name": "Happy Pinya Token",
       "set_code": null,
       "reason": "No printed set code mapping"
     }
@@ -309,19 +309,19 @@
     },
     "101308014": {
       "set_code": "PASO-JP014",
-      "source": "https://yugipedia.com/wiki/Pi%C3%B1a_Punicore"
+      "source": "https://yugipedia.com/wiki/Pinya_Punicore"
     },
     "101308015": {
       "set_code": "PASO-JP015",
-      "source": "https://yugipedia.com/wiki/Pi%C3%B1a_Peroro"
+      "source": "https://yugipedia.com/wiki/Pinya_Peroro"
     },
     "101308016": {
       "set_code": "PASO-JP016",
-      "source": "https://yugipedia.com/wiki/Pi%C3%B1a_Rapapan"
+      "source": "https://yugipedia.com/wiki/Pinya_Rapapan"
     },
     "101308017": {
       "set_code": "PASO-JP017",
-      "source": "https://yugipedia.com/wiki/Pi%C3%B1a_Poppom"
+      "source": "https://yugipedia.com/wiki/Pinya_Poppom"
     },
     "101308018": {
       "set_code": "PASO-JP018",
@@ -333,7 +333,7 @@
     },
     "101308020": {
       "set_code": "PASO-JP020",
-      "source": "https://yugipedia.com/wiki/Drillago%2C_Drill_Machine_of_the_Sun_God"
+      "source": "https://yugipedia.com/wiki/Drillago%2C_Auger_of_the_Sun_God"
     },
     "101308022": {
       "set_code": "PASO-JP022",
@@ -341,7 +341,7 @@
     },
     "101308024": {
       "set_code": "PASO-JP024",
-      "source": "https://yugipedia.com/wiki/Agnus_Dia_the_Sheep_Sorcery"
+      "source": "https://yugipedia.com/wiki/Lullabaal_Agnudia"
     },
     "101308027": {
       "set_code": "PASO-JP027",
@@ -353,11 +353,11 @@
     },
     "101308031": {
       "set_code": "PASO-JP031",
-      "source": "https://yugipedia.com/wiki/Happi%C3%B1a%21_Papaparty%21%21"
+      "source": "https://yugipedia.com/wiki/Happy_Pinya%21_Papaparty%21%21"
     },
     "101308032": {
       "set_code": "PASO-JP032",
-      "source": "https://yugipedia.com/wiki/Loyal_Servant_Harpie%27s_Pet_Dragon"
+      "source": "https://yugipedia.com/wiki/Harpie%27s_Pet_Dragon_-_Loyal_Servant"
     },
     "101308036": {
       "set_code": "PASO-JP036",
@@ -369,15 +369,15 @@
     },
     "101308038": {
       "set_code": "PASO-JP038",
-      "source": "https://yugipedia.com/wiki/Earthbound_Titan_Ccapac_Apu"
+      "source": "https://yugipedia.com/wiki/Immortal_Earthbound_Giant_Ccapac_Apu"
     },
     "101308039": {
       "set_code": "PASO-JP039",
-      "source": "https://yugipedia.com/wiki/Happi%C3%B1a%21_Papaparade%21%21"
+      "source": "https://yugipedia.com/wiki/Happy_Pinya%21_Papaparade%21%21"
     },
     "101308040": {
       "set_code": "PASO-JP040",
-      "source": "https://yugipedia.com/wiki/Happi%C3%B1a%21_Pupupunicore%21%21"
+      "source": "https://yugipedia.com/wiki/Happy_Pinya%21_Pupupunicore%21%21"
     },
     "101308041": {
       "set_code": "PASO-JP041",
@@ -394,6 +394,10 @@
     "101308046": {
       "set_code": "PASO-JP046",
       "source": "https://yugipedia.com/wiki/Evil%E2%98%85Twins_Ki-sikil_%26_Lil-la_Lilitu"
+    },
+    "101308047": {
+      "set_code": "PASO-JP047",
+      "source": "https://yugipedia.com/wiki/Gate_of_the_Unraveled_Trirealm_Rift"
     },
     "101308049": {
       "set_code": "PASO-JP049",
@@ -417,11 +421,11 @@
     },
     "101308056": {
       "set_code": "PASO-JP056",
-      "source": "https://yugipedia.com/wiki/Pi%C3%B1a_Planet"
+      "source": "https://yugipedia.com/wiki/Pinya_Planet"
     },
     "101308057": {
       "set_code": "PASO-JP057",
-      "source": "https://yugipedia.com/wiki/Pi%C3%B1a_Circle"
+      "source": "https://yugipedia.com/wiki/Pinya_Circle"
     },
     "101308059": {
       "set_code": "PASO-JP059",
@@ -429,7 +433,7 @@
     },
     "101308060": {
       "set_code": "PASO-JP060",
-      "source": "https://yugipedia.com/wiki/Sun_God_Deunification"
+      "source": "https://yugipedia.com/wiki/Sun_God_Synthesis"
     },
     "101308061": {
       "set_code": "PASO-JP061",
@@ -439,13 +443,17 @@
       "set_code": "PASO-JP064",
       "source": "https://yugipedia.com/wiki/The_Twinkling_Lights_of_Raise_Moon"
     },
+    "101308065": {
+      "set_code": "PASO-JP065",
+      "source": "https://yugipedia.com/wiki/Trirealm_Rift_Crusade"
+    },
     "101308066": {
       "set_code": "PASO-JP066",
       "source": "https://yugipedia.com/wiki/Last_Time_Magic"
     },
     "101308068": {
       "set_code": "PASO-JP068",
-      "source": "https://yugipedia.com/wiki/Chaos_Ultima"
+      "source": "https://yugipedia.com/wiki/Chaos_Ultima_Slash"
     },
     "101308069": {
       "set_code": "PASO-JP069",
@@ -461,7 +469,7 @@
     },
     "101308075": {
       "set_code": "PASO-JP075",
-      "source": "https://yugipedia.com/wiki/Pi%C3%B1a_Dive"
+      "source": "https://yugipedia.com/wiki/Pinya_Dive"
     },
     "101308076": {
       "set_code": "PASO-JP076",
