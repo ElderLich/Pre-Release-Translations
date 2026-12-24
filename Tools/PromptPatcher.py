@@ -21651,6 +21651,16 @@ def build_translation_pack(lang: str, *, strings_path: str | Path | None = None)
             "ja": "全てのモンスターの攻撃力を上げますか？",
             "kr": "모든 몬스터의 공격력을 올리겠습니까?",
         },
+        "是否再让对方场上的卡回到手卡?": {
+            "en": "Also return 1 card your opponent controls to the hand?",
+            "fr": "Renvoyer aussi 1 carte contrôlée par votre adversaire à la main ?",
+            "de": "Zusätzlich 1 Karte, die dein Gegner kontrolliert, auf die Hand zurückgeben?",
+            "es": "¿Devolver también a la mano 1 carta que controle tu adversario?",
+            "pt": "Devolver também para a mão 1 card que seu oponente controla?",
+            "it": "Far tornare in mano anche 1 carta controllata dal tuo avversario?",
+            "ja": "さらに相手フィールドのカード１枚を手札に戻しますか？",
+            "kr": "추가로 상대 필드의 카드 1장을 패로 되돌리시겠습니까?",
+        },
         "是否把对方的卡回到手卡?": {
             "en": "Return an opponent's card to the hand?",
             "fr": "Renvoyer une carte de l'adversaire à la main ?",
