@@ -1,5 +1,17 @@
 [
   {
+    "name": "Tau-Zenet Adjat the Unleashed Divine Light Gear",
+    "desc": "1 \"Zenet\" monster + 1 Normal Monster Card\nMust first be Special Summoned (from your Extra Deck) by sending the above cards you control to the GY. You can target 1 of your banished \"Zenet\" cards; add it to your hand. When your opponent activates a monster effect on the field (Quick Effect): You can Special Summon 1 non-Effect Fusion Monster from your Extra Deck with the same Attribute as that monster (it is treated as a Normal Monster Card), and if you do, return that opponent's monster to the hand. You can only use each effect of \"Tau-Zenet Adjat the Unleashed Divine Light Gear\" once per turn.",
+    "overallString": "[Monster|Effect|Fusion] Zombie/Dark  [★8] 2500/3200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308034.jpg?version=19.7"
+  },
+  {
+    "name": "Zenet Swt Sth",
+    "desc": "Show 1 Normal Monster Card in your hand, Deck, face-up field, or GY, then return 1 \"Zenet\" card you control or 1 card your opponent controls to the hand/Extra Deck, then if you showed a card in your hand by this effect, you can return 1 card your opponent controls to the hand. You can banish this card from your GY; Special Summon 1 \"Zenet\" monster from your hand or GY. You can only use each effect of \"Zenet Swt Sth\" once per turn.",
+    "overallString": "[Spell]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308063.jpg?version=19.7"
+  },
+  {
     "name": "Trirealm Rift Crusade",
     "desc": "When this card is activated: Banish (face-down) 8 cards from the top of your Deck. During your Main Phase: You can activate this effect; your opponent declares 1 Attribute (LIGHT, DARK, EARTH, WATER, FIRE, or WIND), and if they do, you can shuffle any number of your face-down banished \"Trirealm Rift\" monsters with that Attribute into the Deck, then draw that many cards. If you do not shuffle any card, all monsters you currently control gain 500 ATK/DEF, except those with the declared Attribute. You can only use this effect of \"Trirealm Rift Crusade\" once per turn.",
     "overallString": "[Spell|Continuous]",
@@ -8,7 +20,7 @@
   {
     "name": "Gate of the Unraveled Trirealm Rift",
     "desc": "2+ monsters, including a \"Trirealm Rift\" monster\nCannot be used as Link Material the turn it is Link Summoned. While you control another \"Trirealm Rift\" card, your opponent's monsters cannot target this card for attacks. During your Main Phase: You can Special Summon 1 of your face-down banished \"Trirealm Rift\" monsters. You can only use this effect of \"Gate of the Unraveled Trirealm Rift\" once per turn. While there are 40 or more face-down banished cards, \"Trirealm Rift\" monsters you control gain 3000 ATK.",
-    "overallString": "[Monster|Effect|Link] Psychic/Dark  [LINK-3] 0/-  ",
+    "overallString": "[Monster|Effect|Link] Psychic/Dark  [LINK-3] 0/-  [↑][↙][↘]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308047.jpg?version=19.7"
   },
   {
