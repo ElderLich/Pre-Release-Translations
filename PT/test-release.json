@@ -1,5 +1,17 @@
 [
   {
+    "name": "Tau-Zenet Adjat, o Equipamento de Luz Divina Liberada",
+    "desc": "1 monstro \"Zenet\" + 1 Monstro Normal\r\nPrimeiro deve ser Invocado por Invocação-Especial (do seu Deck Adicional) ao enviar os cards acima que você controla ao Cemitério.\r\nVocê pode escolher 1 dos seus cards \"Zenet\" banidos; adicione-o à sua mão.\r\nQuando seu oponente ativar um efeito de monstro no campo (Efeito Rápido): você pode Invocar por Invocação-Especial 1 Monstro Fusão não-Efeito do seu Deck Adicional com o mesmo Atributo que aquele monstro (ele é considerado como um Monstro Normal), e se fizer, retorne aquele monstro do oponente à mão.\r\nVocê só pode usar cada efeito de \"Tau-Zenet Adjat, o Equipamento de Luz Divina Liberada\" uma vez por turno.",
+    "overallString": "[Monstro|Efeito|Fusão] Zumbi/Trevas  [★8] 2500/3200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308034.jpg?version=19.7"
+  },
+  {
+    "name": "Zenet Swt Sth",
+    "desc": "Mostre 1 Monstro Normal na sua mão, Deck, com a face para cima no campo, ou Cemitério, então retorne 1 card \"Zenet\" que você controla ou 1 card que seu oponente controla à mão/Deck Adicional, então se você mostrou um card na sua por este efeito, você pode retornar 1 card que seu oponente controla à mão.\r\nVocê pode banir este card do seu Cemitério; Invoque por Invocação-Especial 1 monstro \"Zenet\" da sua mão ou Cemitério.\r\nVocê só pode usar cada um dos efeitos de \"Zenet Swt Sth\" uma vez por turno.",
+    "overallString": "[Magia]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308063.jpg?version=19.7"
+  },
+  {
     "name": "Cruzada da Fenda Trirreino",
     "desc": "Quando este card é ativado: bana (com a face para baixo) 8 cards do tipo do seu Deck.\r\nDurante sua Fase Principal: você pode ativar este efeito; seu oponente declara 1 Atributo (LUZ, TREVAS, TERRA, ÁGUA, FOGO ou VENTO), e se ele fizer, você pode embaralhar qualquer número de monstros \"Fenda Trirreino\" banidos com a face para baixo com aquele Atributo no Deck, então compre aquela quantia de cards.\r\nSe você não embaralhar nenhum card, todos os monstros que você atualmente controla ganham 500 de ATK/DEF, exceto aqueles com o Atributo declarado. Você só pode usar este efeito de \"Cruzada da Fenda Trirreino\" uma vez por turno.",
     "overallString": "[Magia|Magia Contínuo]",
@@ -8,7 +20,7 @@
   {
     "name": "Portão da Desfeita Fenda Trirreino",
     "desc": "2+ monstros, incluindo um monstro \"Fenda Trirreino\"\r\nNão pode ser usado como Matéria Link no turno em que foi Invocado por Invocação-Link.\r\nEnquanto você controla outro card \"Fenda Trirreino\", monstros do seu oponente não podem escolher este card para ataques.\r\nDurante sua Fase Principal: você pode Invocar por Invocação-Especial 1 dos seus monstros \"Fenda Trirreino\" banidos com a face para baixo. Você só pode usar este efeito de \"Fenda Trirreino\" uma vez por turno.\r\nEnquanto há 40 ou mais cards banidos com a face para baixo, monstros \"Fenda Trirreino\" que você controla ganham 3000 de ATK.",
-    "overallString": "[Monstro|Efeito|Link] Psíquico/Trevas  [LINK-3] 0/-  ",
+    "overallString": "[Monstro|Efeito|Link] Psíquico/Trevas  [LINK-3] 0/-  [↑][↙][↘]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308047.jpg?version=19.7"
   },
   {
