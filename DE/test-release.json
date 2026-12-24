@@ -1,5 +1,17 @@
 [
   {
+    "name": "Tau-Zenet Adjat, die entfesselte göttliche Lichtausrüstung",
+    "desc": "1 „Zenet“-Monster + 1 Normale Monsterkarte\nMuss erst als Spezialbeschwörung (von deinem Extra Deck) beschworen werden, indem du die oben aufgeführten Karten, die du kontrollierst, auf den Friedhof legst. Du kannst 1 deiner verbannten „Zenet“-Karten wählen; füge sie deiner Hand hinzu. Wenn dein Gegner einen Monstereffekt auf dem Spielfeld aktiviert (Schnelleffekt): Du kannst 1 Nichteffekt-Fusionsmonster mit derselben Eigenschaft wie jenes Monster als Spezialbeschwörung von deinem Extra Deck beschwören (es wird als Normale Monsterkarte behandelt) und falls du dies tust, gib jenes Monster deines Gegners auf die Hand zurück. Du kannst jeden Effekt von „Tau-Zenet Adjat, die entfesselte göttliche Lichtausrüstung“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Monster|Effekt|Fusion] Zombie/Finsternis  [★8] 2500/3200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308034.jpg?version=19.7"
+  },
+  {
+    "name": "Zenet Swt Sth",
+    "desc": "Zeige 1 Normale Monsterkarte in deiner Hand, deinem Deck, deinem Friedhof oder offen auf deiner Spielfeldseite, dann gib 1 „Zenet“-Karte, die du kontrollierst, oder 1 Karte, die dein Gegner kontrolliert, auf die Hand oder ins Extra Deck zurück, dann, falls du durch diesen Effekt eine Karte in deiner Hand gezeigt hast, kannst du 1 Karte, die dein Gegner kontrolliert, auf die Hand zurückgeben. Du kannst diese Karte von deinem Friedhof verbannen; beschwöre 1 „Zenet“-Monster als Spezialbeschwörung von deiner Hand oder deinem Friedhof. Du kannst jeden Effekt von „Zenet Swt Sth“ nur einmal pro Spielzug verwenden.",
+    "overallString": "[Zauber]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308063.jpg?version=19.7"
+  },
+  {
     "name": "Dreireich-Riss-Kreuzzug",
     "desc": "Wenn diese Karte aktiviert wird: Verbanne die obersten 8 Karten deines Decks (verdeckt). Während deiner Main Phase: Du kannst diesen Effekt aktivieren; dein Gegner deklariert 1 Eigenschaft (LICHT, FINSTERNIS, ERDE, WASSER, FEUER oder WIND) und falls er dies tut, kannst du eine beliebige Anzahl deiner verdeckt verbannten „Dreireich-Riss“-Monster mit der deklarierten Eigenschaft ins Deck mischen, dann ziehe genauso viele Karten. Falls du keine Karte ins Deck mischst, erhalten alle Monster, die du derzeit kontrollierst, außer Monstern mit der deklarierten Eigenschaft, 500 ATK/DEF. Du kannst diesen Effekt von „Dreireich-Riss-Kreuzzug“ nur einmal pro Spielzug verwenden.",
     "overallString": "[Zauber|Permanente]",
@@ -8,7 +20,7 @@
   {
     "name": "Tor des entsiegelten Dreireich-Risses",
     "desc": "2+ Monster, darunter ein „Dreireich-Riss“-Monster\nKann in dem Spielzug, in dem sie als Linkbeschwörung beschworen wurde, nicht als Linkmaterial verwendet werden. Solange du eine andere „Dreireich-Riss“-Karte kontrollierst, können Monster deines Gegners diese Karte nicht als Angriffsziel wählen. Während deiner Main Phase: Du kannst 1 deiner verdeckt verbannten „Dreireich-Riss“-Monster als Spezialbeschwörung beschwören. Du kannst diesen Effekt von „Tor des entsiegelten Dreireich-Risses“ nur einmal pro Spielzug verwenden. Solange insgesamt 40 oder mehr Karten verdeckt verbannt sind, erhalten „Dreireich-Riss“-Monster, die du kontrollierst, 3000 ATK.",
-    "overallString": "[Monster|Effekt|Link] Psi/Finsternis  [LINK-3] 0/-  ",
+    "overallString": "[Monster|Effekt|Link] Psi/Finsternis  [LINK-3] 0/-  [↑][↙][↘]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308047.jpg?version=19.7"
   },
   {
