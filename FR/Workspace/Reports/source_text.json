@@ -1,9 +1,18 @@
 {
   "language": "fr",
   "mode": "fill",
-  "candidates": 0,
-  "matched": 0,
+  "candidates": 2,
+  "matched": 2,
   "unmatched_ids": [],
   "unresolved": [],
-  "matches": {}
+  "matches": {
+    "101308034": {
+      "set_code": "PASO-JP034",
+      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18035&languages=fr"
+    },
+    "101308063": {
+      "set_code": "PASO-JP063",
+      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18036&languages=fr"
+    }
+  }
 }
