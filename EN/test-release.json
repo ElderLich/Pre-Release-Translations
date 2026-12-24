@@ -19,13 +19,13 @@
   },
   {
     "name": "Cielo, the Night Sky of Raise Moon - Showdown!",
-    "desc": "2+ Level 7 monsters\nAt the start of the Battle Phase: You can attach 2 cards from your hand and/or the top of your Deck to this card, then you can detach 1 of the following groups of materials from this card and apply the corresponding effect.\n● 2 Level 7 monsters: Double this card's ATK until the end of this turn.\n● 3 cards with the same name: Your opponent loses 3000 LP.\n● 5 \"Raise Moon\" cards with different names: This turn, this card's ATK becomes 5000, also it can make up to 5 attacks during each Battle Phase.",
+    "desc": "2+ Level 7 monsters\nAt the start of the Battle Phase: You can attach 2 cards from your hand and/or the top of your Deck to this card, then you can detach the following materials from this card, then apply the appropriate effect.\n● 2 Level 7 monsters: Double this card's ATK until the end of this turn.\n● 3 cards with the same name: Your opponent loses 3000 LP.\n● 5 \"Raise Moon\" cards with different names: This turn, this card's ATK becomes 5000, also it can make up to 5 attacks during each Battle Phase.",
     "overallString": "[Monster|Effect|Xyz] Spellcaster/Light  [☆7] 2100/2100",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308041.jpg?version=19.7"
   },
   {
     "name": "The Twinkling Lights of Raise Moon",
-    "desc": "If your opponent has activated a monster effect during this turn: Activate 1 of these effects (but you can only choose each of these effects of \"The Twinkling Lights of Raise Moon\" once per turn);\n● Draw 2 cards.\n● Target 1 card your opponent controls; place it on the bottom of the Deck, and if you do, draw 1 card. Your opponent cannot activate that card or its effects in response to this card's activation.\nYou cannot add cards from the Main Deck to the hand during the Duel you activate this card, except by drawing them.",
+    "desc": "If your opponent has activated a monster effect during this turn: Activate 1 of these effects (but you can only use each of these effects of \"The Twinkling Lights of Raise Moon\" once per turn);\n● Draw 2 cards.\n● Target 1 card your opponent controls; place it on the bottom of the Deck, and if you do, draw 1 card. Your opponent cannot activate that card or its effects in response to this card's activation.\nYou cannot add cards from the Main Deck to the hand during the Duel you activate this card, except by drawing them.",
     "overallString": "[Spell]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308064.jpg?version=19.7"
   },
