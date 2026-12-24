@@ -1,5 +1,17 @@
 [
   {
+    "name": "异解△圣战",
+    "desc": "这个卡名的②的效果1回合只能使用1次。\r\n①：作为这张卡发动时的效果处理，从自己卡组上面把8张卡以里侧除外。\r\n②：自己主要阶段才能发动。对方宣言1个属性（光·暗·地·水·炎·风）。自己可以让那个属性的自己除外状态（里侧）的「异解△」怪兽任意数量回到卡组。那个场合，再让自己抽出回去数量。没能回去的场合，除宣言的属性外的，自己场上的全部怪兽的攻击力·守备力上升500。",
+    "overallString": "[Magia|Continua]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308065.jpg?version=19.7"
+  },
+  {
+    "name": "解封的异解△之门",
+    "desc": "包含「异解△」怪兽的怪兽2只以上\r\n这张卡在连接召唤的回合不能作为连接素材。这个卡名的②的效果1回合只能使用1次。\r\n①：只要自己场上有其他「异解△」卡存在，对方怪兽不能选择这张卡作为攻击对象。\r\n②：自己主要阶段才能发动。自己除外状态（里侧）的1只「异解△」怪兽特殊召唤。\r\n③：只要除外状态（里侧）的卡是40张以上，自己场上的「异解△」怪兽的攻击力上升3000。",
+    "overallString": "[Mostro|Effetto|Link] Psichico/Oscurità  [LINK-3] 0/-  ",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308047.jpg?version=19.7"
+  },
+  {
     "name": "Suora dell'Eterno Decadimento",
     "desc": "Una sciamana che annuncia profezie e disegni della divina provvidenza, con parole intrecciate come anelli di una catena. Si dice che gli esseri che compaiono nel suo misterioso canto siano le pedine che recano in sé il destino del multiverso. È un canto che preannuncia la fine, poiché apre la via a una nuova dimensione.\n\r\n«La bestia della buona sorte» «Il destriero draconico ardente» «Il visitatore dallo spazio profondo» «Il poema aberrante» «La spada avvolta dai fulmini» «Il sinistro spirito dell'uccello e dell'uomo» «Il fato maledetto» «L'angelo dell'eterno silenzio» «Il cane misterioso» «L'osservatore del vuoto» «Il drago del risveglio»\r\n\n\n...Si riuniranno e grideranno che ogni cosa dovrà cambiare ♪",
     "overallString": "[Mostro|Normale] Illusione/Oscurità  [★2] 0/0",
