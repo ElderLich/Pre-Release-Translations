@@ -1,5 +1,17 @@
 [
   {
+    "name": "Tau-Zenet Adjat, el Engranaje de Luz Divina Desencadenada",
+    "desc": "1 monstruo \"Zenet\" + 1 Carta de Monstruo Normal\t\r\nDebe ser primero Invocado de Modo Especial (desde tu Deck Extra) mandando las cartas mencionadas arriba que controles al Cementerio.\r\nPuedes seleccionar 1 de tus cartas \"Zenet\" desterradas; añádela a tu mano.\r\nCuando tu adversario activa un efecto de monstruo en el Campo (Efecto Rápido): puedes Invocar de Modo Especial 1 Monstruo de Fusión que no sea de Efecto desde tu Deck Extra con el mismo Atributo que ese monstruo (se trata como una Carta de Monstruo Normal) y, si lo haces, devuelve a la mano ese monstruo del adversario.\r\nSólo puedes usar cada efecto de \"Tau-Zenet Adjat, el Engranaje de Luz Divina Desencadenada\" una vez por turno.",
+    "overallString": "[Monstruo|Efecto|Fusión] Zombi/OSCURIDAD  [★8] 2500/3200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308034.jpg?version=19.7"
+  },
+  {
+    "name": "Zenet Swt Sth",
+    "desc": "Muestra 1 Carta de Monstruo Normal en tu mano, Deck, Campo boca arriba o Cementerio y después devuelve a la mano o al Deck Extra 1 carta \"Zenet\" que controles o 1 carta que controle tu adversario y después, si mostraste una carta en tu mano por este efecto, puedes devolver a la mano 1 carta que controle tu adversario.\r\nPuedes desterrar esta carta en tu Cementerio; Invoca de Modo Especial 1 monstruo \"Zenet\" desde tu mano o Cementerio.\r\nSólo puedes usar cada efecto de \"Zenet Swt Sth\" una vez por turno.",
+    "overallString": "[Mágica]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308063.jpg?version=19.7"
+  },
+  {
     "name": "Cruzada del Trirreino del Desgarro",
     "desc": "Cuando esta carta es activada: destierra boca abajo las 8 cartas superiores de tu Deck.\r\nDurante tu Main Phase: puedes activar este efecto; tu adversario declara 1 Atributo (LUZ, OSCURIDAD, TIERRA, AGUA, FUEGO o VIENTO) y, si lo hace, puedes barajar al Deck cualquier número de tus monstruos \"Trirreino del Desgarro\" desterrados boca abajo con ese Atributo y después robar esa misma cantidad de cartas. Si no barajas ninguna carta, todos los monstruos que controles actualmente ganan 500 ATK/DEF, excepto los que tengan el Atributo declarado.\r\nSólo puedes usar este efecto de \"Cruzada del Trirreino del Desgarro\" una vez por turno.",
     "overallString": "[Mágica|Continua]",
@@ -8,7 +20,7 @@
   {
     "name": "Puerta del Trirreino del Desgarro Desvelado",
     "desc": "2+ monstruos, incluyendo un monstruo \"Trirreino del Desgarro\"\t\r\nNo puede ser usado como Material de Enlace el turno en que es Invocado por Enlace.\r\nMientras controles otra carta \"Trirreino del Desgarro\", los monstruos de tu adversario no pueden seleccionar esta carta para ataques.\r\nDurante tu Main Phase: puedes Invocar de Modo Especial 1 de tus monstruos \"Trirreino del Desgarro\" desterrados boca abajo.\r\nSólo puedes usar este efecto de \"Puerta del Trirreino del Desgarro Desvelado\" una vez por turno.\r\nMientras haya 40 o más cartas desterradas boca abajo, los monstruos \"Trirreino del Desgarro\" que controlas ganan 3000 ATK.",
-    "overallString": "[Monstruo|Efecto|Enlace] Psíquico/OSCURIDAD  [LINK-3] 0/-  ",
+    "overallString": "[Monstruo|Efecto|Enlace] Psíquico/OSCURIDAD  [LINK-3] 0/-  [↑][↙][↘]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308047.jpg?version=19.7"
   },
   {
