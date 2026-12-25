@@ -1,8 +1,8 @@
 {
   "language": "en",
   "mode": "refresh",
-  "candidates": 108,
-  "matched": 108,
+  "candidates": 110,
+  "matched": 110,
   "unmatched_ids": [
     101308115,
     101308116,
@@ -359,6 +359,10 @@
       "set_code": "PASO-JP032",
       "source": "https://yugipedia.com/wiki/Harpie%27s_Pet_Dragon_-_Loyal_Servant"
     },
+    "101308034": {
+      "set_code": "PASO-JP034",
+      "source": "https://yugipedia.com/wiki/Tau-Zenet_Adjat_the_Unleashed_Divine_Light_Gear"
+    },
     "101308036": {
       "set_code": "PASO-JP036",
       "source": "https://yugipedia.com/wiki/Hundred_Eyes_Dragon_the_Eyes_of_the_Underworld"
@@ -438,6 +442,10 @@
     "101308061": {
       "set_code": "PASO-JP061",
       "source": "https://yugipedia.com/wiki/Amazoness_Pride"
+    },
+    "101308063": {
+      "set_code": "PASO-JP063",
+      "source": "https://yugipedia.com/wiki/Zenet_Swt_Sth"
     },
     "101308064": {
       "set_code": "PASO-JP064",
