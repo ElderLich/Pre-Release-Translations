@@ -1,8 +1,8 @@
 {
   "language": "en",
   "mode": "refresh",
-  "candidates": 110,
-  "matched": 110,
+  "candidates": 112,
+  "matched": 112,
   "unmatched_ids": [
     101308115,
     101308116,
@@ -359,6 +359,10 @@
       "set_code": "PASO-JP032",
       "source": "https://yugipedia.com/wiki/Harpie%27s_Pet_Dragon_-_Loyal_Servant"
     },
+    "101308033": {
+      "set_code": "PASO-JP033",
+      "source": "https://yugipedia.com/wiki/Diabellstar_Saule_of_the_Winter_Raven%27s_Forest"
+    },
     "101308034": {
       "set_code": "PASO-JP034",
       "source": "https://yugipedia.com/wiki/Tau-Zenet_Adjat_the_Unleashed_Divine_Light_Gear"
@@ -442,6 +446,10 @@
     "101308061": {
       "set_code": "PASO-JP061",
       "source": "https://yugipedia.com/wiki/Amazoness_Pride"
+    },
+    "101308062": {
+      "set_code": "PASO-JP062",
+      "source": "https://yugipedia.com/wiki/Poplar_of_the_Winter_Raven%27s_Forest"
     },
     "101308063": {
       "set_code": "PASO-JP063",
