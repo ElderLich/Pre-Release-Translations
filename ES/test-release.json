@@ -1,13 +1,25 @@
 [
   {
-    "name": "白鸦森林的幻妖魔女",
-    "desc": "「白鸦」怪兽+幻想魔族·魔法师族怪兽\r\n「白鸦森林的幻妖魔女」1回合1次，用融合召唤以及以下方法才能特殊召唤。\r\n●把自己场上·墓地的上记卡除外的场合可以从额外卡组特殊召唤。\r\n①：这张卡特殊召唤的场合，以自己墓地的1只「白鸦」怪兽或者7·8星怪兽为对象才能发动。那只怪兽当作永续魔法卡使用在自己的魔法与陷阱区域以表侧表示放置。那之后，自己场上有「罪宝」卡存在的场合，可以把放置的卡特殊召唤。",
+    "name": "轮回虫龙·紫皇嵌翅龙",
+    "desc": "「龙之骸歌」降临\r\n这个卡名的①②的效果1回合各能使用1次。\r\n①：这张卡仪式召唤的场合才能发动。从对方的场上·墓地让最多2张卡回到卡组。这个效果选龙族怪兽的场合，这个回合，对方不能把龙族怪兽的效果发动。\r\n②：仪式召唤的这张卡被送去墓地的场合才能发动。这张卡回到卡组，从手卡·卡组把8星以下的1只「轮回虫龙」仪式怪兽当作仪式召唤特殊召唤。",
+    "overallString": "[Monstruo|Efecto|Ritual] Insecto/TIERRA  [★12] 4200/2200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308028.jpg?version=19.7"
+  },
+  {
+    "name": "无终之龙的酬应",
+    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：可以把自己手卡·场上（表侧表示）的1只「轮回虫龙」怪兽或者自己手卡的1只龙族怪兽送去墓地，从以下效果选择1个发动。\r\n●以对方场上1张卡为对象才能发动。那张卡回到手卡。\r\n●从卡组把1只「轮回虫龙」怪兽加入手卡。\r\n②：这张卡从手卡·卡组被送去墓地的场合才能发动。这张卡在自己场上以表侧表示放置。",
+    "overallString": "[Trampa|Continua]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308077.jpg?version=19.7"
+  },
+  {
+    "name": "Diabellstar Saure del Bosque del Cuervo Invernal",
+    "desc": "1 monstruo \"Cuervo Invernal\" + 1 monstruo de Ilusión o Lanzador de Conjuros\t\r\nDebe ser Invocada por Fusión o Invocada de Modo Especial (desde tu Deck Extra) desterrando los materiales mencionados arriba desde tu Campo y/o Cementerio.\r\nSólo puedes Invocar de Modo Especial \"Diabellstar Saure del Bosque del Cuervo Invernal\" una vez por turno de esta forma, sin importar qué método uses.\r\n● Si esta carta es Invocada de Modo Especial: puedes seleccionar 1 monstruo \"Cuervo Invernal\" o 1 monstruo de Nivel 7 u 8 en tu Cementerio; colócalo boca arriba en la Zona de Mágicas y Trampas de su dueño como una Mágica Continua y después, si controlas una carta \"Botín del Pecado\", puedes Invocar de Modo Especial la carta colocada.",
     "overallString": "[Monstruo|Efecto|Fusión] Ilusión/FUEGO  [★8] 2500/2100",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308033.jpg?version=19.7"
   },
   {
-    "name": "白鸦森林的幻妖",
-    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：从自己的卡组·墓地把1只「白鸦」怪兽特殊召唤。这张卡的发动后，直到回合结束时自己不是幻想魔族怪兽不能从额外卡组特殊召唤。\r\n②：把墓地的这张卡除外，以自己场上1只「白鸦」怪兽为对象才能发动。直到对方回合结束时以下效果各适用。\r\n●作为对象的怪兽1回合只有1次不会被战斗破坏。\r\n●对方不能把作为对象的怪兽作为效果的对象。",
+    "name": "Espíritu del Bosque del Cuervo Invernal",
+    "desc": "Invoca de Modo Especial 1 monstruo \"Cuervo Invernal\" desde tu Deck o Cementerio. Después de que se resuelva esta carta, hasta el final del turno no puedes Invocar de Modo Especial desde el Deck Extra, excepto monstruos de Ilusión.\r\nPuedes desterrar esta carta en tu Cementerio y después seleccionar 1 monstruo \"Cuervo Invernal\" que controles; hasta el final del turno de tu adversario, aplica los siguientes efectos.\r\n● El monstruo seleccionado no puede ser destruido en batalla una vez por turno.\r\n● Tu adversario no puede seleccionar el monstruo seleccionado con efectos de cartas.\r\nSólo puedes usar estos efectos de \"Espíritu del Bosque del Cuervo Invernal\" una vez por turno.",
     "overallString": "[Mágica]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308062.jpg?version=19.7"
   },
