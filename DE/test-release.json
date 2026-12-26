@@ -1,13 +1,13 @@
 [
   {
-    "name": "白鸦森林的幻妖魔女",
-    "desc": "「白鸦」怪兽+幻想魔族·魔法师族怪兽\r\n「白鸦森林的幻妖魔女」1回合1次，用融合召唤以及以下方法才能特殊召唤。\r\n●把自己场上·墓地的上记卡除外的场合可以从额外卡组特殊召唤。\r\n①：这张卡特殊召唤的场合，以自己墓地的1只「白鸦」怪兽或者7·8星怪兽为对象才能发动。那只怪兽当作永续魔法卡使用在自己的魔法与陷阱区域以表侧表示放置。那之后，自己场上有「罪宝」卡存在的场合，可以把放置的卡特殊召唤。",
+    "name": "Diabellstar Saule des Winterraben-Waldes",
+    "desc": "1 „Winterrabe“-Monster + 1 Hexer- oder Illusion-Monster\nMuss entweder als Fusionsbeschwörung beschworen werden oder als Spezialbeschwörung (von deinem Extra Deck) beschworen werden, indem du die oben aufgeführten Karten von deiner Spielfeldseite und/oder deinem Friedhof verbannst. Du kannst „Diabellstar Saule des Winterraben-Waldes“ nur einmal pro Spielzug auf diese Art als Spezialbeschwörung beschwören, egal welche Methode du verwendest. Falls diese Karte als Spezialbeschwörung beschworen wird: Du kannst 1 „Winterrabe“-Monster oder 1 Monster der Stufe 7 oder 8 in deinem Friedhof wählen; lege es offen als Permanenten Zauber in deine Zauber- & Fallenzone, dann, falls du eine „Sündhafte Beute“-Karte kontrollierst, kannst du die soeben gelegte Karte als Spezialbeschwörung beschwören.",
     "overallString": "[Monster|Effekt|Fusion] Illusion/Feuer  [★8] 2500/2100",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308033.jpg?version=19.7"
   },
   {
-    "name": "白鸦森林的幻妖",
-    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：从自己的卡组·墓地把1只「白鸦」怪兽特殊召唤。这张卡的发动后，直到回合结束时自己不是幻想魔族怪兽不能从额外卡组特殊召唤。\r\n②：把墓地的这张卡除外，以自己场上1只「白鸦」怪兽为对象才能发动。直到对方回合结束时以下效果各适用。\r\n●作为对象的怪兽1回合只有1次不会被战斗破坏。\r\n●对方不能把作为对象的怪兽作为效果的对象。",
+    "name": "Pappel des Winterraben-Waldes",
+    "desc": "Beschwöre 1 „Winterrabe“-Monster als Spezialbeschwörung von deinem Deck oder Friedhof, zusätzlich kannst du für den Rest dieses Spielzugs, nachdem diese Karte aufgelöst wurde, keine Spezialbeschwörungen vom Extra Deck durchführen, außer von Illusion-Monstern. Du kannst diese Karte von deinem Friedhof verbannen und dann 1 „Winterrabe“-Monster wählen, das du kontrollierst; wende bis zum Ende des Spielzugs deines Gegners diese Effekte an.\n● Das erste Mal in jedem Spielzug, dass es durch Kampf zerstört würde, wird es nicht zerstört.\n● Dein Gegner kann es nicht als Ziel für Karteneffekte wählen.\nDu kannst jeden Effekt von „Pappel des Winterraben-Waldes“ nur einmal pro Spielzug verwenden.",
     "overallString": "[Zauber]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308062.jpg?version=19.7"
   },
