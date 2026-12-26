@@ -5,12 +5,17 @@
     "lang": "th",
     "range_start_after_id": 0,
     "range_end_id": 101308157,
-    "timestamp": "20261225_082325",
-    "rows_in_report": 1,
-    "unique_cn_strings": 1,
-    "total_cn_cells": 1
+    "timestamp": "20261226_082243",
+    "rows_in_report": 2,
+    "unique_cn_strings": 2,
+    "total_cn_cells": 2
   },
   "unique_strings": [
+    {
+      "string": "是否把放置的卡特殊召唤？",
+      "count": 1,
+      "is_new": true
+    },
     {
       "string": "是否在8星「皮呐」怪兽上面重叠？",
       "count": 1,
@@ -18,6 +23,35 @@
     }
   ],
   "cards": [
+    {
+      "id": 101308033,
+      "name": "Diabellstar Saule of the Winter Raven's Forest",
+      "desc": "1 \"Winter Raven\" monster + 1 Spellcaster or Illusion monster\nMust be either Fusion Summoned, or Special Summoned (from your Extra Deck) by banishing the above cards from your field and/or GY. You can only Special Summon \"Diabellstar Saule of the Winter Raven's Forest\" once per turn this way, no matter which method you use. If this card is Special Summoned: You can target 1 \"Winter Raven\" monster or 1 Level 7 or 8 monster in your GY; place it face-up in your Spell & Trap Zone as a Continuous Spell, then if you control a \"Sinful Spoils\" card, you can Special Summon the placed card.",
+      "str1": "Place",
+      "str2": "是否把放置的卡特殊召唤？",
+      "str3": "",
+      "str4": "",
+      "str5": "",
+      "str6": "",
+      "str7": "",
+      "str8": "",
+      "str9": "",
+      "str10": "",
+      "str11": "",
+      "str12": "",
+      "str13": "",
+      "str14": "",
+      "str15": "",
+      "str16": "",
+      "flagged_cells": [
+        {
+          "col": "str2",
+          "value": "是否把放置的卡特殊召唤？",
+          "normalized": "是否把放置的卡特殊召唤?"
+        }
+      ],
+      "desc_preview": "1 \"Winter Raven\" monster + 1 Spellcaster or Illusion monster\nMust be either Fusion Summoned, or Special Summoned (from your Extra Deck) by banishing the above cards from your field and/or GY. You can only Special Summon \"Diabellstar Saule of the Winter Raven's Forest\" once per turn this way, no matter which method you use. If this card is Special Summoned: You can target 1 \"Winter Raven\" monster or 1 Level 7 or 8 monster in your GY; place it face-up in your Spell & Trap Zone as a Continuous Spell, then if you control a \"Sinful Spoils\" card, you can Special Summon the placed card."
+    },
     {
       "id": 101308040,
       "name": "Happy Pinya! Pupupunicore!!",
