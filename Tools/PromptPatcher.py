@@ -15020,6 +15020,16 @@ def build_translation_pack(lang: str, *, strings_path: str | Path | None = None)
             "ja": "手札を1枚捨てて、相手フィールドのカード1枚を破壊する",
             "kr": "패를 1장 버리고, 상대 필드의 카드 1장을 파괴한다",
         },
+        "是否把放置的卡特殊召唤?": {
+            "en": "Special Summon the placed card?",
+            "fr": "Invoquer Spécialement la carte placée ?",
+            "de": "Die soeben platzierte Karte als Spezialbeschwörung beschwören?",
+            "es": "¿Invocar de Modo Especial la carta que acabas de colocar?",
+            "pt": "Invocar o card colocado por Invocação-Especial?",
+            "it": "Evocare Specialmente la carta appena messa sul Terreno?",
+            "ja": "置いたカードを特殊召喚しますか？",
+            "kr": "놓은 카드를 특수 소환하시겠습니까?",
+        },
         "是否把这张卡特殊召唤?": {
             "en": "Special Summon this card?",
             "fr": "Invoquer Spécialement cette carte ?",
