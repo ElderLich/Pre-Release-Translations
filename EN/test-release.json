@@ -1,5 +1,17 @@
 [
   {
+    "name": "Diabellstar Saule of the Winter Raven's Forest",
+    "desc": "1 \"Winter Raven\" monster + 1 Spellcaster or Illusion monster\nMust be either Fusion Summoned, or Special Summoned (from your Extra Deck) by banishing the above cards from your field and/or GY. You can only Special Summon \"Diabellstar Saule of the Winter Raven's Forest\" once per turn this way, no matter which method you use. If this card is Special Summoned: You can target 1 \"Winter Raven\" monster or 1 Level 7 or 8 monster in your GY; place it face-up in your Spell & Trap Zone as a Continuous Spell, then if you control a \"Sinful Spoils\" card, you can Special Summon the placed card.",
+    "overallString": "[Monster|Effect|Fusion] Illusion/Fire  [★8] 2500/2100",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308033.jpg?version=19.7"
+  },
+  {
+    "name": "Poplar of the Winter Raven's Forest",
+    "desc": "Special Summon 1 \"Winter Raven\" monster from your Deck or GY, also you cannot Special Summon from the Extra Deck for the rest of this turn after this card resolves, except Illusion monsters. You can banish this card from your GY, then target 1 \"Winter Raven\" monster you control; apply these effects until the end of your opponent's turn.\n● The first time it would be destroyed by battle each turn, it is not destroyed.\n● Your opponent cannot target it with card effects.\nYou can only use each effect of \"Poplar of the Winter Raven's Forest\" once per turn.",
+    "overallString": "[Spell]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308062.jpg?version=19.7"
+  },
+  {
     "name": "Tau-Zenet Adjat the Unleashed Divine Light Gear",
     "desc": "1 \"Zenet\" monster + 1 Normal Monster Card\nMust first be Special Summoned (from your Extra Deck) by sending the above cards you control to the GY. You can target 1 of your banished \"Zenet\" cards; add it to your hand. When your opponent activates a monster effect on the field (Quick Effect): You can Special Summon 1 non-Effect Fusion Monster from your Extra Deck with the same Attribute as that monster (it is treated as a Normal Monster Card), and if you do, return that opponent's monster to the hand. You can only use each effect of \"Tau-Zenet Adjat the Unleashed Divine Light Gear\" once per turn.",
     "overallString": "[Monster|Effect|Fusion] Zombie/Dark  [★8] 2500/3200",
