@@ -1,5 +1,17 @@
 [
   {
+    "name": "Diabellstar Saule de la Forêt du Corbeau d'Hiver",
+    "desc": "1 monstre \"Corbeau d'Hiver\" + 1 monstre Magicien ou Illusion\nUniquement soit Invocable par Fusion soit Invocable Spécialement (depuis votre Extra Deck) en bannissant les cartes ci-dessus depuis votre Terrain et/ou Cimetière. Vous ne pouvez Invoquer Spécialement \"Diabellstar Saule de la Forêt du Corbeau d'Hiver\" de cette façon qu'une fois par tour, peu importe la méthode que vous utilisez. Si cette carte est Invoquée Spécialement : vous pouvez cibler 1 monstre \"Corbeau d'Hiver\" ou 1 monstre de Niveau 7 ou 8 dans votre Cimetière ; placez-le face recto dans votre Zone Magie & Piège comme Magie Continue, puis si vous contrôlez une carte \"Butin du Péché\", vous pouvez Invoquer Spécialement la carte placée.",
+    "overallString": "[Monstre|Effet|Fusion] Illusion/Feu  [★8] 2500/2100",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308033.jpg?version=19.7"
+  },
+  {
+    "name": "Peuplier de la Forêt du Corbeau d'Hiver",
+    "desc": "Invoquez Spécialement 1 monstre \"Corbeau d'Hiver\" depuis votre Deck ou Cimetière, et aussi, vous ne pouvez pas Invoquer Spécialement (Monstres Illusion exclus) depuis l'Extra Deck le reste de ce tour après la résolution de cette carte. Vous pouvez bannir cette carte depuis votre Cimetière, puis ciblez 1 monstre \"Corbeau d'Hiver\" que vous contrôlez ; appliquez ces effets jusqu'à la fin du tour de votre adversaire.\n● La première fois qu'il va être détruit au combat chaque tour, il n'est pas détruit.\n● Votre adversaire ne peut pas le cibler avec des effets de carte.\nVous ne pouvez utiliser chaque effet de \"Peuplier de la Forêt du Corbeau d'Hiver\" qu'une fois par tour.",
+    "overallString": "[Magie]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308062.jpg?version=19.7"
+  },
+  {
     "name": "Adjat Tau-Zénet l'Équipement de Lumière Divine Déchaînée",
     "desc": "1 monstre \"Zénet\" + 1 Carte Monstre Normal\nDoit d'abord être Invoquée Spécialement (depuis votre Extra Deck) en envoyant les cartes ci-dessus que vous contrôlez au Cimetière. Vous pouvez cibler 1 de vos cartes \"Zénet\" bannies ; ajoutez-la à votre main. Lorsque votre adversaire active un effet de monstre sur le Terrain (Effet Rapide) : vous pouvez Invoquer Spécialement 1 Monstre Fusion (Monstres à Effet exclus) depuis votre Extra Deck du même Attribut que le monstre (il est traité comme Carte Monstre Normal), et si vous le faites, renvoyez le monstre de l'adversaire à la main. Vous ne pouvez utiliser chaque effet de \"Adjat Tau-Zénet l'Équipement de Lumière Divine Déchaînée\" qu'une fois par tour.",
     "overallString": "[Monstre|Effet|Fusion] Zombie/Ténèbres  [★8] 2500/3200",
