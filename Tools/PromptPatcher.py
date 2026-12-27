@@ -267,7 +267,7 @@ def _lang_strings():
             "SEND_TO_GY": "Envoyer au Cimetière",
             "DRAW": "Piocher",
             "EQUIP": "Équiper",
-            "RITUAL_SUMMON": "Invocation Rituel",
+            "RITUAL_SUMMON": "Invocation Rituelle",
             "FUSION_SUMMON": "Invocation Fusion",
             "SYNCHRO_SUMMON": "Invocation Synchro",
             "XYZ_SUMMON": "Invocation Xyz",
@@ -17452,7 +17452,7 @@ def build_translation_pack(lang: str, *, strings_path: str | Path | None = None)
         },
         "是否解放对方的1只怪兽来仪式召唤?": {
             "en": "Tribute 1 monster your opponent controls to Ritual Summon?",
-            "fr": "Sacrifier 1 monstre contrôlé par votre adversaire pour une Invocation Rituel ?",
+            "fr": "Sacrifier 1 monstre contrôlé par votre adversaire pour une Invocation Rituelle ?",
             "de": "1 Monster deines Gegners als Tribut anbieten, um als Ritualbeschwörung zu beschwören?",
             "es": "¿Sacrificar 1 monstruo que controle tu adversario para una Invocación Ritual?",
             "pt": "Oferecer como Tributo 1 monstro que seu oponente controla para uma Invocação Ritual?",
@@ -19852,7 +19852,7 @@ def build_translation_pack(lang: str, *, strings_path: str | Path | None = None)
         },
         "使用场上的怪兽作仪式召唤": {
             "en": "Ritual Summon using monsters on the field",
-            "fr": "Invocation Rituel en utilisant des monstres sur le Terrain",
+            "fr": "Invocation Rituelle en utilisant des monstres sur le Terrain",
             "de": "Als Ritualbeschwörung beschwören, indem du Monster auf dem Spielfeld verwendest",
             "es": "Invoca por Ritual usando monstruos en el Campo",
             "pt": "Invocar por Invocação Ritual usando monstros no campo",
@@ -20092,7 +20092,7 @@ def build_translation_pack(lang: str, *, strings_path: str | Path | None = None)
         },
         "仪式召唤使用的怪兽的属性是2种类以上": {
             "en": "The monsters used for the Ritual Summon have 2 or more different Attributes",
-            "fr": "Les monstres utilisés pour l'Invocation Rituel ont au moins 2 Attributs différents",
+            "fr": "Les monstres utilisés pour l'Invocation Rituelle ont au moins 2 Attributs différents",
             "de": "Die für die Ritualbeschwörung verwendeten Monster haben 2 oder mehr verschiedene Attribute",
             "es": "Los monstruos usados para la Invocación por Ritual tienen 2 o más Atributos diferentes",
             "pt": "Os monstros usados para a Invocação Ritual têm 2 ou mais Atributos diferentes",
@@ -20782,7 +20782,7 @@ def build_translation_pack(lang: str, *, strings_path: str | Path | None = None)
         },
         "是否作为仪式召唤需要的等级数值的解放使用?": {
             "en": "Use it as a Tribute to meet the required Levels for a Ritual Summon?",
-            "fr": "L'utiliser comme Sacrifice pour atteindre les Niveaux requis pour une Invocation Rituel ?",
+            "fr": "L'utiliser comme Sacrifice pour atteindre les Niveaux requis pour une Invocation Rituelle ?",
             "de": "Als Tribut verwenden, um die erforderlichen Stufen für eine Ritualbeschwörung zu erfüllen?",
             "es": "¿Usarlo como Sacrificio para cumplir los Niveles requeridos para una Invocación Ritual?",
             "pt": "Usar como Tributo para cumprir os Níveis necessários para uma Invocação Ritual?",
@@ -25974,7 +25974,7 @@ def build_translation_pack(lang: str, *, strings_path: str | Path | None = None)
         },
         "仪式召唤使用的怪兽的等级合计是2星以下": {
             "en": "Total Levels of monsters used for the Ritual Summon is 2 or lower",
-            "fr": "Le total des Niveaux des monstres utilisés pour l'Invocation Rituel est de 2 ou moins",
+            "fr": "Le total des Niveaux des monstres utilisés pour l'Invocation Rituelle est de 2 ou moins",
             "de": "Die Gesamtstufen der für die Ritualbeschwörung verwendeten Monster beträgt 2 oder weniger",
             "es": "La suma de Niveles de los monstruos usados para la Invocación Ritual es 2 o menor",
             "pt": "A soma dos Níveis dos monstros usados para a Invocação Ritual é 2 ou menos",
@@ -29154,7 +29154,7 @@ def build_translation_pack(lang: str, *, strings_path: str | Path | None = None)
         },
         "除外的怪兽仪式召唤": {
             "en": "Ritual Summon using banished monsters",
-            "fr": "Invocation Rituel en utilisant des monstres bannis",
+            "fr": "Invocation Rituelle en utilisant des monstres bannis",
             "de": "Ritualbeschwörung mit verbannten Monstern durchführen",
             "es": "Invocar por Ritual usando monstruos desterrados",
             "pt": "Invocar por Invocação Ritual usando monstros banidos",
@@ -29254,7 +29254,7 @@ def build_translation_pack(lang: str, *, strings_path: str | Path | None = None)
         },
         "从卡组仪式召唤": {
             "en": "Ritual Summon from the Deck",
-            "fr": "Invocation Rituel depuis le Deck",
+            "fr": "Invocation Rituelle depuis le Deck",
             "de": "Als Ritualbeschwörung vom Deck beschwören",
             "es": "Invocación Ritual desde el Deck",
             "pt": "Invocar por Invocação Ritual do Deck",
@@ -29264,7 +29264,7 @@ def build_translation_pack(lang: str, *, strings_path: str | Path | None = None)
         },
         "从手卡仪式召唤": {
             "en": "Ritual Summon from the hand",
-            "fr": "Invocation Rituel depuis la main",
+            "fr": "Invocation Rituelle depuis la main",
             "de": "Als Ritualbeschwörung von der Hand beschwören",
             "es": "Invocación Ritual desde la mano",
             "pt": "Invocar por Invocação Ritual da mão",
@@ -32104,7 +32104,7 @@ def build_translation_pack(lang: str, *, strings_path: str | Path | None = None)
         },
         "是否仪式召唤?": {
             "en": "Ritual Summon?",
-            "fr": "Invocation Rituel ?",
+            "fr": "Invocation Rituelle ?",
             "de": "Als Ritualbeschwörung beschwören?",
             "es": "¿Invocación Ritual?",
             "pt": "Invocação Ritual?",
