@@ -1,5 +1,17 @@
 [
   {
+    "name": "Reindsurm Garolzakia",
+    "desc": "You can Ritual Summon this card with \"Reindsurm Conquest\". If this card is Ritual Summoned: You can shuffle up to 2 cards from your opponent's field and/or GY into the Deck, also if either of them was a Dragon monster, your opponent cannot activate Dragon monsters' effects for the rest of this turn. If this Ritual Summoned card is sent to the GY: You can shuffle this card into the Deck, and if you do, Special Summon 1 Level 8 or lower \"Reindsurm\" Ritual Monster from your hand or Deck (this is treated as a Ritual Summon). You can only use each effect of \"Reindsurm Garolzakia\" once per turn.",
+    "overallString": "[Monster|Effect|Ritual] Insect/Earth  [★12] 4200/2200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308028.jpg?version=19.7"
+  },
+  {
+    "name": "Reindsurm Tribute",
+    "desc": "You can send to the GY, 1 \"Reindsurm\" monster from your hand or face-up field, or 1 Dragon monster from your hand, then activate 1 of these effects;\n● Target 1 card your opponent controls; return it to the hand.\n● Add 1 \"Reindsurm\" monster from your Deck to your hand.\nIf this card is sent from the hand or Deck to the GY: You can place this card face-up on your field. You can only use each effect of \"Reindsurm Tribute\" once per turn.",
+    "overallString": "[Trap|Continuous]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308077.jpg?version=19.7"
+  },
+  {
     "name": "Diabellstar Saule of the Winter Raven's Forest",
     "desc": "1 \"Winter Raven\" monster + 1 Spellcaster or Illusion monster\nMust be either Fusion Summoned, or Special Summoned (from your Extra Deck) by banishing the above cards from your field and/or GY. You can only Special Summon \"Diabellstar Saule of the Winter Raven's Forest\" once per turn this way, no matter which method you use. If this card is Special Summoned: You can target 1 \"Winter Raven\" monster or 1 Level 7 or 8 monster in your GY; place it face-up in your Spell & Trap Zone as a Continuous Spell, then if you control a \"Sinful Spoils\" card, you can Special Summon the placed card.",
     "overallString": "[Monster|Effect|Fusion] Illusion/Fire  [★8] 2500/2100",
