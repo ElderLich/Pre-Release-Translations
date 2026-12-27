@@ -6,13 +6,13 @@
   "unmatched_ids": [],
   "unresolved": [],
   "matches": {
-    "101308033": {
-      "set_code": "PASO-JP033",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18037&languages=fr"
+    "101308028": {
+      "set_code": "PASO-JP028",
+      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18039&languages=fr"
     },
-    "101308062": {
-      "set_code": "PASO-JP062",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18038&languages=fr"
+    "101308077": {
+      "set_code": "PASO-JP077",
+      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18040&languages=fr"
     }
   }
 }
