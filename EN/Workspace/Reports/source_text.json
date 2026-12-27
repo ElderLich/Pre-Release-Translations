@@ -1,8 +1,8 @@
 {
   "language": "en",
   "mode": "refresh",
-  "candidates": 112,
-  "matched": 112,
+  "candidates": 114,
+  "matched": 114,
   "unmatched_ids": [
     101308115,
     101308116,
@@ -347,6 +347,10 @@
       "set_code": "PASO-JP027",
       "source": "https://yugipedia.com/wiki/Blue-Eyes_Chaos_MAXIMUM_Dragon"
     },
+    "101308028": {
+      "set_code": "PASO-JP028",
+      "source": "https://yugipedia.com/wiki/Reindsurm_Garolzakia"
+    },
     "101308029": {
       "set_code": "PASO-JP029",
       "source": "https://yugipedia.com/wiki/Neo_Blue-Eyes_Hyper_Ultimate_Dragon"
@@ -490,6 +494,10 @@
     "101308076": {
       "set_code": "PASO-JP076",
       "source": "https://yugipedia.com/wiki/Evil%E2%98%85Twin_Legacy"
+    },
+    "101308077": {
+      "set_code": "PASO-JP077",
+      "source": "https://yugipedia.com/wiki/Reindsurm_Tribute"
     }
   }
 }
