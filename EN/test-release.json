@@ -1,5 +1,11 @@
 [
   {
+    "name": "Triple-Twisted Behemoth",
+    "desc": "If this card is in your hand: You can Special Summon this card to your Main Monster Zone whose adjacent ones are both occupied, but its ATK/DEF become 0. If this card is in your GY: You can Special Summon this card to your Main Monster Zone whose adjacent ones are both occupied, and if you do, its ATK/DEF become 3000. You can only use each effect of \"Triple-Twisted Behemoth\" once per Duel.",
+    "overallString": "[Monster|Effect] Dragon/Wind  [★5] 1500/1200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308026.jpg?version=19.7"
+  },
+  {
     "name": "Reindsurm Garolzakia",
     "desc": "You can Ritual Summon this card with \"Reindsurm Conquest\". If this card is Ritual Summoned: You can shuffle up to 2 cards from your opponent's field and/or GY into the Deck, also if either of them was a Dragon monster, your opponent cannot activate Dragon monsters' effects for the rest of this turn. If this Ritual Summoned card is sent to the GY: You can shuffle this card into the Deck, and if you do, Special Summon 1 Level 8 or lower \"Reindsurm\" Ritual Monster from your hand or Deck (this is treated as a Ritual Summon). You can only use each effect of \"Reindsurm Garolzakia\" once per turn.",
     "overallString": "[Monster|Effect|Ritual] Insect/Earth  [★12] 4200/2200",
@@ -301,7 +307,7 @@
   },
   {
     "name": "Lightning Blast",
-    "desc": "You can only control 1 \"Lightning Blast\". When this card is activated: You can add 1 \"Slifer the Sky Dragon\" from your GY to your hand. Your opponent cannot activate monster effects in response to the activation of your \"Slifer the Sky Dragon\" effects. If your \"Slifer the Sky Dragon\" activates its effect while this card is already face-up in the Spell & Trap Zone: You can target 1 face-up monster your opponent controls; negate its effects, and if you do, destroy it.",
+    "desc": "You can only control 1 \"Lightning Blast\". When this card is activated: You can add 1 \"Slifer the Sky Dragon\" from your GY to your hand. Your opponent cannot activate monster effects in response to the activation of your \"Slifer the Sky Dragon\" effects. If your \"Slifer the Sky Dragon\" activates its effect while this card is already face-up in the Spell & Trap Zone (except during the Damage Step): You can target 1 face-up monster your opponent controls; negate its effects, and if you do, destroy it.",
     "overallString": "[Trap|Continuous]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100264006.jpg?version=19.7"
   },
