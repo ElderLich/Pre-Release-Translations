@@ -1,5 +1,11 @@
 [
   {
+    "name": "Triple-Twisted Behemoth",
+    "desc": "Se este card está na sua mão: você pode Invocar por Invocação-Especial este card para sua Zona de Monstros Principal cujo ambas as zonas adjacentes estejam ocupadas, mas seu ATK/DEF se tornam 0.\r\nSe este card está no seu Cemitério: você pode Invocar por Invocação-Especial este card à sua Zona de Monstros Principal cujo ambas as zonas adjacentes estejam ocupadas, mas seu ATK/DEF se tornam 3000.\r\nVocê só pode usar cada um dos efeitos de \"Triple-Twisted Behemoth\" uma vez por Duelo.",
+    "overallString": "[Monstro|Efeito] Dragão/Vento  [★5] 1500/1200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308026.jpg?version=19.7"
+  },
+  {
     "name": "Reinzwurm Garolzakia",
     "desc": "Você pode Invocar por Invocação-Ritual este card com \"Conquista Reinzwurm\".\r\nSe este card é Invocado por Invocação-Ritual: você pode embaralhar até 2 cards do campo e/ou Cemitério do seu oponente no Deck, também se qualquer um deles era um Dragão, seu oponente não pode ativar efeitos de monstros Dragão pelo resto deste turno.\r\nSe este card Invocado por Invocação-Ritual é enviado ao Cemitério: você pode embaralhar este card no Deck e se fizer, Invoque por Invocação-Especial 1 Monstro Ritual \"Reinzwurm\" Nível 8 ou menor da sua mão ou Deck (isso é considerado como uma Invocação-Ritual).\r\nVocê só pode usar cada um dos efeitos de \"Reinzwurm Garolzakia\" uma vez por turno.",
     "overallString": "[Monstro|Efeito|Ritual] Inseto/Terra  [★12] 4200/2200",
