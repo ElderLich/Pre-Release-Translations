@@ -1,13 +1,13 @@
 [
   {
-    "name": "轮回虫龙·紫皇嵌翅龙",
-    "desc": "「龙之骸歌」降临\r\n这个卡名的①②的效果1回合各能使用1次。\r\n①：这张卡仪式召唤的场合才能发动。从对方的场上·墓地让最多2张卡回到卡组。这个效果选龙族怪兽的场合，这个回合，对方不能把龙族怪兽的效果发动。\r\n②：仪式召唤的这张卡被送去墓地的场合才能发动。这张卡回到卡组，从手卡·卡组把8星以下的1只「轮回虫龙」仪式怪兽当作仪式召唤特殊召唤。",
+    "name": "Reinsecewurm Garolzakia",
+    "desc": "Puedes Invocar esta carta por Ritual con \"Conquista Reinsecewurm\".\r\nSi esta carta es Invocada por Ritual: puedes barajar al Deck hasta 2 cartas del Campo y/o Cementerio de tu adversario y, si alguna de ellas era un monstruo Dragón, tu adversario no puede activar efectos de monstruos Dragón por el resto de este turno.\r\nSi esta carta Invocada por Ritual es mandada al Cementerio: puedes barajarla al Deck y, si lo haces, Invoca de Modo Especial 1 Monstruo de Ritual \"Reinsecewurm\" de Nivel 8 o menor desde tu mano o Deck (esto se trata como una Invocación por Ritual).\r\nSólo puedes usar cada efecto de \"Reinsecewurm Garolzakia\" una vez por turno.",
     "overallString": "[Monstruo|Efecto|Ritual] Insecto/TIERRA  [★12] 4200/2200",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308028.jpg?version=19.7"
   },
   {
-    "name": "无终之龙的酬应",
-    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：可以把自己手卡·场上（表侧表示）的1只「轮回虫龙」怪兽或者自己手卡的1只龙族怪兽送去墓地，从以下效果选择1个发动。\r\n●以对方场上1张卡为对象才能发动。那张卡回到手卡。\r\n●从卡组把1只「轮回虫龙」怪兽加入手卡。\r\n②：这张卡从手卡·卡组被送去墓地的场合才能发动。这张卡在自己场上以表侧表示放置。",
+    "name": "Tributo Reinsecewurm",
+    "desc": "Puedes mandar 1 monstruo \"Reinsecewurm\" desde tu mano o Campo boca arriba O 1 monstruo Dragón desde tu mano al Cementerio y después activar 1 de estos efectos;\r\n● Selecciona 1 carta que controle tu adversario; devuélvela a la mano.\r\n● Añade a tu mano 1 monstruo \"Reinsecewurm\" desde tu Deck.\r\nSi esta carta es mandada desde la mano o Deck al Cementerio: puedes colocarla boca arriba en tu Campo.\r\nSólo puedes usar cada efecto de \"Tributo Reinsecewurm\" una vez por turno.",
     "overallString": "[Trampa|Continua]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308077.jpg?version=19.7"
   },
