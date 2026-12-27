@@ -1,5 +1,11 @@
 [
   {
+    "name": "Béhémoth à Trois Torsions",
+    "desc": "Si cette carte est dans votre main : vous pouvez Invoquer Spécialement cette carte dans votre Zone Monstre Main dont les deux zones adjacentes sont chacune occupées par un monstre, mais son ATK/DEF deviennent 0. Si cette carte est dans votre Cimetière : vous pouvez Invoquer Spécialement cette carte dans votre Zone Monstre Main dont les deux zones adjacentes sont chacune occupées par un monstre, et si vous le faites, son ATK/DEF deviennent 3000. Vous ne pouvez utiliser chaque effet de \"Béhémoth à Trois Torsions\" qu'une fois par Duel.",
+    "overallString": "[Monstre|Effet] Dragon/Vent  [★5] 1500/1200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308026.jpg?version=19.7"
+  },
+  {
     "name": "Garolzakia Réinswurm",
     "desc": "Vous pouvez Invoquer Rituellement cette carte avec \"Conquête Réinswurm\". Si cette carte est Invoquée Rituellement : vous pouvez mélanger max. 2 cartes depuis le Terrain et/ou Cimetière de votre adversaire dans le Deck, et aussi, si vous avez choisi un ou plusieurs monstres Dragon pour cet effet, votre adversaire ne peut pas activer d'effets de monstres Dragon le reste de ce tour. Si cette carte Invoquée Rituellement est envoyée au Cimetière : vous pouvez mélanger cette carte dans le Deck, et si vous le faites, Invoquez Spécialement 1 Monstre Rituel \"Réinswurm\" de max. Niveau 8 depuis votre main ou Deck (ceci est traité comme une Invocation Rituelle). Vous ne pouvez utiliser chaque effet de \"Garolzakia Réinswurm\" qu'une fois par tour.",
     "overallString": "[Monstre|Effet|Rituel] Insecte/Terre  [★12] 4200/2200",
@@ -301,7 +307,7 @@
   },
   {
     "name": "Éclair Foudroyant",
-    "desc": "Vous ne pouvez contrôler qu'1 \"Éclair Foudroyant\". Lorsque cette carte est activée : vous pouvez ajouter 1 \"Slifer, le Dragon Céleste\" depuis votre Cimetière à votre main. Votre adversaire ne peut pas activer d'effets de monstre en réponse à l'activation de vos effets de \"Slifer, le Dragon Céleste\". Si votre \"Slifer, le Dragon Céleste\" active son effet tant que cette carte est déjà face recto dans la Zone Magie & Piège : vous pouvez cibler 1 monstre face recto contrôlé par votre adversaire ; annulez ses effets, et si vous le faites, détruisez-le.",
+    "desc": "Vous ne pouvez contrôler qu'1 \"Éclair Foudroyant\". Lorsque cette carte est activée : vous pouvez ajouter 1 \"Slifer, le Dragon Céleste\" depuis votre Cimetière à votre main. Votre adversaire ne peut pas activer d'effets de monstre en réponse à l'activation de vos effets de \"Slifer, le Dragon Céleste\". Si votre \"Slifer, le Dragon Céleste\" active son effet tant que cette carte est déjà face recto dans la Zone Magie & Piège (sauf durant la Damage Step) : vous pouvez cibler 1 monstre face recto contrôlé par votre adversaire ; annulez ses effets, et si vous le faites, détruisez-le.",
     "overallString": "[Piège|Continu]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100264006.jpg?version=19.7"
   },
