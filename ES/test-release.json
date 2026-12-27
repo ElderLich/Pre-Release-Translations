@@ -1,13 +1,13 @@
 [
   {
-    "name": "Reinsecewurm Garolzakia",
-    "desc": "Puedes Invocar esta carta por Ritual con \"Conquista Reinsecewurm\".\r\nSi esta carta es Invocada por Ritual: puedes barajar al Deck hasta 2 cartas del Campo y/o Cementerio de tu adversario y, si alguna de ellas era un monstruo Dragón, tu adversario no puede activar efectos de monstruos Dragón por el resto de este turno.\r\nSi esta carta Invocada por Ritual es mandada al Cementerio: puedes barajarla al Deck y, si lo haces, Invoca de Modo Especial 1 Monstruo de Ritual \"Reinsecewurm\" de Nivel 8 o menor desde tu mano o Deck (esto se trata como una Invocación por Ritual).\r\nSólo puedes usar cada efecto de \"Reinsecewurm Garolzakia\" una vez por turno.",
+    "name": "Reinsecwurm Garolzakia",
+    "desc": "Puedes Invocar esta carta por Ritual con \"Conquista Reinsecwurm\".\r\nSi esta carta es Invocada por Ritual: puedes barajar al Deck hasta 2 cartas del Campo y/o Cementerio de tu adversario y, si alguna de ellas era un monstruo Dragón, tu adversario no puede activar efectos de monstruos Dragón por el resto de este turno.\r\nSi esta carta Invocada por Ritual es mandada al Cementerio: puedes barajarla al Deck y, si lo haces, Invoca de Modo Especial 1 Monstruo de Ritual \"Reinsecwurm\" de Nivel 8 o menor desde tu mano o Deck (esto se trata como una Invocación por Ritual).\r\nSólo puedes usar cada efecto de \"Reinsecwurm Garolzakia\" una vez por turno.",
     "overallString": "[Monstruo|Efecto|Ritual] Insecto/TIERRA  [★12] 4200/2200",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308028.jpg?version=19.7"
   },
   {
-    "name": "Tributo Reinsecewurm",
-    "desc": "Puedes mandar 1 monstruo \"Reinsecewurm\" desde tu mano o Campo boca arriba O 1 monstruo Dragón desde tu mano al Cementerio y después activar 1 de estos efectos;\r\n● Selecciona 1 carta que controle tu adversario; devuélvela a la mano.\r\n● Añade a tu mano 1 monstruo \"Reinsecewurm\" desde tu Deck.\r\nSi esta carta es mandada desde la mano o Deck al Cementerio: puedes colocarla boca arriba en tu Campo.\r\nSólo puedes usar cada efecto de \"Tributo Reinsecewurm\" una vez por turno.",
+    "name": "Tributo Reinsecwurm",
+    "desc": "Puedes mandar 1 monstruo \"Reinsecwurm\" desde tu mano o Campo boca arriba o 1 monstruo Dragón desde tu mano al Cementerio y después activar 1 de estos efectos;\r\n● Selecciona 1 carta que controle tu adversario; devuélvela a la mano.\r\n● Añade a tu mano 1 monstruo \"Reinsecwurm\" desde tu Deck.\r\nSi esta carta es mandada desde la mano o Deck al Cementerio: puedes colocarla boca arriba en tu Campo.\r\nSólo puedes usar cada efecto de \"Tributo Reinsecwurm\" una vez por turno.",
     "overallString": "[Trampa|Continua]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308077.jpg?version=19.7"
   },
