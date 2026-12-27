@@ -1,8 +1,8 @@
 {
   "language": "jp",
   "mode": "fill",
-  "candidates": 5,
-  "matched": 5,
+  "candidates": 4,
+  "matched": 4,
   "unmatched_ids": [],
   "unresolved": [],
   "matches": {
@@ -14,16 +14,12 @@
       "set_code": "MVB1-JP004",
       "source": "https://ocg-card.com/list/mvb1/"
     },
-    "101308028": {
-      "set_code": "PASO-JP028",
+    "101308026": {
+      "set_code": "PASO-JP026",
       "source": "https://ocg-card.com/list/paso/"
     },
     "101308051": {
       "set_code": "PASO-JP051",
-      "source": "https://ocg-card.com/list/paso/"
-    },
-    "101308077": {
-      "set_code": "PASO-JP077",
       "source": "https://ocg-card.com/list/paso/"
     }
   }
