@@ -1,13 +1,13 @@
 [
   {
-    "name": "轮回虫龙·紫皇嵌翅龙",
-    "desc": "「龙之骸歌」降临\r\n这个卡名的①②的效果1回合各能使用1次。\r\n①：这张卡仪式召唤的场合才能发动。从对方的场上·墓地让最多2张卡回到卡组。这个效果选龙族怪兽的场合，这个回合，对方不能把龙族怪兽的效果发动。\r\n②：仪式召唤的这张卡被送去墓地的场合才能发动。这张卡回到卡组，从手卡·卡组把8星以下的1只「轮回虫龙」仪式怪兽当作仪式召唤特殊召唤。",
+    "name": "Wiedgewürm Garolzakia",
+    "desc": "Du kannst diese Karte mit „Wiedgewürm-Eroberung“ als Ritualbeschwörung beschwören. Falls diese Karte als Ritualbeschwörung beschworen wird: Du kannst bis zu 2 Karten von der Spielfeldseite und/oder dem Friedhof deines Gegners ins Deck mischen, zusätzlich, falls du für diesen Effekt ein oder mehr Drache-Monster bestimmt hast, kann dein Gegner für den Rest dieses Spielzugs keine Effekte von Drache-Monstern aktivieren. Falls diese als Ritualbeschwörung beschworene Karte auf den Friedhof gelegt wird: Du kannst diese Karte ins Deck mischen und falls du dies tust, beschwöre 1 „Wiedgewürm“-Ritualmonster der Stufe 8 oder niedriger als Spezialbeschwörung von deiner Hand oder deinem Deck (dies wird als Ritualbeschwörung behandelt). Du kannst jeden Effekt von „Wiedgewürm Garolzakia“ nur einmal pro Spielzug verwenden.",
     "overallString": "[Monster|Effekt|Ritual] Insekt/Erde  [★12] 4200/2200",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308028.jpg?version=19.7"
   },
   {
-    "name": "无终之龙的酬应",
-    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：可以把自己手卡·场上（表侧表示）的1只「轮回虫龙」怪兽或者自己手卡的1只龙族怪兽送去墓地，从以下效果选择1个发动。\r\n●以对方场上1张卡为对象才能发动。那张卡回到手卡。\r\n●从卡组把1只「轮回虫龙」怪兽加入手卡。\r\n②：这张卡从手卡·卡组被送去墓地的场合才能发动。这张卡在自己场上以表侧表示放置。",
+    "name": "Wiedgewürm-Tribut",
+    "desc": "Du kannst 1 „Wiedgewürm“-Monster von deiner Hand oder deiner offenen Spielfeldseite oder 1 Drache-Monster von deiner Hand auf den Friedhof legen und dann 1 dieser Effekte aktivieren;\n● Wähle 1 Karte, die dein Gegner kontrolliert; gib sie auf die Hand zurück.\n● Füge deiner Hand 1 „Wiedgewürm“-Monster von deinem Deck hinzu.\nFalls diese Karte von der Hand oder dem Deck auf den Friedhof gelegt wird: Du kannst diese Karte offen auf deine Spielfeldseite legen. Du kannst jeden Effekt von „Wiedgewürm-Tribut“ nur einmal pro Spielzug verwenden.",
     "overallString": "[Falle|Permanente]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308077.jpg?version=19.7"
   },
