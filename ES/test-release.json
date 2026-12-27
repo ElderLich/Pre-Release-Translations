@@ -1,7 +1,13 @@
 [
   {
+    "name": "Behemot Triplemente Retorcido",
+    "desc": "Si esta carta está en tu mano: puedes Invocar esta carta de Modo Especial a tu Zona de Monstruo Principal cuyas zonas adyacentes estén ambas ocupadas, pero su ATK/DEF se convierten en 0.\r\nSi esta carta está en tu Cementerio: puedes Invocar esta carta de Modo Especial a tu Zona de Monstruo Principal cuyas zonas adyacentes estén ambas ocupadas y, si lo haces, su ATK/DEF se convierten en 3000.\r\nSólo puedes usar cada efecto de \"Behemot Triplemente Retorcido\" una vez por Duelo.",
+    "overallString": "[Monstruo|Efecto] Dragón/VIENTO  [★5] 1500/1200",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308026.jpg?version=19.7"
+  },
+  {
     "name": "Reinsecwurm Garolzakia",
-    "desc": "Puedes Invocar esta carta por Ritual con \"Conquista Reinsecwurm\".\r\nSi esta carta es Invocada por Ritual: puedes barajar al Deck hasta 2 cartas del Campo y/o Cementerio de tu adversario y, si alguna de ellas era un monstruo Dragón, tu adversario no puede activar efectos de monstruos Dragón por el resto de este turno.\r\nSi esta carta Invocada por Ritual es mandada al Cementerio: puedes barajarla al Deck y, si lo haces, Invoca de Modo Especial 1 Monstruo de Ritual \"Reinsecwurm\" de Nivel 8 o menor desde tu mano o Deck (esto se trata como una Invocación por Ritual).\r\nSólo puedes usar cada efecto de \"Reinsecwurm Garolzakia\" una vez por turno.",
+    "desc": "Puedes Invocar esta carta por Ritual con \"Conquista Reinsecwurm\".\t\r\nSi esta carta es Invocada por Ritual: puedes barajar al Deck hasta 2 cartas del Campo y/o Cementerio de tu adversario y, si alguna de ellas era un monstruo Dragón, tu adversario no puede activar efectos de monstruos Dragón por el resto de este turno.\r\nSi esta carta Invocada por Ritual es mandada al Cementerio: puedes barajarla al Deck y, si lo haces, Invoca de Modo Especial 1 Monstruo de Ritual \"Reinsecwurm\" de Nivel 8 o menor desde tu mano o Deck (esto se trata como una Invocación por Ritual).\r\nSólo puedes usar cada efecto de \"Reinsecwurm Garolzakia\" una vez por turno.",
     "overallString": "[Monstruo|Efecto|Ritual] Insecto/TIERRA  [★12] 4200/2200",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308028.jpg?version=19.7"
   },
