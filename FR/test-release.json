@@ -1,5 +1,11 @@
 [
   {
+    "name": "Feichang le Spiridao",
+    "desc": "Vous ne pouvez pas Invoquer Spécialement (monstres Zombie exclus). Vous ne pouvez utiliser chacun des effets suivants de \"Feichang le Spiridao\" qu'une fois par tour. Durant votre Main Phase : vous pouvez bannir 1 monstre Zombie depuis votre main ou Deck. Si cette carte est bannie, sauf depuis le Deck : vous pouvez cibler 1 monstre Zombie dans votre Cimetière (\"Feichang le Spiridao\" exclu) ; Invoquez-le Spécialement ainsi que cette carte.",
+    "overallString": "[Monstre|Effet] Zombie/Ténèbres  [★6] 2000/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308023.jpg?version=19.7"
+  },
+  {
     "name": "Béhémoth à Trois Torsions",
     "desc": "Si cette carte est dans votre main : vous pouvez Invoquer Spécialement cette carte dans votre Zone Monstre Main dont les deux zones adjacentes sont chacune occupées par un monstre, mais son ATK/DEF deviennent 0. Si cette carte est dans votre Cimetière : vous pouvez Invoquer Spécialement cette carte dans votre Zone Monstre Main dont les deux zones adjacentes sont chacune occupées par un monstre, et si vous le faites, son ATK/DEF deviennent 3000. Vous ne pouvez utiliser chaque effet de \"Béhémoth à Trois Torsions\" qu'une fois par Duel.",
     "overallString": "[Monstre|Effet] Dragon/Vent  [★5] 1500/1200",
@@ -481,7 +487,7 @@
   },
   {
     "name": "Protectrice de la Grande Tour",
-    "desc": "Si cette carte est dans votre main et que vous avez min. 3 Magies de noms différents dans votre Cimetière : vous pouvez Invoquer Spécialement cette carte. Vous pouvez cibler 1 carte \"Livre de Magie\" et 1 Magie dans votre Cimetière ; bannissez-en 1, et si vous le faites, ajoutez l'autre à votre main, puis si c'est une carte \"Livre de Magie\", vous pouvez détruire 1 carte sur le Terrain. Vous ne pouvez utiliser chaque effet de \"Protectrice de la Grande Tour\" qu'une fois par tour.",
+    "desc": "Si cette carte est dans votre main et que vous avez min. 3 Magies de noms différents dans votre Cimetière : vous pouvez Invoquer Spécialement cette carte. Vous pouvez cibler 1 carte \"Livre de Magie\" et 1 Magie dans votre Cimetière ; bannissez-en 1, et si vous le faites, ajoutez l'autre à votre main, puis, si vous avez ajouté une carte \"Livre de Magie\" à votre main, vous pouvez détruire 1 carte sur le Terrain. Vous ne pouvez utiliser chaque effet de \"Protectrice de la Grande Tour\" qu'une fois par tour.",
     "overallString": "[Monstre|Effet] Magicien/Lumière  [★7] 2500/2100",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278020.jpg?version=19.7"
   },
