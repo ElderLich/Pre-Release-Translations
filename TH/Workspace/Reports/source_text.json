@@ -1,8 +1,8 @@
 {
   "language": "en",
   "mode": "refresh",
-  "candidates": 114,
-  "matched": 114,
+  "candidates": 115,
+  "matched": 115,
   "unmatched_ids": [
     101308115,
     101308116,
@@ -342,6 +342,10 @@
     "101308024": {
       "set_code": "PASO-JP024",
       "source": "https://yugipedia.com/wiki/Lullabaal_Agnudia"
+    },
+    "101308026": {
+      "set_code": "PASO-JP026",
+      "source": "https://yugipedia.com/wiki/Hydra-Headed_Behemoth"
     },
     "101308027": {
       "set_code": "PASO-JP027",
