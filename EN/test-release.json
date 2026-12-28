@@ -1,5 +1,11 @@
 [
   {
+    "name": "Feichang the Spiridao",
+    "desc": "You cannot Special Summon, except Zombie monsters. You can only use each of the following effects of \"Feichang the Spiridao\" once per turn. During your Main Phase: You can banish 1 Zombie monster from your hand or Deck. If this card is banished, except from the Deck: You can target 1 Zombie monster in your GY, except \"Feichang the Spiridao\"; Special Summon both it and this card.",
+    "overallString": "[Monster|Effect] Zombie/Dark  [★6] 2000/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308023.jpg?version=19.7"
+  },
+  {
     "name": "Hydra-Headed Behemoth",
     "desc": "If this card is in your hand: You can Special Summon this card to your Main Monster Zone whose adjacent ones are both occupied, but its ATK/DEF become 0. If this card is in your GY: You can Special Summon this card to your Main Monster Zone whose adjacent ones are both occupied, and if you do, its ATK/DEF become 3000. You can only use each effect of \"Hydra-Headed Behemoth\" once per Duel.",
     "overallString": "[Monster|Effect] Dragon/Wind  [★5] 1500/1200",
@@ -481,7 +487,7 @@
   },
   {
     "name": "Protector of the Grand Tower",
-    "desc": "If this card is in your hand and you have 3 or more Spells with different names in your GY: You can Special Summon this card. You can target 1 \"Spellbook\" card and 1 Spell in your GY; banish 1 of them, and if you do, add the other to your hand, then if it is a \"Spellbook\" card, you can destroy 1 card on the field. You can only use each effect of \"Protector of the Grand Tower\" once per turn.",
+    "desc": "If this card is in your hand and you have 3 or more Spells with different names in your GY: You can Special Summon this card. You can target 1 \"Spellbook\" card and 1 Spell in your GY; banish 1 of them, and if you do, add the other to your hand, then if you added a \"Spellbook\" card to your hand, you can destroy 1 card on the field. You can only use each effect of \"Protector of the Grand Tower\" once per turn.",
     "overallString": "[Monster|Effect] Spellcaster/Light  [★7] 2500/2100",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278020.jpg?version=19.7"
   },
