@@ -1,5 +1,11 @@
 [
   {
+    "name": "Feichang, o Spiridao",
+    "desc": "Você não pode Invocar por Invocação-Especial, exceto monstros Zumbi.\r\nVocê só pode usar cada um dos seguintes efeitos de \"Feichang, o Spiridao\" uma vez por turno.\r\nDurante sua Fase Principal: você pode banir 1 monstro Zumbi da sua mão ou Deck.\r\nSe este card é banido, exceto do seu Deck: você pode escolher 1 monstro Zumbi no seu Cemitério, exceto \"Feichang, o Spiridao\"; Invoque por Invocação-Especial ambos ele e este card.",
+    "overallString": "[Monstro|Efeito] Zumbi/Trevas  [★6] 2000/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308023.jpg?version=19.7"
+  },
+  {
     "name": "Triple-Twisted Behemoth",
     "desc": "Se este card está na sua mão: você pode Invocar por Invocação-Especial este card para sua Zona de Monstros Principal cujo ambas as zonas adjacentes estejam ocupadas, mas seu ATK/DEF se tornam 0.\r\nSe este card está no seu Cemitério: você pode Invocar por Invocação-Especial este card à sua Zona de Monstros Principal cujo ambas as zonas adjacentes estejam ocupadas, mas seu ATK/DEF se tornam 3000.\r\nVocê só pode usar cada um dos efeitos de \"Triple-Twisted Behemoth\" uma vez por Duelo.",
     "overallString": "[Monstro|Efeito] Dragão/Vento  [★5] 1500/1200",
