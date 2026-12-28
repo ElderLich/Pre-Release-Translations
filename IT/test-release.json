@@ -1,55 +1,55 @@
 [
   {
-    "name": "海尔·多拉",
-    "desc": "这个卡名的①②的效果在决斗中各能使用1次。\r\n①：这张卡在手卡存在的场合才能发动。在相邻两侧均有怪兽存在的自己主要怪兽区域把这张卡特殊召唤。这个效果特殊召唤的这张卡的攻击力·守备力变成0。\r\n②：这张卡在墓地存在的场合才能发动。在相邻两侧均有怪兽存在的自己主要怪兽区域把这张卡特殊召唤。这个效果特殊召唤的这张卡的攻击力·守备力变成3000。",
+    "name": "Behemoth dalle Teste d'Idra",
+    "desc": "Se questa carta è nella tua mano: Puoi Evocare Specialmente questa carta in una tua Zona Mostri Main le cui due zone adiacenti sono entrambe occupate, ma i suoi ATK/DEF diventano 0.\nSe questa carta è nel tuo Cimitero: Puoi Evocare Specialmente questa carta in una tua Zona Mostri Main le cui due zone adiacenti sono entrambe occupate e, se lo fai, i suoi ATK/DEF diventano 3000.\nPuoi utilizzare ogni effetto di \"Behemoth dalle Teste d'Idra\" una sola volta per Duello.",
     "overallString": "[Mostro|Effetto] Drago/Vento  [★5] 1500/1200",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308026.jpg?version=19.7"
   },
   {
-    "name": "轮回虫龙·紫皇嵌翅龙",
-    "desc": "「龙之骸歌」降临\r\n这个卡名的①②的效果1回合各能使用1次。\r\n①：这张卡仪式召唤的场合才能发动。从对方的场上·墓地让最多2张卡回到卡组。这个效果选龙族怪兽的场合，这个回合，对方不能把龙族怪兽的效果发动。\r\n②：仪式召唤的这张卡被送去墓地的场合才能发动。这张卡回到卡组，从手卡·卡组把8星以下的1只「轮回虫龙」仪式怪兽当作仪式召唤特殊召唤。",
+    "name": "Reinzwurm Garolzakia",
+    "desc": "Puoi Evocare tramite Rituale questa carta con \"Conquista Reinzwurm\".\nSe questa carta viene Evocata tramite Rituale: Puoi mischiare fino a 2 carte dal Terreno e/o Cimitero del tuo avversario nel Deck, inoltre, se almeno una di quelle carte era un mostro Drago, il tuo avversario non può attivare gli effetti dei mostri Drago per il resto di questo turno.\nSe questa carta Evocata tramite Rituale viene mandata al Cimitero: Puoi mischiare questa carta nel Deck e, se lo fai, Evoca Specialmente 1 Mostro Rituale \"Reinzwurm\" di Livello 8 o inferiore dalla tua mano o Deck (questa viene considerata un'Evocazione tramite Rituale).\nPuoi utilizzare ogni effetto di \"Reinzwurm Garolzakia\" una sola volta per turno.",
     "overallString": "[Mostro|Effetto|Rituale] Insetto/Terra  [★12] 4200/2200",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308028.jpg?version=19.7"
   },
   {
-    "name": "无终之龙的酬应",
-    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：可以把自己手卡·场上（表侧表示）的1只「轮回虫龙」怪兽或者自己手卡的1只龙族怪兽送去墓地，从以下效果选择1个发动。\r\n●以对方场上1张卡为对象才能发动。那张卡回到手卡。\r\n●从卡组把1只「轮回虫龙」怪兽加入手卡。\r\n②：这张卡从手卡·卡组被送去墓地的场合才能发动。这张卡在自己场上以表侧表示放置。",
+    "name": "Tributo Reinzwurm",
+    "desc": "Puoi mandare al Cimitero 1 mostro \"Reinzwurm\" dalla tua mano o scoperto sul tuo Terreno, oppure 1 mostro Drago dalla tua mano, poi attivare 1 di questi effetti;\n● Scegli come bersaglio 1 carta controllata dal tuo avversario; falla ritornare nella mano.\n● Aggiungi 1 mostro \"Reinzwurm\" dal tuo Deck alla tua mano.\nSe questa carta viene mandata dalla mano o Deck al Cimitero: Puoi mettere questa carta scoperta sul tuo Terreno.\nPuoi utilizzare ogni effetto di \"Tributo Reinzwurm\" una sola volta per turno.",
     "overallString": "[Trappola|Continua]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308077.jpg?version=19.7"
   },
   {
-    "name": "白鸦森林的幻妖魔女",
-    "desc": "「白鸦」怪兽+幻想魔族·魔法师族怪兽\r\n「白鸦森林的幻妖魔女」1回合1次，用融合召唤以及以下方法才能特殊召唤。\r\n●把自己场上·墓地的上记卡除外的场合可以从额外卡组特殊召唤。\r\n①：这张卡特殊召唤的场合，以自己墓地的1只「白鸦」怪兽或者7·8星怪兽为对象才能发动。那只怪兽当作永续魔法卡使用在自己的魔法与陷阱区域以表侧表示放置。那之后，自己场上有「罪宝」卡存在的场合，可以把放置的卡特殊召唤。",
+    "name": "Diabellstar Saule della Foresta del Corvo dell'Inverno",
+    "desc": "1 mostro \"Corvo dell'Inverno\" + 1 mostro Incantatore o Illusione\nDeve essere Evocata tramite Fusione, oppure Evocata Specialmente (dal tuo Extra Deck) bandendo le carte sopra indicate dal tuo Terreno e/o Cimitero. Puoi Evocare Specialmente \"Diabellstar Saule della Foresta del Corvo dell'Inverno\" una sola volta per turno in questo modo, indipendentemente dal metodo utilizzato.\nSe questa carta viene Evocata Specialmente: Puoi scegliere come bersaglio 1 mostro \"Corvo dell'Inverno\" o 1 mostro di Livello 7 o 8 nel tuo Cimitero; mettilo scoperto nella tua Zona Magie & Trappole come una Magia Continua, poi, se controlli una carta \"Spoglie del Peccato\", puoi Evocare Specialmente la carta messa in quella zona.",
     "overallString": "[Mostro|Effetto|Fusione] Illusione/Fuoco  [★8] 2500/2100",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308033.jpg?version=19.7"
   },
   {
-    "name": "白鸦森林的幻妖",
-    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：从自己的卡组·墓地把1只「白鸦」怪兽特殊召唤。这张卡的发动后，直到回合结束时自己不是幻想魔族怪兽不能从额外卡组特殊召唤。\r\n②：把墓地的这张卡除外，以自己场上1只「白鸦」怪兽为对象才能发动。直到对方回合结束时以下效果各适用。\r\n●作为对象的怪兽1回合只有1次不会被战斗破坏。\r\n●对方不能把作为对象的怪兽作为效果的对象。",
+    "name": "Pioppo della Foresta del Corvo dell'Inverno",
+    "desc": "Evoca Specialmente 1 mostro \"Corvo dell'Inverno\" dal tuo Deck o Cimitero, inoltre non puoi Evocare Specialmente dall'Extra Deck per il resto di questo turno dopo che questa carta si è risolta, eccetto mostri Illusione.\nPuoi bandire questa carta dal tuo Cimitero, poi scegliere come bersaglio 1 mostro \"Corvo dell'Inverno\" che controlli; applica questi effetti fino alla fine del turno del tuo avversario.\n● La prima volta che sta per essere distrutto in battaglia ogni turno, non viene distrutto.\n● Il tuo avversario non può sceglierlo come bersaglio con gli effetti delle carte.\nPuoi utilizzare ogni effetto di \"Pioppo della Foresta del Corvo dell'Inverno\" una sola volta per turno.",
     "overallString": "[Magia]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308062.jpg?version=19.7"
   },
   {
-    "name": "神解光器 塔乌塞尼特·阿贾特",
-    "desc": "「塞尼特」怪兽+通常怪兽卡\r\n把自己场上的上记卡送去墓地的场合才能从额外卡组特殊召唤。这个卡名的①②的效果1回合各能使用1次。\r\n①：以自己除外状态的1张「塞尼特」卡为对象才能发动。那张卡加入手卡。\r\n②：对方把场上的怪兽的效果发动时才能发动。从额外卡组把持有和那只怪兽相同属性的，效果怪兽以外的1只融合怪兽当作通常怪兽卡特殊召唤，那只对方怪兽回到手卡。",
+    "name": "Tau-Zenet Adjat, Ingranaggio Scatenato della Luce Divina",
+    "desc": "1 mostro \"Zenet\" + 1 Carta Mostro Normale\nDeve prima essere Evocato Specialmente (dal tuo Extra Deck) mandando le carte sopra indicate che controlli al Cimitero.\nPuoi scegliere come bersaglio 1 delle tue carte \"Zenet\" bandite; aggiungila alla tua mano.\nQuando il tuo avversario attiva l'effetto di un mostro sul Terreno (Effetto Rapido): Puoi Evocare Specialmente 1 Mostro Fusione senza Effetto dal tuo Extra Deck con lo stesso Attributo di quel mostro (esso viene considerato una Carta Mostro Normale) e, se lo fai, fai ritornare quel mostro dell'avversario nella mano.\nPuoi utilizzare ogni effetto di \"Tau-Zenet Adjat, Ingranaggio Scatenato della Luce Divina\" una sola volta per turno.",
     "overallString": "[Mostro|Effetto|Fusione] Zombie/Oscurità  [★8] 2500/3200",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308034.jpg?version=19.7"
   },
   {
-    "name": "归光的王选",
-    "desc": "这个卡名的①②的效果1回合各能使用1次。\r\n①：选自己手卡·卡组·场上（表侧表示）·墓地的1张通常怪兽卡，给双方确认。那之后，自己场上1张「塞尼特」卡或者对方场上1张卡回到手卡·额外卡组。这个效果把手卡的卡确认的场合，可以再让对方场上1张卡回到手卡。\r\n②：把墓地的这张卡除外才能发动。从自己的手卡·墓地把1只「塞尼特」怪兽特殊召唤。",
+    "name": "Zenet Swt Sth",
+    "desc": "Mostra 1 Carta Mostro Normale nella tua mano, Deck, Terreno scoperto o Cimitero, poi fai ritornare 1 carta \"Zenet\" che controlli o 1 carta controllata dal tuo avversario nella mano/Extra Deck, poi, se hai mostrato una carta nella tua mano con questo effetto, puoi far ritornare 1 carta controllata dal tuo avversario nella mano.\nPuoi bandire questa carta dal tuo Cimitero; Evoca Specialmente 1 mostro \"Zenet\" dalla tua mano o Cimitero.\nPuoi utilizzare ogni effetto di \"Zenet Swt Sth\" una sola volta per turno.",
     "overallString": "[Magia]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308063.jpg?version=19.7"
   },
   {
-    "name": "异解△圣战",
-    "desc": "这个卡名的②的效果1回合只能使用1次。\r\n①：作为这张卡发动时的效果处理，从自己卡组上面把8张卡以里侧除外。\r\n②：自己主要阶段才能发动。对方宣言1个属性（光·暗·地·水·炎·风）。自己可以让那个属性的自己除外状态（里侧）的「异解△」怪兽任意数量回到卡组。那个场合，再让自己抽出回去数量。没能回去的场合，除宣言的属性外的，自己场上的全部怪兽的攻击力·守备力上升500。",
+    "name": "Crociata della Fenditura Trireame",
+    "desc": "Quando questa carta viene attivata: Bandisci coperte le prime 8 carte del tuo Deck.\nDurante la tua Main Phase: Puoi attivare questo effetto; il tuo avversario dichiara 1 Attributo (LUCE, OSCURITÀ, TERRA, ACQUA, FUOCO o VENTO) e, se lo fa, puoi mischiare un qualsiasi numero dei tuoi mostri \"Fenditura Trireame\" banditi coperti con quell'Attributo nel Deck, poi pesca altrettante carte.\nSe non mischi nessuna carta, tutti i mostri che controlli attualmente guadagnano 500 ATK/DEF, eccetto quelli con l'Attributo dichiarato.\nPuoi utilizzare questo effetto di \"Crociata della Fenditura Trireame\" una sola volta per turno.",
     "overallString": "[Magia|Continua]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308065.jpg?version=19.7"
   },
   {
-    "name": "解封的异解△之门",
-    "desc": "包含「异解△」怪兽的怪兽2只以上\r\n这张卡在连接召唤的回合不能作为连接素材。这个卡名的②的效果1回合只能使用1次。\r\n①：只要自己场上有其他「异解△」卡存在，对方怪兽不能选择这张卡作为攻击对象。\r\n②：自己主要阶段才能发动。自己除外状态（里侧）的1只「异解△」怪兽特殊召唤。\r\n③：只要除外状态（里侧）的卡是40张以上，自己场上的「异解△」怪兽的攻击力上升3000。",
+    "name": "Portale della Fenditura Trireame Dischiusa",
+    "desc": "2+ mostri, compreso un mostro \"Fenditura Trireame\"\nNon può essere utilizzato come Materiale Link nel turno in cui viene Evocato Link.\nMentre controlli un'altra carta \"Fenditura Trireame\", i mostri del tuo avversario non possono scegliere questa carta come bersaglio per gli attacchi.\nDurante la tua Main Phase: Puoi Evocare Specialmente 1 dei tuoi mostri \"Fenditura Trireame\" banditi coperti. Puoi utilizzare questo effetto di \"Portale della Fenditura Trireame Dischiusa\" una sola volta per turno.\nMentre ci sono 40 o più carte bandite coperte, i mostri \"Fenditura Trireame\" che controlli guadagnano 3000 ATK.",
     "overallString": "[Mostro|Effetto|Link] Psichico/Oscurità  [LINK-3] 0/-  [↑][↙][↘]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308047.jpg?version=19.7"
   },
@@ -66,8 +66,8 @@
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308041.jpg?version=19.7"
   },
   {
-    "name": "Luci Scintillanti del Raise Moon",
-    "desc": "Se il tuo avversario ha attivato un effetto di mostro in questo turno, puoi attivare 1 dei seguenti effetti, ma puoi usare ognuno dei seguenti effetti di \"Luci Scintillanti del Raise Moon\" una sola volta per turno.\n● Pesca 2 carte.\n● Scegli come bersaglio 1 carta controllata dal tuo avversario (il tuo avversario non può attivare gli effetti della carta scelta come bersaglio in risposta all'attivazione di questa carta); metti quella carta in fondo al Deck e pesca 1 carta.\nNon puoi aggiungere carte dal tuo Deck alla tua mano, eccetto pescandole, nel Duello in cui attivi questa carta.",
+    "name": "Luci Scintillanti di Raise Moon",
+    "desc": "Se il tuo avversario ha attivato un effetto di mostro in questo turno, puoi attivare 1 dei seguenti effetti, ma puoi usare ognuno dei seguenti effetti di \"Luci Scintillanti di Raise Moon\" una sola volta per turno.\r\n● Pesca 2 carte.\r\n● Scegli come bersaglio 1 carta controllata dal tuo avversario (il tuo avversario non può attivare gli effetti della carta scelta come bersaglio in risposta all'attivazione di questa carta); metti quella carta in fondo al Deck e pesca 1 carta.\r\nNon puoi aggiungere carte dal tuo Deck alla tua mano, eccetto pescandole, nel Duello in cui attivi questa carta.",
     "overallString": "[Magia]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308064.jpg?version=19.7"
   },
