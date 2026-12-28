@@ -1,5 +1,11 @@
 [
   {
+    "name": "Feichang die Spiridao",
+    "desc": "Du kannst keine Monster als Spezialbeschwörung beschwören, außer Zombie-Monstern. Du kannst jeden der folgenden Effekte von „Feichang die Spiridao“ nur einmal pro Spielzug verwenden. Während deiner Main Phase: Du kannst 1 Zombie-Monster von deiner Hand oder deinem Deck verbannen. Falls diese Karte verbannt wird, außer vom Deck: Du kannst 1 Zombie-Monster in deinem Friedhof wählen, außer „Feichang die Spiridao“; beschwöre jenes Monster und diese Karte als Spezialbeschwörung.",
+    "overallString": "[Monster|Effekt] Zombie/Finsternis  [★6] 2000/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308023.jpg?version=19.7"
+  },
+  {
     "name": "Dreifach gewundener Behemoth",
     "desc": "Falls sich diese Karte in deiner Hand befindet: Du kannst diese Karte als Spezialbeschwörung in deine Main-Monsterzone beschwören, deren beide benachbarten Zonen jeweils von einem Monster besetzt sind, aber ihre ATK/DEF werden zu 0. Falls sich diese Karte in deinem Friedhof befindet: Du kannst diese Karte als Spezialbeschwörung in deine Main-Monsterzone beschwören, deren beide benachbarten Zonen jeweils von einem Monster besetzt sind, und falls du dies tust, werden ihre ATK/DEF zu 3000. Du kannst jeden Effekt von „Dreifach gewundener Behemoth“ nur einmal pro Duell verwenden.",
     "overallString": "[Monster|Effekt] Drache/Wind  [★5] 1500/1200",
@@ -481,7 +487,7 @@
   },
   {
     "name": "Wächterin des großen Magiebuch-Turms",
-    "desc": "Falls sich diese Karte in deiner Hand befindet und sich 3 oder mehr Zauber mit unterschiedlichen Namen in deinem Friedhof befinden: Du kannst diese Karte als Spezialbeschwörung beschwören. Du kannst 1 „Magiebuch“-Karte und 1 Zauber in deinem Friedhof wählen; verbanne 1 von ihnen und falls du dies tust, füge die andere deiner Hand hinzu, dann, falls es eine „Magiebuch“-Karte ist, kannst du 1 Karte auf dem Spielfeld zerstören. Du kannst jeden Effekt von „Wächterin des großen Magiebuch-Turms“ nur einmal pro Spielzug verwenden.",
+    "desc": "Falls sich diese Karte in deiner Hand befindet und sich 3 oder mehr Zauber mit unterschiedlichen Namen in deinem Friedhof befinden: Du kannst diese Karte als Spezialbeschwörung beschwören. Du kannst 1 „Magiebuch“-Karte und 1 Zauber in deinem Friedhof wählen; verbanne 1 von ihnen und falls du dies tust, füge die andere deiner Hand hinzu, dann, falls du deiner Hand eine „Magiebuch“-Karte hinzugefügt hast, kannst du 1 Karte auf dem Spielfeld zerstören. Du kannst jeden Effekt von „Wächterin des großen Magiebuch-Turms“ nur einmal pro Spielzug verwenden.",
     "overallString": "[Monster|Effekt] Hexer/Licht  [★7] 2500/2100",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278020.jpg?version=19.7"
   },
