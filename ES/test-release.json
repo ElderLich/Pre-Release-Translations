@@ -1,5 +1,11 @@
 [
   {
+    "name": "Coccinellouis Bugatelle",
+    "desc": "2 monstruos, incluyendo un monstruo Insecto\t\r\nSi esta carta es Invocada por Enlace: puedes mandar las 3 cartas superiores de tu Deck al Cementerio y después, si uno o más monstruos fueron mandados al Cementerio por este efecto, puedes Invocar de Modo Especial 1 Monstruo de Enlace Insecto desde tu Deck Extra con un Rating de Enlace menor o igual al número de Atributos originales diferentes entre los monstruos mandados, y además no puedes Invocar de Modo Especial por el resto de este turno, excepto monstruos Insecto.\r\nSólo puedes usar este efecto de \"Coccinellouis Bugatelle\" una vez por turno.\r\nEsta carta Invocada por Enlace gana 300 ATK por cada Atributo diferente entre los monstruos Insecto en tu Cementerio.",
+    "overallString": "[Monstruo|Efecto|Enlace] Insecto/OSCURIDAD  [LINK-2] 1600/-  [↙][↘]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308048.jpg?version=19.7"
+  },
+  {
     "name": "Feichang el Spiridao",
     "desc": "No puedes Invocar de Modo Especial, excepto monstruos Zombi.\r\nSólo puedes usar cada uno de los siguientes efectos de \"Feichang el Spiridao\" una vez por turno.\r\nDurante tu Main Phase: puedes desterrar 1 monstruo Zombi desde tu mano o Deck.\r\nSi esta carta es desterrada, excepto desde el Deck: puedes seleccionar 1 monstruo Zombi en tu Cementerio, excepto \"Feichang el Spiridao\"; Invoca de Modo Especial tanto ese monstruo como esta carta.",
     "overallString": "[Monstruo|Efecto] Zombi/OSCURIDAD  [★6] 2000/0",
