@@ -1,7 +1,13 @@
 [
   {
-    "name": "灵道士 飞僵",
-    "desc": "这个卡名的②③的效果1回合各能使用1次。\r\n①：只要这张卡在怪兽区域存在，自己不是不死族怪兽不能特殊召唤。\r\n②：自己主要阶段才能发动。从手卡·卡组把1只不死族怪兽除外。\r\n③：这张卡从卡组以外被除外的场合，以「灵道士 飞僵」以外的自己墓地1只不死族怪兽为对象才能发动。那只怪兽和这张卡特殊召唤。",
+    "name": "Coccinellouis Bugatelle",
+    "desc": "2 mostri, incluso un mostro Insetto\r\nSe questa carta viene Evocata Link: puoi mandare le prime 3 carte del tuo Deck al Cimitero, poi se uno o più mostri sono stati mandati al Cimitero con questo effetto, puoi Evocare Specialmente 1 mostro Link Insetto dal tuo Extra Deck con Classificazione Link inferiore o uguale al numero di Attributi originali diversi tra i mostri mandati, inoltre non puoi Evocare Specialmente per il resto di questo turno, eccetto mostri Insetto. Puoi utilizzare questo effetto di \"Coccinellouis Bugatelle\" una sola volta per turno.\r\nQuesta carta Evocata Link guadagna 300 ATK per ogni Attributo diverso tra i mostri Insetto nel tuo Cimitero.",
+    "overallString": "[Mostro|Effetto|Link] Insetto/Oscurità  [LINK-2] 1600/-  [↙][↘]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308048.jpg?version=19.7"
+  },
+  {
+    "name": "Feichang lo Spiridao",
+    "desc": "Non puoi Evocare Specialmente, eccetto mostri Zombie.\nPuoi utilizzare ognuno dei seguenti effetti di \"Feichang lo Spiridao\" una sola volta per turno.\nDurante la tua Main Phase: puoi bandire 1 mostro Zombie dalla tua mano o dal Deck.\nSe questa carta viene bandita, eccetto che dal Deck: puoi scegliere come bersaglio 1 mostro Zombie nel tuo Cimitero, tranne \"Feichang lo Spiridao\"; Evoca Specialmente sia esso che questa carta.",
     "overallString": "[Mostro|Effetto] Zombie/Oscurità  [★6] 2000/0",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308023.jpg?version=19.7"
   },
