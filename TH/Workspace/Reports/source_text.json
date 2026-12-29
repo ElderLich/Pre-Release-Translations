@@ -1,8 +1,8 @@
 {
   "language": "en",
   "mode": "refresh",
-  "candidates": 115,
-  "matched": 115,
+  "candidates": 116,
+  "matched": 116,
   "unmatched_ids": [
     101308115,
     101308116,
@@ -338,6 +338,10 @@
     "101308022": {
       "set_code": "PASO-JP022",
       "source": "https://yugipedia.com/wiki/White-Horned_Buster_Dragon"
+    },
+    "101308023": {
+      "set_code": "PASO-JP023",
+      "source": "https://yugipedia.com/wiki/Feichang_the_Spiridao"
     },
     "101308024": {
       "set_code": "PASO-JP024",
