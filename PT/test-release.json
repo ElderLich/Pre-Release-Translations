@@ -1,5 +1,11 @@
 [
   {
+    "name": "Coccinellouis Bugatelle",
+    "desc": "2 monstros, incluindo um monstro Inseto\r\nSe este card é Invocado por Invocação-Link: você pode enviar os 3 cards do topo do seu Deck ao Cemitério, então se qualquer monstro foi enviado ao Cemitério por este efeito, você pode Invocar por Invocação-Especial 1 Monstro Link Inseto do seu Deck Adicional com Valor Link menor ou igual ao número de Atributos originais entre os monstros enviados, você também não pode Invocar por Invocação-Especial pelo resto deste turno, exceto monstros Inseto. Você só pode usar este efeito de \"Coccinellouis Bugatelle\" uma vez por turno.\r\nEste card Invocado por Invocação-Link ganha 300 de ATK para cada Atributo diferente entre os monstros Inseto no seu Cemitério.",
+    "overallString": "[Monstro|Efeito|Link] Inseto/Trevas  [LINK-2] 1600/-  [↙][↘]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308048.jpg?version=19.7"
+  },
+  {
     "name": "Feichang, o Spiridao",
     "desc": "Você não pode Invocar por Invocação-Especial, exceto monstros Zumbi.\r\nVocê só pode usar cada um dos seguintes efeitos de \"Feichang, o Spiridao\" uma vez por turno.\r\nDurante sua Fase Principal: você pode banir 1 monstro Zumbi da sua mão ou Deck.\r\nSe este card é banido, exceto do seu Deck: você pode escolher 1 monstro Zumbi no seu Cemitério, exceto \"Feichang, o Spiridao\"; Invoque por Invocação-Especial ambos ele e este card.",
     "overallString": "[Monstro|Efeito] Zumbi/Trevas  [★6] 2000/0",
