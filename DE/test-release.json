@@ -1,5 +1,11 @@
 [
   {
+    "name": "Coccinellouis Käfergatelle",
+    "desc": "2 Monster, darunter ein Insekt-Monster\nFalls diese Karte als Linkbeschwörung beschworen wird: Du kannst die obersten 3 Karten deines Decks auf den Friedhof legen, dann, falls durch diesen Effekt ein oder mehr Monster auf den Friedhof gelegt wurden, kannst du 1 Insekt-Linkmonster, dessen Linkzahl kleiner oder gleich der Anzahl der unterschiedlichen Grund-Eigenschaften der auf den Friedhof gelegten Monster ist, als Spezialbeschwörung von deinem Extra Deck beschwören, zusätzlich kannst du für den Rest dieses Spielzugs keine Spezialbeschwörungen durchführen, außer von Insekt-Monstern. Du kannst diesen Effekt von „Coccinellouis Käfergatelle“ nur einmal pro Spielzug verwenden. Diese als Linkbeschwörung beschworene Karte erhält für jede unterschiedliche Eigenschaft unter den Insekt-Monstern in deinem Friedhof 300 ATK.",
+    "overallString": "[Monster|Effekt|Link] Insekt/Finsternis  [LINK-2] 1600/-  [↙][↘]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308048.jpg?version=19.7"
+  },
+  {
     "name": "Feichang die Spiridao",
     "desc": "Du kannst keine Monster als Spezialbeschwörung beschwören, außer Zombie-Monstern. Du kannst jeden der folgenden Effekte von „Feichang die Spiridao“ nur einmal pro Spielzug verwenden. Während deiner Main Phase: Du kannst 1 Zombie-Monster von deiner Hand oder deinem Deck verbannen. Falls diese Karte verbannt wird, außer vom Deck: Du kannst 1 Zombie-Monster in deinem Friedhof wählen, außer „Feichang die Spiridao“; beschwöre jenes Monster und diese Karte als Spezialbeschwörung.",
     "overallString": "[Monster|Effekt] Zombie/Finsternis  [★6] 2000/0",
@@ -277,7 +283,7 @@
   },
   {
     "name": "Auge der Unterwelt – Hundertäugiger Drache",
-    "desc": "1 FINSTERNIS Empfänger + 1+ Nicht-Empfänger-Monster\nFalls diese Karte als Synchrobeschwörung beschworen oder zerstört wird: Du kannst deiner Hand 1 „Satisfaction“-Karte oder „Ewig infernal“-Falle von deinem Deck hinzufügen. Einmal, solange diese Karte offen auf dem Spielfeld liegt, falls du keine Karten in deiner Hand hast: Du kannst 1 FINSTERNIS Unterweltler-Synchromonster von deinem Extra Deck verbannen; der Name dieser Karte wird zum Grund-Namen jenes Monsters und sie erhält dessen Grund-Effekte. Du kannst jeden Effekt von „Auge der Unterwelt – Hundertäugiger Drache“ nur einmal pro Spielzug verwenden.",
+    "desc": "1 FINSTERNIS Empfänger + 1+ Nicht-Empfänger-Monster\nFalls diese Karte als Synchrobeschwörung beschworen oder zerstört wird: Du kannst deiner Hand 1 „Satisfaction“-Karte oder „Ewig infernal“-Falle von deinem Deck hinzufügen. Einmal, solange diese Karte offen auf dem Spielfeld liegt, falls du keine Karten in deiner Hand hast: Du kannst 1 FINSTERNIS Unterweltler-Synchromonster von deinem Extra Deck verbannen; der Name dieser Karte wird derselbe wie der Grund-Name jenes Monsters und ersetze diesen Effekt durch die Grund-Effekte jenes Monsters. Du kannst jeden Effekt von „Auge der Unterwelt – Hundertäugiger Drache“ nur einmal pro Spielzug verwenden.",
     "overallString": "[Monster|Effekt|Synchro] Drache/Finsternis  [★8] 3000/2500",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308036.jpg?version=19.7"
   },
