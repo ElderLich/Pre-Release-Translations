@@ -1,5 +1,11 @@
 [
   {
+    "name": "Coccinellouis Bugatelle",
+    "desc": "2 monsters, including an Insect monster\nIf this card is Link Summoned: You can send the top 3 cards of your Deck to the GY, then if any monsters were sent to the GY by this effect, you can Special Summon 1 Insect Link Monster from your Extra Deck with Link Rating less than or equal to the number of different original Attributes among the sent monsters, also you cannot Special Summon for the rest of this turn, except Insect monsters. You can only use this effect of \"Coccinellouis Bugatelle\" once per turn. This Link Summoned card gains 300 ATK for each different Attribute among the Insect monsters in your GY.",
+    "overallString": "[Monster|Effect|Link] Insect/Dark  [LINK-2] 1600/-  [↙][↘]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308048.jpg?version=19.7"
+  },
+  {
     "name": "Feichang the Spiridao",
     "desc": "You cannot Special Summon, except Zombie monsters. You can only use each of the following effects of \"Feichang the Spiridao\" once per turn. During your Main Phase: You can banish 1 Zombie monster from your hand or Deck. If this card is banished, except from the Deck: You can target 1 Zombie monster in your GY, except \"Feichang the Spiridao\"; Special Summon both it and this card.",
     "overallString": "[Monster|Effect] Zombie/Dark  [★6] 2000/0",
