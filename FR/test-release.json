@@ -1,5 +1,11 @@
 [
   {
+    "name": "Insectagatelle Coccinellouis",
+    "desc": "2 monstres (un monstre Insecte inclus)\nSi cette carte est Invoquée par Lien : vous pouvez envoyer les 3 cartes du dessus de votre Deck au Cimetière, puis si un ou plusieurs monstres ont été envoyés au Cimetière par cet effet, vous pouvez Invoquer Spécialement 1 Monstre Lien Insecte depuis votre Extra Deck avec une Classification Lien inférieure ou égale au nombre d'Attributs d'origine différents parmi les monstres envoyés, et aussi, vous ne pouvez pas Invoquer Spécialement (monstres Insecte exclus) le reste de ce tour. Vous ne pouvez utiliser cet effet de \"Insectagatelle Coccinellouis\" qu'une fois par tour. Cette carte Invoquée par Lien gagne 300 ATK pour chaque Attribut différent parmi les monstres Insecte dans votre Cimetière.",
+    "overallString": "[Monstre|Effet|Lien] Insecte/Ténèbres  [LINK-2] 1600/-  [↙][↘]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308048.jpg?version=19.7"
+  },
+  {
     "name": "Feichang le Spiridao",
     "desc": "Vous ne pouvez pas Invoquer Spécialement (monstres Zombie exclus). Vous ne pouvez utiliser chacun des effets suivants de \"Feichang le Spiridao\" qu'une fois par tour. Durant votre Main Phase : vous pouvez bannir 1 monstre Zombie depuis votre main ou Deck. Si cette carte est bannie, sauf depuis le Deck : vous pouvez cibler 1 monstre Zombie dans votre Cimetière (\"Feichang le Spiridao\" exclu) ; Invoquez-le Spécialement ainsi que cette carte.",
     "overallString": "[Monstre|Effet] Zombie/Ténèbres  [★6] 2000/0",
@@ -277,7 +283,7 @@
   },
   {
     "name": "Dragon aux Cent Yeux les Yeux du Monde Souterrain",
-    "desc": "1 Syntoniseur TÉNÈBRES + 1+ non-Syntoniseur\nSi cette carte est Invoquée par Synchronisation ou détruite : vous pouvez ajouter 1 carte \"Satisfaction\" ou 1 Piège \"Enfernité\" depuis votre Deck à votre main. Une fois, tant que cette carte est face recto sur le Terrain, si vous n'avez aucune carte dans votre main : vous pouvez bannir 1 Monstre Synchro TÉNÈBRES Démon depuis votre Extra Deck ; le nom de cette carte devient le nom d'origine du monstre, et elle gagne les effets d'origine du monstre. Vous ne pouvez utiliser chaque effet de \"Dragon aux Cent Yeux les Yeux du Monde Souterrain\" qu'une fois par tour.",
+    "desc": "1 Syntoniseur TÉNÈBRES + 1+ non-Syntoniseur\nSi cette carte est Invoquée par Synchronisation ou détruite : vous pouvez ajouter 1 carte \"Satisfaction\" ou 1 Piège \"Enfernité\" depuis votre Deck à votre main. Une fois, tant que cette carte est face recto sur le Terrain, si vous n'avez aucune carte dans votre main : vous pouvez bannir 1 Monstre Synchro TÉNÈBRES Démon depuis votre Extra Deck ; le nom de cette carte devient le nom d'origine du monstre, et remplacez cet effet avec les effets d'origine du monstre. Vous ne pouvez utiliser chaque effet de \"Dragon aux Cent Yeux les Yeux du Monde Souterrain\" qu'une fois par tour.",
     "overallString": "[Monstre|Effet|Synchro] Dragon/Ténèbres  [★8] 3000/2500",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308036.jpg?version=19.7"
   },
