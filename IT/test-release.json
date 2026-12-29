@@ -1,5 +1,11 @@
 [
   {
+    "name": "灵道士 飞僵",
+    "desc": "这个卡名的②③的效果1回合各能使用1次。\r\n①：只要这张卡在怪兽区域存在，自己不是不死族怪兽不能特殊召唤。\r\n②：自己主要阶段才能发动。从手卡·卡组把1只不死族怪兽除外。\r\n③：这张卡从卡组以外被除外的场合，以「灵道士 飞僵」以外的自己墓地1只不死族怪兽为对象才能发动。那只怪兽和这张卡特殊召唤。",
+    "overallString": "[Mostro|Effetto] Zombie/Oscurità  [★6] 2000/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308023.jpg?version=19.7"
+  },
+  {
     "name": "Behemoth dalle Teste d'Idra",
     "desc": "Se questa carta è nella tua mano: Puoi Evocare Specialmente questa carta in una tua Zona Mostri Main le cui due zone adiacenti sono entrambe occupate, ma i suoi ATK/DEF diventano 0.\nSe questa carta è nel tuo Cimitero: Puoi Evocare Specialmente questa carta in una tua Zona Mostri Main le cui due zone adiacenti sono entrambe occupate e, se lo fai, i suoi ATK/DEF diventano 3000.\nPuoi utilizzare ogni effetto di \"Behemoth dalle Teste d'Idra\" una sola volta per Duello.",
     "overallString": "[Mostro|Effetto] Drago/Vento  [★5] 1500/1200",
