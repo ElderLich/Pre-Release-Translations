@@ -2205,25 +2205,16 @@
   },
   "把1只怪兽(暗属性)解放攻击表示上级召唤": {
     "translations": {
-      "en": "Tribute Summon in Attack Position by Tributing 1 monster(s) (DARK)",
-      "fr": "Invoquer par Sacrifice en Sacrifiant : 1 monstre(s) (TÉNÈBRES); Position d’Attaque",
-      "de": "Tributbeschwörung durch Anbieten als Tribut: 1 Monster (FINSTERNIS); Angriffsposition",
-      "es": "Invocar por Sacrificio Sacrificando: 1 monstruo(s) (OSCURIDAD); Posición de Ataque",
-      "pt": "Invocar por Invocação-Tributo oferecendo como Tributo: 1 monstro(s) (TREVAS); Posição de Ataque",
-      "it": "Evoca tramite Tributo offrendo come Tributo: 1 mostro/i (OSCURITÀ); Posizione di Attacco",
-      "ja": "リリースしてアドバンス召喚：1 モンスター (闇属性); 攻撃表示",
-      "kr": "릴리스하고 어드밴스 소환: 1 몬스터 (어둠 속성); 공격 표시"
+      "en": "Tribute Summon in Attack Position by Tributing 1 DARK monster",
+      "fr": "Invoquer par Sacrifice en Position d'Attaque en Sacrifiant 1 monstre TÉNÈBRES",
+      "de": "1 FINSTERNIS Monster für die Tributbeschwörung in Angriffsposition als Tribut anbieten",
+      "es": "Invocar por Sacrificio en Posición de Ataque Sacrificando 1 monstruo de OSCURIDAD",
+      "pt": "Invocar por Invocação-Tributo em Posição de Ataque oferecendo 1 monstro de TREVAS como Tributo",
+      "it": "Evoca tramite Tributo in Posizione di Attacco offrendo come Tributo 1 mostro OSCURITÀ",
+      "ja": "闇属性モンスター１体をリリースして攻撃表示でアドバンス召喚",
+      "kr": "어둠 속성 몬스터 1장을 릴리스하고 공격 표시로 어드밴스 소환한다"
     },
-    "provenance": {
-      "en": "reviewed_bounded_grammar",
-      "fr": "reviewed_locale_template",
-      "de": "reviewed_locale_template",
-      "es": "reviewed_locale_template",
-      "pt": "reviewed_locale_template",
-      "it": "reviewed_locale_template",
-      "ja": "reviewed_locale_template",
-      "kr": "reviewed_locale_template"
-    }
+    "provenance": "reviewed_rush_kp28"
   },
   "把1只怪兽(暗属性/战士族)解放攻击表示上级召唤": {
     "translations": {
@@ -7826,24 +7817,15 @@
   "是否进行融合术召唤?": {
     "translations": {
       "en": "Perform a Fusion Summon?",
-      "fr": "Effectuer un Invocation Fusion ?",
-      "de": "Führen Sie ein Fusionsbeschwörung durch?",
-      "es": "¿Hacer un Invocación por Fusión?",
-      "pt": "Realizar um Invocação-Fusão?",
-      "it": "Eseguire un Evocazione tramite Fusione?",
-      "ja": "フュージョン召喚 を実行しますか？",
-      "kr": "퓨전 소환을 수행?"
+      "fr": "Effectuer une Invocation Fusion ?",
+      "de": "Eine Fusionsbeschwörung durchführen?",
+      "es": "¿Realizar una Invocación por Fusión?",
+      "pt": "Realizar uma Invocação-Fusão?",
+      "it": "Eseguire un'Evocazione tramite Fusione?",
+      "ja": "フュージョン召喚を行いますか？",
+      "kr": "퓨전 소환을 하시겠습니까?"
     },
-    "provenance": {
-      "en": "reviewed_english",
-      "fr": "offline_machine_draft_protected",
-      "de": "offline_machine_draft_protected",
-      "es": "offline_machine_draft_protected",
-      "pt": "offline_machine_draft_protected",
-      "it": "offline_machine_draft_protected",
-      "ja": "offline_machine_draft_protected",
-      "kr": "offline_machine_draft_protected"
-    }
+    "provenance": "reviewed_rush_lp02"
   },
   "是否选1只同名的通常怪兽加入手卡?": {
     "translations": {
@@ -11976,24 +11958,15 @@
   "是否选自己墓地1只{CARD}或者{CARD}特殊召唤?": {
     "translations": {
       "en": "Special Summon 1 {CARD} or {CARD} from your GY?",
-      "fr": "Invoquer Spécialement: 1 {CARD} ou {CARD} (votre Cimetière) ?",
-      "de": "Als Spezialbeschwörung beschwören: 1 {CARD} oder {CARD} (dein Friedhof)?",
-      "es": "¿Invocar de Modo Especial: 1 {CARD} o {CARD} (tu Cementerio)?",
-      "pt": "Invocar por Invocação-Especial: 1 {CARD} ou {CARD} (seu Cemitério)?",
-      "it": "Evoca Specialmente: 1 {CARD} o {CARD} (il tuo Cimitero)?",
-      "ja": "特殊召喚する: 1 {CARD} または {CARD} (自分の墓地)？",
-      "kr": "특수 소환한다: 1 {CARD} 또는 {CARD} (자신의 묘지)?"
+      "fr": "Invoquer Spécialement 1 {CARD} ou {CARD} depuis votre Cimetière ?",
+      "de": "1 {CARD} oder 1 {CARD} von deinem Friedhof als Spezialbeschwörung beschwören?",
+      "es": "¿Invocar de Modo Especial 1 {CARD} o {CARD} desde tu Cementerio?",
+      "pt": "Invocar por Invocação-Especial 1 {CARD} ou {CARD} do seu Cemitério?",
+      "it": "Evoca Specialmente 1 {CARD} o {CARD} dal tuo Cimitero?",
+      "ja": "自分の墓地の{CARD}または{CARD}１体を特殊召喚しますか？",
+      "kr": "자신 묘지의 {CARD} 또는 {CARD} 1장을 특수 소환하시겠습니까?"
     },
-    "provenance": {
-      "en": "reviewed_bounded_grammar",
-      "fr": "reviewed_locale_template",
-      "de": "reviewed_locale_template",
-      "es": "reviewed_locale_template",
-      "pt": "reviewed_locale_template",
-      "it": "reviewed_locale_template",
-      "ja": "reviewed_locale_template",
-      "kr": "reviewed_locale_template"
-    }
+    "provenance": "reviewed_rush_kp28"
   },
   "是否选自己墓地1只{CARD}或者怪兽(7星/守备力2100)里侧守备表示特殊召唤?": {
     "translations": {
