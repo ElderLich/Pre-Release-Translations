@@ -1,5 +1,11 @@
 [
   {
+    "name": "Spiritisme Pourfendeur du Mal",
+    "desc": "Durant la Main ou Battle Phase de votre adversaire, lorsque votre adversaire active une Carte Magie/Piège ou un effet de monstre qui inclut un effet qui Invoque Spécialement un ou plusieurs monstres : annulez l'activation, puis si vous contrôlez un monstre Invoqué/Posé Normalement ou si votre adversaire n'a pas Invoqué/Posé Normalement de monstre ce tour, vous pouvez appliquer cet effet.\n● Bannissez tous les monstres Invoqués Spécialement contrôlés par votre adversaire, et aussi, votre adversaire peut mener 2 Invocations/Poses Normales ce tour, pas uniquement 1.\nVous ne pouvez activer qu'1 \"Spiritisme Pourfendeur du Mal\" par tour.",
+    "overallString": "[Piège|Contre-Piège]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308080.jpg?version=19.7"
+  },
+  {
     "name": "Insectagatelle Coccinellouis",
     "desc": "2 monstres (un monstre Insecte inclus)\nSi cette carte est Invoquée par Lien : vous pouvez envoyer les 3 cartes du dessus de votre Deck au Cimetière, puis si un ou plusieurs monstres ont été envoyés au Cimetière par cet effet, vous pouvez Invoquer Spécialement 1 Monstre Lien Insecte depuis votre Extra Deck avec une Classification Lien inférieure ou égale au nombre d'Attributs d'origine différents parmi les monstres envoyés, et aussi, vous ne pouvez pas Invoquer Spécialement (monstres Insecte exclus) le reste de ce tour. Vous ne pouvez utiliser cet effet de \"Insectagatelle Coccinellouis\" qu'une fois par tour. Cette carte Invoquée par Lien gagne 300 ATK pour chaque Attribut différent parmi les monstres Insecte dans votre Cimetière.",
     "overallString": "[Monstre|Effet|Lien] Insecte/Ténèbres  [LINK-2] 1600/-  [↙][↘]",
