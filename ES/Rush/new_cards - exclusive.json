@@ -305,17 +305,17 @@
     "effectText": "[REQUISITO] Manda al Cementerio la carta superior de tu Deck.\n[EFECTO] Equipa esta carta a 1 monstruo boca arriba en tu Campo que no esté equipado con \"Genio del Árbol Muerto\", como una Carta Mágica de Equipo con el siguiente efecto. Después, gana 500 LP.\n● El monstruo equipado en tu Campo y los monstruos boca arriba en el Campo de tu adversario pierden ATK igual al Nivel original del monstruo equipado x 100."
   },
   {
-    "id": 25019,
+    "id": 24588,
     "name": "Señor Vampiro",
     "effectText": "[REQUISITO] Ninguno.\n[EFECTO] Manda al Cementerio la carta de la parte superior del Deck de cualquier jugador. Después de eso, puedes devolver esa carta a la parte superior del Deck de su dueño. Este turno, no puedes activar los efectos de \"Señor Vampiro\". Al final de la Draw Phase de tu próximo turno, puedes seleccionar 1 \"Señor Vampiro\" en tu Cementerio e Invocarlo de Modo Especial boca arriba en tu Campo."
   },
   {
-    "id": 25021,
+    "id": 24525,
     "name": "Génesis Vampiro",
     "effectText": "Puedes Invocar esta carta de Modo Especial (desde tu mano) a tu Campo boca arriba mandando al Cementerio 1 \"Señor Vampiro\" boca arriba que controles.\n[REQUISITO] Si tienes cartas en tu mano.\n[EFECTO] Selecciona 1 monstruo Zombi en tu Cementerio e Invócalo de Modo Especial boca arriba en tu Campo. Después de eso, selecciona 1 carta en tu mano y mándala al Cementerio. Este turno, no puedes activar los efectos de \"Génesis Vampiro\"."
   },
   {
-    "id": 25067,
+    "id": 24571,
     "name": "Dama Vampiro",
     "effectText": "[REQUISITO] Ninguno.\n[EFECTO] Manda al Cementerio la carta de la parte superior del Deck de cualquier jugador. Después de eso, puedes devolver esa carta a la parte superior del Deck de su dueño."
   },

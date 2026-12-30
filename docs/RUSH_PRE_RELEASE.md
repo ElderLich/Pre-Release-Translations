@@ -194,7 +194,7 @@ workflow. Run the normal sync with `--artwork-workbench "<Artworks/Workbench>"` 
 square from its recorded Workbench path. The file must match its approved hash.
 A runner without the Workbench lists missing artwork in the usual locale report.
 
-Prisma (KP28 printing `120313001`, reserved Pre-CID `25000`, base `120272065`) becomes eligible
+Prisma (KP28 printing `120313001`, reserved Pre-CID `24584`, base `120272065`) becomes eligible
 on **13 February 2027**. The three new Vampire cards in the same set remain
 active. [Official set announcement](https://yu-gi-oh.jp/news/kotvn7crvm/).
 

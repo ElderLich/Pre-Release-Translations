@@ -305,17 +305,17 @@
     "effectText": "[BEDINGUNG] Lege die oberste Karte deines Decks auf den Friedhof.\n[EFFEKT] Rüste 1 offenes Monster auf deiner Spielfeldseite, das nicht mit \"Dschinn des toten Baums\" ausgerüstet ist, mit dieser Karte als Ausrüstungszauberkarte mit dem folgenden Effekt aus. Dann erhältst du 500 LP.\n● Das ausgerüstete Monster auf deiner Spielfeldseite und offene Monster auf der Spielfeldseite deines Gegners verlieren ATK in Höhe der Grund-Stufe des ausgerüsteten Monsters x 100."
   },
   {
-    "id": 25019,
+    "id": 24588,
     "name": "Vampirlord",
     "effectText": "[BEDINGUNG] Keine\n[EFFEKT] Lege die oberste Karte vom Deck eines beliebigen Spielers auf den Friedhof. Dann kannst du jene Karte auf das Deck ihres Besitzers zurücklegen. In diesem Spielzug kannst du den Effekt von „Vampirlord“ nicht aktivieren. Am Ende deiner nächsten Draw Phase kannst du 1 „Vampirlord“ von deinem Friedhof als offene Spezialbeschwörung auf deine Spielfeldseite beschwören."
   },
   {
-    "id": 25021,
+    "id": 24525,
     "name": "Vampir-Genesis",
     "effectText": "Du kannst diese Karte (von deiner Hand) als offene Spezialbeschwörung beschwören, indem du 1 offenen „Vampirlord“ von deiner Spielfeldseite auf den Friedhof legst.\n[BEDINGUNG] Du hast mindestens 1 Karte auf deiner Hand.\n[EFFEKT] Beschwöre 1 Zombie-Monster von deinem Friedhof als offene Spezialbeschwörung auf deine Spielfeldseite. Dann lege 1 Karte von deiner Hand auf den Friedhof. In diesem Spielzug kannst du den Effekt von „Vampir-Genesis“ nicht aktivieren."
   },
   {
-    "id": 25067,
+    "id": 24571,
     "name": "Vampirlady",
     "effectText": "[BEDINGUNG] Keine\n[EFFEKT] Lege die oberste Karte vom Deck eines beliebigen Spielers auf den Friedhof. Dann kannst du jene Karte auf das Deck ihres Besitzers zurücklegen."
   },

@@ -305,17 +305,17 @@
     "effectText": "[REQUISITO] Envie o card do topo do seu Deck para o Cemitério.\n[EFEITO] Equipe este card a 1 monstro com a face para cima no seu campo que não esteja equipado com \"Génio da Árvore Morta\", como um Card de Magia de Equipamento com o seguinte efeito. Depois, ganhe 500 PV.\n● O monstro equipado no seu campo e os monstros com a face para cima no campo do seu oponente perdem ATK igual ao Nível original do monstro equipado x 100."
   },
   {
-    "id": 25019,
+    "id": 24588,
     "name": "Senhor dos Vampiros",
     "effectText": "[REQUISITO] Nenhum\n[EFEITO] Envie o card do topo do Deck de qualquer jogador para o Cemitério. Depois, você pode devolver esse card ao topo do Deck do dono. Neste turno, você não pode ativar o efeito de \"Senhor dos Vampiros\". No final da sua próxima Fase de Compra, você pode Invocar por Invocação-Especial 1 \"Senhor dos Vampiros\" do seu Cemitério com a face para cima no seu campo."
   },
   {
-    "id": 25021,
+    "id": 24525,
     "name": "Vampiro Gênesis",
     "effectText": "Você pode Invocar este card por Invocação-Especial (da sua mão) com a face para cima ao enviar 1 \"Senhor dos Vampiros\" com a face para cima do seu campo para o Cemitério.\n[REQUISITO] Você tem um card na sua mão.\n[EFEITO] Invoque por Invocação-Especial 1 monstro Zumbi do seu Cemitério com a face para cima no seu campo. Depois, envie 1 card da sua mão para o Cemitério. Neste turno, você não pode ativar o efeito de \"Vampiro Gênesis\"."
   },
   {
-    "id": 25067,
+    "id": 24571,
     "name": "Lady Vampira",
     "effectText": "[REQUISITO] Nenhum\n[EFEITO] Envie o card do topo do Deck de qualquer jogador para o Cemitério. Depois, você pode devolver esse card ao topo do Deck do dono."
   },

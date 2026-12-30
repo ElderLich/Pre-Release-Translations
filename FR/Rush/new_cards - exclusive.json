@@ -305,17 +305,17 @@
     "effectText": "[CONDITION] Envoyez la carte du dessus de votre Deck au Cimetière.\n[EFFET] Équipez cette carte à 1 monstre face recto sur votre Terrain qui n'est pas équipé avec \"Génie de l'Arbre Mort\" comme Carte Magie d'Équipement avec l'effet suivant. Ensuite, gagnez 500 LP.\n●Le monstre équipé sur votre Terrain et les monstres face recto sur le Terrain de votre adversaire perdent une ATK égale au [Niveau d'origine du monstre équipé] x 100."
   },
   {
-    "id": 25019,
+    "id": 24588,
     "name": "Seigneur Vampire",
     "effectText": "[CONDITION] Aucune\n[EFFET] Envoyez la carte du dessus du Deck de l'un des joueurs au Cimetière. Puis, vous pouvez remettre cette carte sur le dessus du Deck de son propriétaire. Ce tour, vous ne pouvez pas activer l'effet de « Seigneur Vampire ». À la fin de votre prochaine Draw Phase, vous pouvez Invoquer Spécialement 1 « Seigneur Vampire » depuis votre Cimetière sur votre Terrain face recto."
   },
   {
-    "id": 25021,
+    "id": 24525,
     "name": "Vampire Genesis",
     "effectText": "Vous pouvez Invoquer Spécialement cette carte (depuis votre main) face recto en envoyant 1 « Seigneur Vampire » face recto depuis votre Terrain au Cimetière.\n[CONDITION] Vous avez une carte en main.\n[EFFET] Invoquez Spécialement 1 monstre Zombie depuis votre Cimetière sur votre Terrain face recto. Puis, envoyez 1 carte depuis votre main au Cimetière. Ce tour, vous ne pouvez pas activer l'effet de « Vampire Genesis »."
   },
   {
-    "id": 25067,
+    "id": 24571,
     "name": "Dame Vampire",
     "effectText": "[CONDITION] Aucune\n[EFFET] Envoyez la carte du dessus du Deck de l'un des joueurs au Cimetière. Puis, vous pouvez remettre cette carte sur le dessus du Deck de son propriétaire."
   },

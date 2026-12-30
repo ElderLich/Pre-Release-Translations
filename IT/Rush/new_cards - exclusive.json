@@ -305,17 +305,17 @@
     "effectText": "[REQUISITO] Manda la prima carta del tuo Deck al Cimitero.\n[EFFETTO] Equipaggia questa carta a 1 mostro scoperto sul tuo Terreno che non è equipaggiato con \"Genio dell'Albero Morto\", come una Carta Magia Equipaggiamento con il seguente effetto. Poi, guadagni 500 LP.\n● Il mostro equipaggiato sul tuo Terreno e i mostri scoperti sul Terreno del tuo avversario perdono ATK pari al Livello originale del mostro equipaggiato x 100."
   },
   {
-    "id": 25019,
+    "id": 24588,
     "name": "Signore dei Vampiri",
     "effectText": "[REQUISITO] Nessuno\n[EFFETTO] Manda al Cimitero la prima carta del Deck di uno dei due giocatori. Poi, puoi mettere quella carta in cima al Deck del suo proprietario. In questo turno, non puoi attivare l'effetto di \"Signore dei Vampiri\".\nAlla fine della Draw Phase del tuo prossimo turno, puoi Evocare Specialmente 1 \"Signore dei Vampiri\" dal tuo Cimitero scoperto sul tuo Terreno."
   },
   {
-    "id": 25021,
+    "id": 24525,
     "name": "Genesi Vampira",
     "effectText": "Puoi Evocare Specialmente questa carta dalla tua mano scoperta sul tuo Terreno mandando al Cimitero 1 \"Signore dei Vampiri\" scoperto dal tuo Terreno.\n[REQUISITO] Hai una carta nella tua mano.\n[EFFETTO] Evoca Specialmente 1 mostro di Tipo Zombie dal tuo Cimitero scoperto sul tuo Terreno. Poi, manda 1 carta dalla tua mano al Cimitero.\nIn questo turno, non puoi attivare l'effetto di \"Genesi Vampira\"."
   },
   {
-    "id": 25067,
+    "id": 24571,
     "name": "Lady Vampira",
     "effectText": "[REQUISITO] Nessuno\n[EFFETTO] Manda al Cimitero la prima carta del Deck di uno dei due giocatori. Poi, puoi mettere quella carta in cima al Deck del suo proprietario."
   },
