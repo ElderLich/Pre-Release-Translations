@@ -1,8 +1,8 @@
 {
   "language": "en",
   "mode": "refresh",
-  "candidates": 116,
-  "matched": 116,
+  "candidates": 117,
+  "matched": 117,
   "unmatched_ids": [
     101308115,
     101308116,
@@ -418,6 +418,10 @@
     "101308047": {
       "set_code": "PASO-JP047",
       "source": "https://yugipedia.com/wiki/Gate_of_the_Unraveled_Trirealm_Rift"
+    },
+    "101308048": {
+      "set_code": "PASO-JP048",
+      "source": "https://yugipedia.com/wiki/Coccinellouis_Bugatelle"
     },
     "101308049": {
       "set_code": "PASO-JP049",
