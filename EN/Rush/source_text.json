@@ -9,6 +9,22 @@
       "set_code": "RD/KP28-JP017",
       "source": "https://yugipedia.com/wiki/Vampire_Baby_of_the_Red_Moon"
     },
+    "120313018": {
+      "fields": [
+        "name",
+        "desc"
+      ],
+      "set_code": "RD/KP28-JP018",
+      "source": "https://yugipedia.com/wiki/Vampire_Drake"
+    },
+    "120313020": {
+      "fields": [
+        "name",
+        "desc"
+      ],
+      "set_code": "RD/KP28-JP020",
+      "source": "https://yugipedia.com/wiki/Vampire_Origin"
+    },
     "120313056": {
       "fields": [
         "name",
@@ -42,16 +58,5 @@
     120313057,
     120313064
   ],
-  "unresolved": [
-    {
-      "id": 120313018,
-      "reason": "Conflicting upstream card identities for RD/KP28-JP018",
-      "set_code": null
-    },
-    {
-      "id": 120313020,
-      "reason": "Conflicting upstream card identities for RD/KP28-JP018",
-      "set_code": null
-    }
-  ]
+  "unresolved": []
 }

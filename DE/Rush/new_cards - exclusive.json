@@ -345,6 +345,21 @@
     "effectText": "[BEDINGUNG] Keine\n[EFFEKT] Rüste 1 offenes WIND Psi-Monster auf deiner Spielfeldseite mit dieser Karte als Ausrüstungszauberkarte mit dem folgenden Effekt aus. Falls dein Gegner 2 oder weniger Karten in seiner Hand hat, zieht er dann 3 Karten.\n● Das ausgerüstete Monster erhält 400 ATK/DEF und kann nicht durch Karteneffekte zerstört werden."
   },
   {
+    "id": 120313017,
+    "name": "Vampirbaby des roten Mondes",
+    "effectText": "[BEDINGUNG] Lege 1 offenen „Vampirlord“ oder 1 offene „Vampirlady“ und diese Karte von deiner Spielfeldseite auf den Friedhof.\n[EFFEKT] Übernimm die Kontrolle über 1 offenes Monster der Stufe 8 oder niedriger auf der Spielfeldseite deines Gegners, außer einem Maximum-Monster. In diesem Spielzug kannst du den Effekt von „Vampirbaby des roten Mondes“ nicht aktivieren."
+  },
+  {
+    "id": 120313018,
+    "name": "Vampir-Drake",
+    "effectText": "[BEDINGUNG] Während deiner Main Phase, in der du diese Karte als Normal- oder Spezialbeschwörung beschworen hast.\n[EFFEKT] Setze 1 „Mystische Augen des Vampirs“ oder 1 „Jünger des Vampirs“ von deinem Friedhof in deine Zauber- & Fallenzone."
+  },
+  {
+    "id": 120313020,
+    "name": "Vampirursprung",
+    "effectText": "Du kannst diese Karte als Tributbeschwörung in Angriffsposition beschwören, indem du 1 FINSTERNIS Monster als Tribut anbietest.\n[BEDINGUNG] Du hast „Vampirlord“ oder „Vampirlady“ in deinem Friedhof und hast in diesem Spielzug den Effekt von „Vampirursprung“ nicht aktiviert.\n[EFFEKT] Beschwöre 1 Monster der Stufe 8 oder niedriger mit 800 oder mehr DEF von einem beliebigen Friedhof als offene Spezialbeschwörung auf deine Spielfeldseite."
+  },
+  {
     "id": 120313036,
     "name": "Prodigy Phrase, die Ode an die Farben des Mondes",
     "effectText": "\"Prophecy Phrase die Farben des Windes\" + \"Freie Serenade - Harpa Anima\"\nDiese Karte kann als Union-Fusion beschworen werden.\n[BEDINGUNG] Während deiner Main Phase, in der du diese Karte als Fusionsbeschwörung beschworen hast.\n[EFFEKT] Lege die gesamte Hand deines Gegners auf den Friedhof. Füge deinem Gegner danach Schaden in Höhe der Anzahl der durch diesen Effekt auf den Friedhof gelegten Karten × 400 zu. Zusätzlich fügt diese Karte in diesem Spielzug durchschlagenden Kampfschaden zu. Du kannst in diesem Spielzug den Effekt von \"Prodigy Phrase, die Ode an die Farben des Mondes\" nicht aktivieren."
@@ -375,8 +390,23 @@
     "effectText": "[BEDINGUNG] Du kannst diese Karte in einem Spielzug aktivieren, in dem du \"Glücksdieb im doppelten Tempo\" noch nicht aktiviert hast.\n[EFFEKT] Beschwöre 1 WIND Psi-Monster der Stufe 7 als Spezialbeschwörung von deinem Friedhof in offener Verteidigungsposition auf deine Spielfeldseite. Danach kannst du die obersten 3 Karten deines Decks auf den Friedhof legen. Falls du dies tust, kannst du deiner Hand von den auf den Friedhof gelegten Karten 1 Psi-Monster der Stufe 4 oder niedriger oder 1 \"Psyquip-Fusion\" hinzufügen."
   },
   {
+    "id": 120313056,
+    "name": "Vampirerschaffung",
+    "effectText": "[BEDINGUNG] Du hast mindestens 4 FINSTERNIS Monster in deinem Friedhof und hast in diesem Spielzug „Vampirerschaffung“ nicht aktiviert.\n[EFFEKT] Beschwöre 1 FINSTERNIS Zombie-Monster mit 2000 oder mehr ATK von deinem Friedhof als offene Spezialbeschwörung auf deine Spielfeldseite. Danach kannst du 1 offenes Monster auf der Spielfeldseite deines Gegners zerstören."
+  },
+  {
+    "id": 120313057,
+    "name": "Mystische Augen des Vampirs",
+    "effectText": "[BEDINGUNG] Mische 2 FINSTERNIS Monster von deinem Friedhof ins Deck.\n[EFFEKT] Zerstöre 1 Zauber-/Fallenkarte auf der Spielfeldseite deines Gegners. Danach kannst du 1 „Vampirlord“ oder 1 „Vampirlady“ von deinem Friedhof als offene Spezialbeschwörung auf deine Spielfeldseite beschwören."
+  },
+  {
     "id": 120313061,
     "name": "Ewiger Partner",
     "effectText": "[BEDINGUNG] Du hast eine Karte in deiner Spielfeldzone oder eine Spielfeldzauberkarte in deinem Friedhof.\n[EFFEKT] Beschwöre 1 ERDE Galaxie-Monster als Ritualbeschwörung, indem du Monster vom Friedhof deines Gegners als Material ins Deck mischst, deren gemeinsame Stufe größer oder gleich der Stufe des Monsters ist, das du als Ritualbeschwörung beschwörst. Du kannst keine überzähligen Monster als Material verwenden. In diesem Spielzug kannst du nur mit ERDE Galaxie-Monstern angreifen."
+  },
+  {
+    "id": 120313064,
+    "name": "Jünger des Vampirs",
+    "effectText": "[BEDINGUNG] Wenn dein Gegner ein Monster als Normalbeschwörung beschwört, solange du mindestens 3 FINSTERNIS Zombie-Monster oder „Vampirlord“ oder „Vampirlady“ in deinem Friedhof hast.\n[EFFEKT] Ändere 1 offenes Monster auf der Spielfeldseite deines Gegners in die verdeckte Verteidigungsposition."
   }
 ]

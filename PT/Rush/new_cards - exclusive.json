@@ -345,6 +345,21 @@
     "effectText": "[REQUISITO] Nenhum.\n[EFEITO] Equipe esta carta a 1 monstro Psíquico de VENTO com a face para cima no seu campo como um Card de Magia de Equipamento com o seguinte efeito. Depois, se o seu oponente tiver 2 ou menos cards na mão, ele compra 3 cards.\n● O monstro equipado ganha 400 ATK/DEF e não pode ser destruído por efeitos de cards."
   },
   {
+    "id": 120313017,
+    "name": "Bebê Vampiro da Lua Vermelha",
+    "effectText": "[REQUISITO] Envie este card e 1 \"Senhor dos Vampiros\" ou \"Lady Vampira\" com a face para cima do seu campo para o Cemitério.\n[EFEITO] Assuma o controle de 1 monstro de Nível 8 ou menos com a face para cima no campo do seu oponente, exceto um Monstro Máximo. Neste turno, você não pode ativar o efeito de \"Bebê Vampiro da Lua Vermelha\"."
+  },
+  {
+    "id": 120313018,
+    "name": "Dragonete Vampiro",
+    "effectText": "[REQUISITO] Durante a sua Fase Principal em que você Invocou este card por Invocação-Normal ou Especial.\n[EFEITO] Baixe 1 \"Olhos Místicos do Vampiro\" ou \"Discípulo do Vampiro\" do seu Cemitério na sua Zona de Magias e Armadilhas."
+  },
+  {
+    "id": 120313020,
+    "name": "Vampiro Origem",
+    "effectText": "Você pode Invocar este card por Invocação-Tributo em Posição de Ataque ao oferecer 1 monstro de TREVAS como Tributo.\n[REQUISITO] Você tem \"Senhor dos Vampiros\" ou \"Lady Vampira\" no seu Cemitério e não ativou o efeito de \"Vampiro Origem\" neste turno.\n[EFEITO] Invoque por Invocação-Especial 1 monstro de Nível 8 ou menos com 800 ou mais DEF de qualquer Cemitério com a face para cima no seu campo."
+  },
+  {
     "id": 120313036,
     "name": "Frase Prodigiosa, a Ode às Cores da Lua",
     "effectText": "\"Frase Profética das Cores do Vento\" + \"Serenata Livre - Harpa Anima\"\nEste card pode ser Invocado por Fusão Union.\n[REQUISITO] Durante a sua Fase Principal em que Invocou este card por Invocação-Fusão.\n[EFEITO] Envie toda a mão do seu oponente para o Cemitério. Depois, cause dano ao seu oponente igual ao [número de cards enviados para o Cemitério por este efeito] × 400. Além disso, neste turno, este card causa dano de batalha perfurante. Neste turno, não pode ativar o efeito de \"Frase Prodigiosa, a Ode às Cores da Lua\"."
@@ -375,8 +390,23 @@
     "effectText": "[REQUISITO] Num turno em que ainda não tenha ativado \"Ladrão da Felicidade em Tempo Duplo\".\n[EFEITO] Invoque por Invocação-Especial 1 monstro Psíquico de VENTO de Nível 7 do seu Cemitério em Posição de Defesa com a face para cima no seu campo. Depois, pode enviar os 3 cards do topo do seu Deck para o Cemitério. Se o fizer, pode adicionar à sua mão 1 monstro Psíquico de Nível 4 ou menos ou 1 \"Psyquip Fusion\" dentre os cards enviados para o Cemitério por este efeito."
   },
   {
+    "id": 120313056,
+    "name": "Geração de Vampiros",
+    "effectText": "[REQUISITO] Você tem 4 ou mais monstros de TREVAS no seu Cemitério e não ativou \"Geração de Vampiros\" neste turno.\n[EFEITO] Invoque por Invocação-Especial 1 monstro Zumbi de TREVAS com 2000 ou mais ATK do seu Cemitério com a face para cima no seu campo. Depois, você pode destruir 1 monstro com a face para cima no campo do seu oponente."
+  },
+  {
+    "id": 120313057,
+    "name": "Olhos Místicos do Vampiro",
+    "effectText": "[REQUISITO] Embaralhe no Deck 2 monstros de TREVAS do seu Cemitério.\n[EFEITO] Destrua 1 Card de Magia/Armadilha no campo do seu oponente. Depois, você pode Invocar por Invocação-Especial 1 \"Senhor dos Vampiros\" ou \"Lady Vampira\" do seu Cemitério com a face para cima no seu campo."
+  },
+  {
     "id": 120313061,
     "name": "Parceiro Eterno",
     "effectText": "[REQUISITO] Tem um card na sua Zona do Campo ou um Card de Magia de Campo no seu Cemitério.\n[EFEITO] Invoque por Invocação-Ritual 1 monstro Galáxia de TERRA, embaralhando no Deck, como matéria, monstros do Cemitério do seu oponente cuja soma dos Níveis seja igual ou superior ao Nível do monstro que Invocar por Invocação-Ritual. Não pode usar monstros em excesso como matéria. Neste turno, só pode atacar com monstros Galáxia de TERRA."
+  },
+  {
+    "id": 120313064,
+    "name": "Discípulo do Vampiro",
+    "effectText": "[REQUISITO] Quando seu oponente Invocar um monstro por Invocação-Normal, se você tiver 3 ou mais monstros Zumbi de TREVAS no seu Cemitério ou se tiver \"Senhor dos Vampiros\" ou \"Lady Vampira\" no seu Cemitério.\n[EFEITO] Coloque 1 monstro com a face para cima no campo do seu oponente em Posição de Defesa com a face para baixo."
   }
 ]

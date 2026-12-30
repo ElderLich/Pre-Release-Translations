@@ -345,6 +345,21 @@
     "effectText": "[REQUISITO] Ninguno.\n[EFECTO] Selecciona 1 monstruo boca arriba (VIENTO/Psíquico) que controles y equipa esta carta a ese monstruo como una Mágica de Equipo con el siguiente efecto.\n● El monstruo equipado gana 400 ATK/DEF y no puede ser destruido por efectos.\nSi tu adversario tiene 2 o menos cartas en la mano, además tu adversario roba 3 cartas."
   },
   {
+    "id": 120313017,
+    "name": "Bebé Vampiro de la Luna Roja",
+    "effectText": "[REQUISITO] Manda al Cementerio esta carta junto con 1 \"Señor Vampiro\" o \"Dama Vampiro\" boca arriba que controles.\n[EFECTO] Toma el control de 1 monstruo boca arriba de Nivel 8 o menor en el Campo de tu adversario, excepto un Monstruo Máximo. Este turno, no puedes activar el efecto de \"Bebé Vampiro de la Luna Roja\"."
+  },
+  {
+    "id": 120313018,
+    "name": "Draco Vampiro",
+    "effectText": "[REQUISITO] Durante tu Main Phase en la que Invocaste esta carta de Modo Normal o Especial.\n[EFECTO] Coloca 1 \"Ojos Místicos del Vampiro\" o \"Discípulo del Vampiro\" desde tu Cementerio en tu Zona de Magia y Trampas."
+  },
+  {
+    "id": 120313020,
+    "name": "Origen Vampiro",
+    "effectText": "Puedes Invocar esta carta por Sacrificio en Posición de Ataque Sacrificando 1 monstruo de OSCURIDAD.\n[REQUISITO] Si tienes \"Señor Vampiro\" o \"Dama Vampiro\" en tu Cementerio y no has activado el efecto de \"Origen Vampiro\" este turno.\n[EFECTO] Invoca de Modo Especial 1 monstruo de Nivel 8 o menor con 800 o más DEF desde cualquier Cementerio boca arriba en tu Campo."
+  },
+  {
     "id": 120313036,
     "name": "Ladrón de la Melodía Profética del Viento y la Luna de Colores",
     "effectText": "\"Frase de Profecía los Colores del Viento\" + \"Canto de Liberación - Alma del Arpa\"\nEsta carta puede ser Invocada por Fusión de Unión.\n[REQUISITO] Durante tu Main Phase después de que esta carta sea Invocada por Fusión.\n[EFECTO] Manda todas las cartas de la mano de tu adversario al Cementerio. Después, inflige a tu adversario daño igual al [número de cartas mandadas al Cementerio por este efecto] x 400. Además, este turno, los ataques de esta carta ganan penetración.\nEste turno, no puedes activar los efectos de \"Ladrón de la Melodía Profética del Viento y la Luna de Colores\"."
@@ -375,8 +390,23 @@
     "effectText": "[REQUISITO] Sólo puedes activar esto durante un turno en el que no hayas activado \"Ladrón de la Felicidad del Doble Tiempo\".\n[EFECTO] Selecciona 1 monstruo (Nivel 7/VIENTO/Psíquico) en tu Cementerio e Invócalo de Modo Especial boca arriba en Posición de Defensa. Después, puedes mandar las 3 cartas superiores de tu Deck al Cementerio. Si las mandas, puedes seleccionar 1 monstruo (Nivel 4 o menor/Psíquico) o 1 \"Psyquip Fusion\" de entre ellas y añadirlo a tu mano."
   },
   {
+    "id": 120313056,
+    "name": "Generación de Vampiros",
+    "effectText": "[REQUISITO] Si tienes 4 o más monstruos de OSCURIDAD en tu Cementerio y no has activado \"Generación de Vampiros\" este turno.\n[EFECTO] Invoca de Modo Especial 1 monstruo Zombi de OSCURIDAD con 2000 o más ATK desde tu Cementerio boca arriba en tu Campo. Después, puedes destruir 1 monstruo boca arriba en el Campo de tu adversario."
+  },
+  {
+    "id": 120313057,
+    "name": "Ojos Místicos del Vampiro",
+    "effectText": "[REQUISITO] Baraja en el Deck 2 monstruos de OSCURIDAD en tu Cementerio.\n[EFECTO] Destruye 1 Carta Mágica/de Trampa en el Campo de tu adversario. Después, puedes Invocar de Modo Especial 1 \"Señor Vampiro\" o \"Dama Vampiro\" desde tu Cementerio boca arriba en tu Campo."
+  },
+  {
     "id": 120313061,
     "name": "Lámpara del Corazón",
     "effectText": "[REQUISITO] Si tienes una carta en tu Zona del Campo o una Mágica de Campo en tu Cementerio.\n[EFECTO] Invoca por Ritual 1 monstruo (TIERRA/Galaxia) desde tu Deck Extra, devolviendo monstruos del Cementerio de tu adversario al Deck cuyos Niveles totales sean iguales o superen el Nivel del Monstruo de Ritual (no puedes usar monstruos excedentes como material).\nEste turno, sólo puedes atacar con monstruos (TIERRA/Galaxia)."
+  },
+  {
+    "id": 120313064,
+    "name": "Discípulo del Vampiro",
+    "effectText": "[REQUISITO] Cuando tu adversario Invoca un monstruo de Modo Normal, si tienes 3 o más monstruos Zombi de OSCURIDAD en tu Cementerio, o si tienes \"Señor Vampiro\" o \"Dama Vampiro\" en tu Cementerio.\n[EFECTO] Cambia 1 monstruo boca arriba en el Campo de tu adversario a Posición de Defensa boca abajo."
   }
 ]

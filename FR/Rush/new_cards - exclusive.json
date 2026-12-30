@@ -350,6 +350,16 @@
     "effectText": "[CONDITION] Envoyez 1 \"Seigneur Vampire\" ou \"Dame Vampire\" face recto et cette carte depuis votre Terrain au Cimetière.\n[EFFET] Prenez le contrôle d'1 monstre de max. Niveau 8 face recto sur le Terrain de votre adversaire, sauf un Monstre Maximum. Ce tour, vous ne pouvez pas activer l'effet de \"Bébé Vampire de la Lune Rouge\"."
   },
   {
+    "id": 120313018,
+    "name": "Drake Vampire",
+    "effectText": "[CONDITION] Durant votre Main Phase où vous avez Invoqué Normalement ou Spécialement cette carte.\n[EFFET] Posez 1 \"Yeux Mystiques du Vampire\" ou \"Disciple du Vampire\" depuis votre Cimetière dans votre Zone Magie & Piège."
+  },
+  {
+    "id": 120313020,
+    "name": "Vampire Origine",
+    "effectText": "Vous pouvez Invoquer par Sacrifice cette carte en Position d'Attaque en Sacrifiant 1 monstre possédant l'Attribut TÉNÈBRES.\n[CONDITION] Vous avez \"Seigneur Vampire\" ou \"Dame Vampire\" dans votre Cimetière durant un tour où vous n'avez pas activé l'effet de \"Vampire Origine\".\n[EFFET] Invoquez Spécialement 1 monstre de max. Niveau 8 avec min. 800 DEF depuis l'un des Cimetières face recto sur votre Terrain."
+  },
+  {
     "id": 120313036,
     "name": "Phrase Prodigieuse l'Ode aux Couleurs de la Lune",
     "effectText": "\"Phrase Prophétique les Couleurs du Vent\" + \"Sérénade Libératrice - Harpa Anima\"\nCette carte peut être Union Fusionnée.\n[CONDITION] Durant votre Main Phase où vous avez Invoqué par Fusion cette carte.\n[EFFET] Envoyez toute la main de votre adversaire au Cimetière. Ensuite, infligez des dommages à votre adversaire égaux au [nombre de cartes envoyées au Cimetière par cet effet] x 400. De plus, ce tour, cette carte inflige des dommages de combat perçants. Ce tour, vous ne pouvez pas activer l'effet de \"Phrase Prodigieuse l'Ode aux Couleurs de la Lune\"."
@@ -397,6 +407,6 @@
   {
     "id": 120313064,
     "name": "Disciple du Vampire",
-    "effectText": "[CONDITION] Lorsque votre adversaire Invoque Normalement un monstre alors que vous avez min. 3 monstres de Type Zombie possédant l'Attribut TÉNÈBRES dans votre Cimetière ou que vous avez \"Seigneur Vampire\" ou \"Dame Vampire\" dans votre Cimetière.\n[EFFET] Changez 1 monstre sur le Terrain de votre adversaire en Position de Défense face verso."
+    "effectText": "[CONDITION] Lorsque votre adversaire Invoque Normalement un monstre alors que vous avez min. 3 monstres de Type Zombie possédant l'Attribut TÉNÈBRES dans votre Cimetière ou que vous avez \"Seigneur Vampire\" ou \"Dame Vampire\" dans votre Cimetière.\n[EFFET] Changez 1 monstre face recto sur le Terrain de votre adversaire en Position de Défense face verso."
   }
 ]

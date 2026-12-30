@@ -345,6 +345,21 @@
     "effectText": "[REQUISITO] Nessuno\n[EFFETTO] Scegli 1 mostro scoperto (VENTO/Psichico) sul tuo Terreno ed equipaggialo con questa carta, trattandola come una Carta Magia Equipaggiamento con il seguente effetto. Poi, se il tuo avversario ha 2 o meno carte nella sua mano, il tuo avversario pesca 3 carte.\n● Il mostro equipaggiato guadagna 400 ATK/DEF e non può essere distrutto dagli effetti delle carte."
   },
   {
+    "id": 120313017,
+    "name": "Bambino Vampiro della Luna Rossa",
+    "effectText": "[REQUISITO] Manda al Cimitero questa carta e 1 \"Signore dei Vampiri\" o \"Lady Vampira\" scoperto sul tuo Terreno.\n[EFFETTO] Prendi il controllo di 1 mostro scoperto di Livello 8 o inferiore sul Terreno del tuo avversario, eccetto un Mostro Maximum. In questo turno, non puoi attivare l'effetto di \"Bambino Vampiro della Luna Rossa\"."
+  },
+  {
+    "id": 120313018,
+    "name": "Draghetto Vampiro",
+    "effectText": "[REQUISITO] Durante la tua Main Phase in cui questa carta è stata Evocata Normalmente o Specialmente.\n[EFFETTO] Posiziona 1 \"Occhi Mistici del Vampiro\" o \"Discepolo del Vampiro\" dal tuo Cimitero nella tua Zona Magie & Trappole."
+  },
+  {
+    "id": 120313020,
+    "name": "Origine Vampira",
+    "effectText": "Puoi Evocare tramite Tributo questa carta in Posizione di Attacco offrendo come Tributo 1 mostro OSCURITÀ.\n[REQUISITO] Hai \"Signore dei Vampiri\" o \"Lady Vampira\" nel tuo Cimitero e non hai attivato l'effetto di \"Origine Vampira\" in questo turno.\n[EFFETTO] Evoca Specialmente 1 mostro di Livello 8 o inferiore con 800 o più DEF da uno dei due Cimiteri scoperto sul tuo Terreno."
+  },
+  {
     "id": 120313036,
     "name": "Frase Prodigiosa, Ode ai Colori della Luna",
     "effectText": "\"Frase Profetica i Colori del Vento\" + \"Open Serena - Arpa Anima\"\nQuesta carta può essere Evocata tramite Fusione Unione.\n[REQUISITO] Durante la tua Main Phase in cui questa carta è stata Evocata tramite Fusione.\n[EFFETTO] Manda tutte le carte nella mano del tuo avversario al Cimitero. Poi, infliggi al tuo avversario danno pari a [il numero di carte mandate al Cimitero da questo effetto] x 400. Inoltre, in questo turno, gli attacchi di questa carta infliggono danno da combattimento perforante.\nIn questo turno, non puoi attivare gli effetti di \"Frase Prodigiosa, Ode ai Colori della Luna\"."
@@ -375,8 +390,23 @@
     "effectText": "[REQUISITO] Durante un turno in cui non hai attivato \"Ladro della Felicità Doppiotempo\".\n[EFFETTO] Scegli 1 mostro (Livello 7/VENTO/Psichico) nel tuo Cimitero ed Evocalo Specialmente scoperto in Posizione di Difesa sul tuo Terreno. Poi, puoi mandare le prime 3 carte del tuo Deck al Cimitero. Se lo fai, puoi scegliere tra quelle carte 1 mostro (Livello 4 o inferiore/Psichico) oppure 1 \"Fusione Psyquip\" e aggiungerlo alla tua mano."
   },
   {
+    "id": 120313056,
+    "name": "Generazione di Vampiri",
+    "effectText": "[REQUISITO] Hai 4 o più mostri OSCURITÀ nel tuo Cimitero e non hai attivato \"Generazione di Vampiri\" in questo turno.\n[EFFETTO] Evoca Specialmente 1 mostro Zombie OSCURITÀ con 2000 o più ATK dal tuo Cimitero scoperto sul tuo Terreno. Poi, puoi distruggere 1 mostro scoperto sul Terreno del tuo avversario."
+  },
+  {
+    "id": 120313057,
+    "name": "Occhi Mistici del Vampiro",
+    "effectText": "[REQUISITO] Mischia 2 mostri OSCURITÀ dal tuo Cimitero nel Deck.\n[EFFETTO] Distruggi 1 Carta Magia/Trappola sul Terreno del tuo avversario. Poi, puoi Evocare Specialmente 1 \"Signore dei Vampiri\" o \"Lady Vampira\" dal tuo Cimitero scoperto sul tuo Terreno."
+  },
+  {
     "id": 120313061,
     "name": "Partner del Cuore",
     "effectText": "[REQUISITO] Hai una carta nella tua Zona Terreno oppure una Carta Magia Terreno nel tuo Cimitero.\n[EFFETTO] Rimetti nel Deck come materiali mostri nel Cimitero del tuo avversario fino a quando il loro Livello totale è pari o superiore al Livello del mostro da Evocare tramite Rituale, ed Evoca tramite Rituale 1 mostro (TERRA/Galassia). (Non puoi utilizzare più mostri del necessario come materiali.)\nIn questo turno, non puoi attaccare, eccetto con mostri (TERRA/Galassia)."
+  },
+  {
+    "id": 120313064,
+    "name": "Discepolo del Vampiro",
+    "effectText": "[REQUISITO] Quando il tuo avversario Evoca Normalmente un mostro, se hai 3 o più mostri Zombie OSCURITÀ nel tuo Cimitero oppure hai \"Signore dei Vampiri\" o \"Lady Vampira\" nel tuo Cimitero.\n[EFFETTO] Metti coperto in Posizione di Difesa 1 mostro scoperto sul Terreno del tuo avversario."
   }
 ]

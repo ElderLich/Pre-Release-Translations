@@ -350,6 +350,16 @@
     "effectText": "[REQUIREMENT] Send 1 face-up \"Vampire Lord\" or \"Vampire Lady\" and this card from your field to the Graveyard.\n[EFFECT] Take control of 1 face-up Level 8 or lower monster on your opponent's field, except a Maximum Monster. This turn, you cannot activate the effect of \"Vampire Baby of the Red Moon\"."
   },
   {
+    "id": 120313018,
+    "name": "Vampire Drake",
+    "effectText": "[REQUIREMENT] During your Main Phase that you Normal or Special Summoned this card.\n[EFFECT] Set 1 \"Vampire's Mystical Eyes\" or \"Disciple of Vampire\" from your Graveyard to your Spell & Trap Zone."
+  },
+  {
+    "id": 120313020,
+    "name": "Vampire Origin",
+    "effectText": "You can Tribute Summon this card in Attack Position by Tributing 1 DARK Attribute monster.\n[REQUIREMENT] You have \"Vampire Lord\" or \"Vampire Lady\" in your Graveyard during a turn you have not activated the effect of \"Vampire Origin\".\n[EFFECT] Special Summon 1 Level 8 or lower monster with 800 or more DEF from either Graveyard face-up to your field."
+  },
+  {
     "id": 120313036,
     "name": "Prodigy Phrase the Ode to the Colors of the Moon",
     "effectText": "\"Prophecy Phrase the Colors of the Wind\" + \"Open Serena - Harpa Anima\"\nThis card can be Union Fusioned.\n[REQUIREMENT] During your Main Phase that you Fusion Summoned this card.\n[EFFECT] Send your opponent's entire hand to the Graveyard. Then, inflict damage to your opponent equal to [the number of cards sent to the Graveyard by this effect] x 400. Then, this card inflicts piercing battle damage this turn. This turn, you cannot activate the effect of \"Prodigy Phrase the Ode to the Colors of the Moon\"."
@@ -397,6 +407,6 @@
   {
     "id": 120313064,
     "name": "Disciple of Vampire",
-    "effectText": "[REQUIREMENT] When your opponent Normal Summons a monster while you have 3 or more DARK Attribute Zombie Type monsters in your Graveyard or you have \"Vampire Lord\" or \"Vampire Lady\" in your Graveyard.\n[EFFECT] Change 1 monster on your opponent's field to face-down Defense Position."
+    "effectText": "[REQUIREMENT] When your opponent Normal Summons a monster while you have 3 or more DARK Attribute Zombie Type monsters in your Graveyard or you have \"Vampire Lord\" or \"Vampire Lady\" in your Graveyard.\n[EFFECT] Change 1 face-up monster on your opponent's field to face-down Defense Position."
   }
 ]
