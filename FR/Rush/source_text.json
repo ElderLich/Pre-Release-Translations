@@ -1,62 +1,6 @@
 {
   "language": "fr",
-  "matches": {
-    "120313017": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP28-JP017",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18043&languages=fr"
-    },
-    "120313018": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP28-JP018",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18044&languages=fr"
-    },
-    "120313020": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP28-JP020",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18045&languages=fr"
-    },
-    "120313056": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP28-JP056",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18046&languages=fr"
-    },
-    "120313057": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP28-JP057",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18047&languages=fr"
-    },
-    "120313064": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP28-JP064",
-      "source": "https://codexygo.fr/api/card/v1/search/?codexygo_ids=18048&languages=fr"
-    }
-  },
-  "requested_ids": [
-    120313017,
-    120313018,
-    120313020,
-    120313056,
-    120313057,
-    120313064
-  ],
+  "matches": {},
+  "requested_ids": [],
   "unresolved": []
 }

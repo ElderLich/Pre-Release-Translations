@@ -1,62 +1,6 @@
 {
   "language": "jp",
-  "matches": {
-    "120313017": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP28-JP017",
-      "source": "https://ocg-card.com/list_r/kp28/"
-    },
-    "120313018": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP28-JP018",
-      "source": "https://ocg-card.com/list_r/kp28/"
-    },
-    "120313020": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP28-JP020",
-      "source": "https://ocg-card.com/list_r/kp28/"
-    },
-    "120313056": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP28-JP056",
-      "source": "https://ocg-card.com/list_r/kp28/"
-    },
-    "120313057": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP28-JP057",
-      "source": "https://ocg-card.com/list_r/kp28/"
-    },
-    "120313064": {
-      "fields": [
-        "name",
-        "desc"
-      ],
-      "set_code": "RD/KP28-JP064",
-      "source": "https://ocg-card.com/list_r/kp28/"
-    }
-  },
-  "requested_ids": [
-    120313017,
-    120313018,
-    120313020,
-    120313056,
-    120313057,
-    120313064
-  ],
+  "matches": {},
+  "requested_ids": [],
   "unresolved": []
 }
