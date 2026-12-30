@@ -255,7 +255,7 @@
     120315005
   ],
   "excluded_ids": [],
-  "local_inputs_sha256": "54f99c1cbd8768dbde723b99a6e94afa4495842929187264dafc1377afaac97a",
+  "local_inputs_sha256": "40924b92afbe03b6afbd379f70f94232787060ee2e26e1f32f514c22d1b96711",
   "next_reprint_release": "2027-02-13T00:00:00+09:00",
   "patch_sha256": "fccf4d03d941bb36664087992db0175fcaf92d2bf28329bb2e90933e6806f10d",
   "pending_locales": {},
@@ -345,6 +345,6 @@
     "120315004": "c70c8cce2238090a82f6f009696d9f49e3a8c2d24ec3848be8b37051a3be7bee",
     "120315005": "29584491ca04eab956f75946ac4d08db10f23d11fc76c431d3edbe473321ec06"
   },
-  "translations_revision": "2d276b5365b71c6e2081de4aff85071bd5dc1290",
+  "translations_revision": "f010419b19c188f3d5b03693b7d164337de8dcaf",
   "version": 2
 }
