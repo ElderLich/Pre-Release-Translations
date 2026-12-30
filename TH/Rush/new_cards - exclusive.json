@@ -305,11 +305,6 @@
     "effectText": "[REQUIREMENT] Send the top card of your Deck to the Graveyard.\n[EFFECT] Equip this card to 1 face-up monster on your field that is not equipped with \"Genie of the Dead Tree\" as an Equip Spell Card with the following effect. Then, gain 500 LP.\n●The equipped monster on your field and face-up monsters on your opponent's field lose ATK equal to [the original Level of the equipped monster] x 100."
   },
   {
-    "id": 24588,
-    "name": "Vampire Lord",
-    "effectText": "[REQUIREMENT] None\n[EFFECT] Send the top card of either player's Deck to the Graveyard. Then, you can return that card to the top of its owner's Deck. This turn, you cannot activate the effect of \"Vampire Lord\". At the end of your next Draw Phase, you can Special Summon 1 \"Vampire Lord\" from your Graveyard to your field in face-up position."
-  },
-  {
     "id": 24525,
     "name": "Vampire Genesis",
     "effectText": "You can Special Summon this card (from your hand) in face-up position by sending 1 face-up \"Vampire Lord\" from your field to the Graveyard.\n[REQUIREMENT] You have a card in your hand.\n[EFFECT] Special Summon 1 Zombie Type monster from your Graveyard to your field in face-up position. Then, send 1 card from your hand to the Graveyard. This turn, you cannot activate the effect of \"Vampire Genesis\"."
@@ -318,6 +313,11 @@
     "id": 24571,
     "name": "Vampire Lady",
     "effectText": "[REQUIREMENT] None\n[EFFECT] Send the top card of either player's Deck to the Graveyard. Then, you can return that card to the top of its owner's Deck."
+  },
+  {
+    "id": 24588,
+    "name": "Vampire Lord",
+    "effectText": "[REQUIREMENT] None\n[EFFECT] Send the top card of either player's Deck to the Graveyard. Then, you can return that card to the top of its owner's Deck. This turn, you cannot activate the effect of \"Vampire Lord\". At the end of your next Draw Phase, you can Special Summon 1 \"Vampire Lord\" from your Graveyard to your field in face-up position."
   },
   {
     "id": 120313003,
