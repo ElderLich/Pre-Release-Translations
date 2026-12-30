@@ -90,137 +90,132 @@
     "effectText": "This card's name becomes \"Praime Call\" while in the Graveyard.\n[REQUIREMENT] When a player Normal or Special Summons a monster while the only monsters in your Graveyard are LIGHT Attribute monsters.\n[EFFECT] Make 1 face-up monster on your opponent's field lose 1600 ATK until the end of this turn."
   },
   {
-    "id": 24223,
+    "id": 24222,
     "name": "Mercissus the Planetairy",
     "effectText": "[REQUIREMENT] During the turn you Normal Summoned this card.\n[EFFECT] Excavate the top 4 cards of your Deck. You can add 1 excavated Level 6 or higher Galaxy Type monster with 900 ATK to your hand. Place the other cards on the bottom of your Deck in any order."
   },
   {
-    "id": 24224,
+    "id": 24223,
     "name": "Dendrovenus the Planetairy",
     "effectText": "[REQUIREMENT] During the turn you Normal Summoned this card.\n[EFFECT] Send the top 2 cards of your Deck to the Graveyard. Then, you can destroy this card on your field."
   },
   {
-    "id": 24225,
+    "id": 24224,
     "name": "Yewearth the Planetairy",
     "effectText": "[REQUIREMENT] You have 10 or more cards in your Deck during the turn you Normal Summoned this card.\n[EFFECT] Destroy 1 other card on your field. Then, you can draw 1 card. You cannot activate the effects of non-Galaxy Type monsters until the end of this turn."
   },
   {
-    "id": 24226,
+    "id": 24225,
     "name": "Marsphlox the Planetairy",
     "effectText": "[REQUIREMENT] During the turn you Normal Summoned this card.\n[EFFECT] Destroy 1 card on your field. Then, you can change the battle position of 1 monster on your opponent's field. You cannot activate the effects of non-Galaxy Type monsters until the end of this turn."
   },
   {
-    "id": 24227,
+    "id": 24226,
     "name": "Osmanjupiter the Planetairy",
     "effectText": "[REQUIREMENT] During the turn you Normal Summoned this card.\n[EFFECT] Destroy this card on your field. Then, you can Special Summon 1 Level 6 or higher Galaxy Type monster with 900 ATK from your Graveyard to your field in face-up Defense Position."
   },
   {
-    "id": 24228,
+    "id": 24227,
     "name": "Saturnchamomile the Planetairy",
     "effectText": "You can Special Summon this card from your hand face-up to your field by revealing 1 \"Princess Cosmos the Trickster\" or 1 \"Princess Cosmos' Jest\" in your hand.\n[REQUIREMENT] During your Main Phase that you Normal or Special Summoned this card.\n[EFFECT] Fusion Summon a Galaxy Type monster with 1900 or 2600 DEF by sending face-up Galaxy Type monsters from your field to the Graveyard as material."
   },
   {
-    "id": 24229,
+    "id": 24228,
     "name": "Uranulycoris the Planetairy",
     "effectText": "You can Special Summon this card from your hand face-up to your field by revealing 1 \"Princess Cosmos the Trickster\" or 1 \"Princess Cosmos' Jest\" in your hand.\n[REQUIREMENT] During your Main Phase that a card on your field was destroyed by a card effect.\n[EFFECT] Destroy 1 Spell/Trap Card on your opponent's field."
   },
   {
-    "id": 24230,
+    "id": 24229,
     "name": "Cosmostar the Black Hole Polairy",
     "effectText": "2 Galaxy Type monsters with 900 ATK\n[REQUIREMENT] None\n[CONTINUOUS EFFECT] This card inflicts piercing battle damage. During your turn, face-up monsters on your opponent's field lose 1000 ATK/DEF."
   },
   {
-    "id": 24231,
+    "id": 24230,
     "name": "Cosmostar the White Hole Polairy",
     "effectText": "3 Galaxy Type monsters with 900 ATK\n[REQUIREMENT] During your Main Phase that you Fusion Summoned this card.\n[EFFECT] Special Summon 1 Galaxy Type Fusion Monster with 1900 or 2600 DEF from your Graveyard face-up to your field. Then, you can add 1 \"Princess Cosmos' Jest\" from your Graveyard to your hand. This turn, you cannot activate the effect of \"Cosmostar the White Hole Polairy\"."
   },
   {
-    "id": 24233,
+    "id": 24232,
     "name": "Elemental HERO Clayman",
     "effectText": "An Elemental HERO with a clay body built-to-last. He'll preserve his Elemental HERO colleagues at any cost."
   },
   {
-    "id": 24234,
+    "id": 24233,
     "name": "Elemental HERO Bubbleman",
     "effectText": "[REQUIREMENT] You have no other cards in your hand or on your field during your Main Phase that you Normal or Special Summoned this card.\n[EFFECT] Draw 2 cards."
   },
   {
-    "id": 24235,
+    "id": 24234,
     "name": "Elemental HERO Voltic Wingman",
     "effectText": "\"Elemental HERO Sparkman\" + \"Elemental HERO Avian\"\nMust be Fusion Summoned.\n[REQUIREMENT] During your Main Phase that you Special Summoned this card.\n[EFFECT] Fusion Summon a Level 6-8 Warrior Type monster that can only be Fusion Summoned, by shuffling monsters from your Graveyard into the Deck as material."
   },
   {
-    "id": 24236,
+    "id": 24235,
     "name": "Elemental HERO Burst Wingman",
     "effectText": "\"Elemental HERO Avian\" + \"Elemental HERO Burstinatrix\"\nThis card must be Fusion Summoned.\n[REQUIREMENT] Send the top card of your Deck to the Graveyard.\n[EFFECT] 1 face-up Warrior Type monster on your field gains 1000 ATK until the end of your opponent's next turn. Then, you can destroy 1 Spell/Trap Card on your opponent's field."
   },
   {
-    "id": 24237,
+    "id": 24236,
     "name": "Elemental HERO Flame Wingman",
     "effectText": "\"Elemental HERO Avian\" + \"Elemental HERO Burstinatrix\"\nMust be Fusion Summoned.\n[REQUIREMENT] None\n[CONTINUOUS EFFECT] If this card destroys a monster by battle and sends it to the Graveyard, inflict damage to your opponent equal to [that monster's original ATK]."
   },
   {
-    "id": 24238,
+    "id": 24237,
     "name": "Elemental HERO Thunder Giant",
     "effectText": "\"Elemental HERO Sparkman\" + \"Elemental HERO Clayman\"\nMust be Fusion Summoned.\n[REQUIREMENT] Send 1 card from your hand to the Graveyard.\n[EFFECT] Destroy 1 face-up monster with a lower original ATK than this card on either field."
   },
   {
-    "id": 24239,
+    "id": 24238,
     "name": "Prophecy Phrase the Colors of the Wind",
     "effectText": "[REQUIREMENT] If the only face-up monsters on your field are WIND Attribute Psychic Type monsters, pay 1000 LP.\n[EFFECT] Each player with cards in their hand sends their entire hand to the Graveyard. Then, inflict damage to your opponent equal to [the number of cards sent to the Graveyard by this effect] x 200. Then, you can make all face-up monsters on your opponent's field lose ATK equal to [the damage inflicted to your opponent by this effect] until the end of this turn."
   },
   {
-    "id": 24240,
+    "id": 24239,
     "name": "Mahavaio the Melody Maker",
     "effectText": "[REQUIREMENT] None\n[CONTINUOUS EFFECT] This card gains ATK equal to [the total number of Equip Spell Cards equipped to this card and face-up Normal Monsters on your opponent's field] x 500."
   },
   {
-    "id": 24241,
+    "id": 24240,
     "name": "Pirate of the Apport Winds",
     "effectText": "[REQUIREMENT] If you have 3 or more Psychic Type monsters in your Graveyard, pay 1000 LP.\n[EFFECT] Add Level 4 or lower monsters from your opponent's Graveyard to their hand, up to [the number of face-up monsters on their field]. Then, this card gains ATK equal to [the total number of cards in both players' hands] x 100 until the end of this turn."
   },
   {
-    "id": 24242,
+    "id": 24241,
     "name": "Plectcrime of the Deadly Dirge",
     "effectText": "[REQUIREMENT] During the turn you Normal Summoned this card, pay 1000 LP.\n[EFFECT] Add 1 Equip Spell Card from your Graveyard to your hand. Then, this card gains 400 ATK until the end of this turn."
   },
   {
-    "id": 24243,
+    "id": 24242,
     "name": "Bandijo the Battle Ballad",
     "effectText": "[REQUIREMENT] During the turn you Normal Summoned this card, pay 1000 LP.\n[EFFECT] Add 1 Level 2 or lower Psychic Type Normal Monster from your Graveyard to your hand. Then, this card gains ATK equal to [the total number of cards in both players' hands] x 300 until the end of this turn."
   },
   {
-    "id": 24244,
+    "id": 24243,
     "name": "Mokey Mokey",
     "effectText": "An outcast angel. Nobody knows what he is thinking at all. Sometimes he gets mad and that is dreadful."
   },
   {
-    "id": 24248,
+    "id": 24247,
     "name": "Elemental HERO Avian",
     "effectText": "A winged Elemental HERO who wheels through the sky and manipulates the wind. His signature move, Featherbreak, gives villainy a blow from sky-high."
   },
   {
-    "id": 24250,
+    "id": 24249,
     "name": "Elemental HERO Burstinatrix",
     "effectText": "A flame manipulator who was the first Elemental HERO woman. Her Burstfire burns away villainy."
   },
   {
-    "id": 24252,
+    "id": 24251,
     "name": "Elemental HERO Sparkman",
     "effectText": "An Elemental HERO and a warrior of light who proficiently wields many kinds of armaments. His Static Shockwave cuts off the path of villainy."
   },
   {
-    "id": 24254,
+    "id": 24253,
     "name": "Card Trooper",
     "effectText": "[REQUIREMENT] If you have 10 or more cards in your Deck, send up to 3 cards from the top of your Deck to the Graveyard.\n[EFFECT] This card gains ATK equal to [the number of cards sent to the Graveyard to meet the requirement] x 500 until the end of this turn. Then, you can send this card on your field to the Graveyard. If you sent it to the Graveyard by this effect, also draw 1 card."
   },
   {
-    "id": 24257,
-    "name": "Souffraes the Defiant Soul",
-    "effectText": "[REQUIREMENT] Send 1 monster from your hand to the Graveyard.\n[EFFECT] Change the battle position of 1 monster on your opponent's field. Then, if you have 5 or more monsters in your Graveyard, you can add 1 \"Gaigust the Defiant Soul\" from your Graveyard to your hand."
-  },
-  {
-    "id": 24258,
+    "id": 24254,
     "name": "Gaigust the Defiant Soul",
     "effectText": "[REQUIREMENT] If you have 5 or more monsters in your Graveyard, send 1 monster from your hand to the Graveyard.\n[EFFECT] Destroy 1 face-up Level 8 or lower monster on your opponent's field. This turn, you cannot Tribute this face-up card for a Tribute Summon."
   },
@@ -258,6 +253,11 @@
     "id": 24291,
     "name": "Transam Praime Armor Nova",
     "effectText": "You can Tribute Summon this card in Attack Position by Tributing 1 or 3 monsters. If you Tributed 1 this way, its original ATK becomes 1800.\n[REQUIREMENT] None\n[CONTINUOUS EFFECT] This card that was Normal Summoned by Tributing 3 monsters gains ATK equal to [the total original Levels of the monsters Tributed when Normal Summoning this card] x 100."
+  },
+  {
+    "id": 24292,
+    "name": "Souffraes the Defiant Soul",
+    "effectText": "[REQUIREMENT] Send 1 monster from your hand to the Graveyard.\n[EFFECT] Change the battle position of 1 monster on your opponent's field. Then, if you have 5 or more monsters in your Graveyard, you can add 1 \"Gaigust the Defiant Soul\" from your Graveyard to your hand."
   },
   {
     "id": 24317,

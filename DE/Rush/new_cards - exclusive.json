@@ -90,137 +90,132 @@
     "effectText": "Der Name dieser Karte wird zu \"Praime Call\", solange sie im Friedhof liegt.\n[BEDINGUNG] Wenn ein Spieler ein Monster als Normal- oder Spezialbeschwörung beschwört, solange sich in deinem Friedhof nur LICHT Monster befinden.\n[EFFEKT] 1 offenes Monster auf der gegnerischen Spielfeldseite verliert bis zum Ende dieses Spielzugs 1600 ATK."
   },
   {
-    "id": 24223,
+    "id": 24222,
     "name": "Mercissus die Planetairy",
     "effectText": "[BEDINGUNG] In dem Spielzug, in dem du diese Karte als Normalbeschwörung beschworen hast.\n[EFFEKT] Grabe die obersten 4 Karten deines Decks aus. Du kannst deiner Hand 1 ausgegrabenes Galaxie-Monster der Stufe 6 oder höher mit 900 ATK hinzufügen. Lege die übrigen Karten in beliebiger Reihenfolge unter dein Deck."
   },
   {
-    "id": 24224,
+    "id": 24223,
     "name": "Dendrovenus die Planetairy",
     "effectText": "[BEDINGUNG] In dem Spielzug, in dem diese Karte als Normalbeschwörung beschworen wurde.\n[EFFEKT] Lege die obersten 2 Karten deines Decks auf den Friedhof. Danach kannst du diese Karte auf deiner Spielfeldseite zerstören."
   },
   {
-    "id": 24225,
+    "id": 24224,
     "name": "Yewearth die Planetairy",
     "effectText": "[BEDINGUNG] Falls du in dem Spielzug, in dem du diese Karte als Normalbeschwörung beschworen hast, 10 oder mehr Karten in deinem Deck hast.\n[EFFEKT] Zerstöre 1 andere Karte auf deiner Spielfeldseite. Dann kannst du 1 Karte ziehen. Nach der Aktivierung dieses Effekts kannst du bis zum Ende dieses Spielzugs die Effekte von Monstern, die keine Galaxie-Monster sind, nicht aktivieren."
   },
   {
-    "id": 24226,
+    "id": 24225,
     "name": "Marsphlox die Planetairy",
     "effectText": "[BEDINGUNG] In dem Spielzug, in dem diese Karte als Normalbeschwörung beschworen wurde.\n[EFFEKT] Zerstöre 1 Karte auf deiner Spielfeldseite. Danach kannst du die Kampfposition von 1 Monster auf der gegnerischen Spielfeldseite ändern. Bis zum Ende dieses Spielzugs kannst du keine Effekte von Monstern aktivieren, die keine Galaxie-Monster sind."
   },
   {
-    "id": 24227,
+    "id": 24226,
     "name": "Osmanjupiter die Planetairy",
     "effectText": "[BEDINGUNG] In dem Spielzug, in dem diese Karte als Normalbeschwörung beschworen wurde.\n[EFFEKT] Zerstöre diese Karte auf deiner Spielfeldseite. Danach kannst du 1 Galaxie-Monster der Stufe 6 oder höher mit 900 ATK als Spezialbeschwörung von deinem Friedhof in die offene Verteidigungsposition beschwören."
   },
   {
-    "id": 24228,
+    "id": 24227,
     "name": "Saturnchamomile die Planetairy",
     "effectText": "Du kannst diese Karte als Spezialbeschwörung von deiner Hand offen auf deine Spielfeldseite beschwören, indem du 1 \"Prinzessin Cosmos der Trickster\" oder 1 \"Der Scherz der Cosmos Princess\" in deiner Hand vorzeigst.\n[BEDINGUNG] Während deiner Main Phase, in der diese Karte als Normal- oder Spezialbeschwörung beschworen wurde.\n[EFFEKT] Beschwöre 1 Galaxie-Monster mit 1900 oder 2600 DEF als Fusionsbeschwörung, indem du offene Galaxie-Monster von deiner Spielfeldseite als Material auf den Friedhof legst."
   },
   {
-    "id": 24229,
+    "id": 24228,
     "name": "Uranulycoris die Planetairy",
     "effectText": "Du kannst diese Karte als Spezialbeschwörung von deiner Hand offen auf deine Spielfeldseite beschwören, indem du 1 \"Prinzessin Cosmos der Trickster\" oder 1 \"Der Scherz der Cosmos Princess\" in deiner Hand vorzeigst.\n[BEDINGUNG] Während deiner Main Phase, in der eine Karte auf deiner Spielfeldseite durch einen Karteneffekt zerstört wurde.\n[EFFEKT] Zerstöre 1 Zauber-/Fallenkarte auf der Spielfeldseite deines Gegners."
   },
   {
-    "id": 24230,
+    "id": 24229,
     "name": "Cosmostar Das Schwarze Loch Polairy",
     "effectText": "2 Galaxie-Monster mit 900 ATK\n[BEDINGUNG] Keine\n[DAUEREFFEKT] Diese Karte fügt durchschlagenden Kampfschaden zu. Während deines Spielzugs verlieren offene Monster auf der gegnerischen Spielfeldseite 1000 ATK/DEF."
   },
   {
-    "id": 24231,
+    "id": 24230,
     "name": "Cosmostar der Weißloch-Polairy",
     "effectText": "3 Galaxie-Monster mit 900 ATK\n[BEDINGUNG] Während deiner Main Phase, in der du diese Karte als Fusionsbeschwörung beschworen hast.\n[EFFEKT] Beschwöre 1 Galaxie-Fusionsmonster mit 1900 oder 2600 DEF von deinem Friedhof offen als Spezialbeschwörung auf deine Spielfeldseite. Dann kannst du deiner Hand 1 \"Der Scherz der Cosmos Princess\" von deinem Friedhof hinzufügen. In diesem Spielzug kannst du den Effekt von \"Cosmostar der Weißloch-Polairy\" nicht aktivieren."
   },
   {
-    "id": 24233,
+    "id": 24232,
     "name": "Elementar-HELD Clayman",
     "effectText": "Ein Elementar-HELD mit einem unverwüstlichen Körper aus Lehm. Er schützt seine Elementar-HELD-Kameraden um jeden Preis."
   },
   {
-    "id": 24234,
+    "id": 24233,
     "name": "Elementar-HELD Bubbleman",
     "effectText": "[BEDINGUNG] Während deiner Main Phase, in der diese Karte als Normal- oder Spezialbeschwörung beschworen wurde, hast du keine anderen Karten in deiner Hand oder auf deiner Spielfeldseite.\n[EFFEKT] Ziehe 2 Karten."
   },
   {
-    "id": 24235,
+    "id": 24234,
     "name": "Elementar-HELD Voltic-Flammenflügelmann",
     "effectText": "\"Elementar-HELD Sparkman\" + \"Elementar-HELD Avian\"\nMuss als Fusionsbeschwörung beschworen werden.\n[BEDINGUNG] Während deiner Main Phase, in der diese Karte als Spezialbeschwörung beschworen wurde.\n[EFFEKT] Beschwöre 1 Krieger-Monster der Stufe 6 bis 8, das nur als Fusionsbeschwörung beschworen werden kann, als Fusionsbeschwörung, indem du Monster von deinem Friedhof als Material ins Deck mischst."
   },
   {
-    "id": 24236,
+    "id": 24235,
     "name": "Elementar-HELD Explosionsflügelmann",
     "effectText": "\"Elementar-HELD Avian\" + \"Elementar-HELD Burstinatrix\"\nMuss als Fusionsbeschwörung beschworen werden.\n[BEDINGUNG] Lege die oberste Karte deines Decks auf den Friedhof.\n[EFFEKT] 1 offenes Krieger-Monster auf deiner Spielfeldseite erhält bis zum Ende des nächsten gegnerischen Spielzugs 1000 ATK. Danach kannst du 1 Zauber-/Fallenkarte auf der gegnerischen Spielfeldseite zerstören."
   },
   {
-    "id": 24237,
+    "id": 24236,
     "name": "Elementar-HELD Flammenflügelmann",
     "effectText": "\"Elementar-HELD Avian\" + \"Elementar-HELD Burstinatrix\"\nMuss als Fusionsbeschwörung beschworen werden.\n[BEDINGUNG] Keine\n[DAUEREFFEKT] Falls diese Karte ein Monster durch Kampf zerstört und auf den Friedhof legt, füge deinem Gegner Schaden in Höhe der Grund-ATK jenes Monsters zu."
   },
   {
-    "id": 24238,
+    "id": 24237,
     "name": "Elementar-HELD Donnergigant",
     "effectText": "\"Elementar-HELD Sparkman\" + \"Elementar-HELD Clayman\"\nMuss als Fusionsbeschwörung beschworen werden.\n[BEDINGUNG] Lege 1 Karte von deiner Hand auf den Friedhof.\n[EFFEKT] Zerstöre 1 offenes Monster auf einer beliebigen Spielfeldseite, dessen Grund-ATK niedriger als die ATK dieser Karte sind."
   },
   {
-    "id": 24239,
+    "id": 24238,
     "name": "Prophecy Phrase die Farben des Windes",
     "effectText": "[BEDINGUNG] Falls du nur offene WIND Psi-Monster kontrollierst, zahle 1000 LP.\n[EFFEKT] Jeder Spieler, der Karten in seiner Hand hat, legt seine gesamte Hand auf den Friedhof. Füge deinem Gegner danach Schaden in Höhe der Anzahl der durch diesen Effekt auf den Friedhof gelegten Karten × 200 zu. Danach kannst du alle offenen Monster auf der gegnerischen Spielfeldseite bis zum Ende dieses Spielzugs ATK in Höhe des Schadens verlieren lassen, der deinem Gegner durch diesen Effekt zugefügt wurde."
   },
   {
-    "id": 24240,
+    "id": 24239,
     "name": "Machvio der ultimativen Arie",
     "effectText": "[BEDINGUNG] Keine\n[DAUEREFFEKT] Diese Karte erhält ATK in Höhe der Gesamtanzahl der Ausrüstungszauberkarten, mit denen sie ausgerüstet ist, und der offenen Normalen Monster auf der gegnerischen Spielfeldseite × 500."
   },
   {
-    "id": 24241,
+    "id": 24240,
     "name": "Pirat der Apport Winds",
     "effectText": "[BEDINGUNG] Falls du mindestens 3 Psi-Monster in deinem Friedhof hast, zahle 1000 LP.\n[EFFEKT] Füge der Hand deines Gegners Monster der Stufe 4 oder niedriger von seinem Friedhof hinzu, bis zur Anzahl der offenen Monster auf seiner Spielfeldseite. Danach erhält diese Karte bis zum Ende dieses Spielzugs ATK in Höhe der Gesamtanzahl der Karten in den Händen beider Spieler × 100."
   },
   {
-    "id": 24242,
+    "id": 24241,
     "name": "Plectcrime von The Deadly Dirge",
     "effectText": "[BEDINGUNG] In dem Spielzug, in dem diese Karte als Normalbeschwörung beschworen wurde, zahle 1000 LP.\n[EFFEKT] Füge deiner Hand 1 Ausrüstungszauberkarte von deinem Friedhof hinzu. Danach erhält diese Karte bis zum Ende dieses Spielzugs 400 ATK."
   },
   {
-    "id": 24243,
+    "id": 24242,
     "name": "Bandijo die Battle Ballad",
     "effectText": "[BEDINGUNG] In dem Spielzug, in dem diese Karte als Normalbeschwörung beschworen wurde, zahle 1000 LP.\n[EFFEKT] Füge deiner Hand 1 Normales Psi-Monster der Stufe 2 oder niedriger von deinem Friedhof hinzu. Danach erhält diese Karte bis zum Ende dieses Spielzugs ATK in Höhe der Gesamtanzahl der Karten in den Händen beider Spieler × 300."
   },
   {
-    "id": 24244,
+    "id": 24243,
     "name": "Mokey Mokey",
     "effectText": "Ein ausgestoßener Engel. Niemand weiß, was in ihm vorgeht. Manchmal wird er wütend, und das ist furchterregend."
   },
   {
-    "id": 24248,
+    "id": 24247,
     "name": "Elementar-HELD Avian",
     "effectText": "Ein geflügelter Elementar-HELD, der durch die Lüfte kreist und den Wind beherrscht. Mit seiner Spezialtechnik Federbruch versetzt er dem Bösen einen Schlag aus luftiger Höhe."
   },
   {
-    "id": 24250,
+    "id": 24249,
     "name": "Elementar-HELD Burstinatrix",
     "effectText": "Eine Feuerbändigerin und die erste Frau unter den Elementar-HELDEN. Ihr Flammenstoß verbrennt das Böse."
   },
   {
-    "id": 24252,
+    "id": 24251,
     "name": "Elementar-HELD Sparkman",
     "effectText": "Ein Elementar-HELD und Krieger des Lichts, der viele verschiedene Waffen meisterhaft beherrscht. Seine statische Schockwelle versperrt dem Bösen den Weg."
   },
   {
-    "id": 24254,
+    "id": 24253,
     "name": "Kartenkavallerist",
     "effectText": "[BEDINGUNG] Falls du 10 oder mehr Karten in deinem Deck hast, lege bis zu 3 Karten von der Oberseite deines Decks auf den Friedhof.\n[EFFEKT] Diese Karte erhält bis zum Ende dieses Spielzugs ATK in Höhe [der Anzahl der Karten, die zum Erfüllen der Bedingung auf den Friedhof gelegt wurden] x 500. Danach kannst du diese Karte von deiner Spielfeldseite auf den Friedhof legen. Falls du sie durch diesen Effekt auf den Friedhof gelegt hast, ziehe zusätzlich 1 Karte."
   },
   {
-    "id": 24257,
-    "name": "Souffraes die Defiant Soul",
-    "effectText": "[BEDINGUNG] Lege 1 Monster von deiner Hand auf den Friedhof.\n[EFFEKT] Ändere die Kampfposition von 1 Monster auf der Spielfeldseite deines Gegners. Danach, falls du 5 oder mehr Monster in deinem Friedhof hast, kannst du deiner Hand 1 \"Gaigust die Defiant Soul\" von deinem Friedhof hinzufügen."
-  },
-  {
-    "id": 24258,
+    "id": 24254,
     "name": "Gaigust die Defiant Soul",
     "effectText": "[BEDINGUNG] Falls du 5 oder mehr Monster in deinem Friedhof hast, lege 1 Monster von deiner Hand auf den Friedhof.\n[EFFEKT] Zerstöre 1 offenes Monster der Stufe 8 oder niedriger auf der Spielfeldseite deines Gegners. In diesem Spielzug kannst du diese offene Karte nicht als Tribut für eine Tributbeschwörung anbieten."
   },
@@ -258,6 +253,11 @@
     "id": 24291,
     "name": "Transam Prime Armor Nova",
     "effectText": "Du kannst diese Karte als Tributbeschwörung in Angriffsposition beschwören, indem du 1 oder 3 Monster als Tribut anbietest. Falls du auf diese Art 1 Monster als Tribut angeboten hast, werden ihre Grund-ATK zu 1800.\n[BEDINGUNG] Keine\n[DAUEREFFEKT] Falls diese Karte als Normalbeschwörung beschworen wurde, indem du 3 Monster als Tribut angeboten hast, erhält sie ATK in Höhe der gemeinsamen Grund-Stufen jener Monster × 100."
+  },
+  {
+    "id": 24292,
+    "name": "Souffraes die Defiant Soul",
+    "effectText": "[BEDINGUNG] Lege 1 Monster von deiner Hand auf den Friedhof.\n[EFFEKT] Ändere die Kampfposition von 1 Monster auf der Spielfeldseite deines Gegners. Danach, falls du 5 oder mehr Monster in deinem Friedhof hast, kannst du deiner Hand 1 \"Gaigust die Defiant Soul\" von deinem Friedhof hinzufügen."
   },
   {
     "id": 24317,

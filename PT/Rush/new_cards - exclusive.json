@@ -90,137 +90,132 @@
     "effectText": "O nome deste card torna-se \"Chamado Praime\" enquanto estiver no Cemitério.\n[REQUISITO] Quando um duelista Invocar um monstro por Invocação-Normal ou Especial enquanto os únicos monstros no seu Cemitério forem monstros de LUZ.\n[EFEITO] Faça com que 1 monstro com a face para cima no campo do seu oponente perca 1600 ATK até ao final deste turno."
   },
   {
-    "id": 24223,
+    "id": 24222,
     "name": "Mercissus, a Fada Planetária",
     "effectText": "[REQUISITO] Durante o turno em que este card foi Invocado por Invocação-Normal.\n[EFEITO] Escave os 4 cards do topo do seu Deck. Pode adicionar à sua mão 1 monstro Galáxia de Nível 6 ou mais com 900 ATK entre eles. Coloque os cards restantes no fundo do seu Deck em qualquer ordem."
   },
   {
-    "id": 24224,
+    "id": 24223,
     "name": "Dendrovenus, a Fada Planetária",
     "effectText": "[REQUISITO] Durante o turno em que este card foi Invocado por Invocação-Normal.\n[EFEITO] Envie os 2 cards do topo do seu Deck para o Cemitério. Depois, pode destruir este card no seu campo."
   },
   {
-    "id": 24225,
+    "id": 24224,
     "name": "Yewearth, a Fada Planetária",
     "effectText": "[REQUISITO] Se tiver 10 ou mais cards no seu Deck durante o turno em que este card foi Invocado por Invocação-Normal.\n[EFEITO] Destrua 1 outro card no seu campo. Depois, pode comprar 1 card. Após a ativação deste efeito, não pode ativar os efeitos de monstros que não sejam Galáxia até ao final deste turno."
   },
   {
-    "id": 24226,
+    "id": 24225,
     "name": "Marsphlox, a Fada Planetária",
     "effectText": "[REQUISITO] Durante o turno em que este card foi Invocado por Invocação-Normal.\n[EFEITO] Destrua 1 card no seu campo. Depois, pode mudar a posição de batalha de 1 monstro no campo do seu oponente. Até ao final deste turno, não pode ativar efeitos de monstros que não sejam do Tipo Galáxia."
   },
   {
-    "id": 24227,
+    "id": 24226,
     "name": "Osmanjupiter, a Fada Planetária",
     "effectText": "[REQUISITO] Durante o turno em que este card foi Invocado por Invocação-Normal.\n[EFEITO] Destrua este card no seu campo. Depois, pode Invocar por Invocação-Especial 1 monstro Galáxia de Nível 6 ou mais com 900 ATK do seu Cemitério no seu campo em Posição de Defesa com a face para cima."
   },
   {
-    "id": 24228,
+    "id": 24227,
     "name": "Saturnchamomile, a Fada Planetária",
     "effectText": "Pode Invocar este card por Invocação-Especial da sua mão com a face para cima no seu campo ao revelar 1 \"Princesa Cosmos, a Trapaceira\" ou 1 \"Brincadeira da Princesa Cosmos\" na sua mão.\n[REQUISITO] Durante a sua Fase Principal em que este card foi Invocado por Invocação-Normal ou Especial.\n[EFEITO] Invoque por Invocação-Fusão 1 monstro Galáxia com 1900 ou 2600 DEF, enviando monstros Galáxia com a face para cima no seu campo para o Cemitério como matérias."
   },
   {
-    "id": 24229,
+    "id": 24228,
     "name": "Uranulycoris, a Fada Planetária",
     "effectText": "Pode Invocar este card por Invocação-Especial da sua mão com a face para cima no seu campo ao revelar 1 \"Princesa Cosmos, a Trapaceira\" ou 1 \"Jest da Princesa Cosmos\" na sua mão.\n[REQUISITO] Durante a sua Fase Principal em que um card no seu campo foi destruído por um efeito de card.\n[EFEITO] Destrua 1 Card de Magia/Armadilha no campo do seu oponente."
   },
   {
-    "id": 24230,
+    "id": 24229,
     "name": "Cosmostar, a Fada Polar do Buraco Negro",
     "effectText": "2 monstros Galáxia com 900 ATK\n[REQUISITO] Nenhum.\n[EFEITO CONTÍNUO] Este card causa dano de batalha perfurante. Durante o seu turno, os monstros com a face para cima no campo do seu oponente perdem 1000 ATK/DEF."
   },
   {
-    "id": 24231,
+    "id": 24230,
     "name": "Cosmostar, a Fada Polar do Buraco Branco",
     "effectText": "3 monstros Galáxia com 900 ATK\n[REQUISITO] Durante a sua Fase Principal em que este card foi Invocado por Invocação-Fusão.\n[EFEITO] Invoque por Invocação-Especial 1 Monstro de Fusão Galáxia com 1900 ou 2600 DEF do seu Cemitério com a face para cima no seu campo. Depois, pode adicionar à sua mão 1 \"Jest da Princesa Cosmos\" do seu Cemitério. Neste turno, não pode ativar o efeito de \"Cosmostar, a Fada Polar do Buraco Branco\"."
   },
   {
-    "id": 24233,
+    "id": 24232,
     "name": "Clayman, o HERÓI do Elemento",
     "effectText": "Um HERÓI do Elemento com um corpo de barro feito para durar. Protege os seus companheiros HERÓIS do Elemento a qualquer custo."
   },
   {
-    "id": 24234,
+    "id": 24233,
     "name": "Homem Bolha, o HERÓI do Elemento",
     "effectText": "[REQUISITO] Durante a sua Fase Principal em que este card foi Invocado por Invocação-Normal ou Especial, não tenha outros cards na sua mão nem no seu campo.\n[EFEITO] Compre 2 cards."
   },
   {
-    "id": 24235,
+    "id": 24234,
     "name": "Homem-Alado Voltaico, o HERÓI do Elemento",
     "effectText": "\"Sparkman, o HERÓI do Elemento\" + \"Aviário, o HERÓI do Elemento\"\nEste card só pode ser Invocado por Invocação-Fusão.\n[REQUISITO] Durante a sua Fase Principal em que este card foi Invocado por Invocação-Especial.\n[EFEITO] Invoque por Invocação-Fusão 1 monstro Guerreiro de Nível 6 a 8 que só possa ser Invocado por Invocação-Fusão, embaralhando monstros do seu Cemitério no Deck como matérias."
   },
   {
-    "id": 24236,
+    "id": 24235,
     "name": "Homem-Alado Explosivo, o HERÓI do Elemento",
     "effectText": "\"Aviário, o HERÓI do Elemento\" + \"Burstinatrix, o HERÓI do Elemento\"\nEste card só pode ser Invocado por Invocação-Fusão.\n[REQUISITO] Envie o card do topo do seu Deck para o Cemitério.\n[EFEITO] Faça com que 1 monstro Guerreiro com a face para cima no seu campo ganhe 1000 ATK até ao final do próximo turno do seu oponente. Depois, pode destruir 1 Card de Magia/Armadilha no campo do seu oponente."
   },
   {
-    "id": 24237,
+    "id": 24236,
     "name": "Homem-Alado das Chamas, o HERÓI do Elemento",
     "effectText": "\"Aviário, o HERÓI do Elemento\" + \"Burstinatrix, o HERÓI do Elemento\"\nEste card só pode ser Invocado por Invocação-Fusão.\n[REQUISITO] Nenhum.\n[EFEITO CONTÍNUO] Se este card destruir um monstro em batalha e o enviar para o Cemitério, cause dano ao seu oponente igual ao [ATK original desse monstro]."
   },
   {
-    "id": 24238,
+    "id": 24237,
     "name": "Gigante do Trovão, o HERÓI do Elemento",
     "effectText": "\"Sparkman, o HERÓI do Elemento\" + \"Clayman, o HERÓI do Elemento\"\nEste card só pode ser Invocado por Invocação-Fusão.\n[REQUISITO] Envie 1 card da sua mão para o Cemitério.\n[EFEITO] Destrua 1 monstro com a face para cima em qualquer campo cujo ATK original seja menor que o ATK deste card."
   },
   {
-    "id": 24239,
+    "id": 24238,
     "name": "Frase Profética das Cores do Vento",
     "effectText": "[REQUISITO] Se os únicos monstros com a face para cima no seu campo forem monstros Psíquico de VENTO, pague 1000 PV.\n[EFEITO] Cada duelista com cards na mão envia toda a sua mão para o Cemitério. Depois, cause dano ao seu oponente igual ao [número de cards enviados para o Cemitério por este efeito] x 200. Depois, pode fazer com que todos os monstros com a face para cima no campo do seu oponente percam ATK igual ao [dano causado ao seu oponente por este efeito] até ao final deste turno."
   },
   {
-    "id": 24240,
+    "id": 24239,
     "name": "Machvio da Ária Suprema",
     "effectText": "[REQUISITO] Nenhum.\n[EFEITO CONTÍNUO] Este card ganha ATK igual à [soma do número de Cards de Magia de Equipamento equipados a este card e de Monstros Normais com a face para cima no campo do seu oponente] x 500."
   },
   {
-    "id": 24241,
+    "id": 24240,
     "name": "Pirata dos Ventos de Apport",
     "effectText": "[REQUISITO] Se tiver 3 ou mais monstros Psíquico no seu Cemitério, pague 1000 PV.\n[EFEITO] Adicione monstros de Nível 4 ou menos do Cemitério do seu oponente à mão dele, até ao [número de monstros com a face para cima no campo dele]. Depois, este card ganha ATK igual ao [número total de cards nas mãos de ambos os duelistas] x 100 até ao final deste turno."
   },
   {
-    "id": 24242,
+    "id": 24241,
     "name": "Plectcrime do Canto Fúnebre Mortal",
     "effectText": "[REQUISITO] Durante o turno em que este card foi Invocado por Invocação-Normal, pague 1000 PV.\n[EFEITO] Adicione 1 Card de Magia de Equipamento do seu Cemitério à sua mão. Depois, este card ganha 400 ATK até ao final deste turno."
   },
   {
-    "id": 24243,
+    "id": 24242,
     "name": "Bandijo, a Balada de Batalha",
     "effectText": "[REQUISITO] Durante o turno em que este card foi Invocado por Invocação-Normal, pague 1000 PV.\n[EFEITO] Adicione 1 Monstro Normal Psíquico de Nível 2 ou menos do seu Cemitério à sua mão. Depois, este card ganha ATK igual ao [número total de cards nas mãos de ambos os duelistas] x 300 até ao final deste turno."
   },
   {
-    "id": 24244,
+    "id": 24243,
     "name": "Mokey Mokey",
     "effectText": "Um anjo solitário. Ninguém sabe o que lhe passa pela cabeça. Às vezes fica zangado, e isso é assustador."
   },
   {
-    "id": 24248,
+    "id": 24247,
     "name": "Aviário, o HERÓI do Elemento",
     "effectText": "Um HERÓI do Elemento alado que percorre os céus e controla o vento. O seu golpe característico, Quebra-Penas, atinge o mal do alto dos céus."
   },
   {
-    "id": 24250,
+    "id": 24249,
     "name": "Burstinatrix, o HERÓI do Elemento",
     "effectText": "Uma manipuladora de chamas que foi a primeira mulher entre os HERÓIS do Elemento. O seu Fogo Explosivo reduz o mal a cinzas."
   },
   {
-    "id": 24252,
+    "id": 24251,
     "name": "Sparkman, o HERÓI do Elemento",
     "effectText": "Um HERÓI do Elemento e guerreiro da luz que domina vários tipos de armamento. A sua Onda de Choque Estática corta o caminho ao mal."
   },
   {
-    "id": 24254,
+    "id": 24253,
     "name": "Soldado Card",
     "effectText": "[REQUISITO] Se tiver 10 ou mais cards no seu Deck, envie até 3 cards do topo do seu Deck para o Cemitério.\n[EFEITO] Este card ganha ATK igual ao [número de cards enviados para o Cemitério para cumprir o requisito] x 500 até ao final deste turno. Depois, pode enviar este card do seu campo para o Cemitério. Se o enviar para o Cemitério por este efeito, compre também 1 card."
   },
   {
-    "id": 24257,
-    "name": "Souffraes, a Alma Rebelde",
-    "effectText": "[REQUISITO] Envie 1 monstro da sua mão para o Cemitério.\n[EFEITO] Mude a posição de batalha de 1 monstro no campo do seu oponente. Depois, se tiver 5 ou mais monstros no seu Cemitério, pode adicionar 1 \"Gaigust, a Alma Rebelde\" do seu Cemitério à sua mão."
-  },
-  {
-    "id": 24258,
+    "id": 24254,
     "name": "Gaigust, a Alma Rebelde",
     "effectText": "[REQUISITO] Se tiver 5 ou mais monstros no seu Cemitério, envie 1 monstro da sua mão para o Cemitério.\n[EFEITO] Destrua 1 monstro de Nível 8 ou menos com a face para cima no campo do seu oponente. Neste turno, não pode oferecer este card com a face para cima como Tributo para uma Invocação-Tributo."
   },
@@ -258,6 +253,11 @@
     "id": 24291,
     "name": "Transam Prime Nova Blindada",
     "effectText": "Pode Invocar este card por Invocação-Tributo em Posição de Ataque ao oferecer 1 ou 3 monstros como Tributo. Se ofereceu 1 monstro desta forma, o ATK original deste card torna-se 1800.\n[REQUISITO] Nenhum.\n[EFEITO CONTÍNUO] Se este card foi Invocado por Invocação-Normal oferecendo 3 monstros como Tributo, ganha ATK igual à [soma dos Níveis originais dos monstros oferecidos como Tributo para a sua Invocação-Normal] x 100."
+  },
+  {
+    "id": 24292,
+    "name": "Souffraes, a Alma Rebelde",
+    "effectText": "[REQUISITO] Envie 1 monstro da sua mão para o Cemitério.\n[EFEITO] Mude a posição de batalha de 1 monstro no campo do seu oponente. Depois, se tiver 5 ou mais monstros no seu Cemitério, pode adicionar 1 \"Gaigust, a Alma Rebelde\" do seu Cemitério à sua mão."
   },
   {
     "id": 24317,

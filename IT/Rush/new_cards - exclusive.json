@@ -90,137 +90,132 @@
     "effectText": "Il nome di questa carta diventa \"Prima Chiamata\" mentre è nel Cimitero.\n[REQUISITO] Quando un giocatore Evoca Normalmente o Specialmente un mostro mentre gli unici mostri nel tuo Cimitero sono mostri con Attributo LUCE.\n[EFFETTO] 1 mostro scoperto sul Terreno del tuo avversario perde 1600 ATK fino alla fine di questo turno."
   },
   {
-    "id": 24223,
+    "id": 24222,
     "name": "Mercissus il Planetario",
     "effectText": "[REQUISITO] Durante il turno in cui hai Evocato Normalmente questa carta.\n[EFFETTO] Dissotterra le prime 4 carte del tuo Deck. Puoi aggiungere alla tua mano 1 mostro Galassia di Livello 6 o superiore con 900 ATK tra esse. Metti le altre carte in fondo al tuo Deck in qualsiasi ordine."
   },
   {
-    "id": 24224,
+    "id": 24223,
     "name": "Dendrovenus il Planetario",
     "effectText": "[REQUISITO] Durante il turno in cui hai Evocato Normalmente questa carta.\n[EFFETTO] Manda le prime 2 carte del tuo Deck al Cimitero. Poi, puoi distruggere questa carta sul tuo Terreno."
   },
   {
-    "id": 24225,
+    "id": 24224,
     "name": "Yewearth il Planetario",
     "effectText": "[REQUISITO] Se hai 10 o più carte nel tuo Deck durante il turno in cui hai Evocato Normalmente questa carta.\n[EFFETTO] Distruggi 1 altra carta sul tuo Terreno. Poi, puoi pescare 1 carta. Dopo l'attivazione di questo effetto, non puoi attivare gli effetti dei mostri non-Galassia fino alla fine di questo turno."
   },
   {
-    "id": 24226,
+    "id": 24225,
     "name": "Marsphlox il Planetario",
     "effectText": "[REQUISITO] Durante il turno in cui hai Evocato Normalmente questa carta.\n[EFFETTO] Distruggi 1 carta sul tuo Terreno. Poi, puoi cambiare la posizione di battaglia di 1 mostro sul Terreno del tuo avversario. Non puoi attivare gli effetti di mostri non di Tipo Galassia fino alla fine di questo turno."
   },
   {
-    "id": 24227,
+    "id": 24226,
     "name": "Osmanjupiter il Planetario",
     "effectText": "[REQUISITO] Durante il turno in cui hai Evocato Normalmente questa carta.\n[EFFETTO] Distruggi questa carta sul tuo Terreno. Poi, puoi Evocare Specialmente 1 mostro di Tipo Galassia di Livello 6 o superiore con 900 ATK dal tuo Cimitero sul tuo Terreno scoperto in Posizione di Difesa."
   },
   {
-    "id": 24228,
+    "id": 24227,
     "name": "Saturn Camomilla il Planetario",
     "effectText": "Puoi Evocare Specialmente questa carta dalla tua mano scoperta sul tuo Terreno rivelando 1 \"La Principessa Cosmos l'Imbroglione\" o 1 \"Scherzo della Principessa del Cosmo\" nella tua mano.\n[REQUISITO] Durante la tua Main Phase in cui hai Evocato Normalmente o Specialmente questa carta.\n[EFFETTO] Evoca tramite Fusione un mostro di Tipo Galassia con 1900 o 2600 DEF mandando mostri di Tipo Galassia scoperti dal tuo Terreno al Cimitero come materiale."
   },
   {
-    "id": 24229,
+    "id": 24228,
     "name": "Uranulycoris il Planetario",
     "effectText": "Puoi Evocare Specialmente questa carta dalla tua mano scoperta sul tuo Terreno rivelando 1 \"La Principessa Cosmos l'Imbroglione\" o 1 \"Scherzo della Principessa del Cosmo\" nella tua mano.\n[REQUISITO] Durante la tua Main Phase in cui una carta sul tuo Terreno è stata distrutta dall'effetto di una carta.\n[EFFETTO] Distruggi 1 Carta Magia/Trappola sul Terreno del tuo avversario."
   },
   {
-    "id": 24230,
+    "id": 24229,
     "name": "Cosmostar la Polarità del Buco Nero",
     "effectText": "2 mostri di Tipo Galassia con 900 ATK\n[REQUISITO] Nessuno\n[EFFETTO CONTINUO] Questa carta infligge danni da battaglia perforanti. Durante il tuo turno, i mostri scoperti sul Terreno del tuo avversario perdono 1000 ATK/DEF."
   },
   {
-    "id": 24231,
+    "id": 24230,
     "name": "Cosmostar la Polarità del Buco Bianco",
     "effectText": "3 mostri Galassia con 900 ATK\n[REQUISITO] Durante la tua Main Phase in cui hai Evocato tramite Fusione questa carta.\n[EFFETTO] Evoca Specialmente 1 Mostro Fusione Galassia con 1900 o 2600 DEF dal tuo Cimitero scoperto sul tuo Terreno. Poi, puoi aggiungere alla tua mano 1 \"Scherzo della Principessa del Cosmo\" dal tuo Cimitero. In questo turno, non puoi attivare l'effetto di \"Cosmostar la Polarità del Buco Bianco\"."
   },
   {
-    "id": 24233,
+    "id": 24232,
     "name": "Clayman EROE Elementale",
     "effectText": "Un EROE Elementale con un resistente corpo d'argilla. Difenderà i suoi colleghi EROI Elementali ad ogni costo."
   },
   {
-    "id": 24234,
+    "id": 24233,
     "name": "Bubbleman EROE Elementale",
     "effectText": "[REQUISITO] Non hai altre carte nella tua mano o sul tuo Terreno durante la tua Main Phase in cui hai Evocato Normalmente o Specialmente questa carta.\n[EFFETTO] Pesca 2 carte."
   },
   {
-    "id": 24235,
+    "id": 24234,
     "name": "Alato Voltaico EROE Elementale",
     "effectText": "\"Sparkman EROE Elementale\" + \"Avian EROE Elementale\"\nDeve essere Evocato tramite Fusione.\n[REQUISITO] Durante la tua Main Phase in cui hai Evocato Specialmente questa carta.\n[EFFETTO] Evoca tramite Fusione 1 mostro di Tipo Guerriero di Livello 6-8 che può essere Evocato solo tramite Fusione, mischiando i mostri dal tuo Cimitero nel Deck come materiale."
   },
   {
-    "id": 24236,
+    "id": 24235,
     "name": "Uomo Alato dello Scoppio EROE Elementale",
     "effectText": "\"Avian EROE Elementale\" + \"Burstinatrix EROE Elementale\"\nDeve essere Evocato tramite Fusione.\n[REQUISITO] Manda la prima carta del tuo Deck al Cimitero.\n[EFFETTO] 1 mostro di Tipo Guerriero scoperto sul tuo Terreno guadagna 1000 ATK fino alla fine del prossimo turno del tuo avversario. Poi, puoi distruggere 1 Carta Magia/Trappola sul Terreno del tuo avversario."
   },
   {
-    "id": 24237,
+    "id": 24236,
     "name": "Uomo Alato della Fiamma EROE Elementale",
     "effectText": "\"Avian EROE Elementale\" + \"Burstinatrix EROE Elementale\"\nDeve essere Evocato tramite Fusione.\n[REQUISITO] Nessuno\n[EFFETTO CONTINUO] Se questa carta distrugge un mostro in battaglia e lo manda al Cimitero, infliggi al tuo avversario un danno pari all'ATK originale di quel mostro."
   },
   {
-    "id": 24238,
+    "id": 24237,
     "name": "Gigante del Tuono EROE Elementale",
     "effectText": "\"Sparkman EROE Elementale\" + \"Clayman EROE Elementale\"\nDeve essere Evocato tramite Fusione.\n[REQUISITO] Manda 1 carta dalla tua mano al Cimitero.\n[EFFETTO] Distruggi 1 mostro scoperto con un ATK originale inferiore a quello di questa carta su qualsiasi Terreno."
   },
   {
-    "id": 24239,
+    "id": 24238,
     "name": "Frase Profetica i Colori del Vento",
     "effectText": "[REQUISITO] Se gli unici mostri scoperti sul tuo Terreno sono mostri di Tipo Psichico con Attributo VENTO, paga 1000 LP.\n[EFFETTO] Ogni giocatore con carte in mano manda l'intera mano al Cimitero. Poi, infliggi al tuo avversario un danno pari a [il numero di carte mandate al Cimitero da questo effetto] x 200. Poi, puoi far perdere a tutti i mostri scoperti sul Terreno del tuo avversario ATK pari a [il danno inflitto al tuo avversario da questo effetto] fino alla fine di questo turno."
   },
   {
-    "id": 24240,
+    "id": 24239,
     "name": "Mahavaio il Creatore di Melodie",
     "effectText": "[REQUISITO] Nessuno\n[EFFETTO CONTINUO] Questa carta guadagna ATK pari a [il numero totale di Carte Magia Equipaggiamento equipaggiate a questa carta e mostri Normali scoperti sul Terreno del tuo avversario] x 500."
   },
   {
-    "id": 24241,
+    "id": 24240,
     "name": "Pirata dei Venti di Apport",
     "effectText": "[REQUISITO] Se hai 3 o più mostri di Tipo Psichico nel tuo Cimitero, paga 1000 LP.\n[EFFETTO] Aggiungi mostri di Livello 4 o inferiore dal Cimitero del tuo avversario alla sua mano, fino a [il numero di mostri scoperti sul suo Terreno]. Poi, questa carta guadagna ATK pari a [il numero totale di carte nelle mani di entrambi i giocatori] x 100 fino alla fine di questo turno."
   },
   {
-    "id": 24242,
+    "id": 24241,
     "name": "Plectcrime del Canto Funebre Mortale",
     "effectText": "[REQUISITO] Durante il turno in cui hai Evocato Normalmente questa carta, paga 1000 LP.\n[EFFETTO] Aggiungi 1 Carta Magia Equipaggiamento dal tuo Cimitero alla tua mano. Poi, questa carta guadagna 400 ATK fino alla fine di questo turno."
   },
   {
-    "id": 24243,
+    "id": 24242,
     "name": "Bandijo la Ballata della Battaglia",
     "effectText": "[REQUISITO] Durante il turno in cui hai Evocato Normalmente questa carta, paga 1000 LP.\n[EFFETTO] Aggiungi 1 Mostro Normale di Tipo Psichico di Livello 2 o inferiore dal tuo Cimitero alla tua mano. Poi, questa carta guadagna ATK pari a [il numero totale di carte nelle mani di entrambi i giocatori] x 300 fino alla fine di questo turno."
   },
   {
-    "id": 24244,
+    "id": 24243,
     "name": "Mokey Mokey",
     "effectText": "Un angelo esiliato. Nessuno sa che cosa stia pensando. A volte impazzisce e questo è terribile."
   },
   {
-    "id": 24248,
+    "id": 24247,
     "name": "Avian EROE Elementale",
     "effectText": "Un EROE Elementale alato che volteggia nel cielo e manipola il vento. La sua mossa segreta, Colpo di Piuma, colpisce la malvagità dall'alto dei cieli."
   },
   {
-    "id": 24250,
+    "id": 24249,
     "name": "Burstinatrix EROE Elementale",
     "effectText": "Una manipolatrice di fiamme, prima EROE Elementale donna. La sua Fiammata scaccia la malvagità con le fiamme."
   },
   {
-    "id": 24252,
+    "id": 24251,
     "name": "Sparkman EROE Elementale",
     "effectText": "Un EROE Elementale ed un guerriero della luce esperto nell'utilizzo di svariati tipi di armi. Il suo Raggio Scintillante interrompe il percorso della malvagità."
   },
   {
-    "id": 24254,
+    "id": 24253,
     "name": "Truppa della Carta",
     "effectText": "[REQUISITO] Se hai 10 o più carte nel tuo Deck, manda fino a 3 carte dalla cima del tuo Deck al Cimitero.\n[EFFETTO] Questa carta guadagna ATK pari al [numero di carte mandate al Cimitero per soddisfare il requisito] x 500 fino alla fine di questo turno. Poi, puoi mandare questa carta dal tuo Terreno al Cimitero. Se l'hai mandata al Cimitero con questo effetto, inoltre pesca 1 carta."
   },
   {
-    "id": 24257,
-    "name": "Souffraes l'Anima Ribelle",
-    "effectText": "[REQUISITO] Manda 1 mostro dalla tua mano al Cimitero.\n[EFFETTO] Cambia la posizione di battaglia di 1 mostro sul Terreno del tuo avversario. Poi, se hai 5 o più mostri nel tuo Cimitero, puoi aggiungere 1 \"Gaigust l'Anima Ribelle\" dal tuo Cimitero alla tua mano."
-  },
-  {
-    "id": 24258,
+    "id": 24254,
     "name": "Gaigust l'Anima Ribelle",
     "effectText": "[REQUISITO] Se hai 5 o più mostri nel tuo Cimitero, manda 1 mostro dalla tua mano al Cimitero.\n[EFFETTO] Distruggi 1 mostro scoperto di Livello 8 o inferiore sul Terreno del tuo avversario. Non puoi offrire come Tributo questa carta scoperta per un'Evocazione tramite Tributo in questo turno."
   },
@@ -258,6 +253,11 @@
     "id": 24291,
     "name": "Transam Prime Armatura Nova",
     "effectText": "Puoi Evocare tramite Tributo questa carta in Posizione di Attacco offrendo come Tributo 1 o 3 mostri. Se ne hai offerto 1 come Tributo in questo modo, il suo ATK originale diventa 1800.\n[REQUISITO] Nessuno\n[EFFETTO CONTINUO] Questa carta che è stata Evocata Normalmente offrendo come Tributo 3 mostri guadagna ATK pari a [il totale dei Livelli originali dei mostri offerti come Tributo quando si Evoca Normalmente questa carta] x 100."
+  },
+  {
+    "id": 24292,
+    "name": "Souffraes l'Anima Ribelle",
+    "effectText": "[REQUISITO] Manda 1 mostro dalla tua mano al Cimitero.\n[EFFETTO] Cambia la posizione di battaglia di 1 mostro sul Terreno del tuo avversario. Poi, se hai 5 o più mostri nel tuo Cimitero, puoi aggiungere 1 \"Gaigust l'Anima Ribelle\" dal tuo Cimitero alla tua mano."
   },
   {
     "id": 24317,

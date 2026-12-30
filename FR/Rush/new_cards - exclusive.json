@@ -90,137 +90,132 @@
     "effectText": "Le nom de cette carte devient \"Appel Primordial\" tant qu'elle est dans le Cimetière.\n[CONDITION] Lorsqu'un joueur Invoque Normalement ou Spécialement un monstre alors que les seuls monstres dans votre Cimetière sont des monstres possédant l'Attribut LUMIÈRE.\n[EFFET] Faites perdre 1600 ATK à 1 monstre face recto sur le Terrain de votre adversaire jusqu'à la fin de ce tour."
   },
   {
-    "id": 24223,
+    "id": 24222,
     "name": "Mercisse le Planètelfe",
     "effectText": "[CONDITION] Durant le tour où vous avez Invoqué Normalement cette carte.\n[EFFET] Dévoilez les 4 cartes du dessus de votre Deck. Vous pouvez ajouter 1 monstre de Type Galaxie de min. Niveau 6 avec 900 ATK dévoilé à votre main. Placez les autres cartes au-dessous de votre Deck dans l'ordre de votre choix."
   },
   {
-    "id": 24224,
+    "id": 24223,
     "name": "Dendrovénus le Planètelfe",
     "effectText": "[CONDITION] Durant le tour où vous avez Invoqué Normalement cette carte.\n[EFFET] Envoyez les 2 cartes du dessus de votre Deck au Cimetière. Ensuite, vous pouvez détruire cette carte sur votre Terrain."
   },
   {
-    "id": 24225,
+    "id": 24224,
     "name": "Ifterre le Planètelfe",
     "effectText": "[CONDITION] Vous avez min. 10 cartes dans votre Deck durant le tour où vous avez Invoqué Normalement cette carte.\n[EFFET] Détruisez 1 autre carte sur votre Terrain. Ensuite, vous pouvez piocher 1 carte. Vous ne pouvez pas activer les effets des monstres qui ne sont pas de Type Galaxie le reste de ce tour."
   },
   {
-    "id": 24226,
+    "id": 24225,
     "name": "Marsphlox le Planètelfe",
     "effectText": "[CONDITION] Durant le tour où vous avez Invoqué Normalement cette carte.\n[EFFET] Détruisez 1 carte sur votre Terrain. Ensuite, vous pouvez changer la position de combat d'1 monstre sur le Terrain de votre adversaire. Vous ne pouvez pas activer les effets des monstres qui ne sont pas de Type Galaxie le reste de ce tour."
   },
   {
-    "id": 24227,
+    "id": 24226,
     "name": "Osmanjupiter le Planètelfe",
     "effectText": "[CONDITION] Durant le tour où vous avez Invoqué Normalement cette carte.\n[EFFET] Détruisez cette carte sur votre Terrain. Ensuite, vous pouvez Invoquer Spécialement 1 monstre de Type Galaxie de min. Niveau 6 avec 900 ATK depuis votre Cimetière sur votre Terrain en Position de Défense face recto."
   },
   {
-    "id": 24228,
+    "id": 24227,
     "name": "Saturnecamomille le Planètelfe",
     "effectText": "Vous pouvez Invoquer Spécialement cette carte depuis votre main face recto sur votre Terrain en révélant 1 \"Princesse du Cosmos la Farceuse\" ou 1 \"Plaisanterie de la Princesse du Cosmos\" dans votre main.\n[CONDITION] Durant votre Main Phase où vous avez Invoqué Normalement ou Spécialement cette carte.\n[EFFET] Invoquez par Fusion un monstre de Type Galaxie avec 1900 ou 2600 DEF en envoyant des monstres de Type Galaxie face recto depuis votre Terrain au Cimetière comme Matériel."
   },
   {
-    "id": 24229,
+    "id": 24228,
     "name": "Uranulycoris le Planètelfe",
     "effectText": "Vous pouvez Invoquer Spécialement cette carte depuis votre main face recto sur votre Terrain en révélant 1 \"Princesse du Cosmos la Farceuse\" ou 1 \"Plaisanterie de la Princesse du Cosmos\" dans votre main.\n[CONDITION] Durant votre Main Phase où une carte sur votre Terrain a été détruite par un effet de carte.\n[EFFET] Détruisez 1 Carte Magie/Piège sur le Terrain de votre adversaire."
   },
   {
-    "id": 24230,
+    "id": 24229,
     "name": "Étoilecosmo le Polelfe du Trou Noir",
     "effectText": "2 monstres de Type Galaxie avec 900 ATK\n[CONDITION] Aucune\n[EFFET CONTINU] Cette carte inflige des dommages de combat perçants. Durant votre tour, les monstres face recto sur le Terrain de votre adversaire perdent 1000 ATK/DEF."
   },
   {
-    "id": 24231,
+    "id": 24230,
     "name": "Étoilecosmo le Polelfe du Trou Blanc",
     "effectText": "3 monstres de Type Galaxie avec 900 ATK\n[CONDITION] Durant votre Main Phase où vous avez Invoqué par Fusion cette carte.\n[EFFET] Invoquez Spécialement 1 Monstre Fusion de Type Galaxie avec 1900 ou 2600 DEF depuis votre Cimetière face recto sur votre Terrain. Ensuite, vous pouvez ajouter 1 \"Plaisanterie de la Princesse du Cosmos\" depuis votre Cimetière à votre main. Ce tour, vous ne pouvez pas activer l'effet de \"Étoilecosmo le Polelfe du Trou Blanc\"."
   },
   {
-    "id": 24233,
+    "id": 24232,
     "name": "Clayman, HÉROS Élémentaire",
     "effectText": "Un HÉROS Élémentaire avec un corps d'argile conçu pour durer. Il protégera ses camarades HÉROS Élémentaires à n'importe quel prix."
   },
   {
-    "id": 24234,
+    "id": 24233,
     "name": "Bubbleman, HÉROS Élémentaire",
     "effectText": "[CONDITION] Vous n'avez aucune autre carte dans votre main ou Terrain durant votre Main Phase où vous avez Invoqué Spécialement ou Normalement cette carte.\n[EFFET] Piochez 2 cartes."
   },
   {
-    "id": 24235,
+    "id": 24234,
     "name": "Voltaïque, HÉROS Élémentaire Homme-Oiseau",
     "effectText": "\"Sparkman, HÉROS Élémentaire\" + \"Avian, HÉROS Élémentaire\"\nUniquement Invocable par Fusion.\n[CONDITION] Durant votre Main Phase où vous avez Invoqué Spécialement cette carte.\n[EFFET] Invoquez par Fusion un monstre de Type Guerrier de Niveau 6 à 8 qui peut uniquement être Invoqué par Fusion, en mélangeant des monstres depuis votre Cimetière dans le Deck comme Matériel."
   },
   {
-    "id": 24236,
+    "id": 24235,
     "name": "Homme-Oiseau Explosif, HÉROS Élémentaire",
     "effectText": "\"Avian, HÉROS Élémentaire\" + \"Burstinatrix, HÉROS Élémentaire\"\nUniquement Invocable par Fusion.\n[CONDITION] Envoyez la carte du dessus de votre Deck au Cimetière.\n[EFFET] 1 monstre de Type Guerrier face recto sur votre Terrain gagne 1000 ATK jusqu'à la fin du prochain tour de votre adversaire. Ensuite, vous pouvez détruire 1 Carte Magie/Piège sur le Terrain de votre adversaire."
   },
   {
-    "id": 24237,
+    "id": 24236,
     "name": "Homme-Oiseau de Feu, HÉROS Élémentaire",
     "effectText": "\"Avian, HÉROS Élémentaire\" + \"Burstinatrix, HÉROS Élémentaire\"\nUniquement Invocable par Fusion.\n[CONDITION] Aucune\n[EFFET CONTINU] Lorsque cette carte détruit un monstre au combat et l'envoie au Cimetière, infligez des dommages à votre adversaire égaux à [l'ATK d'origine du monstre]."
   },
   {
-    "id": 24238,
+    "id": 24237,
     "name": "Géant du Tonnerre, HÉROS Élémentaire",
     "effectText": "\"Sparkman, HÉROS Élémentaire\" + \"Clayman, HÉROS Élémentaire\"\nUniquement Invocable par Fusion.\n[CONDITION] Envoyez 1 carte depuis votre main au Cimetière.\n[EFFET] Détruisez 1 monstre face recto sur le Terrain avec une ATK d'origine inférieure à l'ATK de cette carte."
   },
   {
-    "id": 24239,
+    "id": 24238,
     "name": "Phrase Prophétique les Couleurs du Vent",
     "effectText": "[CONDITION] Si les seuls monstres face recto sur votre Terrain sont des monstres de Type Psychique possédant l'Attribut VENT, payez 1000 LP.\n[EFFET] Chaque joueur avec des cartes dans sa main envoie toute sa main au Cimetière. Ensuite, infligez des dommages à votre adversaire égaux au [nombre de cartes envoyées au Cimetière par cet effet] x 200. Ensuite, vous pouvez faire perdre une ATK égale aux [dommages infligés à votre adversaire par cet effet] à tous les monstres face recto sur le Terrain de votre adversaire jusqu'à la fin de ce tour."
   },
   {
-    "id": 24240,
+    "id": 24239,
     "name": "Mahavaio la Créatrice de Mélodies",
     "effectText": "[CONDITION] Aucune\n[EFFET CONTINU] Cette carte gagne une ATK égale au [nombre total de Cartes Magie d'Équipement équipée à cette carte et de Monstres Normaux face recto sur le Terrain de votre adversaire] x 500."
   },
   {
-    "id": 24241,
+    "id": 24240,
     "name": "Pirate des Vents d'Apport",
     "effectText": "[CONDITION] Si vous avez min. 3 monstres de Type Psychique dans votre Cimetière, payez 1000 LP.\n[EFFET] Ajoutez un nombre de monstres de max. Niveau 4 depuis le Cimetière de votre adversaire à sa main, inférieur ou égal au [nombre de monstres face recto sur le Terrain de votre adversaire]. Ensuite, cette carte gagne une ATK égale au [nombre total de cartes dans les mains de chaque joueur] x 100 jusqu'à la fin de ce tour."
   },
   {
-    "id": 24242,
+    "id": 24241,
     "name": "Plectcrime du Dirge Mortel",
     "effectText": "[CONDITION] Durant le tour où vous avez Invoqué Normalement cette carte, payez 1000 LP.\n[EFFET] Ajoutez 1 Carte Magie d'Équipement depuis votre Cimetière à votre main. Ensuite, cette carte gagne 400 ATK jusqu'à la fin de ce tour."
   },
   {
-    "id": 24243,
+    "id": 24242,
     "name": "Bandijo la Ballade de Combat",
     "effectText": "[CONDITION] Durant le tour où vous avez Invoqué Normalement cette carte, payez 1000 LP.\n[EFFET] Ajoutez 1 Monstre Normal de Type Psychique de max. Niveau 2 depuis votre Cimetière à votre main. Ensuite, cette carte gagne une ATK égale au [nombre total de cartes dans les mains de chaque joueur] x 300 jusqu'à la fin de ce tour."
   },
   {
-    "id": 24244,
+    "id": 24243,
     "name": "Mokey Mokey",
     "effectText": "Un ange déchu. Personne ne sait ce qu'il pense. Il lui arrive parfois d'être pris de folie, et le résultat est atroce."
   },
   {
-    "id": 24248,
+    "id": 24247,
     "name": "Avian, HÉROS Élémentaire",
     "effectText": "Un HÉROS Élémentaire ailé qui tournoie dans le ciel et manipule les vents. Son attaque spécifique, Fracas de Plume, fait voler l'infamie en morceaux."
   },
   {
-    "id": 24250,
+    "id": 24249,
     "name": "Burstinatrix, HÉROS Élémentaire",
     "effectText": "Une manipulatrice de flammes qui était la première femme HÉROS Élémentaire. Son Explosion Flamboyante réduit en cendres l'infamie."
   },
   {
-    "id": 24252,
+    "id": 24251,
     "name": "Sparkman, HÉROS Élémentaire",
     "effectText": "Un HÉROS Élémentaire et un guerrier de lumière capable de manier parfaitement toute une panoplie d'armes. Son Éclair de Haute Luminescence barre la route à l'infamie."
   },
   {
-    "id": 24254,
+    "id": 24253,
     "name": "Soldat de Carte",
     "effectText": "[CONDITION] Si vous avez min. 10 cartes dans votre Deck, envoyez max. 3 cartes du dessus de votre Deck au Cimetière.\n[EFFET] Cette carte gagne une ATK égale au [nombre de cartes envoyées au Cimetière pour remplir la condition] x 500 jusqu'à la fin de ce tour. Ensuite, vous pouvez envoyer cette carte depuis votre Terrain au Cimetière. Ensuite, si vous avez envoyé cette carte au Cimetière avec cet effet, piochez 1 carte."
   },
   {
-    "id": 24257,
-    "name": "Souffraes l'Âme Rebelle",
-    "effectText": "[CONDITION] Envoyez 1 monstre depuis votre main au Cimetière.\n[EFFET] Changez la position de combat d'1 monstre sur le Terrain de votre adversaire. Ensuite, si vous avez min. 5 monstres dans votre Cimetière, vous pouvez ajouter 1 \"Gaigust l'Âme Rebelle\" depuis votre Cimetière à votre main."
-  },
-  {
-    "id": 24258,
+    "id": 24254,
     "name": "Gaigust l'Âme Rebelle",
     "effectText": "[CONDITION] Si vous avez min. 5 monstres dans votre Cimetière, envoyez 1 monstre depuis votre main au Cimetière.\n[EFFET] Détruisez 1 monstre de max. Niveau 8 face recto sur le Terrain de votre adversaire. Vous ne pouvez pas Sacrifier cette carte face recto pour une Invocation Sacrifice ce tour."
   },
@@ -258,6 +253,11 @@
     "id": 24291,
     "name": "Transam Primordial Armure Nova",
     "effectText": "Vous pouvez Invoquer par Sacrifice cette carte en Position d'Attaque en Sacrifiant 1 ou 3 monstres. Si vous en avez Sacrifié 1 de cette façon, son ATK d'origine devient 1800.\n[CONDITION] Aucune\n[EFFET CONTINU] Cette carte qui a été Invoquée Normalement en Sacrifiant 3 monstres gagne une ATK égale à [la somme des Niveaux d'origine des monstres Sacrifiés pour son Invocation Normale] x 100."
+  },
+  {
+    "id": 24292,
+    "name": "Souffraes l'Âme Rebelle",
+    "effectText": "[CONDITION] Envoyez 1 monstre depuis votre main au Cimetière.\n[EFFET] Changez la position de combat d'1 monstre sur le Terrain de votre adversaire. Ensuite, si vous avez min. 5 monstres dans votre Cimetière, vous pouvez ajouter 1 \"Gaigust l'Âme Rebelle\" depuis votre Cimetière à votre main."
   },
   {
     "id": 24317,
