@@ -1,6 +1,6 @@
 {
-  "active_cards": 76,
-  "artwork_files": 71,
+  "active_cards": 82,
+  "artwork_files": 77,
   "excluded_ids": [],
   "missing_artwork": [
     120315001,
@@ -9,7 +9,38 @@
     120315004,
     120315005
   ],
-  "pending_translations": [],
+  "pending_translations": [
+    {
+      "fields": [
+        "str2"
+      ],
+      "id": 120313017,
+      "name": "Vampire Baby of the Red Moon"
+    },
+    {
+      "fields": [
+        "desc",
+        "name"
+      ],
+      "id": 120313018,
+      "name": "吸血鬼幼龙"
+    },
+    {
+      "fields": [
+        "desc",
+        "name"
+      ],
+      "id": 120313020,
+      "name": "吸血鬼原型"
+    },
+    {
+      "fields": [
+        "str2"
+      ],
+      "id": 120313057,
+      "name": "Vampire's Mystical Eyes"
+    }
+  ],
   "published_source_fields": {
     "120109070": {
       "desc": "74784e430e3277aa771ca5edc37d33355745284544b05cb0fec0b19de05ff2c8",
@@ -1545,8 +1576,8 @@
     "120315004": "01b678ba5b6ca92b2885bc9ebe0f0192c66dd590f650df09e90be7294e92fda4",
     "120315005": "ef5d23d29c5f563322df4860d2d68f25ff06dc7a3637cab56731772ae25e8544"
   },
-  "script_files": 121,
-  "source_cards": 77,
+  "script_files": 127,
+  "source_cards": 83,
   "text_sha256": {
     "120109070": "48fc1e7a1d06c3be84e1011bd38ac5acf2823393799727780ee8bce793319ded",
     "120109071": "eff3195bf8e0123f5b51101e2f12e87ebea030cbe5eb0aadb2d1e7d7fbad88de",
@@ -1609,7 +1640,10 @@
     "120313005": "d531d4cb036f7be43b8f4f4d0dc39fa0b31db3c0b5236778c17e416c2cd3b339",
     "120313006": "e3ed98c6d06b3bce499d74a023ac5f869e218218dd539df69d30b4d24eb32af2",
     "120313007": "a117a92cc9293594856458d68911b9bd38521bb5df79afecf64a00b987832fc2",
+    "120313017": "5424b75d6a757358cff93f4cd167e400666f1b0df6906213f000ea475cdd7d25",
+    "120313018": "852d533cc188e9ea0bab1fc5f4af70bac23dd7f8cd9b257a7df922e51c6b6ffd",
     "120313019": "e387f757c626a9b05f0ea7a5b068a42c96ec65b1aab02baa5bfd1a5d6b98011e",
+    "120313020": "0b6b0a244acbb92ca88fdc9d5102f12b0b37d9231cfd0bffe3c415da413f6323",
     "120313021": "2d141807f52bf1a018c7ef1f1036c6846a158bf0344083204914dfd2e9d32d26",
     "120313036": "afff916e780139e195f46559a4740d14af62c537c64e7985c2879ad25a9742cb",
     "120313037": "1c86aba8bd13be52427bd9afe26650341963d5e36855584ee5fd5f8ba1c14a63",
@@ -1617,7 +1651,10 @@
     "120313044": "bd5d851051555458d4a98e235208ad919877785000b17558192e9649ebaf078f",
     "120313047": "151eab51c684f68fc4f3217f28185cdd47814f9a8d5443c3d6d027b3be0c6c9a",
     "120313051": "82911813a83008cc86acb541eb09a5e1fd4a8a314b596ce2009373d12e7ba922",
+    "120313056": "71ce8dc9f2ddba299a3aa603cb5a902fe4fcbd6250f128879fe907cf83ab0a34",
+    "120313057": "1b07db1469e15e02659359eb425f02c609ce432d5a93a8ca30a5f56aea3a75d0",
     "120313061": "179cf7dc7f892529bf28fc549060b18cd1d0879737bd4313855c9d369a528242",
+    "120313064": "8dc075296a8688e5eab7dff4052381073e22f97defc00fcc3f09e7501c97b908",
     "120313067": "9d75a6fa73c0e25497f9c5128523cec3080da9fb46f9b870f6fc6e4475657172",
     "120315001": "e909902f50aac375c46e622850afcc6e82045fc23333ae57d660d8c42ae4d279",
     "120315002": "6d0e6f7de892e9856dcce540919cf2f5c5005ee0afde12d12816cda36b6ee407",

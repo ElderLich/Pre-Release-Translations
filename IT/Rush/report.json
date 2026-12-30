@@ -1,6 +1,6 @@
 {
-  "active_cards": 76,
-  "artwork_files": 71,
+  "active_cards": 82,
+  "artwork_files": 77,
   "excluded_ids": [],
   "missing_artwork": [
     120315001,
@@ -9,7 +9,58 @@
     120315004,
     120315005
   ],
-  "pending_translations": [],
+  "pending_translations": [
+    {
+      "fields": [
+        "desc",
+        "name",
+        "str2"
+      ],
+      "id": 120313017,
+      "name": "红月之吸血鬼婴儿"
+    },
+    {
+      "fields": [
+        "desc",
+        "name"
+      ],
+      "id": 120313018,
+      "name": "吸血鬼幼龙"
+    },
+    {
+      "fields": [
+        "desc",
+        "name"
+      ],
+      "id": 120313020,
+      "name": "吸血鬼原型"
+    },
+    {
+      "fields": [
+        "desc",
+        "name"
+      ],
+      "id": 120313056,
+      "name": "吸血鬼生成"
+    },
+    {
+      "fields": [
+        "desc",
+        "name",
+        "str2"
+      ],
+      "id": 120313057,
+      "name": "吸血鬼的魔眼"
+    },
+    {
+      "fields": [
+        "desc",
+        "name"
+      ],
+      "id": 120313064,
+      "name": "吸血鬼的门徒"
+    }
+  ],
   "published_source_fields": {
     "120109070": {
       "desc": "74784e430e3277aa771ca5edc37d33355745284544b05cb0fec0b19de05ff2c8",
@@ -1545,8 +1596,8 @@
     "120315004": "3d61511e8f6befedb7124a84001126c52a880838d235b6c7da25d7d7356b54d6",
     "120315005": "238f4814a6c88613840da9b0678950e9c4a94e47dafdada6863c4cb8b56890bd"
   },
-  "script_files": 121,
-  "source_cards": 77,
+  "script_files": 127,
+  "source_cards": 83,
   "text_sha256": {
     "120109070": "389250eddb51ac550aaecc714b5f192c2de0b79a2fd3ec9f7f58e4d7ca2cdb61",
     "120109071": "144e4f19b62b06e9c140b50d3f876073f0b20d3803c0ef0c4144d9fdf185cffb",
@@ -1609,7 +1660,10 @@
     "120313005": "7c3425ad6fd8d6ad519f6a0503251a1d87c4c1bde8aa8d4641f79cb380e619c4",
     "120313006": "d349133633ac7d544b314714e44f685754bd58e0611f558ef4a6e783485208f4",
     "120313007": "5d669fdec06df88fc42d9a632ef0116de9c9bbfd12b01b3d180b2d52f1d73670",
+    "120313017": "76e86933af12e46d9db15c3b192318e8a11e375731e6d55ffe94d4ba6b1eac74",
+    "120313018": "6f838ece9e04c8bcafea890ea140a83ad8aacaf65fd2da12620b2609a5439d83",
     "120313019": "ff2e86e8c179e4967aedb300924e2270ee198ae7b67c653a778fcb2fad3ab500",
+    "120313020": "2667b97b1cf66e72fc5c628859366cb818d7a92fad127b0acaf09984bd725d93",
     "120313021": "8e43dcac8c1a4582d499d0090b695e2b595bf70b00088e90cbd2cfbdc39b603c",
     "120313036": "49bab11fa62ed78a2094d27b38a9a040f37b16850a2d4259bda049022b89e345",
     "120313037": "7e540541536d49583639d9b48d959f1a8c5f843ceac96a1b35bb5adc303e414e",
@@ -1617,7 +1671,10 @@
     "120313044": "857980c9c8ddb97352f55058b4696774f3ff112e43cfcf204890a802e9f5c1f8",
     "120313047": "5d189490434b8c3899a4b18af67eaeddfeccf6e87eb4be0955db3633ab810eb9",
     "120313051": "b98de079c1b9bd5ddce41f1f27ada404cb8adcb13e7f09f27139e99cc7aa9b14",
+    "120313056": "3fde22b5457f69686235e46371be63345036cd6116c0b24a2f615cb74f5adc0d",
+    "120313057": "ecc3e53f467a1e22b0ef67ea3cdbbeca68f8b9fe69edb4868ec52a4d1916faab",
     "120313061": "98078175a2b18ee9e6c2fd01d5678d7b05765e9c1468783d0b43560dd8419a05",
+    "120313064": "896499569ef59ff95cbd3fe8732b0d2b172041acd6fd79206effe8c99229aa60",
     "120313067": "ba450a583256328314084a875ca515228c7337461d493b1ba4398037f1c03a64",
     "120315001": "3c5d564dfa1db495dc94f824df6d91174ebe0515965d27275a29b1e1c121a9b2",
     "120315002": "36dab2a7ef49ee02f59cca15b9905a491f4e0302e05a95a413dd014cd55add08",

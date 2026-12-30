@@ -1,6 +1,57 @@
 {
   "language": "en",
-  "matches": {},
-  "requested_ids": [],
-  "unresolved": []
+  "matches": {
+    "120313017": {
+      "fields": [
+        "name",
+        "desc"
+      ],
+      "set_code": "RD/KP28-JP017",
+      "source": "https://yugipedia.com/wiki/Vampire_Baby_of_the_Red_Moon"
+    },
+    "120313056": {
+      "fields": [
+        "name",
+        "desc"
+      ],
+      "set_code": "RD/KP28-JP056",
+      "source": "https://yugipedia.com/wiki/Vampire_Generate"
+    },
+    "120313057": {
+      "fields": [
+        "name",
+        "desc"
+      ],
+      "set_code": "RD/KP28-JP057",
+      "source": "https://yugipedia.com/wiki/Vampire%27s_Mystical_Eyes"
+    },
+    "120313064": {
+      "fields": [
+        "name",
+        "desc"
+      ],
+      "set_code": "RD/KP28-JP064",
+      "source": "https://yugipedia.com/wiki/Disciple_of_Vampire"
+    }
+  },
+  "requested_ids": [
+    120313017,
+    120313018,
+    120313020,
+    120313056,
+    120313057,
+    120313064
+  ],
+  "unresolved": [
+    {
+      "id": 120313018,
+      "reason": "Conflicting upstream card identities for RD/KP28-JP018",
+      "set_code": null
+    },
+    {
+      "id": 120313020,
+      "reason": "Conflicting upstream card identities for RD/KP28-JP018",
+      "set_code": null
+    }
+  ]
 }

@@ -345,6 +345,11 @@
     "effectText": "[REQUIREMENT] None\n[EFFECT] Equip this card to 1 face-up WIND Attribute Psychic Type monster on your field as an Equip Spell Card with the following effect. Then, if your opponent has 2 or fewer cards in their hand, they draw 3 cards.\n●The equipped monster gains 400 ATK/DEF, and cannot be destroyed by card effects."
   },
   {
+    "id": 120313017,
+    "name": "Vampire Baby of the Red Moon",
+    "effectText": "[REQUIREMENT] Send 1 face-up \"Vampire Lord\" or \"Vampire Lady\" and this card from your field to the Graveyard.\n[EFFECT] Take control of 1 face-up Level 8 or lower monster on your opponent's field, except a Maximum Monster. This turn, you cannot activate the effect of \"Vampire Baby of the Red Moon\"."
+  },
+  {
     "id": 120313036,
     "name": "Prodigy Phrase the Ode to the Colors of the Moon",
     "effectText": "\"Prophecy Phrase the Colors of the Wind\" + \"Open Serena - Harpa Anima\"\nThis card can be Union Fusioned.\n[REQUIREMENT] During your Main Phase that you Fusion Summoned this card.\n[EFFECT] Send your opponent's entire hand to the Graveyard. Then, inflict damage to your opponent equal to [the number of cards sent to the Graveyard by this effect] x 400. Then, this card inflicts piercing battle damage this turn. This turn, you cannot activate the effect of \"Prodigy Phrase the Ode to the Colors of the Moon\"."
@@ -375,8 +380,23 @@
     "effectText": "[REQUIREMENT] During a turn you have not activated \"Doubletime Bliss Thief\".\n[EFFECT] Special Summon 1 Level 7 WIND Attribute Psychic Type monster from your Graveyard to your field in face-up Defense Position. Then, you can send the top 3 cards of your Deck to the Graveyard. If you do, you can add to your hand 1 Level 4 or lower Psychic Type monster or 1 \"Psyquip Fusion\" from among the cards sent."
   },
   {
+    "id": 120313056,
+    "name": "Vampire Generate",
+    "effectText": "[REQUIREMENT] You have 4 or more DARK Attribute monsters in your Graveyard during a turn you have not activated \"Vampire Generate\".\n[EFFECT] Special Summon 1 DARK Attribute Zombie Type monster with 2000 or more ATK from your Graveyard face-up to your field. Then, you can destroy 1 face-up monster on your opponent's field."
+  },
+  {
+    "id": 120313057,
+    "name": "Vampire's Mystical Eyes",
+    "effectText": "[REQUIREMENT] Shuffle 2 DARK Attribute monsters from your Graveyard into the Deck.\n[EFFECT] Destroy 1 Spell/Trap Card on your opponent's field. Then, you can Special Summon 1 \"Vampire Lord\" or \"Vampire Lady\" from your Graveyard face-up to your field."
+  },
+  {
     "id": 120313061,
     "name": "Ever Partner",
     "effectText": "[REQUIREMENT] You have a card in your Field Zone or a Field Spell Card in your Graveyard.\n[EFFECT] Ritual Summon an EARTH Attribute Galaxy Type monster by shuffling monsters from your opponent's Graveyard into the Deck as material. Their total Levels must equal or exceed the Level of the monster you Ritual Summon. You cannot use more monsters than necessary. This turn, you can only attack with EARTH Attribute Galaxy Type monsters."
+  },
+  {
+    "id": 120313064,
+    "name": "Disciple of Vampire",
+    "effectText": "[REQUIREMENT] When your opponent Normal Summons a monster while you have 3 or more DARK Attribute Zombie Type monsters in your Graveyard or you have \"Vampire Lord\" or \"Vampire Lady\" in your Graveyard.\n[EFFECT] Change 1 monster on your opponent's field to face-down Defense Position."
   }
 ]

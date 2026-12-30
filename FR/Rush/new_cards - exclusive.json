@@ -345,6 +345,11 @@
     "effectText": "[CONDITION] Aucune\n[EFFET] Équipez cette carte à 1 monstre de Type Psychique possédant l'Attribut VENT face recto sur votre Terrain comme Carte Magie d'Équipement avec l'effet suivant. Ensuite, si votre adversaire a max. 2 cartes dans sa main, il pioche 3 cartes.\n●Le monstre équipé gagne 400 ATK/DEF et ne peut pas être détruit par des effets de carte."
   },
   {
+    "id": 120313017,
+    "name": "Bébé Vampire de la Lune Rouge",
+    "effectText": "[CONDITION] Envoyez 1 \"Seigneur Vampire\" ou \"Dame Vampire\" face recto et cette carte depuis votre Terrain au Cimetière.\n[EFFET] Prenez le contrôle d'1 monstre de max. Niveau 8 face recto sur le Terrain de votre adversaire, sauf un Monstre Maximum. Ce tour, vous ne pouvez pas activer l'effet de \"Bébé Vampire de la Lune Rouge\"."
+  },
+  {
     "id": 120313036,
     "name": "Phrase Prodigieuse l'Ode aux Couleurs de la Lune",
     "effectText": "\"Phrase Prophétique les Couleurs du Vent\" + \"Sérénade Libératrice - Harpa Anima\"\nCette carte peut être Union Fusionnée.\n[CONDITION] Durant votre Main Phase où vous avez Invoqué par Fusion cette carte.\n[EFFET] Envoyez toute la main de votre adversaire au Cimetière. Ensuite, infligez des dommages à votre adversaire égaux au [nombre de cartes envoyées au Cimetière par cet effet] x 400. De plus, ce tour, cette carte inflige des dommages de combat perçants. Ce tour, vous ne pouvez pas activer l'effet de \"Phrase Prodigieuse l'Ode aux Couleurs de la Lune\"."
@@ -375,8 +380,23 @@
     "effectText": "[CONDITION] Durant un tour où vous n'avez pas activé \"Voleuse Bienheureuse à Double Tempo\".\n[EFFET] Invoquez Spécialement 1 monstre de Type Psychique possédant l'Attribut VENT de Niveau 7 depuis votre Cimetière sur votre Terrain en Position de Défense face recto. Ensuite, vous pouvez envoyer les 3 cartes du dessus de votre Deck au Cimetière. Si vous le faites, vous pouvez ajouter 1 monstre de Type Psychique de max. Niveau 4 ou 1 \"Fusion Psyquipement\" parmi les cartes envoyées au Cimetière par cet effet à votre main."
   },
   {
+    "id": 120313056,
+    "name": "Engendrement Vampire",
+    "effectText": "[CONDITION] Vous avez min. 4 monstres possédant l'Attribut TÉNÈBRES dans votre Cimetière durant un tour où vous n'avez pas activé \"Engendrement Vampire\".\n[EFFET] Invoquez Spécialement 1 monstre de Type Zombie possédant l'Attribut TÉNÈBRES avec min. 2000 ATK depuis votre Cimetière face recto sur votre Terrain. Ensuite, vous pouvez détruire 1 monstre face recto sur le Terrain de votre adversaire."
+  },
+  {
+    "id": 120313057,
+    "name": "Yeux Mystiques du Vampire",
+    "effectText": "[CONDITION] Mélangez 2 monstres possédant l'Attribut TÉNÈBRES depuis votre Cimetière dans le Deck.\n[EFFET] Détruisez 1 Carte Magie/Piège sur le Terrain de votre adversaire. Ensuite, vous pouvez Invoquer Spécialement 1 \"Seigneur Vampire\" ou \"Dame Vampire\" depuis votre Cimetière face recto sur votre Terrain."
+  },
+  {
     "id": 120313061,
     "name": "Partenaire Éternel",
     "effectText": "[CONDITION] Vous avez une carte dans votre Zone Terrain ou une Carte Magie de Terrain dans votre Cimetière.\n[EFFET] Invoquez Rituellement un monstre de Type Galaxie possédant l'Attribut TERRE en mélangeant dans le Deck des monstres du Cimetière de votre adversaire comme Matériels. La somme de leurs Niveaux doit être supérieure ou égale au Niveau du monstre que vous Invoquez Rituellement. Vous ne pouvez pas utiliser plus de monstres que nécessaire. Ce tour, vous pouvez uniquement attaquer avec des monstres de Type Galaxie possédant l'Attribut TERRE."
+  },
+  {
+    "id": 120313064,
+    "name": "Disciple du Vampire",
+    "effectText": "[CONDITION] Lorsque votre adversaire Invoque Normalement un monstre alors que vous avez min. 3 monstres de Type Zombie possédant l'Attribut TÉNÈBRES dans votre Cimetière ou que vous avez \"Seigneur Vampire\" ou \"Dame Vampire\" dans votre Cimetière.\n[EFFET] Changez 1 monstre sur le Terrain de votre adversaire en Position de Défense face verso."
   }
 ]
