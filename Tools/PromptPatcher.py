@@ -762,7 +762,16 @@ def _prompt_localizations(lang: str, L: dict) -> dict:
             "ja": "そのモンスターを墓地へ送りますか？",
             "kr": "그 몬스터를 묘지로 보내시겠습니까?",
         }[lang],
-        "ASK_BANISH": f"{L['BANISH']}?",
+        "ASK_BANISH": {
+            "en": "Banish?",
+            "fr": "Bannir ?",
+            "de": "Verbannen?",
+            "es": "¿Desterrar?",
+            "pt": "Banir?",
+            "it": "Bandire?",
+            "ja": "除外しますか？",
+            "kr": "제외하시겠습니까?",
+        }[lang],
         "ASK_SET": f"{L['SET']}?",
         "ASK_FUSION_SUMMON": f"{L['FUSION_SUMMON']}?",
         "ASK_NORMAL_SUMMON": {
