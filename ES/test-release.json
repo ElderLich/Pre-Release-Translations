@@ -1,5 +1,11 @@
 [
   {
+    "name": "Espiritismo Exterminador del Mal",
+    "desc": "Durante la Main Phase o Battle Phase de tu adversario, cuando tu adversario activa una Carta Mágica/Trampa, o un efecto de monstruo, que incluya un efecto que Invoca uno o más monstruos de Modo Especial: niega la activación y después, si controlas un monstruo Invocado de Modo Normal/Colocado o tu adversario no Invocó de Modo Normal/Colocó un monstruo este turno, puedes aplicar este efecto.\r\n● Destierra todos los monstruos Invocados de Modo Especial que controle tu adversario y además tu adversario puede realizar 2 Invocaciones Normales/Colocaciones este turno, no sólo 1.\r\nSólo puedes activar 1 \"Espiritismo Exterminador del Mal\" por turno.",
+    "overallString": "[Trampa|Contraefecto]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308080.jpg?version=19.7"
+  },
+  {
     "name": "Coccinellouis Bugatelle",
     "desc": "2 monstruos, incluyendo un monstruo Insecto\t\r\nSi esta carta es Invocada por Enlace: puedes mandar las 3 cartas superiores de tu Deck al Cementerio y después, si uno o más monstruos fueron mandados al Cementerio por este efecto, puedes Invocar de Modo Especial 1 Monstruo de Enlace Insecto desde tu Deck Extra con un Rating de Enlace menor o igual al número de Atributos originales diferentes entre los monstruos mandados, y además no puedes Invocar de Modo Especial por el resto de este turno, excepto monstruos Insecto.\r\nSólo puedes usar este efecto de \"Coccinellouis Bugatelle\" una vez por turno.\r\nEsta carta Invocada por Enlace gana 300 ATK por cada Atributo diferente entre los monstruos Insecto en tu Cementerio.",
     "overallString": "[Monstruo|Efecto|Enlace] Insecto/OSCURIDAD  [LINK-2] 1600/-  [↙][↘]",
