@@ -1,5 +1,11 @@
 [
   {
+    "name": "Spiritismus gegen das Böse",
+    "desc": "Während der Main Phase oder Battle Phase deines Gegners, wenn dein Gegner eine Zauber-/Fallenkarte oder einen Monstereffekt aktiviert, die oder der einen Effekt enthält, der ein oder mehr Monster als Spezialbeschwörung beschwört: Annulliere die Aktivierung, dann, falls du ein als Normalbeschwörung beschworenes/gesetztes Monster kontrollierst oder dein Gegner in diesem Spielzug kein Monster als Normalbeschwörung beschworen/gesetzt hat, kannst du diesen Effekt ausführen.\n● Verbanne alle als Spezialbeschwörung beschworenen Monster, die dein Gegner kontrolliert, zusätzlich kann dein Gegner in diesem Spielzug 2 Normalbeschwörungen/Setzen durchführen, nicht nur 1.\nDu kannst nur 1 „Spiritismus gegen das Böse“ pro Spielzug aktivieren.",
+    "overallString": "[Falle|Konterfallen]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308080.jpg?version=19.7"
+  },
+  {
     "name": "Coccinellouis Käfergatelle",
     "desc": "2 Monster, darunter ein Insekt-Monster\nFalls diese Karte als Linkbeschwörung beschworen wird: Du kannst die obersten 3 Karten deines Decks auf den Friedhof legen, dann, falls durch diesen Effekt ein oder mehr Monster auf den Friedhof gelegt wurden, kannst du 1 Insekt-Linkmonster, dessen Linkzahl kleiner oder gleich der Anzahl der unterschiedlichen Grund-Eigenschaften der auf den Friedhof gelegten Monster ist, als Spezialbeschwörung von deinem Extra Deck beschwören, zusätzlich kannst du für den Rest dieses Spielzugs keine Spezialbeschwörungen durchführen, außer von Insekt-Monstern. Du kannst diesen Effekt von „Coccinellouis Käfergatelle“ nur einmal pro Spielzug verwenden. Diese als Linkbeschwörung beschworene Karte erhält für jede unterschiedliche Eigenschaft unter den Insekt-Monstern in deinem Friedhof 300 ATK.",
     "overallString": "[Monster|Effekt|Link] Insekt/Finsternis  [LINK-2] 1600/-  [↙][↘]",
