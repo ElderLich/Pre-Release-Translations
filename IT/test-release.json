@@ -1,5 +1,11 @@
 [
   {
+    "name": "Spiritualismo Sgominamale",
+    "desc": "Durante la Main Phase o la Battle Phase del tuo avversario, quando il tuo avversario attiva una Carta Magia/Trappola, o l'effetto di un mostro, che include un effetto che Evoca Specialmente uno o più mostri: annulla l'attivazione, poi, se controlli un mostro Evocato Normalmente/Posizionato o il tuo avversario non ha Evocato Normalmente/Posizionato un mostro in questo turno, puoi applicare questo effetto.\r\n● Bandisci tutti i mostri Evocati Specialmente controllati dal tuo avversario, inoltre il tuo avversario può effettuare 2 Evocazioni Normali/Posizionamenti in questo turno, non solo 1.\r\nPuoi attivare solo 1 \"Spiritualismo Sgominamale\" per turno.",
+    "overallString": "[Trappola|Contro]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308080.jpg?version=19.7"
+  },
+  {
     "name": "Coccinellouis Bugatelle",
     "desc": "2 mostri, incluso un mostro Insetto\r\nSe questa carta viene Evocata Link: puoi mandare le prime 3 carte del tuo Deck al Cimitero, poi se uno o più mostri sono stati mandati al Cimitero con questo effetto, puoi Evocare Specialmente 1 mostro Link Insetto dal tuo Extra Deck con Classificazione Link inferiore o uguale al numero di Attributi originali diversi tra i mostri mandati, inoltre non puoi Evocare Specialmente per il resto di questo turno, eccetto mostri Insetto. Puoi utilizzare questo effetto di \"Coccinellouis Bugatelle\" una sola volta per turno.\r\nQuesta carta Evocata Link guadagna 300 ATK per ogni Attributo diverso tra i mostri Insetto nel tuo Cimitero.",
     "overallString": "[Mostro|Effetto|Link] Insetto/Oscurità  [LINK-2] 1600/-  [↙][↘]",
