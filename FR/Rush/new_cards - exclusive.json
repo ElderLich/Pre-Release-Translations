@@ -225,34 +225,39 @@
     "effectText": "[CONDITION] Si vous avez min. 5 monstres dans votre Cimetière, envoyez 1 monstre depuis votre main au Cimetière.\n[EFFET] Détruisez 1 monstre de max. Niveau 8 face recto sur le Terrain de votre adversaire. Vous ne pouvez pas Sacrifier cette carte face recto pour une Invocation Sacrifice ce tour."
   },
   {
-    "id": 24277,
+    "id": 24271,
     "name": "Princesse du Cosmos la Farceuse",
     "effectText": "[CONDITION] Durant votre Main Phase où vous avez Invoqué Normalement ou Spécialement cette carte.\n[EFFET] Détruisez max. 3 monstres sur votre Terrain. Ensuite, vous pouvez Invoquer par Fusion un monstre de Type Galaxie avec 1900 ou 2600 DEF en mélangeant max. 9 monstres de Type Galaxie depuis votre Cimetière dans le Deck comme Matériel. Ce tour, vous ne pouvez pas activer l'effet de \"Princesse du Cosmos la Farceuse\"."
   },
   {
-    "id": 24281,
+    "id": 24275,
     "name": "Sommeil de Beauté de la Princesse du Cosmos",
     "effectText": "Le nom de cette carte devient \"Plaisanterie de la Princesse du Cosmos\" tant qu'elle est dans la main ou dans le Cimetière.\n[CONDITION] Lorsqu'un joueur Invoque Normalement un monstre, envoyez 1 carte depuis votre main au Cimetière.\n[EFFET] Détruisez le monstre Invoqué Normalement. Ensuite, vous pouvez piocher 2 cartes."
   },
   {
-    "id": 24289,
+    "id": 24283,
     "name": "Étincelles",
     "effectText": "[CONDITION] Aucune\n[EFFET] Infligez 200 points de dommages à votre adversaire."
   },
   {
-    "id": 24290,
+    "id": 24284,
     "name": "Fil de Chasse",
     "effectText": "[CONDITION] Lorsque votre adversaire Invoque Normalement un monstre, placez 1 monstre de Type Insecte depuis votre Cimetière au-dessous du Deck.\n[EFFET] Détruisez le monstre Invoqué Normalement."
   },
   {
-    "id": 24291,
+    "id": 24285,
     "name": "Reshef, l'Être des Ténèbres",
     "effectText": "[CONDITION] Durant votre Main Phase où vous avez Invoqué Rituellement cette carte, envoyez 1 Carte Magie depuis votre main au Cimetière.\n[EFFET] Prenez le contrôle d'1 monstre de max. Niveau 8 face recto sur le Terrain de votre adversaire qui n'est pas en Mode Maximum jusqu'à la End Phase. Ce tour, vous ne pouvez pas activer les effets du monstre."
   },
   {
-    "id": 24296,
+    "id": 24290,
     "name": "Transam Linac",
     "effectText": "Combat pour la Lumière ! Coup de grâce pur !"
+  },
+  {
+    "id": 24291,
+    "name": "Transam Primordial Armure Nova",
+    "effectText": "Vous pouvez Invoquer par Sacrifice cette carte en Position d'Attaque en Sacrifiant 1 ou 3 monstres. Si vous en avez Sacrifié 1 de cette façon, son ATK d'origine devient 1800.\n[CONDITION] Aucune\n[EFFET CONTINU] Cette carte qui a été Invoquée Normalement en Sacrifiant 3 monstres gagne une ATK égale à [la somme des Niveaux d'origine des monstres Sacrifiés pour son Invocation Normale] x 100."
   },
   {
     "id": 24317,
@@ -265,6 +270,31 @@
     "effectText": "[CONDITION] Durant le tour où vous avez Invoqué Normalement cette carte, envoyez la carte du dessus de votre Deck au Cimetière.\n[EFFET] Jusqu'à la fin du prochain tour de votre adversaire, aucun joueur ne reçoit de dommages de combat lors des combats impliquant cette carte. Ensuite, si votre adversaire a activé une Carte Piège ce tour, vous pouvez Poser 1 Carte Piège non-Légende depuis l'un des Cimetières dans votre Zone Magie & Piège. Si vous le faites, vous ne pouvez déclarer qu'une seule attaque ce tour."
   },
   {
+    "id": 24471,
+    "name": "Amy Rhéa Folle",
+    "effectText": "[CONDITION] Envoyez la carte du dessus de votre Deck au Cimetière.\n[EFFET] Augmentez ou réduisez le Niveau d'1 monstre face recto de min. Niveau 4 sur le Terrain de 1 à 3 jusqu'à la fin de ce tour. Ensuite, vous pouvez ajouter 1 \"Beeko Rhéa Folle\" depuis votre Cimetière à votre main. Jusqu'à la fin de ce tour, vous ne pouvez ni Invoquer Spécialement de monstres ni activer l'effet de \"Amy Rhéa Folle\"."
+  },
+  {
+    "id": 24472,
+    "name": "Beeko Rhéa Folle",
+    "effectText": "[CONDITION] Envoyez la carte du dessus de votre Deck au Cimetière.\n[EFFET] Augmentez ou réduisez le Niveau d'1 monstre face recto de min. Niveau 4 sur le Terrain de 1 à 3 jusqu'à la fin de ce tour. Ensuite, vous pouvez ajouter 1 \"Amy Rhéa Folle\" depuis votre Cimetière à votre main. Jusqu'à la fin de ce tour, vous ne pouvez ni Invoquer Spécialement de monstres ni activer l'effet de \"Beeko Rhéa Folle\"."
+  },
+  {
+    "id": 24473,
+    "name": "Dragon Ailé du Chaos",
+    "effectText": "[CONDITION] Durant votre Main Phase où vous avez Invoqué Normalement ou Spécialement cette carte.\n[EFFET] Posez 1 \"Rituel de Magie Noire\" de votre Cimetière dans votre Zone Magie & Piège. Si vous n'avez pas pioché de carte pendant cette Main Phase, vous pouvez aussi piocher 1 carte."
+  },
+  {
+    "id": 24474,
+    "name": "Dynakaiser le Dino Dynamajesté",
+    "effectText": "Vous pouvez Invoquer par Sacrifice cette carte en Position d'Attaque en Sacrifiant 1 monstre de Type Dinosaure.\n[CONDITION] Envoyez la carte du dessus de votre Deck au Cimetière.\n[EFFET] Faites perdre 800 ATK à 1 monstre face recto sur le Terrain jusqu'à la fin de ce tour. Ensuite, vous pouvez ajouter 1 Monstre Maximum de Type Dinosaure depuis votre Cimetière à votre main."
+  },
+  {
+    "id": 24475,
+    "name": "Invocation Sacrificielle",
+    "effectText": "[CONDITION] Envoyez 1 monstre avec min. 1600 ATK face recto sur votre Terrain au Cimetière.\n[EFFET] Invoquez Spécialement 1 Monstre à Effet depuis votre main face recto sur votre Terrain. Si vous avez envoyé un Monstre à Effet dont le Niveau d'origine est égal à min. 7 au Cimetière pour remplir la condition, le monstre Invoqué Spécialement par cet effet peut faire max. 2 attaques sur des monstres ce tour."
+  },
+  {
     "id": 24476,
     "name": "Paletta le Peintre aux Pieds",
     "effectText": "[CONDITION] Aucune\n[EFFET] Prenez les 3 cartes du dessous de votre Deck et montrez-les. Vous pouvez envoyer 1 monstre parmi les cartes montrées au Cimetière. Mélangez les autres cartes dans le Deck. Ensuite, si vous avez envoyé un monstre au Cimetière, vous pouvez choisir 1 monstre face recto sur le Terrain de votre adversaire. Jusqu'à la fin du prochain tour de votre adversaire, son Attribut et son Type deviennent ceux du monstre envoyé au Cimetière par cet effet."
@@ -273,11 +303,6 @@
     "id": 24477,
     "name": "Génie de l'Arbre Mort",
     "effectText": "[CONDITION] Envoyez la carte du dessus de votre Deck au Cimetière.\n[EFFET] Équipez cette carte à 1 monstre face recto sur votre Terrain qui n'est pas équipé avec \"Génie de l'Arbre Mort\" comme Carte Magie d'Équipement avec l'effet suivant. Ensuite, gagnez 500 LP.\n●Le monstre équipé sur votre Terrain et les monstres face recto sur le Terrain de votre adversaire perdent une ATK égale au [Niveau d'origine du monstre équipé] x 100."
-  },
-  {
-    "id": 24917,
-    "name": "Transam Primordial Armure Nova",
-    "effectText": "Vous pouvez Invoquer par Sacrifice cette carte en Position d'Attaque en Sacrifiant 1 ou 3 monstres. Si vous en avez Sacrifié 1 de cette façon, son ATK d'origine devient 1800.\n[CONDITION] Aucune\n[EFFET CONTINU] Cette carte qui a été Invoquée Normalement en Sacrifiant 3 monstres gagne une ATK égale à [la somme des Niveaux d'origine des monstres Sacrifiés pour son Invocation Normale] x 100."
   },
   {
     "id": 25019,
@@ -353,30 +378,5 @@
     "id": 120313061,
     "name": "Partenaire Éternel",
     "effectText": "[CONDITION] Vous avez une carte dans votre Zone Terrain ou une Carte Magie de Terrain dans votre Cimetière.\n[EFFET] Invoquez Rituellement un monstre de Type Galaxie possédant l'Attribut TERRE en mélangeant dans le Deck des monstres du Cimetière de votre adversaire comme Matériels. La somme de leurs Niveaux doit être supérieure ou égale au Niveau du monstre que vous Invoquez Rituellement. Vous ne pouvez pas utiliser plus de monstres que nécessaire. Ce tour, vous pouvez uniquement attaquer avec des monstres de Type Galaxie possédant l'Attribut TERRE."
-  },
-  {
-    "id": 120315001,
-    "name": "Amy Rhéa Folle",
-    "effectText": "[CONDITION] Envoyez la carte du dessus de votre Deck au Cimetière.\n[EFFET] Augmentez ou réduisez le Niveau d'1 monstre face recto de min. Niveau 4 sur le Terrain de 1 à 3 jusqu'à la fin de ce tour. Ensuite, vous pouvez ajouter 1 \"Beeko Rhéa Folle\" depuis votre Cimetière à votre main. Jusqu'à la fin de ce tour, vous ne pouvez ni Invoquer Spécialement de monstres ni activer l'effet de \"Amy Rhéa Folle\"."
-  },
-  {
-    "id": 120315002,
-    "name": "Beeko Rhéa Folle",
-    "effectText": "[CONDITION] Envoyez la carte du dessus de votre Deck au Cimetière.\n[EFFET] Augmentez ou réduisez le Niveau d'1 monstre face recto de min. Niveau 4 sur le Terrain de 1 à 3 jusqu'à la fin de ce tour. Ensuite, vous pouvez ajouter 1 \"Amy Rhéa Folle\" depuis votre Cimetière à votre main. Jusqu'à la fin de ce tour, vous ne pouvez ni Invoquer Spécialement de monstres ni activer l'effet de \"Beeko Rhéa Folle\"."
-  },
-  {
-    "id": 120315003,
-    "name": "Dragon Ailé du Chaos",
-    "effectText": "[CONDITION] Durant votre Main Phase où vous avez Invoqué Normalement ou Spécialement cette carte.\n[EFFET] Posez 1 \"Rituel de Magie Noire\" de votre Cimetière dans votre Zone Magie & Piège. Si vous n'avez pas pioché de carte pendant cette Main Phase, vous pouvez aussi piocher 1 carte."
-  },
-  {
-    "id": 120315004,
-    "name": "Dynakaiser le Dino Dynamajesté",
-    "effectText": "Vous pouvez Invoquer par Sacrifice cette carte en Position d'Attaque en Sacrifiant 1 monstre de Type Dinosaure.\n[CONDITION] Envoyez la carte du dessus de votre Deck au Cimetière.\n[EFFET] Faites perdre 800 ATK à 1 monstre face recto sur le Terrain jusqu'à la fin de ce tour. Ensuite, vous pouvez ajouter 1 Monstre Maximum de Type Dinosaure depuis votre Cimetière à votre main."
-  },
-  {
-    "id": 120315005,
-    "name": "Invocation Sacrificielle",
-    "effectText": "[CONDITION] Envoyez 1 monstre avec min. 1600 ATK face recto sur votre Terrain au Cimetière.\n[EFFET] Invoquez Spécialement 1 Monstre à Effet depuis votre main face recto sur votre Terrain. Si vous avez envoyé un Monstre à Effet dont le Niveau d'origine est égal à min. 7 au Cimetière pour remplir la condition, le monstre Invoqué Spécialement par cet effet peut faire max. 2 attaques sur des monstres ce tour."
   }
 ]

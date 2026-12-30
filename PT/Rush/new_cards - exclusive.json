@@ -225,34 +225,39 @@
     "effectText": "[REQUISITO] Se tiver 5 ou mais monstros no seu Cemitério, envie 1 monstro da sua mão para o Cemitério.\n[EFEITO] Destrua 1 monstro de Nível 8 ou menos com a face para cima no campo do seu oponente. Neste turno, não pode oferecer este card com a face para cima como Tributo para uma Invocação-Tributo."
   },
   {
-    "id": 24277,
+    "id": 24271,
     "name": "Princesa Cosmos, a Trapaceira",
     "effectText": "[REQUISITO] Durante a sua Fase Principal em que este card foi Invocado por Invocação-Normal ou Especial.\n[EFEITO] Destrua até 3 monstros no seu campo. Depois, pode Invocar por Invocação-Fusão 1 monstro Galáxia com 1900 ou 2600 DEF, embaralhando até 9 monstros Galáxia do seu Cemitério no Deck como matérias. Neste turno, não pode ativar o efeito de \"Princesa Cosmos, a Trapaceira\"."
   },
   {
-    "id": 24281,
+    "id": 24275,
     "name": "Sono de Beleza da Princesa Cosmos",
     "effectText": "O nome deste card torna-se \"Brincadeira da Princesa Cosmos\" enquanto estiver na mão ou no Cemitério.\n[REQUISITO] Quando um duelista Invocar um monstro por Invocação-Normal, envie 1 card da sua mão para o Cemitério.\n[EFEITO] Destrua o monstro Invocado por Invocação-Normal. Depois, pode comprar 2 cards."
   },
   {
-    "id": 24289,
+    "id": 24283,
     "name": "Faíscas",
     "effectText": "[REQUISITO] Nenhum.\n[EFEITO] Cause 200 de dano ao seu oponente."
   },
   {
-    "id": 24290,
+    "id": 24284,
     "name": "Aramado do Covil",
     "effectText": "[REQUISITO] Quando o seu oponente Invocar um monstro por Invocação-Normal, coloque 1 monstro Inseto do seu Cemitério no fundo do Deck.\n[EFEITO] Destrua o monstro Invocado por Invocação-Normal."
   },
   {
-    "id": 24291,
+    "id": 24285,
     "name": "Reshef, o Ser das Trevas",
     "effectText": "[REQUISITO] Durante a sua Fase Principal em que este card foi Invocado por Invocação-Ritual, envie 1 Card de Magia da sua mão para o Cemitério.\n[EFEITO] Assuma o controlo de 1 monstro de Nível 8 ou menos com a face para cima no campo do seu oponente que não esteja no Modo Máximo, até à Fase Final. Neste turno, não pode ativar os efeitos desse monstro."
   },
   {
-    "id": 24296,
+    "id": 24290,
     "name": "Transam Linac",
     "effectText": "Lute pela Luz! Finalização Pura!"
+  },
+  {
+    "id": 24291,
+    "name": "Transam Prime Nova Blindada",
+    "effectText": "Pode Invocar este card por Invocação-Tributo em Posição de Ataque ao oferecer 1 ou 3 monstros como Tributo. Se ofereceu 1 monstro desta forma, o ATK original deste card torna-se 1800.\n[REQUISITO] Nenhum.\n[EFEITO CONTÍNUO] Se este card foi Invocado por Invocação-Normal oferecendo 3 monstros como Tributo, ganha ATK igual à [soma dos Níveis originais dos monstros oferecidos como Tributo para a sua Invocação-Normal] x 100."
   },
   {
     "id": 24317,
@@ -265,6 +270,31 @@
     "effectText": "[REQUISITO] Durante o turno em que você Invocou este card por Invocação-Normal, envie o card do topo do seu Deck para o Cemitério.\n[EFEITO] Até o final do próximo turno do seu oponente, nenhum duelista sofre dano de batalha de batalhas envolvendo este card. Além disso, se seu oponente ativou um Card de Armadilha neste turno, você pode Baixar 1 Card de Armadilha não Lendário de qualquer Cemitério na sua Zona de Magias & Armadilhas. Se isso acontecer, você só pode declarar 1 ataque neste turno."
   },
   {
+    "id": 24471,
+    "name": "Amy Mad Rare",
+    "effectText": "[REQUISITO] Envie o card do topo do seu Deck para o Cemitério.\n[EFEITO] Aumente ou diminua entre 1 e 3 o Nível de 1 monstro de Nível 4 ou mais com a face para cima no campo até ao final deste turno. Depois, pode adicionar 1 \"Beeko Mad Rare\" do seu Cemitério à sua mão. Até ao final deste turno, não pode Invocar monstros por Invocação-Especial nem ativar o efeito de \"Amy Mad Rare\"."
+  },
+  {
+    "id": 24472,
+    "name": "Beeko Mad Rare",
+    "effectText": "[REQUISITO] Envie o card do topo do seu Deck para o Cemitério.\n[EFEITO] Aumente ou diminua entre 1 e 3 o Nível de 1 monstro de Nível 4 ou mais com a face para cima no campo até ao final deste turno. Depois, pode adicionar 1 \"Amy Mad Rare\" do seu Cemitério à sua mão. Até ao final deste turno, não pode Invocar monstros por Invocação-Especial nem ativar o efeito de \"Beeko Mad Rare\"."
+  },
+  {
+    "id": 24473,
+    "name": "Dragão Alado do Caos",
+    "effectText": "[REQUISITO] Durante a sua Fase Principal em que Invocou este card por Invocação-Normal ou Especial.\n[EFEITO] Baixe 1 \"Ritual de Magia Negra\" do seu Cemitério na sua Zona de Magias e Armadilhas. Se ainda não comprou um card durante esta Fase Principal, também pode comprar 1 card."
+  },
+  {
+    "id": 24474,
+    "name": "Dinamajesty Dino Dynakaiser",
+    "effectText": "Pode Invocar este card por Invocação-Tributo em Posição de Ataque ao oferecer 1 monstro Dinossauro como Tributo.\n[REQUISITO] Envie o card do topo do seu Deck para o Cemitério.\n[EFEITO] Faça com que 1 monstro com a face para cima no campo perca 800 ATK até ao final deste turno. Depois, pode adicionar 1 Monstro Máximo do Tipo Dinossauro do seu Cemitério à sua mão."
+  },
+  {
+    "id": 24475,
+    "name": "Invocação Sacrificial",
+    "effectText": "[REQUISITO] Envie 1 monstro com a face para cima com 1600 ou mais ATK do seu campo para o Cemitério.\n[EFEITO] Invoque por Invocação-Especial 1 Monstro de Efeito da sua mão com a face para cima no seu campo. Se você enviou um Monstro de Efeito cujo Nível original é 7 ou maior para o Cemitério para cumprir o requisito, o monstro Invocado por Invocação-Especial por este efeito pode atacar monstros até 2 vezes neste turno."
+  },
+  {
     "id": 24476,
     "name": "Paletta, a Pintora com os Pés",
     "effectText": "[REQUISITO] Nenhum\n[EFEITO] Retire os 3 cards do fundo do seu Deck e revele-os a ambos os jogadores. Pode enviar 1 monstro entre eles para o Cemitério. Baralhe os cards restantes no Deck. Se enviou um monstro para o Cemitério, depois pode fazer com que o Atributo e o Tipo de 1 monstro com a face para cima no campo do seu oponente se tornem os do monstro enviado para o Cemitério por este efeito até ao final do próximo turno do seu oponente."
@@ -273,11 +303,6 @@
     "id": 24477,
     "name": "Génio da Árvore Morta",
     "effectText": "[REQUISITO] Envie o card do topo do seu Deck para o Cemitério.\n[EFEITO] Equipe este card a 1 monstro com a face para cima no seu campo que não esteja equipado com \"Génio da Árvore Morta\", como um Card de Magia de Equipamento com o seguinte efeito. Depois, ganhe 500 PV.\n● O monstro equipado no seu campo e os monstros com a face para cima no campo do seu oponente perdem ATK igual ao Nível original do monstro equipado x 100."
-  },
-  {
-    "id": 24917,
-    "name": "Transam Prime Nova Blindada",
-    "effectText": "Pode Invocar este card por Invocação-Tributo em Posição de Ataque ao oferecer 1 ou 3 monstros como Tributo. Se ofereceu 1 monstro desta forma, o ATK original deste card torna-se 1800.\n[REQUISITO] Nenhum.\n[EFEITO CONTÍNUO] Se este card foi Invocado por Invocação-Normal oferecendo 3 monstros como Tributo, ganha ATK igual à [soma dos Níveis originais dos monstros oferecidos como Tributo para a sua Invocação-Normal] x 100."
   },
   {
     "id": 25019,
@@ -353,30 +378,5 @@
     "id": 120313061,
     "name": "Parceiro Eterno",
     "effectText": "[REQUISITO] Tem um card na sua Zona do Campo ou um Card de Magia de Campo no seu Cemitério.\n[EFEITO] Invoque por Invocação-Ritual 1 monstro Galáxia de TERRA, embaralhando no Deck, como matéria, monstros do Cemitério do seu oponente cuja soma dos Níveis seja igual ou superior ao Nível do monstro que Invocar por Invocação-Ritual. Não pode usar monstros em excesso como matéria. Neste turno, só pode atacar com monstros Galáxia de TERRA."
-  },
-  {
-    "id": 120315001,
-    "name": "Amy Mad Rare",
-    "effectText": "[REQUISITO] Envie o card do topo do seu Deck para o Cemitério.\n[EFEITO] Aumente ou diminua entre 1 e 3 o Nível de 1 monstro de Nível 4 ou mais com a face para cima no campo até ao final deste turno. Depois, pode adicionar 1 \"Beeko Mad Rare\" do seu Cemitério à sua mão. Até ao final deste turno, não pode Invocar monstros por Invocação-Especial nem ativar o efeito de \"Amy Mad Rare\"."
-  },
-  {
-    "id": 120315002,
-    "name": "Beeko Mad Rare",
-    "effectText": "[REQUISITO] Envie o card do topo do seu Deck para o Cemitério.\n[EFEITO] Aumente ou diminua entre 1 e 3 o Nível de 1 monstro de Nível 4 ou mais com a face para cima no campo até ao final deste turno. Depois, pode adicionar 1 \"Amy Mad Rare\" do seu Cemitério à sua mão. Até ao final deste turno, não pode Invocar monstros por Invocação-Especial nem ativar o efeito de \"Beeko Mad Rare\"."
-  },
-  {
-    "id": 120315003,
-    "name": "Dragão Alado do Caos",
-    "effectText": "[REQUISITO] Durante a sua Fase Principal em que Invocou este card por Invocação-Normal ou Especial.\n[EFEITO] Baixe 1 \"Ritual de Magia Negra\" do seu Cemitério na sua Zona de Magias e Armadilhas. Se ainda não comprou um card durante esta Fase Principal, também pode comprar 1 card."
-  },
-  {
-    "id": 120315004,
-    "name": "Dinamajesty Dino Dynakaiser",
-    "effectText": "Pode Invocar este card por Invocação-Tributo em Posição de Ataque ao oferecer 1 monstro Dinossauro como Tributo.\n[REQUISITO] Envie o card do topo do seu Deck para o Cemitério.\n[EFEITO] Faça com que 1 monstro com a face para cima no campo perca 800 ATK até ao final deste turno. Depois, pode adicionar 1 Monstro Máximo do Tipo Dinossauro do seu Cemitério à sua mão."
-  },
-  {
-    "id": 120315005,
-    "name": "Invocação Sacrificial",
-    "effectText": "[REQUISITO] Envie 1 monstro com a face para cima com 1600 ou mais ATK do seu campo para o Cemitério.\n[EFEITO] Invoque por Invocação-Especial 1 Monstro de Efeito da sua mão com a face para cima no seu campo. Se você enviou um Monstro de Efeito cujo Nível original é 7 ou maior para o Cemitério para cumprir o requisito, o monstro Invocado por Invocação-Especial por este efeito pode atacar monstros até 2 vezes neste turno."
   }
 ]

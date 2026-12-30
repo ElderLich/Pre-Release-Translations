@@ -225,34 +225,39 @@
     "effectText": "[BEDINGUNG] Falls du 5 oder mehr Monster in deinem Friedhof hast, lege 1 Monster von deiner Hand auf den Friedhof.\n[EFFEKT] Zerstöre 1 offenes Monster der Stufe 8 oder niedriger auf der Spielfeldseite deines Gegners. In diesem Spielzug kannst du diese offene Karte nicht als Tribut für eine Tributbeschwörung anbieten."
   },
   {
-    "id": 24277,
+    "id": 24271,
     "name": "Prinzessin Cosmos der Trickster",
     "effectText": "[BEDINGUNG] Während deiner Main Phase, in der diese Karte als Normal- oder Spezialbeschwörung beschworen wurde.\n[EFFEKT] Zerstöre bis zu 3 Monster auf deiner Spielfeldseite. Danach kannst du 1 Galaxie-Monster mit 1900 oder 2600 DEF als Fusionsbeschwörung beschwören, indem du bis zu 9 Galaxie-Monster von deinem Friedhof als Material ins Deck mischst. In diesem Spielzug kannst du den Effekt von \"Prinzessin Cosmos der Trickster\" nicht aktivieren."
   },
   {
-    "id": 24281,
+    "id": 24275,
     "name": "Princess Cosmos Schönheitsschlaf",
     "effectText": "Der Name dieser Karte wird zu \"Der Scherz der Cosmos Princess\", solange sie sich in der Hand oder im Friedhof befindet.\n[BEDINGUNG] Wenn ein Spieler ein Monster als Normalbeschwörung beschwört, lege 1 Karte von deiner Hand auf den Friedhof.\n[EFFEKT] Zerstöre jenes als Normalbeschwörung beschworene Monster. Danach kannst du 2 Karten ziehen."
   },
   {
-    "id": 24289,
+    "id": 24283,
     "name": "Funken",
     "effectText": "[BEDINGUNG] Keine\n[EFFEKT] Füge deinem Gegner 200 Schaden zu."
   },
   {
-    "id": 24290,
+    "id": 24284,
     "name": "Gesponnener Faden",
     "effectText": "[BEDINGUNG] Wenn dein Gegner ein Monster als Normalbeschwörung beschwört, lege 1 Insekt-Monster von deinem Friedhof unter dein Deck.\n[EFFEKT] Zerstöre jenes als Normalbeschwörung beschworene Monster."
   },
   {
-    "id": 24291,
+    "id": 24285,
     "name": "Reshef, die Finstere Existenz",
     "effectText": "[BEDINGUNG] Während deiner Main Phase, in der diese Karte als Ritualbeschwörung beschworen wurde, lege 1 Zauberkarte von deiner Hand auf den Friedhof.\n[EFFEKT] Übernimm bis zur End Phase die Kontrolle über 1 offenes Monster der Stufe 8 oder niedriger auf der gegnerischen Spielfeldseite, das sich nicht im Maximum-Modus befindet. In diesem Spielzug kannst du die Effekte jenes Monsters nicht aktivieren."
   },
   {
-    "id": 24296,
+    "id": 24290,
     "name": "Transam Linac",
     "effectText": "Kämpfe für das Licht! Reiner Abschluss!"
+  },
+  {
+    "id": 24291,
+    "name": "Transam Prime Armor Nova",
+    "effectText": "Du kannst diese Karte als Tributbeschwörung in Angriffsposition beschwören, indem du 1 oder 3 Monster als Tribut anbietest. Falls du auf diese Art 1 Monster als Tribut angeboten hast, werden ihre Grund-ATK zu 1800.\n[BEDINGUNG] Keine\n[DAUEREFFEKT] Falls diese Karte als Normalbeschwörung beschworen wurde, indem du 3 Monster als Tribut angeboten hast, erhält sie ATK in Höhe der gemeinsamen Grund-Stufen jener Monster × 100."
   },
   {
     "id": 24317,
@@ -265,6 +270,31 @@
     "effectText": "[BEDINGUNG] Lege in dem Spielzug, in dem du diese Karte als Normalbeschwörung beschworen hast, die oberste Karte deines Decks auf den Friedhof.\n[EFFEKT] Bis zum Ende des nächsten Spielzugs deines Gegners erhält kein Spieler Kampfschaden aus Kämpfen mit dieser Karte. Falls dein Gegner in diesem Spielzug eine Fallenkarte aktiviert hat, kannst du zusätzlich 1 Fallenkarte, die keine Legendenkarte ist, von einem beliebigen Friedhof in deine Zauber- & Fallenzone setzen. Falls du dies tust, kannst du in diesem Spielzug nur 1 Angriff deklarieren."
   },
   {
+    "id": 24471,
+    "name": "Mad Rare Amy",
+    "effectText": "[BEDINGUNG] Lege die oberste Karte deines Decks auf den Friedhof.\n[EFFEKT] Erhöhe oder verringere die Stufe von 1 offenen Monster der Stufe 4 oder höher auf einer beliebigen Spielfeldseite bis zum Ende dieses Spielzugs um 1 bis 3. Danach kannst du deiner Hand 1 \"Mad Rare Beeko\" von deinem Friedhof hinzufügen. Nach der Aktivierung dieses Effekts kannst du bis zum Ende dieses Spielzugs keine Monster als Spezialbeschwörung beschwören und den Effekt von \"Mad Rare Amy\" nicht aktivieren."
+  },
+  {
+    "id": 24472,
+    "name": "Mad Rare Beeko",
+    "effectText": "[BEDINGUNG] Lege die oberste Karte deines Decks auf den Friedhof.\n[EFFEKT] Erhöhe oder verringere die Stufe von 1 offenen Monster der Stufe 4 oder höher auf einer beliebigen Spielfeldseite bis zum Ende dieses Spielzugs um 1 bis 3. Danach kannst du deiner Hand 1 \"Mad Rare Amy\" von deinem Friedhof hinzufügen. Nach der Aktivierung dieses Effekts kannst du bis zum Ende dieses Spielzugs keine Monster als Spezialbeschwörung beschwören und den Effekt von \"Mad Rare Beeko\" nicht aktivieren."
+  },
+  {
+    "id": 24473,
+    "name": "Geflügelter Drache des Chaos",
+    "effectText": "[BEDINGUNG] Während deiner Main Phase, in der du diese Karte als Normal- oder Spezialbeschwörung beschworen hast.\n[EFFEKT] Setze 1 \"Schwarzes magisches Ritual\" von deinem Friedhof in deine Zauber- und Fallenzone. Falls du während dieser Main Phase noch keine Karte gezogen hast, kannst du dann 1 Karte ziehen."
+  },
+  {
+    "id": 24474,
+    "name": "Dynamajesty Dino Dynakaiser",
+    "effectText": "Du kannst diese Karte als Tributbeschwörung in Angriffsposition beschwören, indem du 1 Dinosaurier-Monster als Tribut anbietest.\n[BEDINGUNG] Lege die oberste Karte deines Decks auf den Friedhof.\n[EFFEKT] Lasse 1 offenes Monster auf dem Spielfeld bis zum Ende dieses Spielzugs 800 ATK verlieren. Danach kannst du deiner Hand 1 Dinosaurier-Maximum-Monster von deinem Friedhof hinzufügen."
+  },
+  {
+    "id": 24475,
+    "name": "Opferbeschwörung",
+    "effectText": "[BEDINGUNG] Lege 1 offenes Monster mit 1600 oder mehr ATK von deiner Spielfeldseite auf den Friedhof.\n[EFFEKT] Beschwöre 1 Effektmonster als Spezialbeschwörung von deiner Hand offen auf deine Spielfeldseite. Falls du ein Effektmonster mit einer Grund-Stufe von 7 oder höher auf den Friedhof gelegt hast, um die Bedingung zu erfüllen, kann das durch diesen Effekt als Spezialbeschwörung beschworene Monster in diesem Spielzug bis zu 2 Angriffe auf Monster durchführen."
+  },
+  {
     "id": 24476,
     "name": "Paletta die Fußmalerin",
     "effectText": "[BEDINGUNG] Keine\n[EFFEKT] Nimm die untersten 3 Karten deines Decks und zeige sie beiden Spielern. Du kannst 1 Monster darunter auf den Friedhof legen. Mische die übrigen Karten ins Deck. Falls du ein Monster auf den Friedhof gelegt hast, kannst du dann die Eigenschaft und den Typ von 1 offenen Monster auf der Spielfeldseite deines Gegners bis zum Ende des nächsten Spielzugs deines Gegners zur Eigenschaft und zum Typ des Monsters werden lassen, das durch diesen Effekt auf den Friedhof gelegt wurde."
@@ -273,11 +303,6 @@
     "id": 24477,
     "name": "Dschinn des toten Baums",
     "effectText": "[BEDINGUNG] Lege die oberste Karte deines Decks auf den Friedhof.\n[EFFEKT] Rüste 1 offenes Monster auf deiner Spielfeldseite, das nicht mit \"Dschinn des toten Baums\" ausgerüstet ist, mit dieser Karte als Ausrüstungszauberkarte mit dem folgenden Effekt aus. Dann erhältst du 500 LP.\n● Das ausgerüstete Monster auf deiner Spielfeldseite und offene Monster auf der Spielfeldseite deines Gegners verlieren ATK in Höhe der Grund-Stufe des ausgerüsteten Monsters x 100."
-  },
-  {
-    "id": 24917,
-    "name": "Transam Prime Armor Nova",
-    "effectText": "Du kannst diese Karte als Tributbeschwörung in Angriffsposition beschwören, indem du 1 oder 3 Monster als Tribut anbietest. Falls du auf diese Art 1 Monster als Tribut angeboten hast, werden ihre Grund-ATK zu 1800.\n[BEDINGUNG] Keine\n[DAUEREFFEKT] Falls diese Karte als Normalbeschwörung beschworen wurde, indem du 3 Monster als Tribut angeboten hast, erhält sie ATK in Höhe der gemeinsamen Grund-Stufen jener Monster × 100."
   },
   {
     "id": 25019,
@@ -353,30 +378,5 @@
     "id": 120313061,
     "name": "Ewiger Partner",
     "effectText": "[BEDINGUNG] Du hast eine Karte in deiner Spielfeldzone oder eine Spielfeldzauberkarte in deinem Friedhof.\n[EFFEKT] Beschwöre 1 ERDE Galaxie-Monster als Ritualbeschwörung, indem du Monster vom Friedhof deines Gegners als Material ins Deck mischst, deren gemeinsame Stufe größer oder gleich der Stufe des Monsters ist, das du als Ritualbeschwörung beschwörst. Du kannst keine überzähligen Monster als Material verwenden. In diesem Spielzug kannst du nur mit ERDE Galaxie-Monstern angreifen."
-  },
-  {
-    "id": 120315001,
-    "name": "Mad Rare Amy",
-    "effectText": "[BEDINGUNG] Lege die oberste Karte deines Decks auf den Friedhof.\n[EFFEKT] Erhöhe oder verringere die Stufe von 1 offenen Monster der Stufe 4 oder höher auf einer beliebigen Spielfeldseite bis zum Ende dieses Spielzugs um 1 bis 3. Danach kannst du deiner Hand 1 \"Mad Rare Beeko\" von deinem Friedhof hinzufügen. Nach der Aktivierung dieses Effekts kannst du bis zum Ende dieses Spielzugs keine Monster als Spezialbeschwörung beschwören und den Effekt von \"Mad Rare Amy\" nicht aktivieren."
-  },
-  {
-    "id": 120315002,
-    "name": "Mad Rare Beeko",
-    "effectText": "[BEDINGUNG] Lege die oberste Karte deines Decks auf den Friedhof.\n[EFFEKT] Erhöhe oder verringere die Stufe von 1 offenen Monster der Stufe 4 oder höher auf einer beliebigen Spielfeldseite bis zum Ende dieses Spielzugs um 1 bis 3. Danach kannst du deiner Hand 1 \"Mad Rare Amy\" von deinem Friedhof hinzufügen. Nach der Aktivierung dieses Effekts kannst du bis zum Ende dieses Spielzugs keine Monster als Spezialbeschwörung beschwören und den Effekt von \"Mad Rare Beeko\" nicht aktivieren."
-  },
-  {
-    "id": 120315003,
-    "name": "Geflügelter Drache des Chaos",
-    "effectText": "[BEDINGUNG] Während deiner Main Phase, in der du diese Karte als Normal- oder Spezialbeschwörung beschworen hast.\n[EFFEKT] Setze 1 \"Schwarzes magisches Ritual\" von deinem Friedhof in deine Zauber- und Fallenzone. Falls du während dieser Main Phase noch keine Karte gezogen hast, kannst du dann 1 Karte ziehen."
-  },
-  {
-    "id": 120315004,
-    "name": "Dynamajesty Dino Dynakaiser",
-    "effectText": "Du kannst diese Karte als Tributbeschwörung in Angriffsposition beschwören, indem du 1 Dinosaurier-Monster als Tribut anbietest.\n[BEDINGUNG] Lege die oberste Karte deines Decks auf den Friedhof.\n[EFFEKT] Lasse 1 offenes Monster auf dem Spielfeld bis zum Ende dieses Spielzugs 800 ATK verlieren. Danach kannst du deiner Hand 1 Dinosaurier-Maximum-Monster von deinem Friedhof hinzufügen."
-  },
-  {
-    "id": 120315005,
-    "name": "Opferbeschwörung",
-    "effectText": "[BEDINGUNG] Lege 1 offenes Monster mit 1600 oder mehr ATK von deiner Spielfeldseite auf den Friedhof.\n[EFFEKT] Beschwöre 1 Effektmonster als Spezialbeschwörung von deiner Hand offen auf deine Spielfeldseite. Falls du ein Effektmonster mit einer Grund-Stufe von 7 oder höher auf den Friedhof gelegt hast, um die Bedingung zu erfüllen, kann das durch diesen Effekt als Spezialbeschwörung beschworene Monster in diesem Spielzug bis zu 2 Angriffe auf Monster durchführen."
   }
 ]
