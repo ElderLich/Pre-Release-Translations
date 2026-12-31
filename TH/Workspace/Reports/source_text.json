@@ -1,8 +1,8 @@
 {
   "language": "en",
   "mode": "refresh",
-  "candidates": 117,
-  "matched": 117,
+  "candidates": 118,
+  "matched": 118,
   "unmatched_ids": [
     101308115,
     101308116,
@@ -510,6 +510,10 @@
     "101308077": {
       "set_code": "PASO-JP077",
       "source": "https://yugipedia.com/wiki/Reindsurm_Tribute"
+    },
+    "101308080": {
+      "set_code": "PASO-JP080",
+      "source": "https://yugipedia.com/wiki/Evil-Vanquishing_Spiritualism"
     }
   }
 }
