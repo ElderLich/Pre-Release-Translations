@@ -3,16 +3,25 @@
   "mode": "fill",
   "candidates": 3,
   "matched": 3,
-  "unmatched_ids": [],
-  "unresolved": [],
+  "unmatched_ids": [
+    101308070
+  ],
+  "unresolved": [
+    {
+      "id": 101308070,
+      "name": "一二三祝词",
+      "set_code": null,
+      "reason": "No printed set code mapping"
+    }
+  ],
   "matches": {
     "100270002": {
       "set_code": "TFGX-JP002",
       "source": "https://ocg-card.com/list/tfgx/"
     },
-    "100275004": {
-      "set_code": "MVB1-JP004",
-      "source": "https://ocg-card.com/list/mvb1/"
+    "101308025": {
+      "set_code": "PASO-JP025",
+      "source": "https://ocg-card.com/list/paso/"
     },
     "101308051": {
       "set_code": "PASO-JP051",
