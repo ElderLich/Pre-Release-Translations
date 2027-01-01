@@ -1,5 +1,17 @@
 [
   {
+    "name": "一二三祝词",
+    "desc": "①：场上的这张卡1回合只有1次不会被效果破坏。\r\n②：双方玩家1回合1次，在自身的主要阶段1·2开始时宣言1个卡名才能发动。掷3次骰子，根据出现数目的组合适用以下效果。\r\n●1·2·3：自己的基本分变成一半。\r\n●4·5·6：自己的基本分变成2倍。\r\n●全部相同：自己抽3张。全部是1的场合，作为代替让自己抽5张。\r\n●2个相同：从卡组把宣言的1张卡加入手卡。\r\n●那以外：变成这个回合的结束阶段。",
+    "overallString": "[Zauber|Spielfeld]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308070.jpg?version=19.7"
+  },
+  {
+    "name": "练切君～冬之味觉“椿”～",
+    "desc": "这个卡名的③的效果1回合只能使用1次。\r\n①：这张卡反转的场合才能发动。对方场上的守备表示怪兽全部破坏。\r\n②：只要这张卡在怪兽区域存在，可以攻击的对方怪兽必须进行攻击，自己的反转怪兽1回合各有1次不会被战斗破坏。\r\n③：这张卡被送去墓地的场合才能发动。自己手卡·场上的1只反转怪兽解放，这张卡以表侧攻击表示或里侧守备表示特殊召唤。",
+    "overallString": "[Monster|Effekt|Flipp] Pflanze/Wind  [★7] 2800/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308025.jpg?version=19.7"
+  },
+  {
     "name": "Spiritismus gegen das Böse",
     "desc": "Während der Main Phase oder Battle Phase deines Gegners, wenn dein Gegner eine Zauber-/Fallenkarte oder einen Monstereffekt aktiviert, die oder der einen Effekt enthält, der ein oder mehr Monster als Spezialbeschwörung beschwört: Annulliere die Aktivierung, dann, falls du ein als Normalbeschwörung beschworenes/gesetztes Monster kontrollierst oder dein Gegner in diesem Spielzug kein Monster als Normalbeschwörung beschworen/gesetzt hat, kannst du diesen Effekt ausführen.\n● Verbanne alle als Spezialbeschwörung beschworenen Monster, die dein Gegner kontrolliert, zusätzlich kann dein Gegner in diesem Spielzug 2 Normalbeschwörungen/Setzen durchführen, nicht nur 1.\nDu kannst nur 1 „Spiritismus gegen das Böse“ pro Spielzug aktivieren.",
     "overallString": "[Falle|Konterfallen]",
@@ -324,36 +336,6 @@
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308054.jpg?version=19.7"
   },
   {
-    "name": "Donnergeschoss",
-    "desc": "Du kannst nur 1 „Donnergeschoss“ kontrollieren. Wenn diese Karte aufgelöst wird, kannst du deiner Hand 1 „Slifer der Himmelsdrache“ von deinem Friedhof hinzufügen. Dein Gegner kann als Reaktion auf die Aktivierung der Effekte deines „Slifer der Himmelsdrache“ keine Monstereffekte aktivieren. Falls du einen Effekt von „Slifer der Himmelsdrache“ aktivierst, solange diese Karte bereits offen in der Zauber- & Fallenzone liegt (außer während des Damage Steps): Du kannst 1 offenes Monster wählen, das dein Gegner kontrolliert; annulliere seine Effekte und falls du dies tust, zerstöre es.",
-    "overallString": "[Falle|Permanente]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100264006.jpg?version=19.7"
-  },
-  {
-    "name": "Die drei Himmelssprenger-Musketiere des Götterrufs",
-    "desc": "Diese Karte kann für die Tributbeschwörung von „Slifer der Himmelsdrache“ als 3 Tribute behandelt werden.\nDu kannst jeden der folgenden Effekte von „Die drei Himmelssprenger-Musketiere des Götterrufs“ nur einmal pro Spielzug verwenden.\nDu kannst diese Karte abwerfen; füge deiner Hand 1 „Slifer der Himmelsdrache“ oder 1 Zauber-/Fallenkarte, die ihn erwähnt, von deinem Deck hinzu.\nFalls sich diese Karte in deinem Friedhof befindet: Du kannst 1 „Slifer der Himmelsdrache“ in deiner Hand vorzeigen; beschwöre diese Karte als Spezialbeschwörung, aber verbanne sie, wenn sie das Spielfeld verlässt.",
-    "overallString": "[Monster|Effekt] Krieger/Licht  [★5] 1900/1000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100200300.jpg?version=19.7"
-  },
-  {
-    "name": "Hand des Gegenangriffs",
-    "desc": "Falls du „Slifer der Himmelsdrache“ kontrollierst: Ziehe 2 Karten. Während deiner Main Phase: Du kannst diese Karte von deinem Friedhof verbannen; füge deiner Hand 1 Zauber-/Fallenkarte, die „Slifer der Himmelsdrache“ erwähnt, von deinem Deck hinzu. Du kannst nur 1 Effekt von „Hand des Gegenangriffs“ pro Spielzug verwenden und in jenem Spielzug nur einmal.",
-    "overallString": "[Zauber|Schnell]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100264005.jpg?version=19.7"
-  },
-  {
-    "name": "Magierlehrling der Lampe",
-    "desc": "(Diese Karte wird immer als „Magistus“-Karte behandelt.)\nFalls du ein verbanntes Hexer-Monster oder Fusionsmonster hast, kannst du diese Karte als Spezialbeschwörung (von deiner Hand) beschwören. Du kannst „Magierlehrling der Lampe“ auf diese Art nur einmal pro Spielzug als Spezialbeschwörung beschwören. Falls ein oder mehr andere Hexer-Monster oder Fusionsmonster, die du kontrollierst, durch Kampf oder einen Karteneffekt zerstört würden, kannst du stattdessen 1 Zauberkarte von deiner Hand oder 1 offene Zauberkarte von deiner Spielfeldseite auf den Friedhof legen. Du kannst diesen Effekt von „Magierlehrling der Lampe“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Monster|Effekt] Hexer/Feuer  [★4] 200/200",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274201.jpg?version=19.7"
-  },
-  {
-    "name": "Magistus-Epistel",
-    "desc": "Aktiviere 1 dieser Effekte;\n● Füge deiner Hand 1 „Magistus“-, „Endymion“- oder „Hexwerker“-Zauber/Falle von deinem Deck hinzu, außer „Magistus-Epistel“.\n● Falls sich 4 oder mehr offene Zauberkarten auf dem Spielfeld befinden: Beschwöre 1 Hexer-Monster als Spezialbeschwörung von deinem Deck.\nDu kannst nur 1 „Magistus-Epistel“ pro Spielzug aktivieren. Du kannst in dem Spielzug, in dem du diese Karte aktivierst, keine Spezialbeschwörungen von der Hand, dem Deck oder dem Friedhof durchführen, außer von Hexer-Monstern.",
-    "overallString": "[Zauber]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274027.jpg?version=19.7"
-  },
-  {
     "name": "Nahar-Dex, Lenker der sieben Schwerter",
     "desc": "Falls du ein Monster kontrollierst und die gemeinsame Stufe der Effektmonster, die du kontrollierst, 7 oder niedriger ist: Du kannst diese Karte als Spezialbeschwörung von deiner Hand oder deinem Friedhof beschwören, aber verbanne sie, wenn sie das Spielfeld verlässt. Falls diese Karte als Normal- oder Spezialbeschwörung von der Hand beschworen wird: Du kannst so viele andere Monster auf dem Spielfeld, die eine Stufe haben, wie möglich zerstören und falls du dies tust, erhält diese Karte bis zum Ende dieses Spielzugs für jede zerstörte Karte 700 ATK. Du kannst jeden Effekt von „Nahar-Dex, Lenker der sieben Schwerter“ nur einmal pro Spielzug verwenden.",
     "overallString": "[Monster|Effekt] Drache/Finsternis  [★7] 2000/3000",
@@ -364,144 +346,6 @@
     "desc": "Kann nicht als Normalbeschwörung beschworen/gesetzt werden. Muss als Spezialbeschwörung (von deiner Hand) beschworen werden, solange die gemeinsamen ATK deiner verbannten Monster 4000 oder höher sind oder du 5 oder mehr verdeckte verbannte Karten hast. Du kannst „Weißhorn-Zerstörerdrache“ auf diese Art nur einmal pro Spielzug als Spezialbeschwörung beschwören. Wenn dein Gegner einen Monstereffekt oder eine Zauberkarte oder einen Zaubereffekt auf dem Spielfeld aktiviert (Schnelleffekt): Du kannst 1 Karte desselben Typs (Monster oder Zauber) von deinem Friedhof verbannen; annulliere die Aktivierung, dann erhält diese Karte 600 ATK. Du kannst diesen Effekt von „Weißhorn-Zerstörerdrache“ nur einmal pro Spielzug verwenden.",
     "overallString": "[Monster|Effekt|Spezialbeschwörung] Drache/Finsternis  [★10] 4000/1400",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308022.jpg?version=19.7"
-  },
-  {
-    "name": "Kubischer Vajra",
-    "desc": "Füge deiner Hand 1 Karte von deinem Deck hinzu, die einen Effekt hat, der Kubisch-Zählmarken legt, dann, falls du ein Monster hinzugefügt hast, füge deinem Gegner 800 Schaden zu. Du kannst diese Karte von deinem Friedhof verbannen; beschwöre 1 „Vijam der kubische Samen“ als Spezialbeschwörung von deinem Friedhof, dann kannst du 1 „Kubisch“-Fusionsmonster als Fusionsbeschwörung von deinem Extra Deck beschwören, indem du Monster von deiner Hand oder deiner Spielfeldseite als Material verwendest. Du kannst jeden Effekt von „Kubischer Vajra“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Zauber]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275004.jpg?version=19.7"
-  },
-  {
-    "name": "Hochgeschwindigkeits-Arie",
-    "desc": "Aktiviere 1 dieser Effekte, indem du 1 Karte von deiner Hand auf den Friedhof legst;\n● Wähle 1 Monster in einem beliebigen Friedhof; beschwöre es als Spezialbeschwörung auf deine Spielfeldseite.\n● Beschwöre 1 Fusionsmonster als Fusionsbeschwörung von deinem Extra Deck, indem du Monster von deiner Hand oder deiner Spielfeldseite als Material verwendest.\n● Beschwöre 1 Ritualmonster als Ritualbeschwörung von deiner Hand, indem du Monster von deiner Hand oder deiner Spielfeldseite als Tribut anbietest, deren gemeinsame Stufe größer oder gleich seiner Stufe ist.",
-    "overallString": "[Falle]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275009.jpg?version=19.7"
-  },
-  {
-    "name": "Palladiumorakel Mahad der Illusion",
-    "desc": "Falls du ein verbanntes LICHT oder FINSTERNIS Monster hast, kannst du diese Karte als Spezialbeschwörung (von deiner Hand) beschwören. Du kannst „Palladiumorakel Mahad der Illusion“ auf diese Art nur einmal pro Spielzug als Spezialbeschwörung beschwören. Die Grund-ATK dieser Karte werden verdoppelt, solange sich ein FINSTERNIS Monster auf dem Spielfeld befindet. Falls diese Karte ein Monster durch Kampf zerstört und du „Dunkler Magier“ kontrollierst oder er sich in deinem Friedhof befindet: Füge deinem Gegner Schaden in Höhe der Grund-ATK des zerstörten Monsters zu.",
-    "overallString": "[Monster|Effekt] Hexer/Licht  [★7] 2500/2100",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275003.jpg?version=19.7"
-  },
-  {
-    "name": "Regenbogenspinne",
-    "desc": "Falls diese Karte als Normalbeschwörung beschworen wird: Du kannst 1 Insekt-Monster der Stufe 4 als Spezialbeschwörung von deiner Hand oder deinem Friedhof beschwören. Du kannst diese Karte von deinem Friedhof verbannen und dann 1 Insekt-Xyz-Monster wählen, das du kontrollierst; hänge 1 Material von jenem Monster, das du kontrollierst, ab und falls du dies tust, beschwöre 1 „Nummer“-Monster, dessen Rang 1 höher ist als der jenes Monsters, als Spezialbeschwörung von deinem Extra Deck, indem du es als Material verwendest (dies wird als Xyz-Beschwörung behandelt und sein Material wird an das beschworene Monster angehängt), zusätzlich kannst du für den Rest dieses Spielzugs keine Monster als Spezialbeschwörung beschwören. Du kannst jeden Effekt von „Regenbogenspinne“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Monster|Effekt] Insekt/Licht  [★4] 1700/0",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278012.jpg?version=19.7"
-  },
-  {
-    "name": "Käferwächter",
-    "desc": "Falls diese Karte als Normalbeschwörung beschworen oder aufgedeckt wird: Du kannst 1 Monster im Friedhof deines Gegners wählen; beschwöre es als Spezialbeschwörung in die Verteidigungsposition auf deine Spielfeldseite, aber seine Effekte werden annulliert, zusätzlich wird es zu einem Insekt-Monster. Falls diese Karte auf den Friedhof gelegt wird und du keine offenen Monster kontrollierst, außer Insekt-Monstern: Du kannst 1 offenes Monster auf dem Spielfeld bis zur End Phase verbannen. Du kannst jeden Effekt von „Käferwächter“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Monster|Effekt] Insekt/Erde  [★4] 0/2000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278013.jpg?version=19.7"
-  },
-  {
-    "name": "Spinne frisst Spinne",
-    "desc": "Biete 1 Insekt-Monster von deiner Hand oder deiner Spielfeldseite als Tribut an; erhöhe die Stufen aller Insekt-Monster, die du derzeit kontrollierst, um die Stufe, die das als Tribut angebotene Monster hatte, dann kannst du deiner Hand 1 Insekt-Monster von deinem Deck hinzufügen, das dieselbe Stufe wie ein Insekt-Monster hat, das du kontrollierst. Du kannst diese Karte von deinem Friedhof verbannen und 1 Insekt-Monster als Tribut anbieten; ziehe 1 Karte. Du kannst jeden Effekt von „Spinne frisst Spinne“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Zauber]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278014.jpg?version=19.7"
-  },
-  {
-    "name": "Nulltor der Leere",
-    "desc": "Überspringe deine nächste Draw Phase. Wenn ein Monster deines Gegners mit ATK größer oder gleich deinen LP einen direkten Angriff deklariert und du keine Karten in deiner Hand hast: Du kannst diese Karte von deinem Friedhof verbannen; annulliere den Angriff und falls du dies tust, beschwöre 1 „Ogerdrache der Leere“-Monster als Spezialbeschwörung von deinem Extra Deck (dies wird als Synchrobeschwörung behandelt). Solange es offen in der Monsterzone liegt, erhältst du keinen Schaden. Wenn es das Spielfeld verlässt, erhältst du 4000 Schaden.",
-    "overallString": "[Falle]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278011.jpg?version=19.7"
-  },
-  {
-    "name": "Weißer Wohlstand",
-    "desc": "Beschwöre bis zu 2 WASSER Monster der Stufe 4 oder niedriger als Spezialbeschwörung von deiner Hand, dann, falls du 2 oder mehr Monster mit demselben Namen kontrollierst, kannst du 1 von ihnen als Empfänger behandeln. Falls ein oder mehr WASSER Monster als Spezialbeschwörung von deinem Friedhof beschworen werden, solange sich diese Karte in deinem Friedhof befindet, und du ein anderes Monster mit demselben Namen wie eines von ihnen kontrollierst oder sich eines in deinem Friedhof befindet: Du kannst diese Karte von deinem Friedhof verbannen; ziehe 2 Karten. Du kannst jeden Effekt von „Weißer Wohlstand“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Zauber]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278015.jpg?version=19.7"
-  },
-  {
-    "name": "Weißer Albtraum",
-    "desc": "Deine WASSER Monster mit 3000 oder mehr ATK können während jeder Battle Phase bis zu 2 Angriffe gegen Monster durchführen. Du kannst jeden der folgenden Effekte von „Weißer Albtraum“ nur einmal pro Spielzug verwenden. Du kannst eine beliebige Anzahl WASSER Monster von deiner Hand auf den Friedhof legen; WASSER Monster, die du kontrollierst, erhalten für den Rest dieses Spielzugs für jedes so auf den Friedhof gelegte Monster 500 ATK. Falls diese Karte auf den Friedhof gelegt wird: Du kannst 1 WASSER Monster als Spezialbeschwörung von deinem Friedhof in die Verteidigungsposition beschwören und falls du dies tust, wird es als Empfänger behandelt.",
-    "overallString": "[Zauber|Permanente]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278016.jpg?version=19.7"
-  },
-  {
-    "name": "Ewig infernaler Speerträger",
-    "desc": "Erhält 800 ATK, solange du keine Karten in deiner Hand hast. Du kannst jeden der folgenden Effekte von „Ewig infernaler Speerträger“ nur einmal pro Spielzug verwenden. Falls diese Karte als Normalbeschwörung beschworen wird: Du kannst 1 „Ewig infernal“-Monster mit 0 ATK als Spezialbeschwörung von deinem Deck beschwören, zusätzlich kannst du für den Rest dieses Spielzugs keine Spezialbeschwörungen vom Extra Deck durchführen, außer von Synchromonstern. Du kannst diese Karte und 1 andere „Ewig infernal“-Karte von deinem Friedhof verbannen; lege 1 „Leere“-Zauber/Falle von deinem Deck auf den Friedhof.",
-    "overallString": "[Monster|Effekt] Unterweltler/Finsternis  [★3] 1100/0",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278008.jpg?version=19.7"
-  },
-  {
-    "name": "Ewig infernaler Schildträger",
-    "desc": "Erhält 800 DEF, solange du keine Karten in deiner Hand hast. Du kannst jeden der folgenden Effekte von „Ewig infernaler Schildträger“ nur einmal pro Spielzug verwenden. Falls diese Karte als Normalbeschwörung beschworen wird: Du kannst 1 „Ewig infernal“-Monster mit 0 DEF als Spezialbeschwörung von deiner Hand oder deinem Friedhof beschwören, zusätzlich kannst du für den Rest dieses Spielzugs keine Spezialbeschwörungen vom Extra Deck durchführen, außer von Synchromonstern. Du kannst diese Karte von deinem Friedhof verbannen; füge deiner Hand 1 „Ewig infernal“-Monster der Stufe 5 oder höher von deinem Deck oder deinem Friedhof hinzu.",
-    "overallString": "[Monster|Effekt] Unterweltler/Finsternis  [★3] 0/1100",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278009.jpg?version=19.7"
-  },
-  {
-    "name": "Ogerdrache der Leere – Null",
-    "desc": "1 FINSTERNIS Empfänger + 2+ Nicht-Empfänger-Monster\nKann nicht durch Karteneffekte zerstört werden, solange sich ein FINSTERNIS Monster mit 0 ATK oder DEF in deinem Friedhof befindet. Du kannst jeden der folgenden Effekte von „Ogerdrache der Leere – Null“ nur einmal pro Spielzug verwenden. Falls diese Karte als Synchrobeschwörung beschworen wird: Du kannst 1 „Ewig infernal“-Monster von deinem Deck auf den Friedhof legen. Wenn dein Gegner eine Karte oder einen Effekt aktiviert und du keine Karten in deiner Hand hast (Schnelleffekt): Du kannst die Aktivierung annullieren und falls du dies tust, zerstöre jene Karte und falls du dies tust, erhält diese Karte 500 ATK.",
-    "overallString": "[Monster|Effekt|Synchro] Drache/Finsternis  [★8] 3000/3000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278010.jpg?version=19.7"
-  },
-  {
-    "name": "Weiße Verteidigungslinie",
-    "desc": "Falls du ein WASSER Monster kontrollierst: Wähle 1 Monster in Angriffsposition, das dein Gegner kontrolliert; für den Rest dieses Spielzugs erhältst du keinen Effektschaden, zusätzlich ändere jenes Monster in die Verteidigungsposition und falls du dies tust, annulliere seine Effekte. Falls du 2 oder mehr Monster mit demselben Namen kontrollierst und sich diese Karte in deinem Friedhof befindet: Du kannst diese Karte setzen, aber verbanne sie, wenn sie das Spielfeld verlässt. Du kannst jeden Effekt von „Weiße Verteidigungslinie“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Falle]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278017.jpg?version=19.7"
-  },
-  {
-    "name": "Priesterin des uralten Drachen",
-    "desc": "1 Fusions-, Synchro-, Xyz- oder Linkmonster + 1 Hexer-Monster\n(Diese Karte wird immer als „Beschworen“- und „Magistus“-Karte behandelt.)\nFalls diese Karte als Fusionsbeschwörung beschworen wird: Du kannst diesen Effekt aktivieren; bis zum Ende dieses Spielzugs verlieren alle offenen Monster, die dein Gegner derzeit kontrolliert, 1800 ATK, zusätzlich werden ihre Effekte annulliert. Du kannst diese Karte von deinem Friedhof verbannen und dann 1 „Magistus“- oder „Aleister“-Monster in deinem Friedhof wählen; beschwöre es als Spezialbeschwörung. Du kannst jeden Effekt von „Priesterin des uralten Drachen“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Monster|Effekt|Fusion|Empfänger] Hexer/Licht  [★8] 2800/2800",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278018.jpg?version=19.7"
-  },
-  {
-    "name": "Bau, das schwarze Hundeungeheuer",
-    "desc": "Falls diese Karte als Normal- oder Spezialbeschwörung beschworen wird: Du kannst deiner Hand 1 FINSTERNIS Monster der Stufe 7 oder höher mit 2500 DEF, 1 „Treppe zur Unterwelt“ oder 1 „Domäne des Dunklen Herrschers“ von deinem Deck hinzufügen. Falls diese Karte als Tribut angeboten oder verbannt wird: Du kannst 1 Konterfalle in deinem Friedhof wählen; füge sie deiner Hand hinzu. Du kannst jeden Effekt von „Bau, das schwarze Hundeungeheuer“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Monster|Effekt] Ungeheuer/Finsternis  [★4] 1800/1200",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278001.jpg?version=19.7"
-  },
-  {
-    "name": "Treppe zur Unterwelt",
-    "desc": "Wenn dein Gegner einen Monstereffekt aktiviert oder wenn ein Monster deines Gegners einen Angriff deklariert: Füge deiner Hand bis zu 2 FINSTERNIS Monster der Stufe 7 oder höher mit 2500 DEF von deinem Deck hinzu. Falls ein oder mehr offene FINSTERNIS Monster, die du kontrollierst, durch Kampf oder einen Karteneffekt zerstört werden, solange sich diese Karte in deinem Friedhof befindet: Du kannst diese Karte verbannen und dann 1 offenes Monster wählen, das dein Gegner kontrolliert; annulliere seine Effekte. Du kannst jeden Effekt von „Treppe zur Unterwelt“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Falle]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278002.jpg?version=19.7"
-  },
-  {
-    "name": "Domäne des Dunklen Herrschers",
-    "desc": "Falls du keine Monster kontrollierst, kannst du diese Karte in dem Spielzug aktivieren, in dem sie gesetzt wurde. Wenn dein Gegner eine Zauber-/Fallenkarte aktiviert und du ein FINSTERNIS Monster der Stufe 7 oder höher mit 2500 DEF kontrollierst oder sich eines in deinem Friedhof befindet: Annulliere die Aktivierung und falls du dies tust, zerstöre jene Karte, dann, falls diese Karte während deines Spielzugs aktiviert wurde, kannst du diesen Effekt anwenden.\n● Für den Rest dieses Spielzugs kann kein Spieler Zauber-/Fallenkarten aktivieren.\nDu kannst nur 1 „Domäne des Dunklen Herrschers“ pro Spielzug aktivieren.",
-    "overallString": "[Falle|Konterfallen]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278003.jpg?version=19.7"
-  },
-  {
-    "name": "Cyber Struve",
-    "desc": "Kann nicht als Normalbeschwörung beschworen/gesetzt werden. Muss erst als Spezialbeschwörung (von deiner Hand) beschworen werden, indem du 1 „Cyber“-Zauber/Falle von deinem Friedhof verbannst. Falls diese Karte als Spezialbeschwörung beschworen wird: Du kannst deiner Hand 1 dieser Karten von deinem Deck hinzufügen.\n● „Cyber“-Maschine-Monster, außer einem Monster der Stufe 6\n● Zauber/Falle, der oder die „Cyber Drache“ erwähnt\nDu kannst in dem Spielzug, in dem du diesen Effekt aktivierst, keine Monstereffekte aktivieren, außer denen von „Cyber“-Maschine-Monstern. Du kannst diesen Effekt von „Cyber Struve“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Monster|Effekt|Spezialbeschwörung] Maschine/Licht  [★6] 2400/2100",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278004.jpg?version=19.7"
-  },
-  {
-    "name": "Cyber Thuban",
-    "desc": "Kann nicht als Normalbeschwörung beschworen/gesetzt werden. Muss erst als Spezialbeschwörung (von deiner Hand) beschworen werden, indem du 1 „Cyber“-Zauber/Falle von deinem Friedhof verbannst. Falls diese Karte als Spezialbeschwörung beschworen wird: Du kannst deiner Hand 1 „Cyber“-Maschine-Monster von deinem Deck hinzufügen, außer „Cyber Thuban“. Falls diese Karte auf den Friedhof gelegt wird: Du kannst diesen Effekt aktivieren; dein Gegner kann in diesem Spielzug keine Karten oder Effekte aktivieren, wenn du ein oder mehr LICHT Maschine-Monster der Stufe 10 als Spezialbeschwörung beschwörst. Du kannst jeden Effekt von „Cyber Thuban“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Monster|Effekt|Spezialbeschwörung] Maschine/Licht  [★5] 2100/1000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278005.jpg?version=19.7"
-  },
-  {
-    "name": "Cyber Alnair",
-    "desc": "Kann nicht als Normalbeschwörung beschworen/gesetzt werden. Muss erst als Spezialbeschwörung (von deiner Hand) beschworen werden, solange du ein „Cyber“-Maschine-Monster kontrollierst. Falls diese Karte als Spezialbeschwörung beschworen wird: Du kannst deiner Hand 1 „Cyber-Notfall“ von deinem Deck hinzufügen. Falls diese Karte verbannt wird: Du kannst diesen Effekt aktivieren; mische während der End Phase dieses Spielzugs bis zu 7 deiner verbannten „Cyber“-Maschine-Monster ins Deck. Du kannst jeden Effekt von „Cyber Alnair“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Monster|Effekt|Spezialbeschwörung] Maschine/Licht  [★4] 1000/1600",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278006.jpg?version=19.7"
-  },
-  {
-    "name": "Cyber Alsafi",
-    "desc": "Kann nicht als Normalbeschwörung beschworen/gesetzt werden. Muss erst als Spezialbeschwörung (von deiner Hand) beschworen werden, solange du ein „Cyber“-Maschine-Monster kontrollierst. Falls diese Karte als Spezialbeschwörung beschworen wird: Du kannst deiner Hand 1 „Geboren aus Draconis“ von deinem Deck hinzufügen. Falls diese Karte verbannt wird: Du kannst diesen Effekt aktivieren; bis zum Ende deines Spielzugs wird der nächste Kampfschaden verdoppelt, den eines deiner LICHT Maschine-Monster der Stufe 10 deinem Gegner zufügt. Du kannst jeden Effekt von „Cyber Alsafi“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Monster|Effekt|Spezialbeschwörung] Maschine/Licht  [★4] 0/2000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278007.jpg?version=19.7"
-  },
-  {
-    "name": "Schurke, der Dolch von Endymion",
-    "desc": "Falls diese Karte als Normal- oder Spezialbeschwörung beschworen wird: Du kannst deiner Hand 1 Karte, die „Zauberzählmarke“ in ihrem Effekttext erwähnt, oder 1 „Endymion“-Karte von deinem Deck hinzufügen, außer „Schurke, der Dolch von Endymion“. Während der Main Phase, falls du „Regulus, der Prinz von Endymion“ kontrollierst oder er sich in deinem Friedhof befindet (Schnelleffekt): Du kannst 1 Karte wählen, die dein Gegner kontrolliert; übergib deinem Gegner die Kontrolle über diese Karte und falls du dies tust, zerstöre jene Karte. Du kannst nur 1 Effekt von „Schurke, der Dolch von Endymion“ pro Spielzug verwenden und in jenem Spielzug nur einmal.",
-    "overallString": "[Monster|Effekt] Hexer/Feuer  [★3] 1500/200",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278019.jpg?version=19.7"
-  },
-  {
-    "name": "Wächterin des großen Magiebuch-Turms",
-    "desc": "Falls sich diese Karte in deiner Hand befindet und sich 3 oder mehr Zauber mit unterschiedlichen Namen in deinem Friedhof befinden: Du kannst diese Karte als Spezialbeschwörung beschwören. Du kannst 1 „Magiebuch“-Karte und 1 Zauber in deinem Friedhof wählen; verbanne 1 von ihnen und falls du dies tust, füge die andere deiner Hand hinzu, dann, falls du deiner Hand eine „Magiebuch“-Karte hinzugefügt hast, kannst du 1 Karte auf dem Spielfeld zerstören. Du kannst jeden Effekt von „Wächterin des großen Magiebuch-Turms“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Monster|Effekt] Hexer/Licht  [★7] 2500/2100",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278020.jpg?version=19.7"
   },
   {
     "name": "Das Magiebuch-Genie der Prophezeiung",
@@ -576,112 +420,10 @@
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308029.jpg?version=19.7"
   },
   {
-    "name": "Erinnerung des Königs – Obelisk der Peiniger",
-    "desc": "Kann nicht als Normalbeschwörung beschworen/gesetzt werden. Muss durch seinen eigenen Effekt als Spezialbeschwörung beschworen werden. Wenn du diese Karte ziehst oder wenn ein Monster deines Gegners einen direkten Angriff deklariert: Du kannst diese Karte in deiner Hand vorzeigen; beschwöre so viele Monster wie möglich, die in diesem Spielzug zerstört wurden, als Spezialbeschwörung von deinem Friedhof, dann biete so viele Monster, die du kontrollierst, wie möglich als Tribut an und beschwöre diese Karte als Spezialbeschwörung von deiner Hand, dann, falls du durch diesen Effekt 3 oder mehr Monster als Tribut angeboten hast, zerstöre alle Monster, die dein Gegner kontrolliert, und halbiere seine LP. Du kannst diesen Effekt von „Erinnerung des Königs – Obelisk der Peiniger“ nur einmal pro Duell verwenden.",
-    "overallString": "[Monster|Effekt|Spezialbeschwörung] Göttliches Ungeheuer/Göttlich  [★10] 4000/4000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275001.jpg?version=19.7"
-  },
-  {
-    "name": "Verstärkter Gegenangriff",
-    "desc": "Aktiviere 1 dieser Effekte;\n● Wenn eine Karte oder ein Effekt aktiviert wird, die oder der dir Schaden zufügen würde: Du erhältst durch jenen Effekt keinen Schaden. Sofort nachdem jener Effekt aufgelöst wurde, erhält 1 offenes Monster, das du kontrollierst, ATK in Höhe des Schadens, den du erhalten hättest.\n● Während der Schadensberechnung, falls dein Monster gegen ein Monster deines Gegners kämpft: Dein kämpfendes Monster erhält nur während jener Schadensberechnung ATK in Höhe der ATK jenes gegnerischen Monsters.\n● Wenn du Kampf- oder Effektschaden erhältst: Füge deinem Gegner Schaden in Höhe des Schadens zu, den du erhalten hast.",
-    "overallString": "[Falle]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275006.jpg?version=19.7"
-  },
-  {
-    "name": "Drachenkugel",
-    "desc": "In diesem Spielzug können weder die Aktivierungen der Effekte von Drache-Monstern, die du kontrollierst, noch jene aktivierten Effekte annulliert werden. Falls du ein Normales Drache-Monster oder ein Drache-Monster kontrollierst, dessen Effekte annulliert sind: Du kannst diese Karte von deinem Friedhof verbannen; füge deiner Hand 2 Drache-Monster mit unterschiedlichen Namen, aber denselben ATK und denselben DEF von deinem Deck hinzu. Du kannst diesen Effekt von „Drachenkugel“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Falle]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275007.jpg?version=19.7"
-  },
-  {
     "name": "Arkane Macht VIII - Die Stärke",
     "desc": "Falls eine Karte, die einen Münzwurfeffekt hat, auf dem Spielfeld liegt: Du kannst diese Karte als Spezialbeschwörung von deiner Hand beschwören. Du kannst diesen Effekt von „Arkane Macht VIII - Die Stärke“ nur einmal pro Spielzug verwenden. Falls diese Karte beschworen wird: Wirf eine Münze und führe den entsprechenden Effekt aus.\n● Kopf: Übernimm die Kontrolle über 1 Monster, das dein Gegner kontrolliert.\n● Zahl: Dein Gegner bestimmt 1 anderes Monster, das du kontrollierst, und übernimmt die Kontrolle darüber.",
     "overallString": "[Monster|Effekt] Fee/Licht  [★5] 1800/1800",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100270201.jpg?version=19.7"
-  },
-  {
-    "name": "Minjal Khery Hebet",
-    "desc": "Er zeichnet alles auf, was in dieser Welt geschieht, und richtet über die Seelen, die die Unterwelt betreten. Seine Urteile verkündet er mit einem Laut, der wie „Gwawwaa“ klingt.",
-    "overallString": "[Monster|Normal] Zombie/Finsternis  [★6] 1900/0",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100276001.jpg?version=19.7"
-  },
-  {
-    "name": "Schwarzer Shasta",
-    "desc": "Falls sich diese Karte in deiner Hand befindet und du ein Normales Monster oder ein Dinosaurier-Monster kontrollierst: Du kannst diese Karte als Spezialbeschwörung beschwören. Falls diese Karte durch Kampf oder einen Karteneffekt zerstört und auf den Friedhof gelegt wird: Du kannst 1 offenes Monster auf dem Spielfeld mit dieser Karte als Ausrüstungszauber mit diesen Effekten ausrüsten.\n● Das ausgerüstete Monster verliert 2400 ATK.\n● Falls das ausgerüstete Monster 2500 oder mehr Grund-ATK hat, kann kein Spieler seine Effekte aktivieren.\nDu kannst jeden Effekt von „Schwarzer Shasta“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Monster|Effekt] Dinosaurier/Wasser  [★6] 1200/1200",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100276002.jpg?version=19.7"
-  },
-  {
-    "name": "Craydeath, der vierdimensionale Drache",
-    "desc": "1 Empfänger + 1+ Nicht-Empfänger-Monster\nWenn der vierte Angriff eines Spielzugs deklariert wird: Du kannst die ATK dieser Karte zu 4000 ändern. Du kannst die folgende Anzahl Karten von deiner Hand verbannen und dann den entsprechenden Effekt aktivieren (du kannst jeden dieser Effekte von „Craydeath, der vierdimensionale Drache“ nur einmal pro Spielzug verwenden);\n● 1: Beschwöre 1 Monster der Stufe 4 oder niedriger als Spezialbeschwörung von deiner Hand.\n● 2: Verbanne 1 Monster der Stufe 4 oder niedriger auf dem Spielfeld.\n● 3: Lege 1 FINSTERNIS Monster von deinem Deck auf den Friedhof.\n● 4: Ziehe während deiner nächsten Draw Phase für dein normales Ziehen 5 Karten statt 1.",
-    "overallString": "[Monster|Effekt|Synchro] Drache/Finsternis  [★8] 2400/2400",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100276003.jpg?version=19.7"
-  },
-  {
-    "name": "Endymion, der Herr der Magistus",
-    "desc": "Pendelbereich = 9\n[ Pendeleffekt ]\nJedes Mal, wenn eine Zauberkarte aktiviert wird, lege 1 Zauberzählmarke auf diese Karte, wenn jene aufgelöst wird. Während deiner Main Phase: Du kannst diese Karte zerstören und falls du dies tust, füge deiner Hand 1 „Magistus“- oder „Endymion“-Monster von deinem Deck hinzu, außer einem Monster der Stufe 7. Du kannst diesen Effekt von „Endymion, der Herr der Magistus“ nur einmal pro Spielzug verwenden.\n----------------------------------------\n[ Monstereffekt ]\nKann nicht als Normalbeschwörung beschworen/gesetzt werden. Muss als Spezialbeschwörung (von deiner Hand oder deinem Extra Deck) beschworen werden, indem du 1 offene Zauberkarte verbannst, die du kontrollierst. Du kannst „Endymion, der Herr der Magistus“ auf diese Art nur einmal pro Spielzug als Spezialbeschwörung beschwören. Solange diese Karte mit einer Ausrüstungskarte ausgerüstet ist, kann sie weder durch Kampf noch durch Karteneffekte zerstört werden. Am Ende des Damage Steps, falls diese Karte angegriffen hat: Du kannst 1 offene Zauberkarte, die du kontrollierst, verbannen oder 3 Zauberzählmarken von deiner Spielfeldseite entfernen; diese Karte erhält 500 ATK, zusätzlich kann sie sofort noch einmal angreifen.",
-    "overallString": "[Monster|Effekt|Pendel|Spezialbeschwörung] Hexer/Finsternis  [★7] 2700/1700  9/9",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274003.jpg?version=19.7"
-  },
-  {
-    "name": "Magistus-Wisprath",
-    "desc": "Wähle 1 „Magistus“-Monster oder 1 Hexer-Monster, das du kontrollierst, und 1 offenes Monster, das dein Gegner kontrolliert; rüste dein gewähltes Monster mit dem gewählten offenen Monster deines Gegners als Ausrüstungszauber aus, der ihm 500 ATK gibt. Während deiner Main Phase, falls sich diese Karte in deinem Friedhof befindet: Du kannst 1 Fusions-, Synchro-, Xyz- oder Linkmonster in deinem Friedhof wählen; mische sowohl es als auch diese Karte ins Deck. Du kannst nur 1 Effekt von „Magistus-Wisprath“ pro Spielzug verwenden und in jenem Spielzug nur einmal.",
-    "overallString": "[Zauber|Schnell]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274005.jpg?version=19.7"
-  },
-  {
-    "name": "Magistus-Dunamis",
-    "desc": "Wähle 1 Fusions-, Synchro-, Xyz- oder Linkmonsterkarte, die du kontrollierst; lege sie ins Extra Deck zurück, dann kannst du 1 „Magistus“-Monster derselben Art (Fusion, Synchro, Xyz oder Link) als Spezialbeschwörung von deinem Extra Deck beschwören. Während deiner Main Phase: Du kannst diese Karte von deinem Friedhof verbannen und dann 1 Xyz-Monster wählen, das du kontrollierst; hänge 1 „Magistus“-Monster von deinem Deck als Material an das gewählte Monster an. Du kannst jeden Effekt von „Magistus-Dunamis“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Zauber|Schnell]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274028.jpg?version=19.7"
-  },
-  {
-    "name": "Triaden-Proteus",
-    "desc": "2 Effektmonster\nFalls diese Karte als Spezialbeschwörung beschworen wird: Du kannst 1 Karte abwerfen; diese Karte erhält basierend auf dem Kartentyp der abgeworfenen Karte (Monster, Zauber, Falle) den folgenden Effekt.\n● Monster: Erhält 800 ATK.\n● Zauber: Falls ein oder mehr Monster, die du kontrollierst, durch einen Karteneffekt zerstört würden, kannst du stattdessen diese Karte zerstören.\n● Falle: Einmal pro Spielzug, falls ein oder mehr Monster als Spezialbeschwörung in eine oder mehr Zonen beschworen werden, auf die diese Karte zeigt: Du kannst alle Monster zerstören, auf die diese Karte zeigt.\nDu kannst diesen Effekt von „Triaden-Proteus“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Monster|Effekt|Link] Fels/Erde  [LINK-2] 1500/-  [↖][↘]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100276004.jpg?version=19.7"
-  },
-  {
-    "name": "Fingerspiel",
-    "desc": "Jeder Spieler legt 2 Karten von seinem Deck in beliebiger Reihenfolge auf sein Deck, dann deklariert jeder Spieler eine Zahl von 0 bis 4, dann gräbt jeder Spieler die obersten 2 Karten seines Decks aus. Jeder Spieler, dessen deklarierte Zahl der Anzahl der Monster unter allen 4 ausgegrabenen Karten entspricht, fügt seiner Hand 1 seiner ausgegrabenen Karten hinzu, zusätzlich legt er die andere unter sein Deck. Jeder andere Spieler legt seine ausgegrabenen Karten in beliebiger Reihenfolge unter sein Deck. Du kannst nur 1 „Fingerspiel“ pro Spielzug aktivieren.",
-    "overallString": "[Zauber]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100276005.jpg?version=19.7"
-  },
-  {
-    "name": "Gandora-X der tobende schwarze Metalldrache",
-    "desc": "Falls diese Karte deiner Hand vom Deck hinzugefügt wird, außer indem sie gezogen wird: Du kannst sie als Spezialbeschwörung beschwören. Falls diese Karte als Spezialbeschwörung beschworen wird: Du kannst die Hälfte deiner LP zahlen; zerstöre so viele andere Monster auf dem Spielfeld wie möglich und falls du dies tust, füge deinem Gegner Schaden in Höhe der höchsten ATK zu, die eines der zerstörten offenen Monster, die ihm gehören, auf dem Spielfeld hatte, und falls du dies tust, erhält diese Karte genauso viele ATK. Falls diese Karte zerstört wird: Du kannst deiner Hand 1 „Letztes Verbot“ von deinem Deck hinzufügen. Du kannst jeden Effekt von „Gandora-X der tobende schwarze Metalldrache“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Monster|Effekt] Drache/Finsternis  [★8] 0/0",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275002.jpg?version=19.7"
-  },
-  {
-    "name": "Zeitkette",
-    "desc": "Zerstöre diese Karte während der 2. Standby Phase deines Gegners nach ihrer Aktivierung. Aktiviere diese Karte, wenn dein Monster als Angriffsziel gewählt wird: Keines der kämpfenden Monster kann durch jenen Kampf zerstört werden, zusätzlich verbanne sie nach der Schadensberechnung bis zur jeweils 2. Standby Phase ihres Beherrschers. Annulliere die aktivierten Effekte von Monstern mit demselben Grund-Namen wie Monster, die derzeit durch den Effekt dieser Karte verbannt sind. Während deiner Draw Phase, anstatt dein normales Ziehen durchzuführen: Du kannst deiner Hand 1 Monster von deinem Deck hinzufügen.",
-    "overallString": "[Falle|Permanente]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275005.jpg?version=19.7"
-  },
-  {
-    "name": "Hingabe des Kriegers",
-    "desc": "Lege 1 Krieger-Monster von deiner Hand oder deinem Deck auf den Friedhof und wähle dann 1 offenes Monster, das dein Gegner kontrolliert; es verliert ATK in Höhe der ATK des auf den Friedhof gelegten Monsters. Falls ein oder mehr Krieger-Monster, die du kontrollierst, durch Kampf oder einen Karteneffekt zerstört würden, kannst du stattdessen diese Karte von deinem Friedhof verbannen. Du kannst jeden Effekt von „Hingabe des Kriegers“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Falle]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275008.jpg?version=19.7"
-  },
-  {
-    "name": "Trinitas Magistus",
-    "desc": "2+ Hexer-Monster\r\nFalls diese Karte als Spezialbeschwörung vom Extra Deck beschworen wird: Du kannst diese Karte mit 1 „Magistus“- oder Hexer-Monster von deinem Extra Deck als Ausrüstungszauber ausrüsten. Du kannst 1 Karte abwerfen; lege alle Fusions-, Synchro-, Xyz- und Linkmonster von der Spielfeldseite und dem Friedhof deines Gegners ins Extra Deck zurück. Während der Main Phase deines Gegners (Schnelleffekt): Du kannst deiner Hand 1 „Magistus“-Karte von deinem Friedhof oder deinen verbannten Karten hinzufügen. Du kannst nur 1 Effekt von „Trinitas Magistus“ pro Spielzug verwenden und in jenem Spielzug nur einmal.",
-    "overallString": "[Monster|Effekt|Link] Hexer/Licht  [LINK-3] 2500/-  [↑][↙][↘]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274001.jpg?version=19.7"
-  },
-  {
-    "name": "Beschworener Magistus Heruvim",
-    "desc": "1 „Magistus“-Monster + 1 Hexer-Monster\r\nFalls diese Karte als Spezialbeschwörung vom Extra Deck beschworen wird: Du kannst 1 Karte wählen, die dein Gegner kontrolliert; zerstöre sie. Wenn dein Gegner einen Monstereffekt aktiviert oder ein Monster deines Gegners einen Angriff deklariert, außer während des Spielzugs, in dem diese Karte als Spezialbeschwörung beschworen wurde (Schnelleffekt): Du kannst diese Karte verbannen; beschwöre 1 „Magistus“- oder „Beschworen“-Monster als Spezialbeschwörung von deinem Extra Deck, außer „Beschworener Magistus Heruvim“. Du kannst jeden Effekt von „Beschworener Magistus Heruvim“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Monster|Effekt|Fusion] Hexer/Licht  [★9] 2500/2100",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274002.jpg?version=19.7"
-  },
-  {
-    "name": "Magistus-Hexwerkerin Aruru",
-    "desc": "Falls sich diese Karte in deiner Hand befindet und sich ein „Magistus“-Monster auf dem Spielfeld befindet: Du kannst diese Karte als Spezialbeschwörung beschwören. Du kannst 1 offenes Monster wählen, das dein Gegner kontrolliert; annulliere bis zum Ende dieses Spielzugs seine Effekte. Falls diese Karte auf den Friedhof gelegt wird: Du kannst sie verbannen und dann 1 „Magistus“- oder „Hexwerker“-Monster in deinem Friedhof wählen; beschwöre es als Spezialbeschwörung. Du kannst jeden Effekt von „Magistus-Hexwerkerin Aruru“ nur einmal pro Spielzug verwenden.",
-    "overallString": "[Monster|Effekt] Hexer/Licht  [★8] 2800/1000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274004.jpg?version=19.7"
   },
   {
     "name": "Buster-Klingenkämpfer, der die Grenzen überschreitet",
