@@ -1,13 +1,13 @@
 [
   {
-    "name": "一二三祝词",
-    "desc": "①：场上的这张卡1回合只有1次不会被效果破坏。\r\n②：双方玩家1回合1次，在自身的主要阶段1·2开始时宣言1个卡名才能发动。掷3次骰子，根据出现数目的组合适用以下效果。\r\n●1·2·3：自己的基本分变成一半。\r\n●4·5·6：自己的基本分变成2倍。\r\n●全部相同：自己抽3张。全部是1的场合，作为代替让自己抽5张。\r\n●2个相同：从卡组把宣言的1张卡加入手卡。\r\n●那以外：变成这个回合的结束阶段。",
+    "name": "Hifumi Norito",
+    "desc": "La primera vez que esta carta en el Campo fuera a ser destruida por efecto de carta cada turno, no es destruida.\r\nUna vez por turno, al comienzo de la Main Phase 1 o 2 de cada jugador: el jugador del turno puede declarar 1 nombre de carta; lanza un dado de seis caras tres veces y aplica este efecto basado en los resultados.\r\n● 1, 2 y 3: sus LP se reducen a la mitad.\r\n● 4, 5 y 6: sus LP se duplican.\r\n● Todos iguales: roban 3 cartas o, si los resultados fueron todos 1, roban 5 cartas en su lugar.\r\n● 2 fueron iguales: añaden a su mano 1 carta con el nombre declarado desde su Deck.\r\n● Cualquier otra cosa: se convierte en la End Phase de este turno.",
     "overallString": "[Mágica|Campo]",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308070.jpg?version=19.7"
   },
   {
-    "name": "练切君～冬之味觉“椿”～",
-    "desc": "这个卡名的③的效果1回合只能使用1次。\r\n①：这张卡反转的场合才能发动。对方场上的守备表示怪兽全部破坏。\r\n②：只要这张卡在怪兽区域存在，可以攻击的对方怪兽必须进行攻击，自己的反转怪兽1回合各有1次不会被战斗破坏。\r\n③：这张卡被送去墓地的场合才能发动。自己手卡·场上的1只反转怪兽解放，这张卡以表侧攻击表示或里侧守备表示特殊召唤。",
+    "name": "Nerikiri-kun ~ El Sabor del Invierno \"Camelia\"",
+    "desc": "VOLTEO: puedes destruir todos los monstruos en Posición de Defensa que controle tu adversario.\r\nTodos los monstruos que controle tu adversario deben atacar, si pueden. La primera vez que cada monstruo de Volteo que controles fuera a ser destruido en batalla cada turno, no es destruido.\r\nSi esta carta es enviada al Cementerio: puedes Sacrificar 1 monstruo de Volteo desde tu mano o Campo y, si lo haces, Invoca esta carta de Modo Especial en Posición de Ataque boca arriba o en Posición de Defensa boca abajo.\r\nSólo puedes usar este efecto de \"Nerikiri-kun ~ El Sabor del Invierno \"Camelia\"\" una vez por turno.",
     "overallString": "[Monstruo|Efecto|VOLTEO] Planta/VIENTO  [★7] 2800/0",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308025.jpg?version=19.7"
   },
