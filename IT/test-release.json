@@ -1,5 +1,17 @@
 [
   {
+    "name": "一二三祝词",
+    "desc": "①：场上的这张卡1回合只有1次不会被效果破坏。\r\n②：双方玩家1回合1次，在自身的主要阶段1·2开始时宣言1个卡名才能发动。掷3次骰子，根据出现数目的组合适用以下效果。\r\n●1·2·3：自己的基本分变成一半。\r\n●4·5·6：自己的基本分变成2倍。\r\n●全部相同：自己抽3张。全部是1的场合，作为代替让自己抽5张。\r\n●2个相同：从卡组把宣言的1张卡加入手卡。\r\n●那以外：变成这个回合的结束阶段。",
+    "overallString": "[Magia|Terreno]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308070.jpg?version=19.7"
+  },
+  {
+    "name": "练切君～冬之味觉“椿”～",
+    "desc": "这个卡名的③的效果1回合只能使用1次。\r\n①：这张卡反转的场合才能发动。对方场上的守备表示怪兽全部破坏。\r\n②：只要这张卡在怪兽区域存在，可以攻击的对方怪兽必须进行攻击，自己的反转怪兽1回合各有1次不会被战斗破坏。\r\n③：这张卡被送去墓地的场合才能发动。自己手卡·场上的1只反转怪兽解放，这张卡以表侧攻击表示或里侧守备表示特殊召唤。",
+    "overallString": "[Mostro|Effetto|Scoperta] Pianta/Vento  [★7] 2800/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308025.jpg?version=19.7"
+  },
+  {
     "name": "Spiritualismo Sgominamale",
     "desc": "Durante la Main Phase o la Battle Phase del tuo avversario, quando il tuo avversario attiva una Carta Magia/Trappola, o l'effetto di un mostro, che include un effetto che Evoca Specialmente uno o più mostri: annulla l'attivazione, poi, se controlli un mostro Evocato Normalmente/Posizionato o il tuo avversario non ha Evocato Normalmente/Posizionato un mostro in questo turno, puoi applicare questo effetto.\r\n● Bandisci tutti i mostri Evocati Specialmente controllati dal tuo avversario, inoltre il tuo avversario può effettuare 2 Evocazioni Normali/Posizionamenti in questo turno, non solo 1.\r\nPuoi attivare solo 1 \"Spiritualismo Sgominamale\" per turno.",
     "overallString": "[Trappola|Contro]",
@@ -324,36 +336,6 @@
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308054.jpg?version=19.7"
   },
   {
-    "name": "Scarica di Fulmini",
-    "desc": "Puoi controllare solo 1 \"Scarica di Fulmini\".\nQuando questa carta viene attivata: puoi aggiungere 1 \"Slifer il Drago del Cielo\" dal tuo Cimitero alla tua mano.\nIl tuo avversario non può attivare effetti di mostri in risposta all'attivazione degli effetti del tuo \"Slifer il Drago del Cielo\".\nSe il tuo \"Slifer il Drago del Cielo\" attiva il suo effetto mentre questa carta è già scoperta nella Zona Magie & Trappole: puoi scegliere come bersaglio 1 mostro scoperto controllato dal tuo avversario; annulla i suoi effetti e, se lo fai, distruggilo.",
-    "overallString": "[Trappola|Continua]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100264006.jpg?version=19.7"
-  },
-  {
-    "name": "I Tre Moschettieri Spaccacielo che Invocano la Divinità",
-    "desc": "Questa carta può essere considerata come 1 o 3 Tributi per l'Evocazione tramite Tributo di \"Slifer il Drago del Cielo\".\nPuoi utilizzare ognuno dei seguenti effetti di \"I Tre Moschettieri Spaccacielo che Invocano la Divinità\" una sola volta per turno.\nPuoi scartare questa carta; aggiungi dal tuo Deck alla tua mano 1 \"Slifer il Drago del Cielo\" o 1 carta Magia/Trappola che lo menziona.\nSe questa carta è nel tuo Cimitero: puoi rivelare 1 \"Slifer il Drago del Cielo\" nella tua mano; Evoca Specialmente questa carta, ma bandiscila quando lascia il Terreno.",
-    "overallString": "[Mostro|Effetto] Guerriero/Luce  [★5] 1900/1000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100200300.jpg?version=19.7"
-  },
-  {
-    "name": "Mano del Contrattacco",
-    "desc": "Se controlli \"Slifer il Drago del Cielo\": pesca 2 carte.\nDurante la tua Main Phase: puoi bandire questa carta dal tuo Cimitero; aggiungi dal tuo Deck alla tua mano 1 carta Magia/Trappola che menziona \"Slifer il Drago del Cielo\".\nPuoi utilizzare solo 1 effetto di \"Mano del Contrattacco\" per turno, e solo una volta in quel turno.",
-    "overallString": "[Magia|Rapida]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100264005.jpg?version=19.7"
-  },
-  {
-    "name": "Apprendista Mago della Lampada",
-    "desc": "Questa carta viene sempre considerata una carta \"Magistus\".\nSe hai un mostro Incantatore o un Mostro Fusione bandito, puoi Evocare Specialmente questa carta (dalla tua mano). Puoi Evocare Specialmente \"Apprendista Mago della Lampada\" una sola volta per turno in questo modo.\nSe uno o più altri mostri Incantatore o Mostri Fusione che controlli stanno per essere distrutti in battaglia o dall'effetto di una carta, puoi invece mandare al Cimitero 1 carta Magia dalla tua mano o dal tuo Terreno scoperto.\nPuoi utilizzare questo effetto di \"Apprendista Mago della Lampada\" una sola volta per turno.",
-    "overallString": "[Mostro|Effetto] Incantatore/Fuoco  [★4] 200/200",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274201.jpg?version=19.7"
-  },
-  {
-    "name": "Epistola Magistus",
-    "desc": "Attiva 1 dei seguenti effetti.\r\n● Aggiungi dal tuo Deck alla tua mano 1 carta Magia/Trappola \"Magistus\", \"Endymion\" o \"Stregartigiana\", eccetto \"Epistola Magistus\".\r\n● Se ci sono 4 o più carte Magia scoperte sul Terreno: Evoca Specialmente 1 mostro Incantatore dal tuo Deck.\r\nPuoi attivare solo 1 \"Epistola Magistus\" per turno.\r\nNel turno in cui attivi questa carta, non puoi Evocare Specialmente mostri dalla tua mano, Deck o Cimitero, eccetto mostri Incantatore.",
-    "overallString": "[Magia]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274027.jpg?version=19.7"
-  },
-  {
     "name": "Nahar-Dex, Pilota delle Sette Spade",
     "desc": "Se controlli un mostro e la somma dei Livelli dei Mostri con Effetto che controlli è pari o inferiore a 7: puoi Evocare Specialmente questa carta dalla tua mano o dal tuo Cimitero, ma bandiscila quando lascia il Terreno.\nSe questa carta viene Evocata Normalmente o Specialmente dalla mano: puoi distruggere il maggior numero possibile di altri mostri sul Terreno che hanno un Livello e, se lo fai, questa carta guadagna 700 ATK per ogni carta distrutta, fino alla fine di questo turno.\nPuoi utilizzare ogni effetto di \"Nahar-Dex, Pilota delle Sette Spade\" una sola volta per turno.",
     "overallString": "[Mostro|Effetto] Drago/Oscurità  [★7] 2000/3000",
@@ -364,144 +346,6 @@
     "desc": "Non può essere Evocato Normalmente/Posizionato. Deve essere Evocato Specialmente (dalla tua mano) mentre l'ATK totale dei tuoi mostri banditi è pari o superiore a 4000, oppure mentre hai 5 o più carte bandite coperte. Puoi Evocare Specialmente \"Combattente Drago dalle Corna Bianche\" una sola volta per turno in questo modo.\nQuando il tuo avversario attiva l'effetto di un mostro, una Carta Magia o un effetto di Magia sul Terreno (Effetto Rapido): puoi bandire 1 carta dello stesso tipo (Mostro o Magia) dal tuo Cimitero; annulla l'attivazione, poi questa carta guadagna 600 ATK. Puoi utilizzare questo effetto di \"Combattente Drago dalle Corna Bianche\" una sola volta per turno.",
     "overallString": "[Mostro|Effetto|Evocazione Speciale] Drago/Oscurità  [★10] 4000/1400",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308022.jpg?version=19.7"
-  },
-  {
-    "name": "Vajra Cubico",
-    "desc": "Aggiungi dal tuo Deck alla tua mano 1 carta che ha un effetto che mette Segnalini Cubici, poi, se hai aggiunto un mostro, infliggi 800 danni al tuo avversario.\nPuoi bandire questa carta dal tuo Cimitero; Evoca Specialmente 1 \"Vijam il Seme Cubico\" dal tuo Cimitero, poi puoi Evocare tramite Fusione 1 Mostro Fusione \"Cubico\" dal tuo Extra Deck, utilizzando mostri dalla tua mano o dal tuo Terreno.\nPuoi utilizzare ogni effetto di \"Vajra Cubico\" una sola volta per turno.",
-    "overallString": "[Magia]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275004.jpg?version=19.7"
-  },
-  {
-    "name": "Aria ad Alta Velocità",
-    "desc": "Attiva 1 di questi effetti, poi manda 1 carta dalla tua mano al Cimitero;\r\n● Scegli come bersaglio 1 mostro in uno dei due Cimiteri; Evocalo Specialmente sul tuo Terreno.\r\n● Evoca tramite Fusione 1 Mostro Fusione dal tuo Extra Deck, utilizzando mostri dalla tua mano o dal tuo Terreno.\r\n● Evoca tramite Rituale 1 Mostro Rituale dalla tua mano, offrendo come Tributo mostri dalla tua mano o dal tuo Terreno i cui Livelli totali siano pari o superiori al suo Livello.",
-    "overallString": "[Trappola]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275009.jpg?version=19.7"
-  },
-  {
-    "name": "Mahad, Oracolo Palladio dell'Illusione",
-    "desc": "Se hai un mostro LUCE o OSCURITÀ bandito, puoi Evocare Specialmente questa carta (dalla tua mano). Puoi Evocare Specialmente \"Mahad, Oracolo Palladio dell'Illusione\" una sola volta per turno in questo modo.\nL'ATK originale di questa carta è raddoppiato mentre un mostro OSCURITÀ è sul Terreno.\nSe questa carta distrugge un mostro in battaglia e hai \"Mago Nero\" sul tuo Terreno o nel tuo Cimitero: infliggi al tuo avversario danno pari all'ATK originale del mostro distrutto.",
-    "overallString": "[Mostro|Effetto] Incantatore/Luce  [★7] 2500/2100",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275003.jpg?version=19.7"
-  },
-  {
-    "name": "Ragno Arcobaleno",
-    "desc": "Se questa carta viene Evocata Normalmente: puoi Evocare Specialmente 1 mostro Insetto di Livello 4 dalla tua mano o dal tuo Cimitero.\nPuoi bandire questa carta dal tuo Cimitero, poi scegliere come bersaglio 1 Mostro Xyz Insetto che controlli; stacca 1 materiale da quel mostro che controlli e, se lo fai, Evoca Specialmente dal tuo Extra Deck 1 mostro \"Numero\" di 1 Rango superiore a quello di quel mostro, utilizzandolo come materiale (questa viene considerata un'Evocazione Xyz; trasferisci i suoi materiali), inoltre non puoi Evocare Specialmente per il resto di questo turno.\nPuoi utilizzare ogni effetto di \"Ragno Arcobaleno\" una sola volta per turno.",
-    "overallString": "[Mostro|Effetto] Insetto/Luce  [★4] 1700/0",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278012.jpg?version=19.7"
-  },
-  {
-    "name": "Guardiano Scarabeo",
-    "desc": "Se questa carta viene Evocata Normalmente o viene scoperta: puoi scegliere come bersaglio 1 mostro nel Cimitero del tuo avversario; Evocalo Specialmente sul tuo Terreno in Posizione di Difesa, ma i suoi effetti vengono annullati, inoltre diventa un mostro Insetto.\nSe questa carta viene mandata al Cimitero mentre controlli un mostro scoperto non-Insetto: puoi bandire 1 mostro scoperto sul Terreno fino alla End Phase.\nPuoi utilizzare ogni effetto di \"Guardiano Scarabeo\" una sola volta per turno.",
-    "overallString": "[Mostro|Effetto] Insetto/Terra  [★4] 0/2000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278013.jpg?version=19.7"
-  },
-  {
-    "name": "Aracno-Cannibalismo",
-    "desc": "Offri come Tributo 1 mostro Insetto dalla tua mano o dal tuo Terreno; aumenta i Livelli di tutti i mostri Insetto che controlli attualmente del Livello che aveva il mostro offerto come Tributo, poi puoi aggiungere dal tuo Deck alla tua mano 1 mostro Insetto con lo stesso Livello di un mostro Insetto che controlli.\nPuoi bandire questa carta dal tuo Cimitero e offrire come Tributo 1 mostro Insetto; pesca 1 carta.\nPuoi utilizzare ogni effetto di \"Aracno-Cannibalismo\" una sola volta per turno.",
-    "overallString": "[Magia]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278014.jpg?version=19.7"
-  },
-  {
-    "name": "Porta Zero del Vuoto",
-    "desc": "Salta la tua prossima Draw Phase. \nQuando un mostro del tuo avversario con ATK pari o superiore ai tuoi LP dichiara un attacco diretto mentre non hai carte nella tua mano: puoi bandire questa carta dal tuo Cimitero; annulla l'attacco e, se lo fai, Evoca Specialmente 1 mostro \"Drago Orco del Vuoto\" dal tuo Extra Deck (questa viene considerata un'Evocazione Synchro). Mentre quel mostro è scoperto nella Zona Mostri, non subisci danni. Quando lascia il Terreno, subisci 4000 danni.",
-    "overallString": "[Trappola]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278011.jpg?version=19.7"
-  },
-  {
-    "name": "Prosperità Bianca",
-    "desc": "Evoca Specialmente dalla tua mano fino a 2 mostri ACQUA di Livello 4 o inferiore, poi, se controlli 2 o più mostri con lo stesso nome, puoi considerare 1 di essi come un Tuner.\nSe un mostro ACQUA viene Evocato Specialmente dal tuo Cimitero mentre questa carta è nel tuo Cimitero, e hai un altro mostro sul tuo Terreno o nel tuo Cimitero con lo stesso nome di uno di essi: puoi bandire questa carta dal tuo Cimitero; pesca 2 carte.\nPuoi utilizzare ogni effetto di \"Prosperità Bianca\" una sola volta per turno.",
-    "overallString": "[Magia]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278015.jpg?version=19.7"
-  },
-  {
-    "name": "Incubo Bianco",
-    "desc": "I tuoi mostri ACQUA con 3000 o più ATK possono effettuare fino a 2 attacchi sui mostri durante ogni Battle Phase.\nPuoi utilizzare ciascuno dei seguenti effetti di \"Incubo Bianco\" una sola volta per turno.\nPuoi mandare qualsiasi numero di mostri ACQUA dalla tua mano al Cimitero; i mostri ACQUA che controlli guadagnano 500 ATK per ogni mostro mandato al Cimitero in questo modo, fino alla fine di questo turno.\nSe questa carta viene mandata al Cimitero: puoi Evocare Specialmente 1 mostro ACQUA dal tuo Cimitero in Posizione di Difesa e, se lo fai, viene considerato un Tuner.",
-    "overallString": "[Magia|Continua]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278016.jpg?version=19.7"
-  },
-  {
-    "name": "Portatore di Lancia Demoneterno",
-    "desc": "Questa carta guadagna 800 ATK mentre non hai carte nella tua mano.\nPuoi utilizzare ciascuno dei seguenti effetti di \"Portatore di Lancia Demoneterno\" una sola volta per turno.\nSe questa carta viene Evocata Normalmente: puoi Evocare Specialmente 1 mostro \"Demoneterno\" con 0 ATK dal tuo Deck, inoltre non puoi Evocare Specialmente dall'Extra Deck per il resto di questo turno, eccetto Mostri Synchro.\nPuoi bandire questa carta e 1 altra carta \"Demoneterno\" dal tuo Cimitero; manda 1 Magia/Trappola \"Vuoto\" dal tuo Deck al Cimitero.",
-    "overallString": "[Mostro|Effetto] Demone/Oscurità  [★3] 1100/0",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278008.jpg?version=19.7"
-  },
-  {
-    "name": "Portatore di Scudo Demoneterno",
-    "desc": "Questa carta guadagna 800 DEF mentre non hai carte nella tua mano.\nPuoi utilizzare ciascuno dei seguenti effetti di \"Portatore di Scudo Demoneterno\" una sola volta per turno.\nSe questa carta viene Evocata Normalmente: puoi Evocare Specialmente 1 mostro \"Demoneterno\" con 0 DEF dalla tua mano o dal tuo Cimitero, inoltre non puoi Evocare Specialmente dall'Extra Deck per il resto di questo turno, eccetto Mostri Synchro.\nPuoi bandire questa carta dal tuo Cimitero; aggiungi dal tuo Deck o Cimitero alla tua mano 1 mostro \"Demoneterno\" di Livello 5 o superiore.",
-    "overallString": "[Mostro|Effetto] Demone/Oscurità  [★3] 0/1100",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278009.jpg?version=19.7"
-  },
-  {
-    "name": "Drago Orco del Vuoto Zero",
-    "desc": "1 Tuner OSCURITÀ + 2+ mostri non-Tuner\nNon può essere distrutto dagli effetti delle carte mentre hai un mostro OSCURITÀ con 0 ATK o DEF nel tuo Cimitero.\nPuoi utilizzare ciascuno dei seguenti effetti di \"Drago Orco del Vuoto Zero\" una sola volta per turno.\nSe questa carta viene Evocata Synchro: puoi mandare 1 mostro \"Demoneterno\" dal tuo Deck al Cimitero.\nQuando il tuo avversario attiva una carta o un effetto mentre non hai carte nella tua mano (Effetto Rapido): puoi annullare l'attivazione e, se lo fai, distruggi quella carta e, se lo fai, questa carta guadagna 500 ATK.",
-    "overallString": "[Mostro|Effetto|Synchro] Drago/Oscurità  [★8] 3000/3000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278010.jpg?version=19.7"
-  },
-  {
-    "name": "Linea Bianca",
-    "desc": "Se controlli un mostro ACQUA: scegli come bersaglio 1 mostro in Posizione di Attacco controllato dal tuo avversario; non subisci danni da effetti per il resto di questo turno, inoltre metti quel mostro in Posizione di Difesa e, se lo fai, annulla i suoi effetti.\nSe controlli 2 o più mostri con lo stesso nome e questa carta è nel tuo Cimitero: puoi Posizionare questa carta, ma bandiscila quando lascia il Terreno.\nPuoi utilizzare ogni effetto di \"Linea Bianca\" una sola volta per turno.",
-    "overallString": "[Trappola]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278017.jpg?version=19.7"
-  },
-  {
-    "name": "Antica Sacerdotessa Draconica",
-    "desc": "1 Mostro Fusione, Synchro, Xyz o Link + 1 mostro Incantatore\n(Questa carta viene sempre considerata una carta \"Invokato\" e \"Magistus\".)\nSe questa carta viene Evocata tramite Fusione: puoi attivare questo effetto; fino alla fine di questo turno, tutti i mostri scoperti attualmente controllati dal tuo avversario perdono 1800 ATK, inoltre i loro effetti vengono annullati.\nPuoi bandire questa carta dal tuo Cimitero, poi scegliere come bersaglio 1 mostro \"Magistus\" o \"Aleister\" nel tuo Cimitero; Evocalo Specialmente.\nPuoi utilizzare ogni effetto di \"Antica Sacerdotessa Draconica\" una sola volta per turno.",
-    "overallString": "[Mostro|Effetto|Fusione|Tuner] Incantatore/Luce  [★8] 2800/2800",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278018.jpg?version=19.7"
-  },
-  {
-    "name": "Bau, la Bestia Cane Nero",
-    "desc": "Se questa carta viene Evocata Normalmente o Specialmente: puoi aggiungere dal tuo Deck alla tua mano 1 mostro OSCURITÀ di Livello 7 o superiore con 2500 DEF, 1 carta \"Scalinata per gli Inferi\" oppure 1 carta \"Dominio del Sovrano Oscuro\".\nSe questa carta viene offerta come Tributo o bandita: puoi scegliere come bersaglio 1 Trappola Contro nel tuo Cimitero; aggiungila alla tua mano. Puoi utilizzare ogni effetto di \"Bau, la Bestia Cane Nero\" una sola volta per turno.",
-    "overallString": "[Mostro|Effetto] Bestia/Oscurità  [★4] 1800/1200",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278001.jpg?version=19.7"
-  },
-  {
-    "name": "Scalinata per gli Inferi",
-    "desc": "Quando il tuo avversario attiva l'effetto di un mostro, oppure un suo mostro dichiara un attacco: aggiungi dal tuo Deck alla tua mano fino a 2 mostri OSCURITÀ di Livello 7 o superiore con 2500 DEF.\nSe un mostro OSCURITÀ scoperto che controlli viene distrutto in battaglia o dall'effetto di una carta mentre questa carta è nel tuo Cimitero: puoi bandire questa carta, poi scegliere come bersaglio 1 mostro scoperto controllato dal tuo avversario; annulla i suoi effetti.\nPuoi utilizzare ogni effetto di \"Scalinata per gli Inferi\" una sola volta per turno.",
-    "overallString": "[Trappola]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278002.jpg?version=19.7"
-  },
-  {
-    "name": "Dominio del Sovrano Oscuro",
-    "desc": "Se non controlli mostri, puoi attivare questa carta nel turno in cui è stata Posizionata.\nQuando il tuo avversario attiva una Carta Magia/Trappola e hai un mostro OSCURITÀ di Livello 7 o superiore con 2500 DEF sul tuo Terreno o nel tuo Cimitero: annulla l'attivazione e, se lo fai, distruggi quella carta, poi, se questa carta è stata attivata durante il tuo turno, puoi applicare questo effetto.\n● Nessun giocatore può attivare Carte Magia/Trappola per il resto di questo turno.\nPuoi attivare solo 1 \"Dominio del Sovrano Oscuro\" per turno.",
-    "overallString": "[Trappola|Contro]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278003.jpg?version=19.7"
-  },
-  {
-    "name": "Cyber Struve",
-    "desc": "Non può essere Evocato Normalmente/Posizionato. Deve prima essere Evocato Specialmente (dalla tua mano) bandendo 1 Magia/Trappola \"Cyber\" dal tuo Cimitero.\nSe questa carta viene Evocata Specialmente: puoi aggiungere dal tuo Deck alla tua mano 1 delle seguenti carte.\n● Mostro Macchina \"Cyber\", eccetto un mostro di Livello 6\n● Magia/Trappola che menziona \"Cyber Drago\"\nNon puoi attivare effetti di mostri nel turno in cui attivi questo effetto, eccetto quelli dei mostri Macchina \"Cyber\". Puoi utilizzare questo effetto di \"Cyber Struve\" una sola volta per turno.",
-    "overallString": "[Mostro|Effetto|Evocazione Speciale] Macchina/Luce  [★6] 2400/2100",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278004.jpg?version=19.7"
-  },
-  {
-    "name": "Cyber Thuban",
-    "desc": "Non può essere Evocato Normalmente/Posizionato. Deve prima essere Evocato Specialmente (dalla tua mano) bandendo 1 Magia/Trappola \"Cyber\" dal tuo Cimitero.\nSe questa carta viene Evocata Specialmente: puoi aggiungere dal tuo Deck alla tua mano 1 mostro Macchina \"Cyber\", eccetto \"Cyber Thuban\".\nSe questa carta viene mandata al Cimitero: puoi attivare questo effetto; il tuo avversario non può attivare carte o effetti quando Evochi Specialmente un mostro Macchina LUCE di Livello 10 in questo turno.\nPuoi utilizzare ogni effetto di \"Cyber Thuban\" una sola volta per turno.",
-    "overallString": "[Mostro|Effetto|Evocazione Speciale] Macchina/Luce  [★5] 2100/1000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278005.jpg?version=19.7"
-  },
-  {
-    "name": "Cyber Alnair",
-    "desc": "Non può essere Evocato Normalmente/Posizionato. Deve prima essere Evocato Specialmente (dalla tua mano) mentre controlli un mostro Macchina \"Cyber\".\nSe questa carta viene Evocata Specialmente: puoi aggiungere dal tuo Deck alla tua mano 1 \"Cyber Emergenza\".\nSe questa carta viene bandita: puoi attivare questo effetto; durante la End Phase di questo turno, rimischia nel Deck fino a 7 dei tuoi mostri Macchina \"Cyber\" banditi.\nPuoi utilizzare ogni effetto di \"Cyber Alnair\" una sola volta per turno.",
-    "overallString": "[Mostro|Effetto|Evocazione Speciale] Macchina/Luce  [★4] 1000/1600",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278006.jpg?version=19.7"
-  },
-  {
-    "name": "Cyber Alsafi",
-    "desc": "Non può essere Evocato Normalmente/Posizionato. Deve prima essere Evocato Specialmente (dalla tua mano) mentre controlli un mostro Macchina \"Cyber\".\nSe questa carta viene Evocata Specialmente: puoi aggiungere dal tuo Deck alla tua mano 1 \"Nato sotto Draconis\".\nSe questa carta viene bandita: puoi attivare questo effetto; fino alla fine di questo turno, il prossimo danno da combattimento che un tuo mostro Macchina LUCE di Livello 10 infligge al tuo avversario viene raddoppiato.\nPuoi utilizzare ogni effetto di \"Cyber Alsafi\" una sola volta per turno.",
-    "overallString": "[Mostro|Effetto|Evocazione Speciale] Macchina/Luce  [★4] 0/2000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278007.jpg?version=19.7"
-  },
-  {
-    "name": "Rogue, il Pugnale di Endymion",
-    "desc": "Se questa carta viene Evocata Normalmente o Specialmente: puoi aggiungere dal tuo Deck alla tua mano 1 carta che menziona \"Segnalino Magia\" nel suo testo dell'effetto oppure 1 carta \"Endymion\", eccetto \"Rogue, il Pugnale di Endymion\".\nDurante la Main Phase, se hai \"Regulus, il Principe di Endymion\" sul tuo Terreno o nel tuo Cimitero (Effetto Rapido): puoi scegliere come bersaglio 1 carta controllata dal tuo avversario; fai guadagnare al tuo avversario il controllo di questa carta e, se lo fai, distruggi quella carta.\nPuoi utilizzare ogni effetto di \"Rogue, il Pugnale di Endymion\" una sola volta per turno.",
-    "overallString": "[Mostro|Effetto] Incantatore/Fuoco  [★3] 1500/200",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278019.jpg?version=19.7"
-  },
-  {
-    "name": "Protettore della Grande Torre",
-    "desc": "Se questa carta è nella tua mano e hai 3 o più Magie con nomi diversi nel tuo Cimitero: puoi Evocare Specialmente questa carta.\nPuoi scegliere come bersaglio 1 carta \"Libro di Magia\" e 1 Magia nel tuo Cimitero; bandisci 1 di esse e, se lo fai, aggiungi l'altra alla tua mano, poi, se è una carta \"Libro di Magia\", puoi distruggere 1 carta sul Terreno.\nPuoi utilizzare ogni effetto di \"Protettore della Grande Torre\" una sola volta per turno.",
-    "overallString": "[Mostro|Effetto] Incantatore/Luce  [★7] 2500/2100",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278020.jpg?version=19.7"
   },
   {
     "name": "Genio della Profezia del Libro di Magia",
@@ -576,112 +420,10 @@
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308029.jpg?version=19.7"
   },
   {
-    "name": "Obelisk il Tormentatore, Memoria del Faraone",
-    "desc": "Non può essere Evocato Normalmente/Posizionato. Deve essere Evocato Specialmente con il suo stesso effetto.\r\nQuando peschi questa carta, o un mostro del tuo avversario dichiara un attacco diretto: Puoi rivelare questa carta nella tua mano; Evoca Specialmente dal tuo Cimitero quanti più mostri possibile che sono stati distrutti in questo turno, poi offri come Tributo quanti più mostri possibile che controlli e, se lo fai, Evoca Specialmente questa carta, poi, se hai offerto come Tributo 3 o più mostri, distruggi quanti più mostri possibile controllati dal tuo avversario e, se lo fai, dimezza i LP del tuo avversario.\r\nPuoi utilizzare questo effetto di \"Obelisk il Tormentatore, Memoria del Faraone\" una sola volta per Duello.",
-    "overallString": "[Mostro|Effetto|Evocazione Speciale] Bestia Divina/Divino  [★10] 4000/4000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275001.jpg?version=19.7"
-  },
-  {
-    "name": "Contrattacco Potenziato",
-    "desc": "Attiva 1 di questi effetti;\n● Quando viene attivata una carta o un effetto che ti infliggerebbe danno: Fai in modo che quell’effetto ti infligga 0 danni. Immediatamente dopo che quell’effetto si è risolto, 1 mostro scoperto che controlli guadagna ATK pari ai danni che avresti subito.\n● Durante il calcolo dei danni, se il tuo mostro combatte con un mostro dell’avversario: Il tuo mostro che sta combattendo guadagna ATK pari all’ATK di quel mostro dell’avversario, solo durante il calcolo dei danni.\n● Quando subisci danni da combattimento o da effetto: Infliggi al tuo avversario danni pari ai danni che hai subito.",
-    "overallString": "[Trappola]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275006.jpg?version=19.7"
-  },
-  {
-    "name": "Sfera del Drago",
-    "desc": "Le attivazioni degli effetti dei mostri Drago attivati sul tuo Terreno e i loro effetti non possono essere annullati in questo turno.\r\nSe controlli un mostro Drago che è un Mostro Normale o i cui effetti sono annullati: Puoi bandire questa carta dal tuo Cimitero; aggiungi 2 mostri Drago dal tuo Deck alla tua mano con lo stesso ATK/DEF tra loro, ma con nomi diversi. Puoi utilizzare questo effetto di \"Sfera del Drago\" una sola volta per turno.",
-    "overallString": "[Trappola]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275007.jpg?version=19.7"
-  },
-  {
     "name": "Energia Arcana VIII - La Forza",
     "desc": "Se questa carta è nella tua mano e sul Terreno c'è una carta che ha un effetto di lancio della moneta: Puoi Evocare Specialmente questa carta. Puoi utilizzare questo effetto di \"Energia Arcana VIII - La Forza\" una sola volta per turno. Se questa carta viene Evocata: Lancia una moneta.\r\n● Testa: Prendi il controllo di 1 mostro controllato dal tuo avversario.\r\n● Croce: Il tuo avversario prende il controllo di 1 altro mostro che controlli.",
     "overallString": "[Mostro|Effetto] Fata/Luce  [★5] 1800/1800",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100270201.jpg?version=19.7"
-  },
-  {
-    "name": "Minjal Khery Hebet",
-    "desc": "Registra tutto ciò che accade in questo mondo e pronuncia giudizi sulle anime che viaggiano verso gli inferi. La voce che pronuncia il verdetto ha un suono simile a \"Gwawwaa\".",
-    "overallString": "[Mostro|Normale] Zombie/Oscurità  [★6] 1900/0",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100276001.jpg?version=19.7"
-  },
-  {
-    "name": "Shasta Nera",
-    "desc": "Se questa carta è nella tua mano e controlli un Mostro Normale o un mostro Dinosauro: Puoi Evocare Specialmente questa carta.\r\nSe questa carta viene distrutta in battaglia o dall'effetto di una carta e mandata al Cimitero: Puoi equipaggiare questa carta a 1 mostro scoperto sul Terreno come Magia Equipaggiamento con questi effetti.\r\n● Il mostro equipaggiato perde 2400 ATK.\r\n● Se il mostro equipaggiato ha 2500 o più ATK originale, nessun giocatore può attivare i suoi effetti.\r\nPuoi utilizzare ogni effetto di \"Shasta Nera\" una sola volta per turno.",
-    "overallString": "[Mostro|Effetto] Dinosauro/Acqua  [★6] 1200/1200",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100276002.jpg?version=19.7"
-  },
-  {
-    "name": "Craydeath, il Drago Quadrimensionale",
-    "desc": "1 Tuner + 1+ mostri non-Tuner\r\nQuando viene dichiarato il quarto attacco di ogni turno: Puoi far diventare l'ATK di questa carta 4000. Puoi bandire fino a 4 carte dalla tua mano, poi attiva questo effetto in base al numero di carte bandite (ma puoi utilizzare ognuno di questi effetti di \"Craydeath, il Drago Quadrimensionale\" una sola volta per turno);\r\n● 1: Evoca Specialmente 1 mostro di Livello 4 o inferiore dalla tua mano.\r\n● 2: Bandisci 1 mostro di Livello 4 o inferiore sul Terreno.\r\n● 3: Manda 1 mostro OSCURITÀ dal tuo Deck al Cimitero.\r\n● 4: Pesca 5 carte invece di 1 per la tua normale pescata durante la tua prossima Draw Phase.",
-    "overallString": "[Mostro|Effetto|Synchro] Drago/Oscurità  [★8] 2400/2400",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100276003.jpg?version=19.7"
-  },
-  {
-    "name": "Endymion, il Signore dei Magistus",
-    "desc": "Scala Pendulum = 9\n[ Effetto Pendulum ]\nOgni volta che viene attivata una Carta Magia, metti 1 Segnalino Magia su questa carta alla risoluzione di quell’attivazione. Durante la tua Main Phase: Puoi distruggere questa carta e, se lo fai, aggiungi 1 mostro \"Magistus\" o \"Endymion\" dal tuo Deck alla tua mano, eccetto un mostro di Livello 7. Puoi utilizzare questo effetto di \"Endymion, il Signore dei Magistus\" una sola volta per turno.\n----------------------------------------\n[ Effetto di un Mostro ]\nNon può essere Evocata Normalmente/Posizionata. Deve essere Evocata Specialmente (dalla tua mano o dall’Extra Deck) bandendo 1 Magia scoperta che controlli. Puoi Evocare Specialmente \"Endymion, il Signore dei Magistus\" in questo modo una sola volta per turno. Non può essere distrutta in battaglia o dagli effetti delle carte mentre è equipaggiata con una Carta Equipaggiamento. Alla fine del Damage Step, se questa carta ha attaccato: Puoi bandire 1 Magia scoperta che controlli, oppure rimuovere 3 Segnalini Magia dal tuo Terreno; questa carta guadagna 500 ATK, inoltre può attaccare nuovamente di seguito.",
-    "overallString": "[Mostro|Effetto|Pendulum|Evocazione Speciale] Incantatore/Oscurità  [★7] 2700/1700  9/9",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274003.jpg?version=19.7"
-  },
-  {
-    "name": "Wisprath Magistus",
-    "desc": "Scegli come bersaglio 1 mostro \"Magistus\" o Incantatore che controlli e 1 mostro scoperto controllato dal tuo avversario; equipaggia il mostro scoperto del tuo avversario al tuo mostro come Magia Equipaggiamento che fa guadagnare 500 ATK al tuo mostro.\r\nDurante la tua Main Phase, se questa carta è nel tuo Cimitero: Puoi scegliere come bersaglio 1 Mostro Fusione, Synchro, Xyz o Link nel tuo Cimitero; rimischia entrambi nel Deck.\r\nPuoi utilizzare solo 1 effetto di \"Wisprath Magistus\" per turno, e solo una volta in quel turno.",
-    "overallString": "[Magia|Rapida]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274005.jpg?version=19.7"
-  },
-  {
-    "name": "Dunamis Magistus",
-    "desc": "Scegli come bersaglio 1 Carta Mostro Fusione, Synchro, Xyz o Link che controlli; falla ritornare nell'Extra Deck, poi puoi Evocare Specialmente 1 mostro \"Magistus\" dello stesso tipo (Fusione, Synchro, Xyz, Link) dal tuo Extra Deck.\r\nDurante la tua Main Phase: Puoi bandire questa carta dal tuo Cimitero, poi scegli come bersaglio 1 Mostro Xyz che controlli; attaccagli 1 mostro \"Magistus\" dal tuo Deck come materiale.\r\nPuoi utilizzare ogni effetto di \"Dunamis Magistus\" una sola volta per turno.",
-    "overallString": "[Magia|Rapida]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274028.jpg?version=19.7"
-  },
-  {
-    "name": "Proteo della Triade",
-    "desc": "2 Mostri con Effetto\r\nSe questa carta viene Evocata Specialmente: Puoi scartare 1 carta; questa carta guadagna l'effetto in base al tipo della carta scartata (Mostro, Magia, Trappola).\r\n● Mostro: Guadagna 800 ATK.\r\n● Magia: Se un mostro che controlli sta per essere distrutto dall’effetto di una carta, puoi distruggere invece questa carta.\r\n● Trappola: Una volta per turno, se un mostro viene Evocato Specialmente in una Zona puntata da questa carta: Puoi distruggere tutti i mostri puntati da questa carta.\r\nPuoi utilizzare questo effetto di \"Proteo della Triade\" una sola volta per turno.",
-    "overallString": "[Mostro|Effetto|Link] Roccia/Terra  [LINK-2] 1500/-  [↖][↘]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100276004.jpg?version=19.7"
-  },
-  {
-    "name": "Gioco delle Dita",
-    "desc": "Ogni giocatore mette 2 carte dal proprio Deck in cima al proprio Deck in qualsiasi ordine, poi ciascuno dichiara un numero da 0 a 4, poi ciascuno dissotterra le prime 2 carte del proprio Deck. Chi ha dichiarato un numero che corrisponde al numero di mostri tra tutte e 4 le carte dissotterrate aggiunge 1 delle proprie carte dissotterrate alla propria mano, inoltre mette l'altra in fondo al proprio Deck. Chi ha dichiarato un numero che non corrisponde al numero di mostri tra tutte e 4 le carte dissotterrate mette le proprie carte dissotterrate in fondo al proprio Deck in qualsiasi ordine.\r\nPuoi attivare solo 1 \"Gioco delle Dita\" per turno.",
-    "overallString": "[Magia]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100276005.jpg?version=19.7"
-  },
-  {
-    "name": "Gandora-X il Drago Furioso di Metallo Nero",
-    "desc": "Se questa carta viene aggiunta dal Deck alla tua mano, eccetto pescandola: puoi Evocarla Specialmente.\r\nSe questa carta viene Evocata Specialmente: puoi pagare la metà dei tuoi LP; distruggi quanti più altri mostri possibile sul Terreno e, se lo fai, infliggi al tuo avversario danno pari all'ATK più alto sul Terreno tra i mostri scoperti distrutti di sua proprietà e, se fai ciò, questa carta guadagna altrettanto ATK.\r\nSe questa carta viene distrutta: puoi aggiungere 1 \"Imposizione Finale\" dal tuo Deck alla tua mano.\r\nPuoi utilizzare ciascun effetto di \"Gandora-X il Drago Furioso di Metallo Nero\" una sola volta per turno.",
-    "overallString": "[Mostro|Effetto] Drago/Oscurità  [★8] 0/0",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275002.jpg?version=19.7"
-  },
-  {
-    "name": "Catena Temporale",
-    "desc": "Distruggi questa carta durante la 2ª Standby Phase del tuo avversario dopo la sua attivazione.\r\nAttiva questa carta quando un tuo mostro viene scelto come bersaglio per un attacco: nessuno dei due mostri che combattono può essere distrutto in quella battaglia, inoltre bandiscili dopo il calcolo dei danni fino alla 2ª Standby Phase dei rispettivi controllori.\r\nAnnulla gli effetti attivati dei mostri con lo stesso nome originale dei mostri attualmente banditi dall'effetto di questa carta.\r\nDurante la tua Draw Phase, invece di effettuare la tua normale pescata: puoi aggiungere 1 mostro dal tuo Deck alla tua mano.",
-    "overallString": "[Trappola|Continua]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275005.jpg?version=19.7"
-  },
-  {
-    "name": "Devozione del Guerriero",
-    "desc": "Manda 1 mostro Guerriero dalla tua mano o Deck al Cimitero, poi scegli come bersaglio 1 mostro scoperto controllato dal tuo avversario; esso perde ATK pari all'ATK del mostro mandato.\r\nSe uno o più mostri Guerriero che controlli stanno per essere distrutti in battaglia o dall'effetto di una carta, puoi invece bandire questa carta dal tuo Cimitero.\r\nPuoi utilizzare ciascun effetto di \"Devozione del Guerriero\" una sola volta per turno.",
-    "overallString": "[Trappola]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275008.jpg?version=19.7"
-  },
-  {
-    "name": "Trinitas Magistus",
-    "desc": "2+ mostri Incantatore\r\nSe questa carta viene Evocata Specialmente dall'Extra Deck: puoi equipaggiare 1 mostro \"Magistus\" o Incantatore dal tuo Extra Deck a questa carta come Magia Equipaggiamento.\r\nPuoi scartare 1 carta; fai ritornare tutti i Mostri Fusione, Synchro, Xyz e Link dal Terreno e Cimitero del tuo avversario nell'Extra Deck.\r\nDurante la Main Phase del tuo avversario (Effetto Rapido): puoi aggiungere 1 carta \"Magistus\" dal tuo Cimitero o dalle tue carte bandite alla tua mano.\r\nPuoi utilizzare solo 1 effetto di \"Trinitas Magistus\" per turno, e solo una volta in quel turno.",
-    "overallString": "[Mostro|Effetto|Link] Incantatore/Luce  [LINK-3] 2500/-  [↑][↙][↘]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274001.jpg?version=19.7"
-  },
-  {
-    "name": "Magistus Invokato Heruvim",
-    "desc": "1 mostro \"Magistus\" + 1 mostro Incantatore\r\nSe questa carta viene Evocata Specialmente dall'Extra Deck: puoi scegliere come bersaglio 1 carta controllata dal tuo avversario; distruggila.\r\nQuando il tuo avversario attiva l'effetto di un mostro, oppure un suo mostro dichiara un attacco, eccetto durante il turno in cui questa carta è stata Evocata Specialmente (Effetto Rapido): puoi bandire questa carta; Evoca Specialmente 1 mostro \"Magistus\" o \"Invokato\" dal tuo Extra Deck, eccetto \"Magistus Invokato Heruvim\".\r\nPuoi utilizzare ciascun effetto di \"Magistus Invokato Heruvim\" una sola volta per turno.",
-    "overallString": "[Mostro|Effetto|Fusione] Incantatore/Luce  [★9] 2500/2100",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274002.jpg?version=19.7"
-  },
-  {
-    "name": "Magistus Stregartigiana Aruru",
-    "desc": "Se questa carta è nella tua mano e un mostro \"Magistus\" è sul Terreno: puoi Evocare Specialmente questa carta.\r\nPuoi scegliere come bersaglio 1 mostro scoperto controllato dal tuo avversario; annulla i suoi effetti fino alla fine di questo turno.\r\nSe questa carta viene mandata al Cimitero: puoi bandirla, poi scegliere come bersaglio 1 mostro \"Magistus\" o \"Stregartigiana\" nel tuo Cimitero; Evocalo Specialmente.\r\nPuoi utilizzare ciascun effetto di \"Magistus Stregartigiana Aruru\" una sola volta per turno.",
-    "overallString": "[Mostro|Effetto] Incantatore/Luce  [★8] 2800/1000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274004.jpg?version=19.7"
   },
   {
     "name": "Combattente delle Lame, Frantumatore di Limiti",
