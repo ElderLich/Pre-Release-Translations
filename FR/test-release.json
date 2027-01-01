@@ -1,5 +1,17 @@
 [
   {
+    "name": "一二三祝词",
+    "desc": "①：场上的这张卡1回合只有1次不会被效果破坏。\r\n②：双方玩家1回合1次，在自身的主要阶段1·2开始时宣言1个卡名才能发动。掷3次骰子，根据出现数目的组合适用以下效果。\r\n●1·2·3：自己的基本分变成一半。\r\n●4·5·6：自己的基本分变成2倍。\r\n●全部相同：自己抽3张。全部是1的场合，作为代替让自己抽5张。\r\n●2个相同：从卡组把宣言的1张卡加入手卡。\r\n●那以外：变成这个回合的结束阶段。",
+    "overallString": "[Magie|Terrain]",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308070.jpg?version=19.7"
+  },
+  {
+    "name": "Nerikiri-kun ~La Saveur de l'Hiver \"Camélia\"~",
+    "desc": "FLIP : Vous pouvez détruire tous les monstres en Position de Défense contrôlés par votre adversaire.\nTous les monstres contrôlés par votre adversaire doivent attaquer, si possible. La première fois que chaque monstre Flip que vous contrôlez va être détruit au combat chaque tour, il n'est pas détruit. Si cette carte est envoyée au Cimetière : vous pouvez Sacrifier 1 monstre Flip depuis votre main ou Terrain, et si vous le faites, Invoquez Spécialement cette carte en Position d'Attaque face recto ou Position de Défense face verso. Vous ne pouvez utiliser cet effet de \"Nerikiri-kun ~La Saveur de l'Hiver \"Camélia\"~\" qu'une fois par tour.",
+    "overallString": "[Monstre|Effet|Flip] Plante/Vent  [★7] 2800/0",
+    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308025.jpg?version=19.7"
+  },
+  {
     "name": "Spiritisme Pourfendeur du Mal",
     "desc": "Durant la Main ou Battle Phase de votre adversaire, lorsque votre adversaire active une Carte Magie/Piège ou un effet de monstre qui inclut un effet qui Invoque Spécialement un ou plusieurs monstres : annulez l'activation, puis si vous contrôlez un monstre Invoqué/Posé Normalement ou si votre adversaire n'a pas Invoqué/Posé Normalement de monstre ce tour, vous pouvez appliquer cet effet.\n● Bannissez tous les monstres Invoqués Spécialement contrôlés par votre adversaire, et aussi, votre adversaire peut mener 2 Invocations/Poses Normales ce tour, pas uniquement 1.\nVous ne pouvez activer qu'1 \"Spiritisme Pourfendeur du Mal\" par tour.",
     "overallString": "[Piège|Contre-Piège]",
@@ -324,36 +336,6 @@
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308054.jpg?version=19.7"
   },
   {
-    "name": "Éclair Foudroyant",
-    "desc": "Vous ne pouvez contrôler qu'1 \"Éclair Foudroyant\". Lorsque cette carte est activée : vous pouvez ajouter 1 \"Slifer, le Dragon Céleste\" depuis votre Cimetière à votre main. Votre adversaire ne peut pas activer d'effets de monstre en réponse à l'activation de vos effets de \"Slifer, le Dragon Céleste\". Si votre \"Slifer, le Dragon Céleste\" active son effet tant que cette carte est déjà face recto dans la Zone Magie & Piège (sauf durant la Damage Step) : vous pouvez cibler 1 monstre face recto contrôlé par votre adversaire ; annulez ses effets, et si vous le faites, détruisez-le.",
-    "overallString": "[Piège|Continu]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100264006.jpg?version=19.7"
-  },
-  {
-    "name": "Les Trois Mousquetaires d'Invocation de Dieu",
-    "desc": "(Cette carte est toujours traitée comme carte \"Chasse-Ciel\".)\nPeut être traitée comme 1 ou 3 Sacrifices pour l'Invocation Sacrifice de \"Slifer, le Dragon Céleste\". Vous ne pouvez utiliser chacun des effets suivants de \"Les Trois Mousquetaires d'Invocation de Dieu\" qu'une fois par tour. Vous pouvez défausser cette carte ; ajoutez 1 \"Slifer, le Dragon Céleste\" ou 1 Magie/Piège qui le mentionne depuis votre Deck à votre main. Si cette carte est dans votre Cimetière : vous pouvez révéler 1 \"Slifer, le Dragon Céleste\" dans votre main ; Invoquez Spécialement cette carte, mais bannissez-la lorsqu'elle quitte le Terrain.",
-    "overallString": "[Monstre|Effet] Guerrier/Lumière  [★5] 1900/1000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100200300.jpg?version=19.7"
-  },
-  {
-    "name": "Cartes de la Contre-Attaque",
-    "desc": "Si vous contrôlez \"Slifer, le Dragon Céleste\" : piochez 2 cartes. Durant votre Main Phase : vous pouvez bannir cette carte depuis votre Cimetière ; ajoutez 1 Magie/Piège qui mentionne \"Slifer, le Dragon Céleste\" depuis votre Deck à votre main. Vous ne pouvez utiliser qu'1 effet de \"Cartes de la Contre-Attaque\" par tour, et uniquement une fois le tour.",
-    "overallString": "[Magie|Jeu-Rapide]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100264005.jpg?version=19.7"
-  },
-  {
-    "name": "Apprentie Magicienne de la Lampe",
-    "desc": "(Cette carte est toujours traitée comme carte \"Magistus\".)\nSi vous avez un monstre Magicien ou Monstre Fusion banni, vous pouvez Invoquer Spécialement cette carte (depuis votre main). Vous ne pouvez Invoquer Spécialement \"Apprentie Magicienne de la Lampe\" qu'une fois par tour de cette façon. Si un ou plusieurs autres monstres Magicien et/ou Monstres Fusion que vous contrôlez vont être détruits au combat ou par un effet de carte, vous pouvez envoyer 1 Magie depuis votre main ou Terrain face recto au Cimetière à la place. Vous ne pouvez utiliser cet effet de \"Apprentie Magicienne de la Lampe\" qu'une fois par tour.",
-    "overallString": "[Monstre|Effet] Magicien/Feu  [★4] 200/200",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274201.jpg?version=19.7"
-  },
-  {
-    "name": "Épître Magistus",
-    "desc": "Activez 1 de ces effets ;\n● Ajoutez 1 Magie/Piège \"Magistus\", \"Endymion\" ou \"Artisanesorcière\" (\"Épître Magistus\" exclue) depuis votre Deck à votre main.\n● S'il y a min. 4 Magies face recto sur le Terrain : Invoquez Spécialement 1 monstre Magicien depuis votre Deck.\nVous ne pouvez activer qu'1 \"Épître Magistus\" par tour. Vous ne pouvez pas Invoquer Spécialement (monstres Magicien exclus) depuis la main, Deck ou Cimetière le tour où vous activez cette carte.",
-    "overallString": "[Magie]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274027.jpg?version=19.7"
-  },
-  {
     "name": "Nahar-Dex, Conducteur des Sept Épées",
     "desc": "Si vous contrôlez un monstre et que la somme des Niveaux des Monstres à Effet que vous contrôlez est max. 7 : vous pouvez Invoquer Spécialement cette carte depuis votre main ou Cimetière, mais bannissez-la lorsqu'elle quitte le Terrain. Si cette carte est Invoquée Normalement ou Spécialement depuis la main : vous pouvez détruire autant d'autres monstres avec un Niveau sur le Terrain que possible, et si vous le faites, cette carte gagne 700 ATK pour chaque carte détruite, jusqu'à la fin de ce tour. Vous ne pouvez utiliser chaque effet de \"Nahar-Dex, Conducteur des Sept Épées\" qu'une fois par tour.",
     "overallString": "[Monstre|Effet] Dragon/Ténèbres  [★7] 2000/3000",
@@ -364,144 +346,6 @@
     "desc": "Ni Invocable Normalement ni Posable Normalement. Uniquement Invocable Spécialement (depuis votre main) tant que la somme des ATK de vos monstres bannis est min. 4000, ou tant que vous avez min. 5 cartes bannies face verso. Vous ne pouvez Invoquer Spécialement \"Dragon Briseur aux Cornes Blanches\" de cette façon qu'une fois par tour. Lorsque votre adversaire active un effet de monstre, ou une Carte Magie ou effet de Magie, sur le Terrain (Effet Rapide) : vous pouvez bannir 1 carte du même type (Monstre ou Magie) depuis votre Cimetière ; annulez l'activation, puis cette carte gagne 600 ATK. Vous ne pouvez utiliser cet effet de \"Dragon Briseur aux Cornes Blanches\" qu'une fois par tour.",
     "overallString": "[Monstre|Effet|Invocation Spéciale] Dragon/Ténèbres  [★10] 4000/1400",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308022.jpg?version=19.7"
-  },
-  {
-    "name": "Vajra Cubique",
-    "desc": "Ajoutez 1 carte depuis votre Deck à votre main qui a un effet qui place un ou plusieurs Compteurs Cubiques, puis si vous avez ajouté un monstre, infligez 800 points de dommages à votre adversaire. Vous pouvez bannir cette carte depuis votre Cimetière ; Invoquez Spécialement 1 \"Vijam la Graine Cubique\" depuis votre Cimetière, puis vous pouvez Invoquer par Fusion 1 Monstre Fusion \"Cubique\" depuis votre Extra Deck, en utilisant des monstres depuis votre main ou Terrain. Vous ne pouvez utiliser chaque effet de \"Vajra Cubique\" qu'une fois par tour.",
-    "overallString": "[Magie]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275004.jpg?version=19.7"
-  },
-  {
-    "name": "Aria à Grande Vitesse",
-    "desc": "Activez 1 de ces effets, puis envoyez 1 carte depuis votre main au Cimetière ;\r\n● Ciblez 1 monstre dans l'un des Cimetières ; Invoquez-le Spécialement sur votre Terrain.\r\n● Invoquez par Fusion 1 Monstre Fusion depuis votre Extra Deck, en utilisant des monstres depuis votre main ou Terrain.\r\n● Invoquez Rituellement 1 Monstre Rituel depuis votre main, en Sacrifiant des monstres depuis votre main ou Terrain dont la somme des Niveaux est supérieure ou égale à son Niveau.",
-    "overallString": "[Piège]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275009.jpg?version=19.7"
-  },
-  {
-    "name": "Mahad Oracle Palladium Illusion",
-    "desc": "Si vous avez un monstre LUMIÈRE ou TÉNÈBRES banni, vous pouvez Invoquer Spécialement cette carte (depuis votre main). Vous ne pouvez Invoquer Spécialement \"Mahad Oracle Palladium Illusion\" qu'une fois par tour de cette façon. L'ATK d'origine de cette carte est doublée tant qu'un monstre TÉNÈBRES est sur le Terrain. Si cette carte détruit un monstre au combat et que vous avez \"Magicien Sombre\" dans votre Terrain ou Cimetière : infligez à votre adversaire des dommages égaux à l'ATK d'origine du monstre détruit.",
-    "overallString": "[Monstre|Effet] Magicien/Lumière  [★7] 2500/2100",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275003.jpg?version=19.7"
-  },
-  {
-    "name": "Araignée Arc-en-Ciel",
-    "desc": "Si cette carte est Invoquée Normalement : vous pouvez Invoquer Spécialement 1 monstre Insecte de Niveau 4 depuis votre main ou Cimetière. Vous pouvez bannir cette carte depuis votre Cimetière, puis ciblez 1 Monstre Xyz Insecte que vous contrôlez ; détachez 1 Matériel du monstre que vous contrôlez, et si vous le faites, Invoquez Spécialement depuis votre Extra Deck, 1 monstre \"Numéro\" qui a 1 Rang de plus que le monstre, en l'utilisant comme Matériel (ceci est traité comme Invocation Xyz, transférez ses Matériels), et aussi, vous ne pouvez pas Invoquer Spécialement le reste de ce tour. Vous ne pouvez utiliser chaque effet de \"Araignée Arc-en-Ciel\" qu'une fois par tour.",
-    "overallString": "[Monstre|Effet] Insecte/Lumière  [★4] 1700/0",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278012.jpg?version=19.7"
-  },
-  {
-    "name": "Gardna Scarabée",
-    "desc": "Si cette carte est Invoquée Normalement ou retournée face recto : vous pouvez cibler 1 monstre dans le Cimetière de votre adversaire ; Invoquez-le Spécialement sur votre Terrain en Position de Défense, mais ses effets sont annulés, et aussi, il devient un monstre Insecte. Si cette carte est envoyée au Cimetière et que vous contrôlez un monstre non-Insecte face recto : vous pouvez bannir 1 monstre face recto sur le Terrain jusqu'à la End Phase. Vous ne pouvez utiliser chaque effet de \"Gardna Scarabée\" qu'une fois par tour.",
-    "overallString": "[Monstre|Effet] Insecte/Terre  [★4] 0/2000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278013.jpg?version=19.7"
-  },
-  {
-    "name": "Arachno-Cannibalisme",
-    "desc": "Sacrifiez 1 monstre Insecte depuis votre main ou Terrain ; augmentez le Niveau de tous les monstres Insecte que vous contrôlez actuellement du Niveau que le monstre Sacrifié avait, puis vous pouvez ajouter 1 monstre Insecte depuis votre Deck à votre main du même Niveau qu'un monstre Insecte que vous contrôlez. Vous pouvez bannir cette carte depuis votre Cimetière et Sacrifier 1 monstre Insecte ; piochez 1 carte. Vous ne pouvez utiliser chaque effet de \"Arachno-Cannibalisme\" qu'une fois par tour.",
-    "overallString": "[Magie]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278014.jpg?version=19.7"
-  },
-  {
-    "name": "Portail Zéro du Vide",
-    "desc": "Sautez votre prochaine Draw Phase. Lorsqu'un monstre de l'adversaire avec une ATK supérieure ou égale à vos LP déclare une attaque directe et que vous n'avez aucune carte dans votre main : vous pouvez bannir cette carte depuis votre Cimetière ; annulez l'attaque, et si vous le faites, Invoquez Spécialement 1 monstre \"Dragon Ogre du Néant\" depuis votre Extra Deck (ceci est traité comme Invocation Synchro). Tant qu'il est face recto dans la Zone Monstre, vous ne recevez aucun dommage. Lorsqu'il quitte le Terrain, recevez 4000 points de dommages.",
-    "overallString": "[Piège]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278011.jpg?version=19.7"
-  },
-  {
-    "name": "Prospérité Blanche",
-    "desc": "Invoquez Spécialement max. 2 monstres EAU de max. Niveau 4 depuis votre main, puis si vous contrôlez min. 2 monstres du même nom, vous pouvez en traiter 1 comme Syntoniseur. Si un ou plusieurs monstres EAU sont Invoqués Spécialement depuis votre Cimetière tant que cette carte est dans votre Cimetière, et que vous avez un autre monstre dans votre Terrain ou Cimetière du même nom qu'1 d'eux : vous pouvez bannir cette carte depuis votre Cimetière ; piochez 2 cartes. Vous ne pouvez utiliser chaque effet de \"Prospérité Blanche\" qu'une fois par tour.",
-    "overallString": "[Magie]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278015.jpg?version=19.7"
-  },
-  {
-    "name": "Cauchemar Blanc",
-    "desc": "Vos monstres EAU avec min. 3000 ATK peuvent faire max. 2 attaques sur des monstres durant chaque Battle Phase. Vous ne pouvez utiliser chacun des effets suivants de \"Cauchemar Blanc\" qu'une fois par tour. Vous pouvez envoyer un nombre de votre choix de monstres EAU depuis votre main au Cimetière ; les monstres EAU que vous contrôlez gagnent 500 ATK pour chaque monstre envoyé au Cimetière de cette façon le reste de ce tour. Si cette carte est envoyée au Cimetière : vous pouvez Invoquer Spécialement 1 monstre EAU depuis votre Cimetière en Position de Défense, et si vous le faites, il est traité comme Syntoniseur.",
-    "overallString": "[Magie|Continu]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278016.jpg?version=19.7"
-  },
-  {
-    "name": "Porteur de la Lance Enfernité",
-    "desc": "Gagne 800 ATK tant que vous n'avez aucune carte dans votre main. Vous ne pouvez utiliser chacun des effets suivants de \"Porteur de la Lance Enfernité\" qu'une fois par tour. Si cette carte est Invoquée Normalement : vous pouvez Invoquer Spécialement 1 monstre \"Enfernité\" avec 0 ATK depuis votre Deck, et aussi, vous ne pouvez pas Invoquer Spécialement (Monstres Synchro exclus) depuis l'Extra Deck le reste de ce tour. Vous pouvez bannir cette carte et 1 autre carte \"Enfernité\" depuis votre Cimetière ; envoyez 1 Magie/Piège \"du Vide\" depuis votre Deck au Cimetière.",
-    "overallString": "[Monstre|Effet] Démon/Ténèbres  [★3] 1100/0",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278008.jpg?version=19.7"
-  },
-  {
-    "name": "Porteur du Bouclier Enfernité",
-    "desc": "Gagne 800 DEF tant que vous n'avez aucune carte dans votre main. Vous ne pouvez utiliser chacun des effets suivants de \"Porteur du Bouclier Enfernité\" qu'une fois par tour. Si cette carte est Invoquée Normalement : vous pouvez Invoquer Spécialement 1 monstre \"Enfernité\" avec 0 DEF depuis votre main ou Cimetière, et aussi, vous ne pouvez pas Invoquer Spécialement (Monstres Synchro exclus) depuis l'Extra Deck le reste de ce tour. Vous pouvez bannir cette carte depuis votre Cimetière ; ajoutez 1 monstre \"Enfernité\" de min. Niveau 5 depuis votre Deck ou Cimetière à votre main.",
-    "overallString": "[Monstre|Effet] Démon/Ténèbres  [★3] 0/1100",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278009.jpg?version=19.7"
-  },
-  {
-    "name": "Dragon Ogre du Néant Zéro",
-    "desc": "1 Syntoniseur TÉNÈBRES + 2+ non-Syntoniseurs\nNon destructible par des effets de carte tant que vous avez un monstre TÉNÈBRES avec 0 ATK ou DEF dans votre Cimetière. Vous ne pouvez utiliser chacun des effets suivants de \"Dragon Ogre du Néant Zéro\" qu'une fois par tour. Si cette carte est Invoquée par Synchronisation : vous pouvez envoyer 1 monstre \"Enfernité\" depuis votre Deck au Cimetière. Lorsque votre adversaire active une carte ou un effet et que vous n'avez aucune carte dans votre main (Effet Rapide) : vous pouvez annuler l'activation, et si vous le faites, détruisez la carte, et si vous faites ça, cette carte gagne 500 ATK.",
-    "overallString": "[Monstre|Effet|Synchro] Dragon/Ténèbres  [★8] 3000/3000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278010.jpg?version=19.7"
-  },
-  {
-    "name": "Ligne Blanche",
-    "desc": "Si vous contrôlez un monstre EAU : ciblez 1 monstre en Position d'Attaque contrôlé par votre adversaire ; vous ne recevez aucun dommage d'effet le reste de ce tour, et aussi, changez le monstre en Position de Défense, et si vous le faites, annulez ses effets. Si vous contrôlez min. 2 monstres du même nom et que cette carte est dans votre Cimetière : vous pouvez Poser cette carte, mais bannissez-la lorsqu'elle quitte le Terrain. Vous ne pouvez utiliser chaque effet de \"Ligne Blanche\" qu'une fois par tour.",
-    "overallString": "[Piège]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278017.jpg?version=19.7"
-  },
-  {
-    "name": "Prêtresse de l'Ancien Dragon",
-    "desc": "1 Monstre Fusion, Synchro, Xyz ou Lien + 1 monstre Magicien\n(Cette carte est toujours traitée comme carte \"Invokhé\" et \"Magistus\".)\nSi cette carte est Invoquée par Fusion : vous pouvez activer cet effet ; jusqu'à la fin de ce tour, tous les monstres face recto actuellement contrôlés par votre adversaire perdent 1800 ATK, et aussi, annulez leurs effets. Vous pouvez bannir cette carte depuis votre Cimetière, puis ciblez 1 monstre \"Magistus\" ou \"Aleister\" dans votre Cimetière ; Invoquez-le Spécialement. Vous ne pouvez utiliser chaque effet de \"Prêtresse de l'Ancien Dragon\" qu'une fois par tour.",
-    "overallString": "[Monstre|Effet|Fusion|Syntoniseur] Magicien/Lumière  [★8] 2800/2800",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278018.jpg?version=19.7"
-  },
-  {
-    "name": "Bau la Bête Chien Noir",
-    "desc": "Si cette carte est Invoquée Normalement ou Spécialement : vous pouvez ajouter 1 monstre TÉNÈBRES de min. Niveau 7 avec 2500 DEF, 1 \"L'Escalier qui Conduit au Royaume des Morts\" ou 1 \"Domaine du Gouverneur des Ténèbres\" depuis votre Deck à votre main. Si cette carte est Sacrifiée ou bannie : vous pouvez cibler 1 Contre-Piège dans votre Cimetière ; ajoutez-le à votre main. Vous ne pouvez utiliser chaque effet de \"Bau la Bête Chien Noir\" qu'une fois par tour.",
-    "overallString": "[Monstre|Effet] Bête/Ténèbres  [★4] 1800/1200",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278001.jpg?version=19.7"
-  },
-  {
-    "name": "L'Escalier qui Conduit au Royaume des Morts",
-    "desc": "Lorsque votre adversaire active un effet de monstre, ou son monstre déclare une attaque : ajoutez max. 2 monstres TÉNÈBRES de min. Niveau 7 avec 2500 DEF depuis votre Deck à votre main. Si un ou plusieurs monstres TÉNÈBRES face recto que vous contrôlez sont détruits au combat ou par un effet de carte tant que cette carte est dans votre Cimetière : vous pouvez bannir cette carte, puis ciblez 1 monstre face recto contrôlé par votre adversaire ; annulez ses effets. Vous ne pouvez utiliser chaque effet de \"L'Escalier qui Conduit au Royaume des Morts\" qu'une fois par tour.",
-    "overallString": "[Piège]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278002.jpg?version=19.7"
-  },
-  {
-    "name": "Domaine du Gouverneur des Ténèbres",
-    "desc": "Si vous ne contrôlez aucun monstre, vous pouvez activer cette carte le tour où elle a été Posée. Lorsque votre adversaire active une Carte Magie/Piège et que vous avez un monstre TÉNÈBRES de min. Niveau 7 avec 2500 DEF dans votre Terrain ou Cimetière : annulez l'activation, et si vous le faites, détruisez la carte, puis si cette carte a été activée durant votre tour, vous pouvez appliquer cet effet.\n● Aucun joueur ne peut activer de Cartes Magie/Piège le reste de ce tour.\nVous ne pouvez activer qu'1 \"Domaine du Gouverneur des Ténèbres\" par tour.",
-    "overallString": "[Piège|Contre-Piège]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278003.jpg?version=19.7"
-  },
-  {
-    "name": "Cyber Struve",
-    "desc": "Ni Invocable Normalement ni Posable Normalement. Doit d'abord être Invoquée Spécialement (depuis votre main) en bannissant 1 Magie/Piège \"Cyber\" depuis votre Cimetière. Si cette carte est Invoquée Spécialement : vous pouvez ajouter 1 de ces cartes depuis votre Deck à votre main.\n● Monstre \"Cyber\" Machine (monstres de Niveau 6 exclus).\n● Magie/Piège qui mentionne \"Cyber Dragon\".\nVous ne pouvez pas activer d'effets de monstre (ceux de monstres Machine \"Cyber\" exclus) le tour où vous activez cet effet. Vous ne pouvez utiliser cet effet de \"Cyber Struve\" qu'une fois par tour",
-    "overallString": "[Monstre|Effet|Invocation Spéciale] Machine/Lumière  [★6] 2400/2100",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278004.jpg?version=19.7"
-  },
-  {
-    "name": "Cyber Thuban",
-    "desc": "Ni Invocable Normalement ni Posable Normalement. Doit d'abord être Invoquée Spécialement (depuis votre main) en bannissant 1 Magie/Piège \"Cyber\" depuis votre Cimetière. Si cette carte est Invoquée Spécialement : vous pouvez ajouter 1 monstre \"Cyber\" Machine (\"Cyber Thuban\" exclu) depuis votre Deck à votre main. Si cette carte est envoyée au Cimetière : vous pouvez activer cet effet ; votre adversaire ne peut activer ni de cartes ni d'effets lorsque vous Invoquez Spécialement un ou plusieurs monstres LUMIÈRE Machine de Niveau 10 ce tour. Vous ne pouvez utiliser chaque effet de \"Cyber Thuban\" qu'une fois par tour.",
-    "overallString": "[Monstre|Effet|Invocation Spéciale] Machine/Lumière  [★5] 2100/1000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278005.jpg?version=19.7"
-  },
-  {
-    "name": "Cyber Alnair",
-    "desc": "Ni Invocable Normalement ni Posable Normalement. Doit d'abord être Invoquée Spécialement (depuis votre main) tant que vous contrôlez un monstre \"Cyber\" Machine. Si cette carte est Invoquée Spécialement : vous pouvez ajouter 1 \"Cyber Urgence\" depuis votre Deck à votre main. Si cette carte est bannie : vous pouvez activer cet effet ; durant la End Phase de ce tour, mélangez max. 7 de vos monstres \"Cyber\" Machine bannis dans le Deck. Vous ne pouvez utiliser chaque effet de \"Cyber Alnair\" qu'une fois par tour.",
-    "overallString": "[Monstre|Effet|Invocation Spéciale] Machine/Lumière  [★4] 1000/1600",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278006.jpg?version=19.7"
-  },
-  {
-    "name": "Cyber Alsafi",
-    "desc": "Ni Invocable Normalement ni Posable Normalement. Doit d'abord être Invoquée Spécialement (depuis votre main) tant que vous contrôlez un monstre \"Cyber\" Machine. Si cette carte est Invoquée Spécialement : vous pouvez ajouter 1 \"Né de Draconis\" depuis votre Deck à votre main. Si cette carte est bannie : vous pouvez activer cet effet ; jusqu'à la fin de votre tour, les prochains dommages de combat que votre monstre LUMIÈRE Machine de Niveau 10 inflige à votre adversaire sont doublés. Vous ne pouvez utiliser chaque effet de \"Cyber Alsafi\" qu'une fois par tour.",
-    "overallString": "[Monstre|Effet|Invocation Spéciale] Machine/Lumière  [★4] 0/2000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278007.jpg?version=19.7"
-  },
-  {
-    "name": "Brigand, la Dague d'Endymion",
-    "desc": "Si cette carte est Invoquée Normalement ou Spécialement : vous pouvez ajouter 1 carte qui mentionne \"Compteur Magie\" dans son texte d'effet ou 1 carte \"Endymion\" (\"Brigand, la Dague d'Endymion\" exclu) depuis votre Deck à votre main. Durant la Main Phase, si vous avez \"Regulus, le Prince d'Endymion\" dans votre Terrain ou Cimetière (Effet Rapide) : vous pouvez cibler 1 carte contrôlée par votre adversaire ; donnez le contrôle de cette carte à votre adversaire, et si vous le faites, détruisez la carte. Vous ne pouvez utiliser chaque effet de \"Brigand, la Dague d'Endymion\" qu'une fois par tour.",
-    "overallString": "[Monstre|Effet] Magicien/Feu  [★3] 1500/200",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278019.jpg?version=19.7"
-  },
-  {
-    "name": "Protectrice de la Grande Tour",
-    "desc": "Si cette carte est dans votre main et que vous avez min. 3 Magies de noms différents dans votre Cimetière : vous pouvez Invoquer Spécialement cette carte. Vous pouvez cibler 1 carte \"Livre de Magie\" et 1 Magie dans votre Cimetière ; bannissez-en 1, et si vous le faites, ajoutez l'autre à votre main, puis, si vous avez ajouté une carte \"Livre de Magie\" à votre main, vous pouvez détruire 1 carte sur le Terrain. Vous ne pouvez utiliser chaque effet de \"Protectrice de la Grande Tour\" qu'une fois par tour.",
-    "overallString": "[Monstre|Effet] Magicien/Lumière  [★7] 2500/2100",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100278020.jpg?version=19.7"
   },
   {
     "name": "Génie du Livre de Magie de la Prophétie",
@@ -576,112 +420,10 @@
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/101308029.jpg?version=19.7"
   },
   {
-    "name": "Obelisk, le Tourmenteur, les Souvenirs du Pharaon",
-    "desc": "Ni Invocable Normalement ni Posable Normalement. Uniquement Invocable Spécialement par son propre effet. Lorsque vous piochez cette carte, ou qu'un monstre de l'adversaire déclare une attaque directe : vous pouvez révéler cette carte dans votre main ; Invoquez Spécialement depuis votre Cimetière autant de monstres détruits ce tour que possible, puis Sacrifiez autant de monstres que vous contrôlez que possible, et si vous le faites, Invoquez Spécialement cette carte, puis si vous avez Sacrifié min. 3 monstres, détruisez autant de monstres contrôlés par votre adversaire que possible, et si vous le faites, divisez par deux les LP de votre adversaire. Vous ne pouvez utiliser cet effet de \"Obelisk, le Tourmenteur, les Souvenirs du Pharaon\" qu'une fois par Duel.",
-    "overallString": "[Monstre|Effet|Invocation Spéciale] \tBête Divine/Divin  [★10] 4000/4000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275001.jpg?version=19.7"
-  },
-  {
-    "name": "Contre Amélioré",
-    "desc": "Activez 1 de ces effets ;\n● Lorsqu'une carte ou un effet qui va vous infliger des dommages est activé : faites devenir ces dommages d'effet sur vous 0. Immédiatement après la résolution de cet effet, 1 monstre face recto que vous contrôlez gagne une ATK égale aux dommages que vous auriez reçus.\n● Durant le calcul des dommages, si votre monstre combat un monstre de l'adversaire : votre monstre combattant gagne une ATK égale à l'ATK du monstre de l'adversaire durant le calcul des dommages uniquement.\n● Lorsque vous recevez des dommages de combat ou d'effet : infligez des dommages à votre adversaire égaux aux dommages que vous avez reçus.",
-    "overallString": "[Piège]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275006.jpg?version=19.7"
-  },
-  {
-    "name": "Orbe du Dragon",
-    "desc": "L'activation et les effets d'effets de monstre Dragon activés sur votre Terrain ne peuvent pas être annulés ce tour. Si vous contrôlez un monstre Dragon qui est un Monstre Normal ou dont les effets sont annulés : vous pouvez bannir cette carte depuis votre Cimetière ; ajoutez 2 monstres Dragon depuis votre Deck à votre main avec chacun la même ATK/DEF, mais de noms différents. Vous ne pouvez utiliser cet effet de \"Orbe du Dragon\" qu'une fois par tour.",
-    "overallString": "[Piège]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275007.jpg?version=19.7"
-  },
-  {
     "name": "Force Arcane VIII - La Force",
     "desc": "Si cette carte est dans votre main et qu'une carte qui a un effet de lancer de pièce est sur le Terrain : vous pouvez Invoquer Spécialement cette carte. Vous ne pouvez utiliser cet effet de \"Force Arcane VIII - La Force\" qu'une fois par tour. Si cette carte est Invoquée : lancez une pièce.\n● Face : Prenez le contrôle d'1 monstre contrôlé par votre adversaire.\n● Pile : Votre adversaire prend le contrôle d'1 autre monstre que vous contrôlez.",
     "overallString": "[Monstre|Effet] Elfe/Lumière  [★5] 1800/1800",
     "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100270201.jpg?version=19.7"
-  },
-  {
-    "name": "Minjal Khery Hebet",
-    "desc": "Enregistre tout dans ce monde et juge les âmes qui voyagent vers le monde souterrain. La voix qui rend le verdict semble faire \"Gwawwaa\".",
-    "overallString": "[Monstre|Normal] Zombie/Ténèbres  [★6] 1900/0",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100276001.jpg?version=19.7"
-  },
-  {
-    "name": "Shasta Noir",
-    "desc": "Si cette carte est dans votre main et que vous contrôlez un Monstre Normal ou un monstre Dinosaure : vous pouvez Invoquer Spécialement cette carte. Si cette carte est détruite au combat ou par un effet de carte et envoyée au Cimetière : vous pouvez équiper cette carte à 1 monstre face recto sur le Terrain comme Magie d'Équipement avec ces effets.\n● Le monstre équipé perd 2400 ATK.\n● Si le monstre équipé a min. 2500 ATK d'origine, aucun joueur ne peut activer ses effets.\nVous ne pouvez utiliser chaque effet de \"Shasta Noir\" qu'une fois par tour.",
-    "overallString": "[Monstre|Effet] Dinosaure/Eau  [★6] 1200/1200",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100276002.jpg?version=19.7"
-  },
-  {
-    "name": "Démort le Dragon Quadridimensionnel",
-    "desc": "1 Syntoniseur + 1+ non-Syntoniseur\nLorsque la quatrième attaque de chaque tour est déclarée : vous pouvez faire devenir l'ATK de cette carte 4000. Vous pouvez bannir max. 4 cartes depuis votre main, puis activez cet effet selon le nombre banni (mais vous ne pouvez utiliser chacun de ces effets de \"Démort le Dragon Quadridimensionnel\" qu'une fois par tour) ;\n● 1 : Invoquez Spécialement 1 monstre de max. Niveau 4 depuis votre main.\n● 2 : Bannissez 1 monstre de max. Niveau 4 sur le Terrain.\n● 3 : Envoyez 1 monstre TÉNÈBRES depuis votre Deck au Cimetière.\n● 4 : Piochez 5 cartes au lieu d'1 pour votre pioche normale durant votre prochaine Draw Phase.",
-    "overallString": "[Monstre|Effet|Synchro] Dragon/Ténèbres  [★8] 2400/2400",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100276003.jpg?version=19.7"
-  },
-  {
-    "name": "Endymion, Seigneur de Magistus",
-    "desc": "Échelle Pendule = 9\n[ Effet Pendule ]\nChaque fois qu'une Carte Magie est activée, placez 1 Compteur Magie sur cette carte lorsqu'elle est résolue. Durant votre Main Phase : vous pouvez détruire cette carte, et si vous le faites, ajoutez 1 monstre \"Magistus\" ou \"Endymion\" (monstres de Niveau 7 exclus) depuis votre Deck à votre main. Vous ne pouvez utiliser cet effet de \"Endymion, Seigneur de Magistus\" qu'une fois par tour.\n----------------------------------------\n[ Effet de Monstre ]\nNi Invocable Normalement ni Posable Normalement. Uniquement Invocable Spécialement (depuis votre main ou Extra Deck) en bannissant 1 Magie face recto que vous contrôlez. Vous ne pouvez Invoquer Spécialement \"Endymion, Seigneur de Magistus\" qu'une fois par tour de cette façon. Non destructible ni au combat ni par des effets de carte tant qu'elle est équipée avec une Carte d'Équipement. À la fin de la Damage Step, si cette carte a attaqué : vous pouvez bannir 1 Magie face recto que vous contrôlez, ou retirer 3 Compteurs Magie de votre Terrain ; cette carte gagne 500 ATK, et aussi, elle peut attaquer une nouvelle fois à la suite.",
-    "overallString": "[Monstre|Effet|Pendule|Invocation Spéciale] Magicien/Ténèbres  [★7] 2700/1700  9/9",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274003.jpg?version=19.7"
-  },
-  {
-    "name": "Wisprath Magistus",
-    "desc": "Ciblez 1 monstre \"Magistus\" ou Magicien que vous contrôlez et 1 monstre face recto contrôlé par votre adversaire ; équipez le monstre face recto de l'adversaire à votre monstre comme Magie d'Équipement qui lui donne 500 ATK. Durant votre Main Phase, si cette carte est dans votre Cimetière : vous pouvez cibler 1 Monstre Fusion, Synchro, Xyz ou Lien dans votre Cimetière ; mélangez-le ainsi que cette carte dans le Deck. Vous ne pouvez utiliser qu'1 effet de \"Wisprath Magistus\" par tour, et uniquement une fois le tour.",
-    "overallString": "[Magie|Jeu-Rapide]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274005.jpg?version=19.7"
-  },
-  {
-    "name": "Dunamis Magistus",
-    "desc": "Ciblez 1 Carte Monstre Fusion, Synchro, Xyz ou Lien que vous contrôlez ; renvoyez-la à l'Extra Deck, puis vous pouvez Invoquer Spécialement 1 monstre \"Magistus\" du même type (Fusion, Synchro, Xyz, Lien) depuis votre Extra Deck. Durant votre Main Phase : vous pouvez bannir cette carte depuis votre Cimetière, puis ciblez 1 Monstre Xyz que vous contrôlez ; attachez-lui 1 monstre \"Magistus\" depuis votre Deck. Vous ne pouvez utiliser chaque effet de \"Dunamis Magistus\" qu'une fois par tour.",
-    "overallString": "[Magie|Jeu-Rapide]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274028.jpg?version=19.7"
-  },
-  {
-    "name": "Protée de la Triade",
-    "desc": "2 Monstres à Effet\nSi cette carte est Invoquée Spécialement : vous pouvez défausser 1 carte ; cette carte gagne cet effet selon le type de la carte défaussée (Monstre, Magie, Piège).\n● Monstre : Gagne 800 ATK.\n● Magie : Si un ou plusieurs monstres que vous contrôlez vont être détruits par un effet de carte, vous pouvez détruire cette carte à la place.\n● Piège : Une fois par tour, si un ou plusieurs monstres sont Invoqués Spécialement dans une ou plusieurs zones pointées par cette carte : vous pouvez détruire tous les monstres pointés par cette carte.\nVous ne pouvez utiliser cet effet de \"Protée de la Triade\" qu'une fois par tour.",
-    "overallString": "[Monstre|Effet|Lien] Rocher/Terre  [LINK-2] 1500/-  [↖][↘]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100276004.jpg?version=19.7"
-  },
-  {
-    "name": "Jeu de Doigts",
-    "desc": "Chaque joueur place 2 cartes depuis son Deck au-dessus de son Deck dans l'ordre de son choix, puis il déclare un nombre de 0 à 4, puis il dévoile les 2 cartes du dessus de son Deck. Les joueurs dont le nombre déclaré est le même que le nombre de monstres parmi les 4 cartes dévoilées ajoutent 1 de leurs cartes dévoilées à leur main, et aussi, ils placent l'autre au-dessous de leur Deck. Les joueurs dont le nombre déclaré n'est pas le même placent leurs cartes dévoilées au-dessous de leur Deck dans l'ordre de leur choix. Vous ne pouvez activer qu'1 \"Jeu de Doigts\" par tour.",
-    "overallString": "[Magie]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100276005.jpg?version=19.7"
-  },
-  {
-    "name": "Gandora-X le Dragon Saccageur de Métal Noir",
-    "desc": "Si cette carte est ajoutée depuis le Deck à votre main, sauf en la piochant : vous pouvez l'Invoquer Spécialement. Si cette carte est Invoquée Spécialement : vous pouvez payer la moitié de vos LP ; détruisez autant d'autres monstres sur le Terrain que possible, et si vous le faites, infligez des dommages à votre adversaire égaux à la plus haute ATK sur le Terrain parmi les monstres face recto détruits qu'il possède, et si vous faites ça, cette carte gagne autant d'ATK. Si cette carte est détruite : vous pouvez ajouter 1 \"Sortilège Final\" depuis votre Deck à votre main. Vous ne pouvez utiliser chaque effet de \"Gandora-X le Dragon Saccageur de Métal Noir\" qu'une fois par tour.",
-    "overallString": "[Monstre|Effet] Dragon/Ténèbres  [★8] 0/0",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275002.jpg?version=19.7"
-  },
-  {
-    "name": "Chaîne du Temps",
-    "desc": "Détruisez cette carte durant la 2e Standby Phase de votre adversaire après activation. Activez cette carte lorsque votre monstre est ciblé par une attaque : aucun des monstres combattants ne peut être détruit par ce combat, et aussi, bannissez-les après le calcul des dommages jusqu'à la 2e Standby Phase de leur contrôleur. Annulez les effets activés des monstres du même nom d'origine que les monstres qui sont actuellement bannis par l'effet de cette carte. Durant votre Draw Phase, au lieu de mener votre pioche normale : vous pouvez ajouter 1 monstre depuis votre Deck à votre main.",
-    "overallString": "[Piège|Continu]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275005.jpg?version=19.7"
-  },
-  {
-    "name": "Dévotion du Guerrier",
-    "desc": "Envoyez 1 monstre Guerrier depuis votre main ou Deck au Cimetière, puis ciblez 1 monstre face recto contrôlé par votre adversaire ; il perd une ATK égale à l'ATK du monstre envoyé. Si un ou plusieurs monstres Guerrier que vous contrôlez vont être détruits au combat ou par un effet de carte, vous pouvez bannir cette carte depuis votre Cimetière à la place. Vous ne pouvez utiliser chaque effet de \"Dévotion du Guerrier\" qu'une fois par tour.",
-    "overallString": "[Piège]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100275008.jpg?version=19.7"
-  },
-  {
-    "name": "Trinitas Magistus",
-    "desc": "2+ monstres Magicien\nSi cette carte est Invoquée Spécialement depuis l'Extra Deck : vous pouvez équiper 1 monstre \"Magistus\" ou Magicien depuis votre Extra Deck à cette carte comme Magie d'Équipement. Vous pouvez défausser 1 carte ; renvoyez tous les Monstres Fusion, Synchro, Xyz et Lien depuis le Terrain et Cimetière de votre adversaire à l'Extra Deck. Durant la Main Phase de votre adversaire (Effet Rapide) : vous pouvez ajouter 1 carte \"Magistus\" depuis votre Cimetière ou bannissement à votre main. Vous ne pouvez utiliser qu'1 effet de \"Trinitas Magistus\" par tour, et uniquement une fois le tour.",
-    "overallString": "[Monstre|Effet|Lien] Magicien/Lumière  [LINK-3] 2500/-  [↑][↙][↘]",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274001.jpg?version=19.7"
-  },
-  {
-    "name": "Magistus Heruvim l'Invokhé",
-    "desc": "1 monstre \"Magistus\" + 1 monstre Magicien\nSi cette carte est Invoquée Spécialement depuis l'Extra Deck : vous pouvez cibler 1 carte contrôlée par votre adversaire ; détruisez-la. Lorsque votre adversaire active un effet de monstre, ou que son monstre déclare une attaque, sauf le tour où cette carte a été Invoquée Spécialement (Effet Rapide) : vous pouvez bannir cette carte ; Invoquez Spécialement 1 monstre \"Magistus\" ou \"Invokhé\" (\"Magistus Heruvim l'Invokhé\" exclu) depuis votre Extra Deck. Vous ne pouvez utiliser chaque effet de \"Magistus Heruvim l'Invokhé\" qu'une fois par tour.",
-    "overallString": "[Monstre|Effet|Fusion] Magicien/Lumière  [★9] 2500/2100",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274002.jpg?version=19.7"
-  },
-  {
-    "name": "Aruru, Artisanesorcière Magistus",
-    "desc": "Si cette carte est dans votre main et qu'un monstre \"Magistus\" est sur le Terrain : vous pouvez Invoquer Spécialement cette carte. Vous pouvez cibler 1 monstre face recto contrôlé par votre adversaire ; annulez ses effets jusqu'à la fin de ce tour. Si cette carte est envoyée au Cimetière : vous pouvez la bannir, puis ciblez 1 monstre \"Magistus\" ou \"Artisanesorcière\" dans votre Cimetière ; Invoquez-le Spécialement. Vous ne pouvez utiliser chaque effet de \"Aruru, Artisanesorcière Magistus\" qu'une fois par tour.",
-    "overallString": "[Monstre|Effet] Magicien/Lumière  [★8] 2800/1000",
-    "picUrl": "https://cdntx.moecube.com/ygopro-super-pre/data/pics/100274004.jpg?version=19.7"
   },
   {
     "name": "Buster Blader, Celui Qui Dépasse les Limites",
