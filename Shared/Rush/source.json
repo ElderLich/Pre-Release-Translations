@@ -158,17 +158,8 @@
     }
   },
   "built_locales": [
-    "DE",
-    "EN",
-    "ES",
-    "FR",
-    "IT",
     "JP",
-    "KR",
-    "PT",
-    "TH",
-    "ZH-CN",
-    "ZH-TW"
+    "ZH-CN"
   ],
   "card_ids": [
     120109070,
@@ -237,6 +228,8 @@
     120313019,
     120313020,
     120313021,
+    120313027,
+    120313031,
     120313036,
     120313037,
     120313038,
@@ -255,12 +248,22 @@
     120315005
   ],
   "excluded_ids": [],
-  "local_inputs_sha256": "40924b92afbe03b6afbd379f70f94232787060ee2e26e1f32f514c22d1b96711",
+  "local_inputs_sha256": "ccd86052a0fa91442853c6426aa545c2cb9dcf2bbcfcb2994133a8ebd1784457",
   "next_reprint_release": "2027-02-13T00:00:00+09:00",
-  "patch_sha256": "fccf4d03d941bb36664087992db0175fcaf92d2bf28329bb2e90933e6806f10d",
-  "pending_locales": {},
-  "source_fingerprint": "0f08884eef9585cf9542f15350c52843010a91d31294b72004784a7419d655cd",
-  "source_revision": "d1537244f83e5afe04d79ee178f866b90e99205f",
+  "patch_sha256": "e951bca9e692b68625519baa8ffe9d07c1527cfb80af04bd0ec676e9fbd0cad9",
+  "pending_locales": {
+    "DE": 2,
+    "EN": 1,
+    "ES": 2,
+    "FR": 1,
+    "IT": 2,
+    "KR": 2,
+    "PT": 2,
+    "TH": 1,
+    "ZH-TW": 2
+  },
+  "source_fingerprint": "7e88aa25af7c4fb0eb0060906bece06f9cf909531ca863738ee0066afa8392a7",
+  "source_revision": "9ed37b89e2cad0bf25bc21e0aea4b1e9e005eb09",
   "text_sha256": {
     "120109070": "74f9e8a53949d2ad031b33be86ff34f077b1076efc528db2b11a9cce81bbe686",
     "120109071": "5d3855f0dc1a2c59ef0544b66dea4ea5f05bf99a37b21ac00028aae7ed44913f",
@@ -328,6 +331,8 @@
     "120313019": "c833f89b8f95b535a95422034ed16080296d003d128d076adcbe0a4582b4c563",
     "120313020": "0eaac34343c5b676a9671b670921c6106ac834ac601d0d946356564f71ded501",
     "120313021": "ddfd67bb51751cbf33d65086c069f9fbf42cb4a67af2d05f09dedc911713eb5c",
+    "120313027": "4eec4b85ed6b279aaab1c5ad8e31fc3d1940b2fb220b5fd54b2c4ad2f3f479a3",
+    "120313031": "b554ecdc76cba1ad18b7abebb0f3a2d877b4286c091319b530b64df614ea08b7",
     "120313036": "1726b555de404bbe0b54b495159ff98d501822e7bf38b1e7e65ef5d10a4aa72a",
     "120313037": "c6211b90cd9c8ca79f7cc85471999469c5f0c1b81c668b7f4a88bb38f86a5670",
     "120313038": "cdb8da91a85402f161b5cbe8851206b47cd0ba964512be1aca64fec66f2a0be9",

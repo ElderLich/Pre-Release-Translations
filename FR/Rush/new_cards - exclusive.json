@@ -360,6 +360,11 @@
     "effectText": "Vous pouvez Invoquer par Sacrifice cette carte en Position d'Attaque en Sacrifiant 1 monstre possédant l'Attribut TÉNÈBRES.\n[CONDITION] Vous avez \"Seigneur Vampire\" ou \"Dame Vampire\" dans votre Cimetière durant un tour où vous n'avez pas activé l'effet de \"Vampire Origine\".\n[EFFET] Invoquez Spécialement 1 monstre de max. Niveau 8 avec min. 800 DEF depuis l'un des Cimetières face recto sur votre Terrain."
   },
   {
+    "id": 120313027,
+    "name": "Connecteur Bourdonnant, Ange Artistique",
+    "effectText": "[CONDITION] Payez 1000 LP.\n[EFFET] Invoquez Spécialement 1 \"Position Métal, Ange Artistique\" ou 1 Monstre Normal de Type Elfe possédant l'Attribut TÉNÈBRES depuis votre Cimetière face recto sur votre Terrain. Ensuite, vous pouvez changer 1 monstre face recto sur le Terrain de votre adversaire en Position de Défense face verso."
+  },
+  {
     "id": 120313036,
     "name": "Phrase Prodigieuse l'Ode aux Couleurs de la Lune",
     "effectText": "\"Phrase Prophétique les Couleurs du Vent\" + \"Sérénade Libératrice - Harpa Anima\"\nCette carte peut être Union Fusionnée.\n[CONDITION] Durant votre Main Phase où vous avez Invoqué par Fusion cette carte.\n[EFFET] Envoyez toute la main de votre adversaire au Cimetière. Ensuite, infligez des dommages à votre adversaire égaux au [nombre de cartes envoyées au Cimetière par cet effet] x 400. De plus, ce tour, cette carte inflige des dommages de combat perçants. Ce tour, vous ne pouvez pas activer l'effet de \"Phrase Prodigieuse l'Ode aux Couleurs de la Lune\"."

@@ -1,6 +1,24 @@
 {
   "language": "en",
-  "matches": {},
-  "requested_ids": [],
-  "unresolved": []
+  "matches": {
+    "120313027": {
+      "fields": [
+        "name",
+        "desc"
+      ],
+      "set_code": "RD/KP28-JP027",
+      "source": "https://yugipedia.com/wiki/Art_Angel_Buzzconnector"
+    }
+  },
+  "requested_ids": [
+    120313027,
+    120313031
+  ],
+  "unresolved": [
+    {
+      "id": 120313031,
+      "reason": "No source card page found",
+      "set_code": "RD/KP28-JP031"
+    }
+  ]
 }

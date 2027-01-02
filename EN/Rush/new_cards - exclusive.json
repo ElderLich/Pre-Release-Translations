@@ -360,6 +360,11 @@
     "effectText": "You can Tribute Summon this card in Attack Position by Tributing 1 DARK Attribute monster.\n[REQUIREMENT] You have \"Vampire Lord\" or \"Vampire Lady\" in your Graveyard during a turn you have not activated the effect of \"Vampire Origin\".\n[EFFECT] Special Summon 1 Level 8 or lower monster with 800 or more DEF from either Graveyard face-up to your field."
   },
   {
+    "id": 120313027,
+    "name": "Art Angel Buzzconnector",
+    "effectText": "[REQUIREMENT] Pay 1000 LP.\n[EFFECT] Special Summon 1 \"Art Angel Metal Position\" or 1 DARK Attribute Fairy Type Normal Monster from your Graveyard face-up to your field. Then, you can change 1 face-up monster on your opponent's field to face-down Defense Position."
+  },
+  {
     "id": 120313036,
     "name": "Prodigy Phrase the Ode to the Colors of the Moon",
     "effectText": "\"Prophecy Phrase the Colors of the Wind\" + \"Open Serena - Harpa Anima\"\nThis card can be Union Fusioned.\n[REQUIREMENT] During your Main Phase that you Fusion Summoned this card.\n[EFFECT] Send your opponent's entire hand to the Graveyard. Then, inflict damage to your opponent equal to [the number of cards sent to the Graveyard by this effect] x 400. Then, this card inflicts piercing battle damage this turn. This turn, you cannot activate the effect of \"Prodigy Phrase the Ode to the Colors of the Moon\"."

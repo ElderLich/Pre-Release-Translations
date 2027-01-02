@@ -1,6 +1,26 @@
 {
   "language": "jp",
-  "matches": {},
-  "requested_ids": [],
+  "matches": {
+    "120313027": {
+      "fields": [
+        "name",
+        "desc"
+      ],
+      "set_code": "RD/KP28-JP027",
+      "source": "https://ocg-card.com/list_r/kp28/"
+    },
+    "120313031": {
+      "fields": [
+        "name",
+        "desc"
+      ],
+      "set_code": "RD/KP28-JP031",
+      "source": "https://ocg-card.com/list_r/kp28/"
+    }
+  },
+  "requested_ids": [
+    120313027,
+    120313031
+  ],
   "unresolved": []
 }

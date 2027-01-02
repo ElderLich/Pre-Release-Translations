@@ -1,9 +1,29 @@
 {
-  "active_cards": 82,
+  "active_cards": 84,
   "artwork_files": 82,
   "excluded_ids": [],
-  "missing_artwork": [],
-  "pending_translations": [],
+  "missing_artwork": [
+    120313027,
+    120313031
+  ],
+  "pending_translations": [
+    {
+      "fields": [
+        "desc",
+        "name"
+      ],
+      "id": 120313027,
+      "name": "艺术天使·视音连接线"
+    },
+    {
+      "fields": [
+        "desc",
+        "name"
+      ],
+      "id": 120313031,
+      "name": "邮件铠女"
+    }
+  ],
   "published_source_fields": {
     "120109070": {
       "desc": "74784e430e3277aa771ca5edc37d33355745284544b05cb0fec0b19de05ff2c8",
@@ -1644,8 +1664,8 @@
     "120315004": "fc8a8981411f3bb97021fe4fc214a935d1fc5403e1c6cdd01e39aa16a77a1a14",
     "120315005": "8ed894ce25f67ff72c638c7a1641ef2f171faacbf30e11bfdc8550d142b7eaa0"
   },
-  "script_files": 127,
-  "source_cards": 83,
+  "script_files": 129,
+  "source_cards": 85,
   "text_sha256": {
     "120109070": "006099b9eb9d87b22555b72b16f9fa91fea1f5194fa024e5c387cb704807e3bb",
     "120109071": "0bba917ef33598466f6771e983b3dffd3a3da9c5c804bcaac005719ff31c40b5",
@@ -1713,6 +1733,8 @@
     "120313019": "1dea91e26651ae4a96bf813dced73aa9703ad61ebbc01e60c82b641465dae766",
     "120313020": "e52d8540be0f78b6046864455fa6600e664438760f1f61270a47f224c310eb93",
     "120313021": "a5876014fe0caf4207a4c9aeca669f941561c1c4e1a380b76a05b70acddc088e",
+    "120313027": "d24355f116a85509bcea51ca8903f75b45d3c8ff3feda9c269511b2c9ba31645",
+    "120313031": "a184dd9b3f56f7c6f9e4384e3ff7064ff5ccc869a3555a43d5596ea89578842b",
     "120313036": "2ef6c3f8a2ba16717e481e984f6d43a09ea30aa6b48c44153be5cf07599aa1ff",
     "120313037": "6c3f2a16cd7804d03dcaf267e4054543fcf93e75e3dc88c981314a1523b4649d",
     "120313038": "a9a0af4f31b1a241b260e20d0416c0d020efb5fdeb5f50abfe562e99e46cdd7e",
